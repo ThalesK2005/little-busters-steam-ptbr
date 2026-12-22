@@ -20,40 +20,40 @@ Patch de tradução feita por fãs para **Português do Brasil (PT-BR)** da edi�
 
 ---
 
-## Como instalar (passo a passo)
+## Como instalar (super simples — não precisa instalar nada extra!)
 
 ### Pré-requisitos
-1. Possuir uma cópia original de ***Little Busters! English Edition*** instalada pela **Steam** (Windows).
-2. Ter o **[Node.js](https://nodejs.org/)** instalado (versão **18 ou superior** — baixe a versão **LTS**).
+- Possuir uma cópia original de ***Little Busters! English Edition*** instalada pela **Steam** (Windows 10/11).
+- **Não precisa instalar Node.js, Python nem nenhum programa extra!**
 
-### Instalação fácil (1 clique no Windows)
+### Passo a passo (Instalador gráfico `.exe`)
 
-1. Baixe a versão mais recente na aba **[Releases](../../releases)** (ou clique em **`<> Code` → `Download ZIP`**) e extraia em qualquer pasta.
-2. **Feche o jogo** caso esteja aberto.
-3. Dê um **duplo clique** em **`Instalar-Traducao.bat`**.
-4. Aguarde a mensagem **`Instalação concluída com sucesso!`** e pressione qualquer tecla.
-5. Abra o jogo normalmente pela **Steam** (certifique-se de que o idioma no menu esteja em **English**).
+1. Vá na aba **[Releases](../../releases)** à direita (ou clique na versão mais recente) e baixe o arquivo **`.zip`**.
+2. Extraia **todo o conteúdo do `.zip`** para qualquer pasta do seu PC (por exemplo, Área de Trabalho ou Downloads).
+3. **Feche o jogo** caso ele esteja aberto.
+4. Dê um **duplo clique** em **`Instalar-LittleBusters-PTBR.exe`**.
+   - *(Se o Windows SmartScreen mostrar aviso por ser um executável de fãs sem assinatura paga, clique em **"Mais informações"** → **"Executar assim mesmo"**. O código-fonte completo está aberto em [`installer-src/Installer.cs`](./installer-src/Installer.cs) para conferência!)*
+5. O instalador já **detecta sua pasta da Steam automaticamente** (se estiver em outro lugar, clique em **"Procurar..."**).
+6. Clique no botão azul **"Instalar Tradução PT-BR"**, aguarde concluir e abra o jogo normalmente pela **Steam** (mantenha o idioma do jogo em **English**).
 
-> O instalador detecta automaticamente a pasta da Steam, valida o SHA-256 original, faz **backup automático** de `files\SCRIPT.PAK` em `.ptbr-steam-backup` e recalcula todos os **38.167 saltos de bytecode** sem modificar `LITBUS_WIN32.exe` nem `FONT.PAK`.
-
-### Instalação manual (pasta personalizada)
-
-```powershell
-node install.mjs install --game "E:\SteamLibrary\steamapps\common\Little Busters! English Edition"
-```
-
-Outros comandos:
-```powershell
-node install.mjs verify   # Verifica integridade da instalação
-node install.mjs restore  # Restaura 100% o SCRIPT.PAK original da Steam
-```
+> O instalador valida o SHA-256 original, faz **backup automático** de `files\SCRIPT.PAK` em `.ptbr-steam-backup` e recalcula todos os **38.167 saltos de bytecode** sem modificar `LITBUS_WIN32.exe` nem `FONT.PAK`.
 
 ---
 
 ## Como desinstalar / voltar ao original
 
-- **Opção 1 (1 clique):** Feche o jogo e dê duplo clique em **`Restaurar-Original.bat`**.
+- **Opção 1 (pelo instalador):** Abra **`Instalar-LittleBusters-PTBR.exe`** e clique em **"Restaurar Original"**.
 - **Opção 2 (pela Steam):** Botão direito no jogo → **Propriedades** → **Arquivos Instalados** → **Verificar integridade dos arquivos**.
+
+<details>
+<summary>Alternativa avançada via linha de comando (Node.js)</summary>
+
+```powershell
+node install.mjs install --game "E:\SteamLibrary\steamapps\common\Little Busters! English Edition"
+node install.mjs verify
+node install.mjs restore
+```
+</details>
 
 ---
 
