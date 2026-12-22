@@ -1,0 +1,899 @@
+{
+  "script": "SEEN2819",
+  "entries": [
+    {
+      "i": 842,
+      "id": "SEEN2819:1",
+      "en": "We arrived in front of the elevator.",
+      "pt": "Chegamos em frente ao elevador."
+    },
+    {
+      "i": 850,
+      "id": "SEEN2819:2",
+      "en": "`Riki@❝Something's shining...❞",
+      "pt": "`Riki@❝Algo está brilhando...❞"
+    },
+    {
+      "i": 851,
+      "id": "SEEN2819:3",
+      "en": "`Saya@❝This is fake.❞",
+      "pt": "`Saya@❝Isso é falso.❞"
+    },
+    {
+      "i": 884,
+      "id": "SEEN2819:4",
+      "en": "Before Riki-kun could check, I shot out the elevator floor display panel.",
+      "pt": "Antes que Riki-kun pudesse verificar, eu arranquei o painel de exibição do andar do elevador."
+    },
+    {
+      "i": 897,
+      "id": "SEEN2819:5",
+      "en": "`Riki@❝Eh, what is it?❞",
+      "pt": "`Riki@❝Hã, o que é isso?❞"
+    },
+    {
+      "i": 898,
+      "id": "SEEN2819:6",
+      "en": "`Saya@❝This is the final battle.❞",
+      "pt": "`Saya@❝Esta é a batalha final.❞"
+    },
+    {
+      "i": 906,
+      "id": "SEEN2819:7",
+      "en": "`Riki@❝Final battle? This is the last floor!?❞",
+      "pt": "`Riki@❝Batalha final? Isso é o último andar!?❞"
+    },
+    {
+      "i": 907,
+      "id": "SEEN2819:8",
+      "en": "`Saya@❝There's no last floor. But the mastermind is ahead. This is it.❞",
+      "pt": "`Saya@❝Não há andar final. Mas o mestre da mente está à frente. É isso.❞"
+    },
+    {
+      "i": 915,
+      "id": "SEEN2819:9",
+      "en": "`Voice@❝Mastermind, huh...? Funny being called that by someone like you.❞",
+      "pt": "`Voice@❝Mestre, hein...? É engraçado que alguém como você me chame assim.❞"
+    },
+    {
+      "i": 916,
+      "id": "SEEN2819:10",
+      "en": "`Saya@❝I know.❞",
+      "pt": "`Saya@❝Eu sei.❞"
+    },
+    {
+      "i": 924,
+      "id": "SEEN2819:11",
+      "en": "`Riki@❝Who!? Who are you talking to!?❞",
+      "pt": "`Riki@❝Quem!? Você tá falando com quem!?❞"
+    },
+    {
+      "i": 932,
+      "id": "SEEN2819:12",
+      "en": "`Tokikaze@❝Head of the Darkness Executives, Shun Tokikaze.❞",
+      "pt": "`Tokikaze@❝Chefe dos Executivos das Trevas, Shun Tokikaze.❞"
+    },
+    {
+      "i": 940,
+      "id": "SEEN2819:13",
+      "en": "`Riki@❝The head of the Darkness Executives!?❞",
+      "pt": "`Riki@❝O chefe dos Executivos das Trevas!?❞"
+    },
+    {
+      "i": 941,
+      "id": "SEEN2819:14",
+      "en": "He pointed his gun in the direction of the voice. But his aim was kind of off.",
+      "pt": "Ele apontou sua arma na direção da voz. Mas seu alvo estava meio errado."
+    },
+    {
+      "i": 949,
+      "id": "SEEN2819:15",
+      "en": "`Tokikaze@❝Impressive, you're really looking the part.❞",
+      "pt": "`Tokikaze@❝Impressionante, você está realmente se encaixando no papel.❞"
+    },
+    {
+      "i": 950,
+      "id": "SEEN2819:16",
+      "en": "`Saya@❝Riki-kun... it's okay.❞",
+      "pt": "`Saya@❝Riki-kun... está tudo bem.❞"
+    },
+    {
+      "i": 951,
+      "id": "SEEN2819:17",
+      "en": "`Saya@❝I'll be fine by myself.❞",
+      "pt": "`Saya@❝Eu vou ficar bem sozinho.❞"
+    },
+    {
+      "i": 959,
+      "id": "SEEN2819:18",
+      "en": "`Tokikaze@❝.........❞",
+      "pt": "`Tokikaze@❝.........❞"
+    },
+    {
+      "i": 966,
+      "id": "SEEN2819:19",
+      "en": "He disappeared further into the darkness as if inviting me to follow him.",
+      "pt": "Ele desapareceu ainda mais na escuridão, como se estivesse convidando-me a segui-lo."
+    },
+    {
+      "i": 967,
+      "id": "SEEN2819:20",
+      "en": "He was telling me to come.",
+      "pt": "Ele estava me dizendo para vir."
+    },
+    {
+      "i": 968,
+      "id": "SEEN2819:21",
+      "en": "Bring it on.",
+      "pt": "Vem com tudo."
+    },
+    {
+      "i": 969,
+      "id": "SEEN2819:22",
+      "en": "`Saya@❝Riki-kun...❞",
+      "pt": "`Saya@❝Riki-kun...❞"
+    },
+    {
+      "i": 970,
+      "id": "SEEN2819:23",
+      "en": "`Saya@❝Someday, I'll take you on a date. So just wait.❞",
+      "pt": "`Saya@❝Um dia, eu vou te levar para um encontro. Então só espera.❞"
+    },
+    {
+      "i": 971,
+      "id": "SEEN2819:24",
+      "en": "Those were my last words to him.",
+      "pt": "Essas foram as últimas palavras que eu lhe disse."
+    },
+    {
+      "i": 979,
+      "id": "SEEN2819:25",
+      "en": "`Riki@❝Okay, I'll be waiting.❞",
+      "pt": "`Riki@❝Tá bom, vou esperar.❞"
+    },
+    {
+      "i": 987,
+      "id": "SEEN2819:26",
+      "en": "We made a promise.",
+      "pt": "Fizemos uma promessa."
+    },
+    {
+      "i": 988,
+      "id": "SEEN2819:27",
+      "en": "I took a deep breath.",
+      "pt": "Respirei fundo."
+    },
+    {
+      "i": 989,
+      "id": "SEEN2819:28",
+      "en": "Then charged further into the darkness.",
+      "pt": "Então avançou ainda mais para dentro da escuridão."
+    },
+    {
+      "i": 991,
+      "id": "SEEN2819:29",
+      "en": "`Saya@❝Drop dead, uoraaaaaaa――――!!❞",
+      "pt": "`Saya@❝Morra, uoraaaaaaa――――!!❞"
+    },
+    {
+      "i": 992,
+      "id": "SEEN2819:30",
+      "en": "I tore down the hall like a gust of wind.",
+      "pt": "Eu varrei o corredor como uma rajada de vento."
+    },
+    {
+      "i": 1027,
+      "id": "SEEN2819:31",
+      "en": "Not yet...",
+      "pt": "Ainda não..."
+    },
+    {
+      "i": 1042,
+      "id": "SEEN2819:32",
+      "en": "I ran after him recklessly.",
+      "pt": "Eu corri atrás dele de forma imprudente."
+    },
+    {
+      "i": 1081,
+      "id": "SEEN2819:33",
+      "en": "I slid around the corner,",
+      "pt": "Eu deslidei pela esquina,"
+    },
+    {
+      "i": 1092,
+      "id": "SEEN2819:34",
+      "en": "and fired two shots.",
+      "pt": "e disparou dois tiros."
+    },
+    {
+      "i": 1093,
+      "id": "SEEN2819:35",
+      "en": "I'm sure he knew where I was.",
+      "pt": "Tenho certeza de que ele sabia onde eu estava."
+    },
+    {
+      "i": 1106,
+      "id": "SEEN2819:36",
+      "en": "I needed to throw him off balance.",
+      "pt": "Eu precisava deixar ele desequilibrado."
+    },
+    {
+      "i": 1107,
+      "id": "SEEN2819:37",
+      "en": "If I did that, I might have had a chance at winning.",
+      "pt": "Se eu fizesse aquilo, talvez tivesse uma chance de vencer."
+    },
+    {
+      "i": 1113,
+      "id": "SEEN2819:38",
+      "en": "As I entered the cramped burial chamber, I put my back to the wall on my right.",
+      "pt": "Ao entrar na sala de sepultamento apertada, encostei as costas na parede à minha direita."
+    },
+    {
+      "i": 1114,
+      "id": "SEEN2819:39",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 1115,
+      "id": "SEEN2819:40",
+      "en": "...I didn't sense him.",
+      "pt": "...Eu não senti ele."
+    },
+    {
+      "i": 1116,
+      "id": "SEEN2819:41",
+      "en": "The path only led to this room, so he had to be here...",
+      "pt": "O caminho só levava a esta sala, então ele tinha que estar aqui..."
+    },
+    {
+      "i": 1136,
+      "id": "SEEN2819:42",
+      "en": "`Tokikaze@❝Where are you looking?❞",
+      "pt": "`Tokikaze@❝Você está procurando onde?❞"
+    },
+    {
+      "i": 1137,
+      "id": "SEEN2819:43",
+      "en": "`Saya@❝What!?❞",
+      "pt": "`Saya@❝O quê!?❞"
+    },
+    {
+      "i": 1138,
+      "id": "SEEN2819:44",
+      "en": "But I didn't sense anyone...!",
+      "pt": "Mas eu não senti ninguém...!"
+    },
+    {
+      "i": 1154,
+      "id": "SEEN2819:45",
+      "en": "At the same time, he hit my right arm.",
+      "pt": "Ao mesmo tempo, ele acertou meu braço direito."
+    },
+    {
+      "i": 1155,
+      "id": "SEEN2819:46",
+      "en": "The blow rang through my bones, but I didn't lose my grip.",
+      "pt": "O golpe ecoou pelos ossos, mas não perdi o controle da mão."
+    },
+    {
+      "i": 1156,
+      "id": "SEEN2819:47",
+      "en": "I brought my left hand up in front of me and pulled the trigger.",
+      "pt": "Levantei a minha mão esquerda para a frente e puxei o gatilho."
+    },
+    {
+      "i": 1165,
+      "id": "SEEN2819:48",
+      "en": "`Tokikaze@❝Oh, nice reflexes.❞",
+      "pt": "`Tokikaze@❝Ah, reflexos legais.❞"
+    },
+    {
+      "i": 1177,
+      "id": "SEEN2819:49",
+      "en": "He pulled back.",
+      "pt": "Ele recuou."
+    },
+    {
+      "i": 1180,
+      "id": "SEEN2819:50",
+      "en": "I couldn't use my still paralyzed right arm and fired rapidly with just my left.",
+      "pt": "Eu não podia usar meu braço direito ainda paralisado e atirei rapidamente apenas com o meu braço esquerdo."
+    },
+    {
+      "i": 1181,
+      "id": "SEEN2819:51",
+      "en": "When I lost track of him, I pulled back far enough so I would have some space to maneuver.",
+      "pt": "Quando perdi o contato com ele, recuei o suficiente para ter espaço para me manobrar."
+    },
+    {
+      "i": 1204,
+      "id": "SEEN2819:52",
+      "en": "I waited about 30 seconds.",
+      "pt": "Esperei cerca de 30 segundos."
+    },
+    {
+      "i": 1205,
+      "id": "SEEN2819:53",
+      "en": "I gripped one gun, then the other.",
+      "pt": "Segurei uma arma, depois a outra."
+    },
+    {
+      "i": 1206,
+      "id": "SEEN2819:54",
+      "en": "My right arm had recovered.",
+      "pt": "Meu braço direito havia se recuperado."
+    },
+    {
+      "i": 1207,
+      "id": "SEEN2819:55",
+      "en": "I still felt a dull pain, but it wouldn't hinder me in battle.",
+      "pt": "Eu ainda sentia uma dor latejante, mas isso não me impediria em batalha."
+    },
+    {
+      "i": 1208,
+      "id": "SEEN2819:56",
+      "en": "I checked the clip... 6 left.",
+      "pt": "Eu verifiquei o carregador... 6 restantes."
+    },
+    {
+      "i": 1209,
+      "id": "SEEN2819:57",
+      "en": "That should be enough to take down one person...",
+      "pt": "Isso deve ser suficiente para derrubar uma pessoa..."
+    },
+    {
+      "i": 1210,
+      "id": "SEEN2819:58",
+      "en": "I focused my senses and peered into the darkness.",
+      "pt": "Eu concentrei meus sentidos e olhei para a escuridão."
+    },
+    {
+      "i": 1213,
+      "id": "SEEN2819:59",
+      "en": "There!",
+      "pt": "Lá!"
+    },
+    {
+      "i": 1214,
+      "id": "SEEN2819:60",
+      "en": "I was definitely hitting him.",
+      "pt": "Eu definitivamente estava atingindo ele."
+    },
+    {
+      "i": 1217,
+      "id": "SEEN2819:61",
+      "en": "But...",
+      "pt": "Mas..."
+    },
+    {
+      "i": 1218,
+      "id": "SEEN2819:62",
+      "en": "I felt no change in his presence.",
+      "pt": "Não senti nenhuma mudança na presença dele."
+    },
+    {
+      "i": 1221,
+      "id": "SEEN2819:63",
+      "en": "`Tokikaze@❝Tired?❞",
+      "pt": "`Tokikaze@❝Cansado?❞"
+    },
+    {
+      "i": 1222,
+      "id": "SEEN2819:64",
+      "en": "`Saya@❝Monster...❞",
+      "pt": "`Saya@❝Monstro...❞"
+    },
+    {
+      "i": 1225,
+      "id": "SEEN2819:65",
+      "en": "`Tokikaze@❝What a horrible thing to say.❞",
+      "pt": "`Tokikaze@❝Que coisa horrível dizer isso.❞"
+    },
+    {
+      "i": 1228,
+      "id": "SEEN2819:66",
+      "en": "I fired three times, which emptied the gun.",
+      "pt": "Atirei três vezes, o que esvaziou a arma."
+    },
+    {
+      "i": 1229,
+      "id": "SEEN2819:67",
+      "en": "My right hand was already retrieving a clip from my thigh, and my left hand was pressing the clip release button.",
+      "pt": "Minha mão direita já estava retirando um carregador do meu quadril, e minha mão esquerda pressionava o botão de liberação do carregador."
+    },
+    {
+      "i": 1230,
+      "id": "SEEN2819:68",
+      "en": "The sound of gunshots echoed throughout the room.",
+      "pt": "O som dos tiros ecoou por todo o cômodo."
+    },
+    {
+      "i": 1233,
+      "id": "SEEN2819:69",
+      "en": "`Tokikaze@❝That was some rather sloppy shooting. Your hands are shaking.❞",
+      "pt": "`Tokikaze@❝Isso foi um tiro meio descuidado. Suas mãos estão tremendo.❞"
+    },
+    {
+      "i": 1234,
+      "id": "SEEN2819:70",
+      "en": "I fired another dozen or so shots.",
+      "pt": "Eu disparou mais uma dúzia ou mais de tiros."
+    },
+    {
+      "i": 1237,
+      "id": "SEEN2819:71",
+      "en": "He easily avoided them as he drew closer.",
+      "pt": "Ele evitou-os facilmente enquanto se aproximava."
+    },
+    {
+      "i": 1257,
+      "id": "SEEN2819:72",
+      "en": "`Tokikaze@❝Let's end this.❞",
+      "pt": "`Tokikaze@❝Vamos acabar com isso.❞"
+    },
+    {
+      "i": 1258,
+      "id": "SEEN2819:73",
+      "en": "A chill ran down my spine.",
+      "pt": "Um arrepio percorreu minha espinha."
+    },
+    {
+      "i": 1275,
+      "id": "SEEN2819:74",
+      "en": "`Saya@❝Gah!❞",
+      "pt": "`Saya@❝Argh!❞"
+    },
+    {
+      "i": 1276,
+      "id": "SEEN2819:75",
+      "en": "Oddly, I managed to guard in time.",
+      "pt": "Estranhamente, consegui me proteger a tempo."
+    },
+    {
+      "i": 1277,
+      "id": "SEEN2819:76",
+      "en": "Was that a... kick?",
+      "pt": "Isso foi um... chute?"
+    },
+    {
+      "i": 1278,
+      "id": "SEEN2819:77",
+      "en": "Pain exploded in my left arm and head.",
+      "pt": "A dor explodiu no meu braço esquerdo e na minha cabeça."
+    },
+    {
+      "i": 1287,
+      "id": "SEEN2819:78",
+      "en": "I shot at my feet to divert his attention.",
+      "pt": "Eu disparo para os meus pés para desviar a atenção dele."
+    },
+    {
+      "i": 1307,
+      "id": "SEEN2819:79",
+      "en": "`Tokikaze@❝You're getting tired too, aren't you?❞",
+      "pt": "`Tokikaze@❝Você também está ficando cansado, não é?❞"
+    },
+    {
+      "i": 1324,
+      "id": "SEEN2819:80",
+      "en": "There was a dull sound.",
+      "pt": "Houve um som abafado."
+    },
+    {
+      "i": 1325,
+      "id": "SEEN2819:81",
+      "en": "This time the kick came at my side.",
+      "pt": "Dessa vez, o chute veio na minha lateral."
+    },
+    {
+      "i": 1326,
+      "id": "SEEN2819:82",
+      "en": "The wind was knocked out of me and thought I might collapse...",
+      "pt": "O vent me deixou sem forças e pareceu que eu poderia desabar..."
+    },
+    {
+      "i": 1331,
+      "id": "SEEN2819:83",
+      "en": "`Saya@❝...I can take one more!!❞",
+      "pt": "`Saya@❝...Eu consigo pegar mais um!!❞"
+    },
+    {
+      "i": 1334,
+      "id": "SEEN2819:84",
+      "en": "I grabbed his coat and push my gun in his face.",
+      "pt": "Eu agarrei seu casaco e empurrei a arma na cara dele."
+    },
+    {
+      "i": 1343,
+      "id": "SEEN2819:85",
+      "en": "*Bang.*",
+      "pt": "*Bang.*"
+    },
+    {
+      "i": 1344,
+      "id": "SEEN2819:86",
+      "en": "Smoke and the smell of gunpowder enveloped me.",
+      "pt": "Fumaça e o cheiro de pólvora me envolveram."
+    },
+    {
+      "i": 1346,
+      "id": "SEEN2819:87",
+      "en": "`Tokikaze@❝...Give up. You can't beat me.❞",
+      "pt": "`Tokikaze@❝...Desista. Você não pode me vencer.❞"
+    },
+    {
+      "i": 1347,
+      "id": "SEEN2819:88",
+      "en": "He stood before me completely uninjured.",
+      "pt": "Ele ficou parado diante de mim, completamente ileso."
+    },
+    {
+      "i": 1359,
+      "id": "SEEN2819:89",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 1360,
+      "id": "SEEN2819:90",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 1361,
+      "id": "SEEN2819:91",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 1376,
+      "id": "SEEN2819:92",
+      "en": "He took my guns and forced me face down on the ground.",
+      "pt": "Ele pegou as minhas armas e me forçou a ficar de cabeça para baixo no chão."
+    },
+    {
+      "i": 1377,
+      "id": "SEEN2819:93",
+      "en": "He grabbed both my arms and put me in handcuffs.",
+      "pt": "Ele agarrou meus dois braços e colocou algemas em mim."
+    },
+    {
+      "i": 1378,
+      "id": "SEEN2819:94",
+      "en": "What a monster...",
+      "pt": "Que monstro..."
+    },
+    {
+      "i": 1379,
+      "id": "SEEN2819:95",
+      "en": "`Saya@❝Fine, hurry up and burn me to a crisp.❞",
+      "pt": "`Saya@❝Tá bom, anda logo e queime-me até não restar nada.❞"
+    },
+    {
+      "i": 1380,
+      "id": "SEEN2819:96",
+      "en": "`Tokikaze@❝Then you'll Replay this again?❞",
+      "pt": "`Tokikaze@❝Então você vai repetir isso de novo?❞"
+    },
+    {
+      "i": 1381,
+      "id": "SEEN2819:97",
+      "en": "`Saya@❝That's right...❞",
+      "pt": "`Saya@❝Isso mesmo...❞"
+    },
+    {
+      "i": 1382,
+      "id": "SEEN2819:98",
+      "en": "`Tokikaze@❝Futile. I am the game master.❞",
+      "pt": "`Tokikaze@❝Inútil. Eu sou o mestre do jogo.❞"
+    },
+    {
+      "i": 1383,
+      "id": "SEEN2819:99",
+      "en": "`Tokikaze@❝You have no chance of winning. Give up.❞",
+      "pt": "`Tokikaze@❝Você não tem chance de vencer. Desista.❞"
+    },
+    {
+      "i": 1384,
+      "id": "SEEN2819:100",
+      "en": "`Saya@❝...I'll win, no matter who my opponent is...❞",
+      "pt": "`Saya@❝...Eu vou vencer, não importa quem seja meu adversário...❞"
+    },
+    {
+      "i": 1385,
+      "id": "SEEN2819:101",
+      "en": "`Tokikaze@❝Why?❞",
+      "pt": "`Tokikaze@❝Por quê?❞"
+    },
+    {
+      "i": 1397,
+      "id": "SEEN2819:102",
+      "en": "`Saya@❝Because I'm a spy!❞",
+      "pt": "`Saya@❝Porque eu sou uma espiã!❞"
+    },
+    {
+      "i": 1398,
+      "id": "SEEN2819:103",
+      "en": "`Saya@❝The greatest spy ever!❞",
+      "pt": "`Saya@❝A maior espiã de todos os tempos!❞"
+    },
+    {
+      "i": 1399,
+      "id": "SEEN2819:104",
+      "en": "`Saya@❝I refuse to fail my mission!❞",
+      "pt": "`Saya@❝Eu recuso a ideia de fracassar na minha missão!❞"
+    },
+    {
+      "i": 1401,
+      "id": "SEEN2819:105",
+      "en": "`Tokikaze@❝You...❞",
+      "pt": "`Tokikaze@❝Você...❞"
+    },
+    {
+      "i": 1402,
+      "id": "SEEN2819:106",
+      "en": "`Tokikaze@❝What are you trying so hard for?❞",
+      "pt": "`Tokikaze@❝Você está se esforçando tanto por quê?❞"
+    },
+    {
+      "i": 1403,
+      "id": "SEEN2819:107",
+      "en": "`Saya@❝I... have to!❞",
+      "pt": "`Saya@❝Eu... tenho que!❞"
+    },
+    {
+      "i": 1404,
+      "id": "SEEN2819:108",
+      "en": "`Saya@❝Because!❞",
+      "pt": "`Saya@❝Porque!❞"
+    },
+    {
+      "i": 1417,
+      "id": "SEEN2819:109",
+      "en": "`Saya@❝Love...❞",
+      "pt": "`Saya@❝Amor...❞"
+    },
+    {
+      "i": 1418,
+      "id": "SEEN2819:110",
+      "en": "`Saya@❝First love...❞",
+      "pt": "`Saya@❝Primeiro amor...❞"
+    },
+    {
+      "i": 1419,
+      "id": "SEEN2819:111",
+      "en": "`Saya@❝Without knowing any of it...❞",
+      "pt": "`Saya@❝Sem saber nada disso...❞"
+    },
+    {
+      "i": 1420,
+      "id": "SEEN2819:112",
+      "en": "`Saya@❝I died!❞",
+      "pt": "`Saya@❝Eu morri!❞"
+    },
+    {
+      "i": 1432,
+      "id": "SEEN2819:113",
+      "en": "`Saya@❝This place allows me to live the kind of youth that I always wanted to...❞",
+      "pt": "`Saya@❝Este lugar me permite viver o tipo de juventude que eu sempre quis...❞"
+    },
+    {
+      "i": 1433,
+      "id": "SEEN2819:114",
+      "en": "`Saya@❝With a peaceful world like this out there!❞",
+      "pt": "`Saya@❝Com um mundo tão pacífico assim por aí!❞"
+    },
+    {
+      "i": 1434,
+      "id": "SEEN2819:115",
+      "en": "`Saya@❝Of course I would come!❞",
+      "pt": "`Saya@❝Claro que eu viria!❞"
+    },
+    {
+      "i": 1435,
+      "id": "SEEN2819:116",
+      "en": "`Tokikaze@❝So you knew.❞",
+      "pt": "`Tokikaze@❝Então você sabia.❞"
+    },
+    {
+      "i": 1436,
+      "id": "SEEN2819:117",
+      "en": "`Tokikaze@❝But it must have been painful being here.❞",
+      "pt": "`Tokikaze@❝Mas deve ter sido doloroso estar aqui.❞"
+    },
+    {
+      "i": 1448,
+      "id": "SEEN2819:118",
+      "en": "`Saya@❝No...❞",
+      "pt": "`Saya@❝Não...❞"
+    },
+    {
+      "i": 1449,
+      "id": "SEEN2819:119",
+      "en": "`Saya@❝I know...❞",
+      "pt": "`Saya@❝Eu sei...❞"
+    },
+    {
+      "i": 1450,
+      "id": "SEEN2819:120",
+      "en": "`Saya@❝Everyone's so kind here...❞",
+      "pt": "`Saya@❝Todos aqui são tão gentis...❞"
+    },
+    {
+      "i": 1451,
+      "id": "SEEN2819:121",
+      "en": "`Saya@❝And you could have erased me any time too...❞",
+      "pt": "`Saya@❝E você também poderia ter apagado a mim a qualquer momento...❞"
+    },
+    {
+      "i": 1452,
+      "id": "SEEN2819:122",
+      "en": "`Tokikaze@❝...Correct.❞",
+      "pt": "`Tokikaze@❝...Certo.❞"
+    },
+    {
+      "i": 1453,
+      "id": "SEEN2819:123",
+      "en": "`Tokikaze@❝I think I screwed up.❞",
+      "pt": "`Tokikaze@❝Acho que eu errei.❞"
+    },
+    {
+      "i": 1454,
+      "id": "SEEN2819:124",
+      "en": "`Tokikaze@❝Saya Tokido is a character in my favorite manga.❞",
+      "pt": "`Tokikaze@❝Saya Tokido é uma personagem do meu mangá favorito.❞"
+    },
+    {
+      "i": 1455,
+      "id": "SEEN2819:125",
+      "en": "`Tokikaze@❝I mistakenly thought you were nothing more than my imagination brought to life.❞",
+      "pt": "`Tokikaze@❝Eu achei erroneamente que você não passava de uma imaginação minha que ganhou vida.❞"
+    },
+    {
+      "i": 1456,
+      "id": "SEEN2819:126",
+      "en": "`Tokikaze@❝I thought if I let you have your fun, I'd be satisfied and then you'd disappear.❞",
+      "pt": "`Tokikaze@❝Achei que, se deixasse você se divertir, ficaria satisfeito e então você desapareceria.❞"
+    },
+    {
+      "i": 1457,
+      "id": "SEEN2819:127",
+      "en": "`Tokikaze@❝But I was wrong.❞",
+      "pt": "`Tokikaze@❝Mas eu estava errado.❞"
+    },
+    {
+      "i": 1458,
+      "id": "SEEN2819:128",
+      "en": "`Tokikaze@❝You're an irregularity in this world.❞",
+      "pt": "`Tokikaze@❝Você é uma irregularidade neste mundo.❞"
+    },
+    {
+      "i": 1459,
+      "id": "SEEN2819:129",
+      "en": "`Tokikaze@❝Even if it was a coincidence that you chose the character of Saya Tokido...❞",
+      "pt": "`Tokikaze@❝Mesmo que tenha sido uma coincidência você ter escolhido o personagem Saya Tokido...❞"
+    },
+    {
+      "i": 1460,
+      "id": "SEEN2819:130",
+      "en": "`Tokikaze@❝I can no longer let you be now that I know the truth.❞",
+      "pt": "`Tokikaze@❝Agora que conheço a verdade, não posso mais deixar você existir.❞"
+    },
+    {
+      "i": 1461,
+      "id": "SEEN2819:131",
+      "en": "`Tokikaze@❝I need you to disappear.❞",
+      "pt": "`Tokikaze@❝Eu preciso que você desapareça.❞"
+    },
+    {
+      "i": 1462,
+      "id": "SEEN2819:132",
+      "en": "`Tokikaze@❝Heartless as that is.❞",
+      "pt": "`Tokikaze@❝Tão impiedoso quanto isso.❞"
+    },
+    {
+      "i": 1474,
+      "id": "SEEN2819:133",
+      "en": "`Saya@❝.........❞",
+      "pt": "`Saya@❝.........❞"
+    },
+    {
+      "i": 1475,
+      "id": "SEEN2819:134",
+      "en": "`Saya@❝Fine... I'll disappear.❞",
+      "pt": "`Saya@❝Tá bom... Eu vou desaparecer.❞"
+    },
+    {
+      "i": 1476,
+      "id": "SEEN2819:135",
+      "en": "`Saya@❝But... let me try just one more time.❞",
+      "pt": "`Saya@❝Mas... deixe-me tentar mais uma vez só isso.❞"
+    },
+    {
+      "i": 1477,
+      "id": "SEEN2819:136",
+      "en": "`Tokikaze@❝Do you want to defeat me and become master of this world that badly?❞",
+      "pt": "`Tokikaze@❝Você quer derrotar-me e se tornar o mestre deste mundo tanto assim?❞"
+    },
+    {
+      "i": 1478,
+      "id": "SEEN2819:137",
+      "en": "`Saya@❝No... I just want to keep a promise.❞",
+      "pt": "`Saya@❝Não... Eu só quero cumprir uma promessa.❞"
+    },
+    {
+      "i": 1479,
+      "id": "SEEN2819:138",
+      "en": "`Tokikaze@❝One with Riki.❞",
+      "pt": "`Tokikaze@❝Um com o Riki.❞"
+    },
+    {
+      "i": 1480,
+      "id": "SEEN2819:139",
+      "en": "`Saya@❝Yes...❞",
+      "pt": "`Saya@❝Sim...❞"
+    },
+    {
+      "i": 1481,
+      "id": "SEEN2819:140",
+      "en": "`Tokikaze@❝If that'll be the end of it, then fine.❞",
+      "pt": "`Tokikaze@❝Se isso for o fim de tudo, então está bem.❞"
+    },
+    {
+      "i": 1482,
+      "id": "SEEN2819:141",
+      "en": "`Tokikaze@❝Anything else? I can at least grant you one final wish.❞",
+      "pt": "`Tokikaze@❝Algo mais? Pelo menos posso conceder a você um último desejo.❞"
+    },
+    {
+      "i": 1483,
+      "id": "SEEN2819:142",
+      "en": "`Saya@❝Well...❞",
+      "pt": "`Saya@❝Bem...❞"
+    },
+    {
+      "i": 1484,
+      "id": "SEEN2819:143",
+      "en": "`Saya@❝If we do manage to defeat you, let me have this labyrinth's hidden treasure.❞",
+      "pt": "`Saya@❝Se conseguirmos mesmo derrotar você, deixe-me ter o tesouro oculto deste labirinto.❞"
+    },
+    {
+      "i": 1485,
+      "id": "SEEN2819:144",
+      "en": "`Tokikaze@❝That's a strange thing to ask for...❞",
+      "pt": "`Tokikaze@❝Perguntar isso é algo estranho...❞"
+    },
+    {
+      "i": 1486,
+      "id": "SEEN2819:145",
+      "en": "`Tokikaze@❝...It hasn't even been revealed what the treasure is in the original yet.❞",
+      "pt": "`Tokikaze@❝...Até agora, nem sequer foi revelado o que é o tesouro no original.❞"
+    },
+    {
+      "i": 1487,
+      "id": "SEEN2819:146",
+      "en": "`Saya@❝I've already thought about that.❞",
+      "pt": "`Saya@❝Eu já pensei nisso.❞"
+    },
+    {
+      "i": 1489,
+      "id": "SEEN2819:147",
+      "en": "`Tokikaze@❝I see...❞",
+      "pt": "`Tokikaze@❝Entendi...❞"
+    },
+    {
+      "i": 1490,
+      "id": "SEEN2819:148",
+      "en": "`Tokikaze@❝Tell me, then.❞",
+      "pt": "`Tokikaze@❝Então, me diga.❞"
+    },
+    {
+      "i": 1502,
+      "id": "SEEN2819:149",
+      "en": "`Tokikaze@❝The secret treasure you are hoping to find... what is it?❞",
+      "pt": "`Tokikaze@❝O tesouro secreto que você está esperando encontrar... o que é ele?❞"
+    }
+  ]
+}

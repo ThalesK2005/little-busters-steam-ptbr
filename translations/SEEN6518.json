@@ -1,0 +1,353 @@
+{
+  "script": "SEEN6518",
+  "entries": [
+    {
+      "i": 7,
+      "id": "SEEN6518:1",
+      "en": "`Kengo@❝.........❞",
+      "pt": "`Kengo@❝.........❞"
+    },
+    {
+      "i": 8,
+      "id": "SEEN6518:2",
+      "en": "Kengo abruptly got to his feet.",
+      "pt": "Kengo se levantou abruptamente."
+    },
+    {
+      "i": 16,
+      "id": "SEEN6518:3",
+      "en": "`Masato@❝Huh? What's wrong, Kengo-chi?❞",
+      "pt": "`Masato@❝Hã? O que foi, Kengo-chi?❞"
+    },
+    {
+      "i": 24,
+      "id": "SEEN6518:4",
+      "en": "`Kengo@❝I can't let this go on, students are getting hurt.❞",
+      "pt": "`Kengo@❝Não posso deixar isso continuar, os alunos estão se machucando.❞"
+    },
+    {
+      "i": 25,
+      "id": "SEEN6518:5",
+      "en": "We could hear the determination in his words; he's going to destroy that monster.",
+      "pt": "Davamos a entender na determinação em suas palavras; ele vai destruir aquele monstro."
+    },
+    {
+      "i": 33,
+      "id": "SEEN6518:6",
+      "en": "`Masato@❝Mr. Goodie-Goodie.❞",
+      "pt": "`Masato@❝Sr. Bom-Bom.❞"
+    },
+    {
+      "i": 40,
+      "id": "SEEN6518:7",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 41,
+      "id": "SEEN6518:8",
+      "en": "In his place, Rin returned.",
+      "pt": "No lugar dele, Rin voltou."
+    },
+    {
+      "i": 49,
+      "id": "SEEN6518:9",
+      "en": "`Rin@❝Phew...❞",
+      "pt": "`Rin@❝Ufa...❞"
+    },
+    {
+      "i": 50,
+      "id": "SEEN6518:10",
+      "en": "`Riki@❝Good work.❞",
+      "pt": "`Riki@❝Bom trabalho.❞"
+    },
+    {
+      "i": 58,
+      "id": "SEEN6518:11",
+      "en": "`Kyousuke@❝Look, Kengo's battle is starting.❞",
+      "pt": "`Kyousuke@❝Olha, a batalha do Kengo está começando.❞"
+    },
+    {
+      "i": 66,
+      "id": "SEEN6518:12",
+      "en": "`Masato@❝How can you tell?❞",
+      "pt": "`Masato@❝Como você sabe?❞"
+    },
+    {
+      "i": 74,
+      "id": "SEEN6518:13",
+      "en": "`Kyousuke@❝I thought this might happen, so I set up another mic with its own power supply. Let's switch over to it.❞",
+      "pt": "`Kyousuke@❝Pensei que isso poderia acontecer, então configurei outro microfone com fonte de alimentação própria. Vamos passar para ele.❞"
+    },
+    {
+      "i": 81,
+      "id": "SEEN6518:14",
+      "en": "We listened intently to the sounds coming over the modified cellphone.",
+      "pt": "Ficamos atentos aos sons que vinham pelo celular modificado."
+    },
+    {
+      "i": 133,
+      "id": "SEEN6518:15",
+      "en": "`Kyousuke@❝To think that even Kengo wielding his shinai would lose...❞",
+      "pt": "`Kyousuke@❝Imaginar que até Kengo, empunhando seu shinai, perderia...❞"
+    },
+    {
+      "i": 134,
+      "id": "SEEN6518:16",
+      "en": "`Riki@❝It's beyond all expectations...❞",
+      "pt": "`Riki@❝Isso está além de todas as expectativas...❞"
+    },
+    {
+      "i": 142,
+      "id": "SEEN6518:17",
+      "en": "`Masato@❝Mm? Did somebody just call for muscles?❞",
+      "pt": "`Masato@❝Hm? Alguém acabou de pedir músculos?❞"
+    },
+    {
+      "i": 150,
+      "id": "SEEN6518:18",
+      "en": "`Rin@❝Nope, nobody did.❞",
+      "pt": "`Rin@❝Não, ninguém ligou.❞"
+    },
+    {
+      "i": 158,
+      "id": "SEEN6518:19",
+      "en": "`Masato@❝Call then! There's a real brawny guy right beside you!❞",
+      "pt": "`Masato@❝Então liga! Tem um cara bem musculoso bem ao seu lado!❞"
+    },
+    {
+      "i": 166,
+      "id": "SEEN6518:20",
+      "en": "`Rin@❝Do whatever you want.❞",
+      "pt": "`Rin@❝Faça o que quiser.❞"
+    },
+    {
+      "i": 174,
+      "id": "SEEN6518:21",
+      "en": "`Masato@❝Yeah, no need for words. I'll bring it down for sure!❞",
+      "pt": "`Masato@❝É, não precisa de palavras. Eu vou trazer isso pra baixo com certeza!❞"
+    },
+    {
+      "i": 182,
+      "id": "SEEN6518:22",
+      "en": "`Kyousuke@❝Don't forget the backup mic from Kengo.❞",
+      "pt": "`Kyousuke@❝Não se esqueça do microfone de backup do Kengo.❞"
+    },
+    {
+      "i": 190,
+      "id": "SEEN6518:23",
+      "en": "`Masato@❝Okay, be sure to watch my battle closely.❞",
+      "pt": "`Masato@❝Tá bom, não deixe de acompanhar meu combate com atenção.❞"
+    },
+    {
+      "i": 197,
+      "id": "SEEN6518:24",
+      "en": "Masato headed for the darkened school.",
+      "pt": "Masato seguiu em direção à escola escura."
+    },
+    {
+      "i": 198,
+      "id": "SEEN6518:25",
+      "en": "...In his place, Kengo returned.",
+      "pt": "...Em seu lugar, Kengo voltou."
+    },
+    {
+      "i": 206,
+      "id": "SEEN6518:26",
+      "en": "`Kengo@❝What a disgrace...❞",
+      "pt": "`Kengo@❝Que vergonha...❞"
+    },
+    {
+      "i": 214,
+      "id": "SEEN6518:27",
+      "en": "`Rin@❝There, there, you did your best, okay? Here's a cup jelly, so cheer up.❞",
+      "pt": "`Rin@❝Tá bom, tá bom, você fez o seu melhor, tá? Aqui tem um gelado de copo, então anima-se.❞"
+    },
+    {
+      "i": 222,
+      "id": "SEEN6518:28",
+      "en": "`Kengo@❝Uooh...❞",
+      "pt": "`Kengo@❝Uau...❞"
+    },
+    {
+      "i": 223,
+      "id": "SEEN6518:29",
+      "en": "After being consoled by Rin, he was on the verge of tears...",
+      "pt": "Depois de ser consolado por Rin, ele estava prestes a chorar..."
+    },
+    {
+      "i": 231,
+      "id": "SEEN6518:30",
+      "en": "`Kyousuke@❝All right, Masato's battle is starting.❞",
+      "pt": "`Kyousuke@❝Tudo bem, a batalha de Masato está começando.❞"
+    },
+    {
+      "i": 271,
+      "id": "SEEN6518:31",
+      "en": "`Kyousuke@❝We, Little Busters, have nearly been defeated...❞",
+      "pt": "`Kyousuke@❝Nós, Little Busters, quase fomos derrotados...❞"
+    },
+    {
+      "i": 279,
+      "id": "SEEN6518:32",
+      "en": "`Rin@❝Seems that way.❞",
+      "pt": "`Rin@❝Parece que sim.❞"
+    },
+    {
+      "i": 286,
+      "id": "SEEN6518:33",
+      "en": "Kyousuke should be next. He's our leader after all.",
+      "pt": "Kyousuke deve ser o próximo. Afinal, ele é o líder de nós."
+    },
+    {
+      "i": 295,
+      "id": "SEEN6518:34",
+      "en": "`Kyousuke@❝Everyone, dismissed.❞",
+      "pt": "`Kyousuke@❝Todos, desliguem.❞"
+    },
+    {
+      "i": 296,
+      "id": "SEEN6518:35",
+      "en": "`Riki@❝Eeh!?❞",
+      "pt": "`Riki@❝Hã!?❞"
+    },
+    {
+      "i": 305,
+      "id": "SEEN6518:36",
+      "en": "`Kyousuke@❝What's wrong, Riki?❞",
+      "pt": "`Kyousuke@❝O que houve, Riki?❞"
+    },
+    {
+      "i": 306,
+      "id": "SEEN6518:37",
+      "en": "`Riki@❝I was sure you were going to avenge us...❞",
+      "pt": "`Riki@❝Eu tinha certeza de que você ia nos vingar...❞"
+    },
+    {
+      "i": 314,
+      "id": "SEEN6518:38",
+      "en": "`Kyousuke@❝Sorry, but I'm no match for someone who defeated both Kengo and Masato.❞",
+      "pt": "`Kyousuke@❝Desculpe, mas eu não sou páreo para alguém que derrotou tanto Kengo quanto Masato.❞"
+    },
+    {
+      "i": 315,
+      "id": "SEEN6518:39",
+      "en": "`Riki@❝That's true, but...❞",
+      "pt": "`Riki@❝É verdade, mas...❞"
+    },
+    {
+      "i": 323,
+      "id": "SEEN6518:40",
+      "en": "`Kyousuke@❝Since some students fell victim to it as well, the school staff can't just ignore the incident. They'll send someone to capture it, and the problem will solve itself.❞",
+      "pt": "`Kyousuke@❝Como alguns alunos também foram vítimas disso, a equipe escolar não pode simplesmente ignorar o incidente. Eles enviarão alguém para capturá-lo, e o problema se resolverá por conta própria.❞"
+    },
+    {
+      "i": 324,
+      "id": "SEEN6518:41",
+      "en": "`Riki@❝Hm... Well, that might happen, but...❞",
+      "pt": "`Riki@❝Hm... Bem, isso pode acontecer, mas...❞"
+    },
+    {
+      "i": 325,
+      "id": "SEEN6518:42",
+      "en": "It felt incomplete, but it certainly seemed like something thought up by Kyousuke.",
+      "pt": "Isso parecia incompleto, mas certamente parecia algo concebido por Kyousuke."
+    },
+    {
+      "i": 326,
+      "id": "SEEN6518:43",
+      "en": "I'll leave it at that.",
+      "pt": "Vou deixar isso por aqui."
+    },
+    {
+      "i": 337,
+      "id": "SEEN6518:44",
+      "en": "`Kyousuke@❝Even Kengo couldn't beat it, but Masato did.❞",
+      "pt": "`Kyousuke@❝Até o Kengo não conseguiu derrotá-lo, mas o Masato conseguiu.❞"
+    },
+    {
+      "i": 344,
+      "id": "SEEN6518:45",
+      "en": "`Masato@[Hell yeah! You saw that!? I mean, you heard that!? It's lying right over there now! I brought it down! Any TV crews here yet!? Hey, TV stations...]",
+      "pt": "`Masato@[Claro que sim! Você viu isso?! Quer dizer, você ouviu isso?! Agora está bem ali, na verdade! Eu a trouxe para baixo! Já chegaram equipes de TV aqui? Ei, emissoras de TV...]"
+    },
+    {
+      "i": 345,
+      "id": "SEEN6518:46",
+      "en": "Masato's delighted boasting barked endlessly over the cellphone.",
+      "pt": "O orgulho empolgado de Masato ecoava sem parar pelo celular."
+    },
+    {
+      "i": 353,
+      "id": "SEEN6518:47",
+      "en": "`Kyousuke@❝Just how happy can he be...❞",
+      "pt": "`Kyousuke@❝Quão feliz ele pode estar mesmo...❞"
+    },
+    {
+      "i": 354,
+      "id": "SEEN6518:48",
+      "en": "`Riki@❝I think he even surprised himself...❞",
+      "pt": "`Riki@❝Acho que ele até se surpreendeu com isso mesmo...❞"
+    },
+    {
+      "i": 361,
+      "id": "SEEN6518:49",
+      "en": "`Masato@[Hey, somebody bring on the reporters! You hear me!? I remember everything that happened, so I can retell the whole thing in detail! So, somebody, call the...]",
+      "pt": "`Masato@[Ei, alguém chama os repórteres! Vocês me ouviram?! Eu me lembro de tudo o que aconteceu, então posso contar toda a história em detalhes! Então, alguém, ligue para o...]"
+    },
+    {
+      "i": 369,
+      "id": "SEEN6518:50",
+      "en": "`Rin@❝Let's get to sleep.❞",
+      "pt": "`Rin@❝Vamos dormir.❞"
+    },
+    {
+      "i": 377,
+      "id": "SEEN6518:51",
+      "en": "`Kengo@❝Yeah.❞",
+      "pt": "`Kengo@❝Sim.❞"
+    },
+    {
+      "i": 384,
+      "id": "SEEN6518:52",
+      "en": "And thus the incident was over...",
+      "pt": "E assim, o incidente terminou..."
+    },
+    {
+      "i": 396,
+      "id": "SEEN6518:53",
+      "en": "`Kyousuke@❝As expected of Kengo.❞",
+      "pt": "`Kyousuke@❝Como era de se esperar do Kengo.❞"
+    },
+    {
+      "i": 397,
+      "id": "SEEN6518:54",
+      "en": "`Riki@❝Yep, he's so reliable.❞",
+      "pt": "`Riki@❝É, ele é tão confiável.❞"
+    },
+    {
+      "i": 405,
+      "id": "SEEN6518:55",
+      "en": "`Masato@❝Damn it, Kengo gets to look all cool, I'm totally jealous!❞",
+      "pt": "`Masato@❝Porra, Kengo vai poder ficar todo legalzinho, eu tô com inveja do caralho!❞"
+    },
+    {
+      "i": 413,
+      "id": "SEEN6518:56",
+      "en": "`Rin@❝He's acting like a pathetic loser himself.❞",
+      "pt": "`Rin@❝Ele está agindo como um perdedor patético, afinal.❞"
+    },
+    {
+      "i": 414,
+      "id": "SEEN6518:57",
+      "en": "`Riki@❝Let's leave him alone. He'll have forgotten by tomorrow.❞",
+      "pt": "`Riki@❝Vamos deixar ele em paz. Ele vai ter esquecido até amanhã.❞"
+    },
+    {
+      "i": 421,
+      "id": "SEEN6518:58",
+      "en": "And thus we wrapped up the incident.",
+      "pt": "E assim, finalizamos o incidente."
+    }
+  ]
+}

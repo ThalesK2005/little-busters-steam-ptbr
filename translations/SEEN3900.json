@@ -1,0 +1,4523 @@
+{
+  "script": "SEEN3900",
+  "entries": [
+    {
+      "i": 25,
+      "id": "SEEN3900:1",
+      "en": "I saw a girl standing by herself, looking lonely.",
+      "pt": "Vi uma garota parada sozinha, parecendo solitária."
+    },
+    {
+      "i": 26,
+      "id": "SEEN3900:2",
+      "en": "Her long hair was hanging down unbound, as one might leave it before going to bed.",
+      "pt": "Seu cabelo longo pendia solto, como alguém deixaria assim antes de ir dormir."
+    },
+    {
+      "i": 27,
+      "id": "SEEN3900:3",
+      "en": "From behind, I felt I sort of recognized her... and sort of didn't.",
+      "pt": "Por trás, senti que meio que a reconhecia... e meio que não."
+    },
+    {
+      "i": 28,
+      "id": "SEEN3900:4",
+      "en": "`Riki@❝Haruka-san...?❞",
+      "pt": "`Riki@❝Haruka-san...?❞"
+    },
+    {
+      "i": 29,
+      "id": "SEEN3900:5",
+      "en": "I called out, with uncertainty in my voice.",
+      "pt": "Eu gritei, com incerteza na voz."
+    },
+    {
+      "i": 30,
+      "id": "SEEN3900:6",
+      "en": "`???@❝.........❞",
+      "pt": "`???@❝.........❞"
+    },
+    {
+      "i": 31,
+      "id": "SEEN3900:7",
+      "en": "The girl turned to face me. She was holding barrettes in her left hand.",
+      "pt": "A garota se virou para me encarar. Ela segurava grampos na mão esquerda."
+    },
+    {
+      "i": 39,
+      "id": "SEEN3900:8",
+      "en": "`Riki@❝You are Haruka-san... aren't you?❞",
+      "pt": "`Riki@❝Você é Haruka-san... não é?❞"
+    },
+    {
+      "i": 40,
+      "id": "SEEN3900:9",
+      "en": "She had been crying.",
+      "pt": "Ela estava chorando."
+    },
+    {
+      "i": 47,
+      "id": "SEEN3900:10",
+      "en": "...When she recognized me, she covered her face with her hand.",
+      "pt": "...Quando ela me reconheceu, cobriu o rosto com a mão."
+    },
+    {
+      "i": 48,
+      "id": "SEEN3900:11",
+      "en": "`Riki@❝What's wrong...?❞",
+      "pt": "`Riki@❝O que houve...?❞"
+    },
+    {
+      "i": 49,
+      "id": "SEEN3900:12",
+      "en": "`Haruka@❝...Ahh. It's nothing.❞",
+      "pt": "`Haruka@❝...Ah. Não é nada.❞"
+    },
+    {
+      "i": 50,
+      "id": "SEEN3900:13",
+      "en": "`Haruka@❝How come... you had to ask if it was me?❞",
+      "pt": "`Haruka@❝Como assim... você teve que perguntar se era eu?❞"
+    },
+    {
+      "i": 51,
+      "id": "SEEN3900:14",
+      "en": "`Riki@❝Well...❞",
+      "pt": "`Riki@❝Bem...❞"
+    },
+    {
+      "i": 52,
+      "id": "SEEN3900:15",
+      "en": "Seeing your hair untied like that threw me off―― ",
+      "pt": "Ver o seu cabelo desfeito assim me deixou atordoado―― "
+    },
+    {
+      "i": 53,
+      "id": "SEEN3900:16",
+      "en": "is how I was going to answer.",
+      "pt": "Era assim que eu ia responder."
+    },
+    {
+      "i": 54,
+      "id": "SEEN3900:17",
+      "en": "But, when I saw Haruka-san's eyes peeking out through her fingers, I couldn't bring the words out.",
+      "pt": "Mas, quando vi os olhos de Haruka-san aparecendo por entre os dedos dela, não consegui dizer nada."
+    },
+    {
+      "i": 55,
+      "id": "SEEN3900:18",
+      "en": "`Haruka@❝You didn't know ❛who❜ I was?❞",
+      "pt": "`Haruka@❝Você não sabia ❛quem❜ eu era?❞"
+    },
+    {
+      "i": 56,
+      "id": "SEEN3900:19",
+      "en": "`Riki@❝Sorry...❞",
+      "pt": "`Riki@❝Desculpe...❞"
+    },
+    {
+      "i": 57,
+      "id": "SEEN3900:20",
+      "en": "`Haruka@❝You don't need to apologize.❞",
+      "pt": "`Haruka@❝Você não precisa se desculpar.❞"
+    },
+    {
+      "i": 58,
+      "id": "SEEN3900:21",
+      "en": "`Haruka@❝It's fine.❞",
+      "pt": "`Haruka@❝Tudo bem.❞"
+    },
+    {
+      "i": 70,
+      "id": "SEEN3900:22",
+      "en": "Her hair was flowing lightly in the breeze.",
+      "pt": "Seu cabelo fluía suavemente ao vento."
+    },
+    {
+      "i": 71,
+      "id": "SEEN3900:23",
+      "en": "With her back to the setting sun, Haruka-san murmured quietly to herself.",
+      "pt": "Com o corpo voltado para o sol poente, Haruka-san murmurou baixinho para si mesma."
+    },
+    {
+      "i": 72,
+      "id": "SEEN3900:24",
+      "en": "`Haruka@❝The sunset is making a really eerie color, isn't it?❞",
+      "pt": "`Haruka@❝O pôr do sol está criando uma cor realmente assombrosa, não é?❞"
+    },
+    {
+      "i": 73,
+      "id": "SEEN3900:25",
+      "en": "`Haruka@❝Looking at a sunset like this... makes me want to cry.❞",
+      "pt": "`Haruka@❝Ver um pôr do sol assim... me faz querer chorar.❞"
+    },
+    {
+      "i": 74,
+      "id": "SEEN3900:26",
+      "en": "I looked up at the sky.",
+      "pt": "Olhei para o céu."
+    },
+    {
+      "i": 75,
+      "id": "SEEN3900:27",
+      "en": "It was a gradation of orange.",
+      "pt": "Era uma gradação de laranja."
+    },
+    {
+      "i": 76,
+      "id": "SEEN3900:28",
+      "en": "`Riki@❝I think it's pretty...❞",
+      "pt": "`Riki@❝Acho que é bem legal...❞"
+    },
+    {
+      "i": 77,
+      "id": "SEEN3900:29",
+      "en": "`Haruka@❝......❞",
+      "pt": "`Haruka@❝......❞"
+    },
+    {
+      "i": 78,
+      "id": "SEEN3900:30",
+      "en": "Haruka-san didn't say anything in response to my words.",
+      "pt": "Haruka-san não disse nada em resposta às minhas palavras."
+    },
+    {
+      "i": 79,
+      "id": "SEEN3900:31",
+      "en": "She only shook her head.",
+      "pt": "Ela apenas balançou a cabeça."
+    },
+    {
+      "i": 80,
+      "id": "SEEN3900:32",
+      "en": "`Haruka@❝It's pretty random, but I don't really like sunsets.❞",
+      "pt": "`Haruka@❝É bem aleatório, mas eu não gosto muito dos crepúsculos.❞"
+    },
+    {
+      "i": 81,
+      "id": "SEEN3900:33",
+      "en": "`Haruka@❝To other kids it's a signal that the day is ending.❞",
+      "pt": "`Haruka@❝Para as outras crianças, é um sinal de que o dia está terminando.❞"
+    },
+    {
+      "i": 82,
+      "id": "SEEN3900:34",
+      "en": "`Haruka@❝But for me, it's like another, different day is starting.❞",
+      "pt": "`Haruka@❝Mas para mim, é como se outro dia diferente estivesse começando.❞"
+    },
+    {
+      "i": 83,
+      "id": "SEEN3900:35",
+      "en": "`Haruka@❝The worst things always happen in the night...❞",
+      "pt": "`Haruka@❝As coisas piores sempre acontecem à noite...❞"
+    },
+    {
+      "i": 84,
+      "id": "SEEN3900:36",
+      "en": "`Riki@❝......?❞",
+      "pt": "`Riki@❝......?❞"
+    },
+    {
+      "i": 85,
+      "id": "SEEN3900:37",
+      "en": "`Haruka@❝Sorry, it's nothing.❞",
+      "pt": "`Haruka@❝Desculpe, não é nada.❞"
+    },
+    {
+      "i": 86,
+      "id": "SEEN3900:38",
+      "en": "`Haruka@❝Let's get back to the dorms.❞",
+      "pt": "`Haruka@❝Vamos voltar para o dormitório.❞"
+    },
+    {
+      "i": 87,
+      "id": "SEEN3900:39",
+      "en": "`Haruka@❝See you, Riki-kun.❞",
+      "pt": "`Haruka@❝Até mais tarde, Riki-kun.❞"
+    },
+    {
+      "i": 88,
+      "id": "SEEN3900:40",
+      "en": "`Haruka@❝See you... again...❞",
+      "pt": "`Haruka@❝Até mais... tarde...❞"
+    },
+    {
+      "i": 89,
+      "id": "SEEN3900:41",
+      "en": "`Haruka@❝Again... we'll... meet again, right?❞",
+      "pt": "`Haruka@❝De novo... nós... nos encontraremos de novo, né?❞"
+    },
+    {
+      "i": 90,
+      "id": "SEEN3900:42",
+      "en": "With a face on the verge of crying, Haruka-san turned away.",
+      "pt": "Com um rosto prestes a chorar, Haruka-san se virou e foi embora."
+    },
+    {
+      "i": 91,
+      "id": "SEEN3900:43",
+      "en": "`Riki@(......)",
+      "pt": "`Riki@(......)"
+    },
+    {
+      "i": 92,
+      "id": "SEEN3900:44",
+      "en": "That turned back seemed to me like a sign of rejection, so I didn't go after her.",
+      "pt": "Aquela saída de volta pareceu-me um sinal de rejeição, então não fui atrás dela."
+    },
+    {
+      "i": 119,
+      "id": "SEEN3900:45",
+      "en": "`Teacher@❝That's all for announcements. Homeroom is over. Day-duty student, over to you.❞",
+      "pt": "`Teacher@❝Isso é tudo para as comunicações. A aula de sala acabou. Aluno da jornada diurna, passa pra você.❞"
+    },
+    {
+      "i": 120,
+      "id": "SEEN3900:46",
+      "en": "As I listened to the voice of the homeroom teacher, I murmured to myself without realizing.",
+      "pt": "Enquanto ouvia a voz do professor da sala de aula, murmurei para mim mesmo sem perceber."
+    },
+    {
+      "i": 121,
+      "id": "SEEN3900:47",
+      "en": "`Riki@❝The morning's sure been quiet...❞",
+      "pt": "`Riki@❝A manhã realmente tem sido silenciosa...❞"
+    },
+    {
+      "i": 122,
+      "id": "SEEN3900:48",
+      "en": "I wonder what I had been hoping for.",
+      "pt": "Me pergunto no que eu estava esperando."
+    },
+    {
+      "i": 123,
+      "id": "SEEN3900:49",
+      "en": "I turned my head to look at the classroom filled with the usual noises.",
+      "pt": "Virei a cabeça para olhar para a sala de aula, repleta dos barulhos habituais."
+    },
+    {
+      "i": 131,
+      "id": "SEEN3900:50",
+      "en": "`Masato@❝A quiet morning is good too, sometimes.❞",
+      "pt": "`Masato@❝Às vezes, uma manhã tranquila também é boa.❞"
+    },
+    {
+      "i": 132,
+      "id": "SEEN3900:51",
+      "en": "`Riki@❝I guess...❞",
+      "pt": "`Riki@❝Acho que...❞"
+    },
+    {
+      "i": 133,
+      "id": "SEEN3900:52",
+      "en": "But what was it...",
+      "pt": "Mas o que foi isso..."
+    },
+    {
+      "i": 134,
+      "id": "SEEN3900:53",
+      "en": "Oh.",
+      "pt": "Ah."
+    },
+    {
+      "i": 135,
+      "id": "SEEN3900:54",
+      "en": "Though we had stopped the investigation, I had still expected Haruka-san to show up.",
+      "pt": "Embora tivéssemos interrompido a investigação, eu ainda esperava que Haruka-san aparecesse."
+    },
+    {
+      "i": 136,
+      "id": "SEEN3900:55",
+      "en": "But she didn't.",
+      "pt": "Mas ela não apareceu."
+    },
+    {
+      "i": 137,
+      "id": "SEEN3900:56",
+      "en": "With a quiet sliding noise, Kyousuke dropped into the classroom.",
+      "pt": "Com um ruído silencioso de deslizamento, Kyousuke entrou na sala de aula."
+    },
+    {
+      "i": 145,
+      "id": "SEEN3900:57",
+      "en": "`Kyousuke@❝...Did you want Saigusa to come visit?❞",
+      "pt": "`Kyousuke@❝...Você queria que Saigusa viesse visitar?❞"
+    },
+    {
+      "i": 146,
+      "id": "SEEN3900:58",
+      "en": "I was once again surprised at how easily he saw right through me.",
+      "pt": "Eu fiquei mais uma vez surpreso com a facilidade com que ele conseguia enxergar através de mim sem dificuldade."
+    },
+    {
+      "i": 147,
+      "id": "SEEN3900:59",
+      "en": "`Riki@❝Yeah, maybe.❞",
+      "pt": "`Riki@❝Sim, talvez.❞"
+    },
+    {
+      "i": 155,
+      "id": "SEEN3900:60",
+      "en": "`Masato@❝Has Saigusa infected you with something, Riki?❞",
+      "pt": "`Masato@❝O Saigusa te infectou com alguma coisa, Riki?❞"
+    },
+    {
+      "i": 163,
+      "id": "SEEN3900:61",
+      "en": "`Masato@❝Geez, that girl.❞",
+      "pt": "`Masato@❝Caramba, aquela garota.❞"
+    },
+    {
+      "i": 164,
+      "id": "SEEN3900:62",
+      "en": "`Riki@❝She didn't ❛infect❜ me.❞",
+      "pt": "`Riki@❝Ela não me ❛infetou❜.❞"
+    },
+    {
+      "i": 173,
+      "id": "SEEN3900:63",
+      "en": "`Kengo@❝Then... you're free to hang out.❞",
+      "pt": "`Kengo@❝Então... você pode ficar por aí sem preocupações.❞"
+    },
+    {
+      "i": 174,
+      "id": "SEEN3900:64",
+      "en": "I could see Kengo's face looming over Masato's shoulder.",
+      "pt": "Eu podia ver o rosto de Kengo se aproximando por cima do ombro de Masato."
+    },
+    {
+      "i": 175,
+      "id": "SEEN3900:65",
+      "en": "`Kengo@❝Just like before.❞",
+      "pt": "`Kengo@❝Assim como antes.❞"
+    },
+    {
+      "i": 185,
+      "id": "SEEN3900:66",
+      "en": "`Masato@❝Sweet, from today on it's a party!❞",
+      "pt": "`Masato@❝Doce, a partir de hoje é uma festa!❞"
+    },
+    {
+      "i": 193,
+      "id": "SEEN3900:67",
+      "en": "That's the kind of conversation we had in the morning.",
+      "pt": "Esse é o tipo de conversa que tivemos pela manhã."
+    },
+    {
+      "i": 218,
+      "id": "SEEN3900:68",
+      "en": "During a break, I saw Futaki-san fixing some posters in the hallway again.",
+      "pt": "Durante uma pausa, vi Futaki-san consertando alguns cartazes no corredor de novo."
+    },
+    {
+      "i": 226,
+      "id": "SEEN3900:69",
+      "en": "After adjusting the push-pins several times, she nodded to herself, satisfied.",
+      "pt": "Depois de ajustar os pinos várias vezes, ela assentiu para si mesma, satisfeita."
+    },
+    {
+      "i": 234,
+      "id": "SEEN3900:70",
+      "en": "`Futaki@❝...?❞",
+      "pt": "`Futaki@❝...?❞"
+    },
+    {
+      "i": 235,
+      "id": "SEEN3900:71",
+      "en": "Futaki-san noticed me.",
+      "pt": "Futaki-san notou-me."
+    },
+    {
+      "i": 236,
+      "id": "SEEN3900:72",
+      "en": "`Futaki@❝Did you need something?❞",
+      "pt": "`Futaki@❝Você precisava de algo?❞"
+    },
+    {
+      "i": 237,
+      "id": "SEEN3900:73",
+      "en": "`Riki@❝Not in particular.❞",
+      "pt": "`Riki@❝Não, de forma especial.❞"
+    },
+    {
+      "i": 245,
+      "id": "SEEN3900:74",
+      "en": "`Futaki@❝Then I'd like for you to stop staring at me.❞",
+      "pt": "`Futaki@❝Então eu gostaria que você parasse de me encarar.❞"
+    },
+    {
+      "i": 246,
+      "id": "SEEN3900:75",
+      "en": "With that, Futaki-san went back to her work.",
+      "pt": "Com isso, Futaki-san voltou ao seu trabalho."
+    },
+    {
+      "i": 247,
+      "id": "SEEN3900:76",
+      "en": "`Riki@(Huh...? That was a lighter reception than usual...)",
+      "pt": "`Riki@(Hã...? A recepção foi mais leve do que o normal...)"
+    },
+    {
+      "i": 248,
+      "id": "SEEN3900:77",
+      "en": "Earlier she had always treated me with open hostility.",
+      "pt": "Antes, ela sempre me tratava com hostilidade aberta."
+    },
+    {
+      "i": 256,
+      "id": "SEEN3900:78",
+      "en": "`Futaki@❝What?❞",
+      "pt": "`Futaki@❝O quê?❞"
+    },
+    {
+      "i": 257,
+      "id": "SEEN3900:79",
+      "en": "`Riki@❝Ah, um...❞",
+      "pt": "`Riki@❝Ah, um...❞"
+    },
+    {
+      "i": 258,
+      "id": "SEEN3900:80",
+      "en": "`Riki@❝It's nothing...❞",
+      "pt": "`Riki@❝Não é nada...❞"
+    },
+    {
+      "i": 259,
+      "id": "SEEN3900:81",
+      "en": "`Futaki@❝I see.❞",
+      "pt": "`Futaki@❝Entendi.❞"
+    },
+    {
+      "i": 260,
+      "id": "SEEN3900:82",
+      "en": "`Riki@❝Yeah.❞",
+      "pt": "`Riki@❝Sim.❞"
+    },
+    {
+      "i": 261,
+      "id": "SEEN3900:83",
+      "en": "`Futaki@❝.........❞",
+      "pt": "`Futaki@❝.........❞"
+    },
+    {
+      "i": 262,
+      "id": "SEEN3900:84",
+      "en": "The posters Futaki-san was fixing were advertisements for the various school clubs.",
+      "pt": "Os cartazes que Futaki-san estava consertando eram anúncios dos vários clubes da escola."
+    },
+    {
+      "i": 270,
+      "id": "SEEN3900:85",
+      "en": "`Futaki@❝Are you wondering what it is I'm doing?❞",
+      "pt": "`Futaki@❝Você está se perguntando o que estou fazendo?❞"
+    },
+    {
+      "i": 271,
+      "id": "SEEN3900:86",
+      "en": "`Futaki@❝I'm taking down anything that's past its posting deadline.❞",
+      "pt": "`Futaki@❝Estou removendo tudo que já passou do prazo de publicação.❞"
+    },
+    {
+      "i": 272,
+      "id": "SEEN3900:87",
+      "en": "Ah, so that's what it was.",
+      "pt": "Ah, então era isso mesmo."
+    },
+    {
+      "i": 273,
+      "id": "SEEN3900:88",
+      "en": "`Riki@❝You're not tearing that one down?❞",
+      "pt": "`Riki@❝Você não tá derrubando aquela?❞"
+    },
+    {
+      "i": 274,
+      "id": "SEEN3900:89",
+      "en": "I pointed at the poster that read ❛Home Ec. Club is looking for members! Join us!❜",
+      "pt": "Eu apontei para o cartaz que dizia ❛O Clube de Casa está procurando membros! Junte-se a nós!❜"
+    },
+    {
+      "i": 282,
+      "id": "SEEN3900:90",
+      "en": "`Futaki@❝This one's fine.❞",
+      "pt": "`Futaki@❝Este está bom.❞"
+    },
+    {
+      "i": 283,
+      "id": "SEEN3900:91",
+      "en": "I wondered if there was some special criteria.",
+      "pt": "Eu me perguntei se havia algum critério especial."
+    },
+    {
+      "i": 284,
+      "id": "SEEN3900:92",
+      "en": "`Futaki@❝Well then. On to the next one...❞",
+      "pt": "`Futaki@❝Bem, então. Vamos ao próximo...❞"
+    },
+    {
+      "i": 285,
+      "id": "SEEN3900:93",
+      "en": "She murmured softly while giving her left shoulder a pat with her right hand.",
+      "pt": "Ela murmurou suavemente, enquanto acariciava o ombro esquerdo com a mão direita."
+    },
+    {
+      "i": 293,
+      "id": "SEEN3900:94",
+      "en": "`Futaki@❝...What?❞",
+      "pt": "`Futaki@❝...O quê?❞"
+    },
+    {
+      "i": 294,
+      "id": "SEEN3900:95",
+      "en": "`Riki@❝Ah, no... I was just thinking how you're serious even about little tasks like this.❞",
+      "pt": "`Riki@❝Ah, não... Eu só estava pensando como você é sério até mesmo em tarefas pequenas como essa.❞"
+    },
+    {
+      "i": 302,
+      "id": "SEEN3900:96",
+      "en": "`Futaki@❝You think it's okay to leave it to others because it's a small task?❞",
+      "pt": "`Futaki@❝Você acha que é certo deixar isso para os outros só porque é uma tarefa pequena?❞"
+    },
+    {
+      "i": 303,
+      "id": "SEEN3900:97",
+      "en": "She snorted pridefully.",
+      "pt": "Ela soltou um suspiro orgulhoso."
+    },
+    {
+      "i": 304,
+      "id": "SEEN3900:98",
+      "en": "`Futaki@❝It's more efficient to clear away little tasks right as they come up, so that we can focus on more important matters as they arise.❞",
+      "pt": "`Futaki@❝É mais eficiente eliminar tarefas pequenas assim que elas surgem, para que possamos nos concentrar em assuntos mais importantes à medida que eles aparecem.❞"
+    },
+    {
+      "i": 305,
+      "id": "SEEN3900:99",
+      "en": "`Futaki@❝Don't you have a pile of other things you should be doing, too?❞",
+      "pt": "`Futaki@❝Você não tem uma pilha de outras coisas que também deveria estar fazendo?❞"
+    },
+    {
+      "i": 306,
+      "id": "SEEN3900:100",
+      "en": "`Futaki@❝I think you'll be happier if you get those out of the way right away.❞",
+      "pt": "`Futaki@❝Acho que você ficará mais feliz se tirar essas coisas do caminho imediatamente.❞"
+    },
+    {
+      "i": 307,
+      "id": "SEEN3900:101",
+      "en": "Leaving that sentiment with me, Futaki-san left.",
+      "pt": "Deixando esse sentimento comigo, Futaki-san foi embora."
+    },
+    {
+      "i": 314,
+      "id": "SEEN3900:102",
+      "en": "`Riki@❝...Well sorry for being so lazy.❞",
+      "pt": "`Riki@❝...Bem, desculpa por ser tão preguiçoso.❞"
+    },
+    {
+      "i": 315,
+      "id": "SEEN3900:103",
+      "en": "I muttered to her back.",
+      "pt": "Eu murmurei para ela de volta."
+    },
+    {
+      "i": 316,
+      "id": "SEEN3900:104",
+      "en": "It was not meant for her ears, I was just grumbling to myself.",
+      "pt": "Não era para os ouvidos dela, eu só estava resmungando para mim mesmo."
+    },
+    {
+      "i": 342,
+      "id": "SEEN3900:105",
+      "en": "During break.",
+      "pt": "Durante a pausa."
+    },
+    {
+      "i": 343,
+      "id": "SEEN3900:106",
+      "en": "As I was walking through the courtyard, I saw some faces I knew.",
+      "pt": "Enquanto caminhava pelo pátio, vi algumas caras que conhecia."
+    },
+    {
+      "i": 351,
+      "id": "SEEN3900:107",
+      "en": "`Kurugaya@❝You're just the same as always, aren't you.❞",
+      "pt": "`Kurugaya@❝Você é exatamente igual ao de sempre, não é?❞"
+    },
+    {
+      "i": 359,
+      "id": "SEEN3900:108",
+      "en": "`Futaki@❝Look at the pot calling the kettle black.❞",
+      "pt": "`Futaki@❝Olhe pra panela chamar a chaleira de preta.❞"
+    },
+    {
+      "i": 367,
+      "id": "SEEN3900:109",
+      "en": "`Kurugaya@❝That stubborn side is the ❛same as always❜ that I'm talking about.❞",
+      "pt": "`Kurugaya@❝Aquele lado teimoso é o ❛mesmo de sempre❜ do qual estou falando.❞"
+    },
+    {
+      "i": 368,
+      "id": "SEEN3900:110",
+      "en": "I saw Futaki-san dusting one of the benches while Kurugaya-san stood by and watched.",
+      "pt": "Vi visitei Futaki-san espalhando um dos bancos, enquanto Kurugaya-san ficava ao lado observando."
+    },
+    {
+      "i": 376,
+      "id": "SEEN3900:111",
+      "en": "`Kurugaya@❝...Are you alright with that?❞",
+      "pt": "`Kurugaya@❝...Você está bem com isso?❞"
+    },
+    {
+      "i": 384,
+      "id": "SEEN3900:112",
+      "en": "`Futaki@❝I'm sure I have no idea what you're talking about, Kurugaya-san.❞",
+      "pt": "`Futaki@❝Tenho certeza de que não faço ideia do que você está falando, Kurugaya-san.❞"
+    },
+    {
+      "i": 385,
+      "id": "SEEN3900:113",
+      "en": "`Futaki@❝That aside, will you assist the disciplinary committee?❞",
+      "pt": "`Futaki@❝Deixando isso de lado, você vai ajudar o Comitê de Disciplina?❞"
+    },
+    {
+      "i": 393,
+      "id": "SEEN3900:114",
+      "en": "`Kurugaya@❝I'm telling you, my answer hasn't changed.❞",
+      "pt": "`Kurugaya@❝Estou te dizendo, minha resposta não mudou.❞"
+    },
+    {
+      "i": 401,
+      "id": "SEEN3900:115",
+      "en": "`Futaki@❝That's the stubborn side of yours that is the same as always.❞",
+      "pt": "`Futaki@❝É esse seu lado teimoso, que é o mesmo de sempre.❞"
+    },
+    {
+      "i": 402,
+      "id": "SEEN3900:116",
+      "en": "They were having quite a tense conversation...",
+      "pt": "Eles estavam tendo uma conversa bastante tensa..."
+    },
+    {
+      "i": 410,
+      "id": "SEEN3900:117",
+      "en": "`Futaki@❝...I suppose it's asking too much.❞",
+      "pt": "`Futaki@❝...Acho que isso é pedir demais.❞"
+    },
+    {
+      "i": 418,
+      "id": "SEEN3900:118",
+      "en": "`Kurugaya@❝Yeah, it is.❞",
+      "pt": "`Kurugaya@❝Sim, é.❞"
+    },
+    {
+      "i": 426,
+      "id": "SEEN3900:119",
+      "en": "`Futaki@❝Then, there's no helping it. I'll wait for you to change your mind.❞",
+      "pt": "`Futaki@❝Então, não há como evitar. Vou esperar que você mude de ideia.❞"
+    },
+    {
+      "i": 427,
+      "id": "SEEN3900:120",
+      "en": "`Futaki@❝There's... plenty of time, after all.❞",
+      "pt": "`Futaki@❝Ainda há... bastante tempo, afinal.❞"
+    },
+    {
+      "i": 428,
+      "id": "SEEN3900:121",
+      "en": "With a small smile, Futaki-san headed back to the school building.",
+      "pt": "Com um pequeno sorriso, Futaki-san voltou para o prédio da escola."
+    },
+    {
+      "i": 436,
+      "id": "SEEN3900:122",
+      "en": "`Kurugaya@❝Good grief.❞",
+      "pt": "`Kurugaya@❝Meu Deus.❞"
+    },
+    {
+      "i": 437,
+      "id": "SEEN3900:123",
+      "en": "`Riki@❝Kurugaya-san.❞",
+      "pt": "`Riki@❝Kurugaya-san.❞"
+    },
+    {
+      "i": 445,
+      "id": "SEEN3900:124",
+      "en": "`Kurugaya@❝Ah, it's the young man himself.❞",
+      "pt": "`Kurugaya@❝Ah, é o próprio jovem.❞"
+    },
+    {
+      "i": 446,
+      "id": "SEEN3900:125",
+      "en": "`Riki@❝The disciplinary committee still wants your help?❞",
+      "pt": "`Riki@❝O Comitê de Disciplina ainda quer a sua ajuda?❞"
+    },
+    {
+      "i": 454,
+      "id": "SEEN3900:126",
+      "en": "`Kurugaya@❝Miss Futaki can be quite persistent.❞",
+      "pt": "`Kurugaya@❝A Srta. Futaki pode ser bem persistente.❞"
+    },
+    {
+      "i": 455,
+      "id": "SEEN3900:127",
+      "en": "`Kurugaya@❝I keep telling her I've got my own club activities to see to.❞",
+      "pt": "`Kurugaya@❝Eu continuo dizendo a ela que tenho minhas próprias atividades do clube para cuidar.❞"
+    },
+    {
+      "i": 456,
+      "id": "SEEN3900:128",
+      "en": "`Kurugaya@❝She's just got that stubborn nature.❞",
+      "pt": "`Kurugaya@❝Ela simplesmente tem essa natureza teimosa.❞"
+    },
+    {
+      "i": 457,
+      "id": "SEEN3900:129",
+      "en": "Kurugaya-san scrutinized me with her eyes.",
+      "pt": "Kurugaya-san examinou-me com os olhos."
+    },
+    {
+      "i": 458,
+      "id": "SEEN3900:130",
+      "en": "`Riki@❝W, what?❞",
+      "pt": "`Riki@❝W, o quê?❞"
+    },
+    {
+      "i": 466,
+      "id": "SEEN3900:131",
+      "en": "`Kurugaya@❝Though it may look like I have a lot of free time, I actually don't.❞",
+      "pt": "`Kurugaya@❝Embora possa parecer que tenho muito tempo livre, na verdade não tenho.❞"
+    },
+    {
+      "i": 467,
+      "id": "SEEN3900:132",
+      "en": "`Kurugaya@❝...People seem to have trouble grasping that. Especially Miss Futaki.❞",
+      "pt": "`Kurugaya@❝...Parece que as pessoas têm dificuldade para entender isso. Especialmente a Srta. Futaki.❞"
+    },
+    {
+      "i": 475,
+      "id": "SEEN3900:133",
+      "en": "`Kurugaya@❝Well, that's just how it is.❞",
+      "pt": "`Kurugaya@❝Bem, é assim mesmo.❞"
+    },
+    {
+      "i": 482,
+      "id": "SEEN3900:134",
+      "en": "Saying that, Kurugaya-san wandered off toward the back of the courtyard like a vagrant breeze.",
+      "pt": "Dizendo isso, Kurugaya-san se afastou em direção ao fundo do pátio como uma brisa errante."
+    },
+    {
+      "i": 485,
+      "id": "SEEN3900:135",
+      "en": "During break.",
+      "pt": "Durante o intervalo."
+    },
+    {
+      "i": 486,
+      "id": "SEEN3900:136",
+      "en": "As I was walking through the courtyard, I saw some familiar faces.",
+      "pt": "Enquanto caminhava pelo pátio, vi algumas caras familiares."
+    },
+    {
+      "i": 495,
+      "id": "SEEN3900:137",
+      "en": "`Futaki@❝...Are you alright, Kudryavka?❞",
+      "pt": "`Futaki@❝...Você está bem, Kudryavka?❞"
+    },
+    {
+      "i": 496,
+      "id": "SEEN3900:138",
+      "en": "`Kud@❝Yes, thank you for your concern.❞",
+      "pt": "`Kud@❝Sim, obrigado pela preocupação.❞"
+    },
+    {
+      "i": 497,
+      "id": "SEEN3900:139",
+      "en": "Kud was sitting on a bench, talking to Futaki-san.",
+      "pt": "Kud estava sentado em um banco, conversando com Futaki-san."
+    },
+    {
+      "i": 498,
+      "id": "SEEN3900:140",
+      "en": "`Kud@❝How about yourself, Kanata-san, are you alright?❞",
+      "pt": "`Kud@❝E você, Kanata-san, está bem?❞"
+    },
+    {
+      "i": 507,
+      "id": "SEEN3900:141",
+      "en": "`Futaki@❝Me? There's nothing really going on with me.❞",
+      "pt": "`Futaki@❝Eu? Na verdade, não está acontecendo nada de especial comigo.❞"
+    },
+    {
+      "i": 508,
+      "id": "SEEN3900:142",
+      "en": "`Kud@❝I see... but up until now you've been very tense.❞",
+      "pt": "`Kud@❝Entendo... mas até agora você tem sido muito tensa.❞"
+    },
+    {
+      "i": 509,
+      "id": "SEEN3900:143",
+      "en": "`Futaki@❝.........❞",
+      "pt": "`Futaki@❝.........❞"
+    },
+    {
+      "i": 510,
+      "id": "SEEN3900:144",
+      "en": "`Kud@❝Sometimes you looked like you were in pain.❞",
+      "pt": "`Kud@❝Às vezes, você parecia estar com dor.❞"
+    },
+    {
+      "i": 511,
+      "id": "SEEN3900:145",
+      "en": "`Futaki@❝That... doesn't concern you.❞",
+      "pt": "`Futaki@❝Isso... não é da sua conta.❞"
+    },
+    {
+      "i": 512,
+      "id": "SEEN3900:146",
+      "en": "`Kud@❝...That may be. That just might be true.❞",
+      "pt": "`Kud@❝...Talvez seja. Talvez isso seja mesmo verdade.❞"
+    },
+    {
+      "i": 513,
+      "id": "SEEN3900:147",
+      "en": "`Kud@❝But, when you say ❛doesn't concern you,❜ it seems to me as though you wish it did concern others, Kanata-san.❞",
+      "pt": "`Kud@❝Mas, quando você diz ❛não é da sua conta,❜ para mim parece que você gostaria que isso fosse da conta de outras pessoas, Kanata-san.❞"
+    },
+    {
+      "i": 522,
+      "id": "SEEN3900:148",
+      "en": "`Futaki@❝.........❞",
+      "pt": "`Futaki@❝.........❞"
+    },
+    {
+      "i": 523,
+      "id": "SEEN3900:149",
+      "en": "`Kud@❝Sorry, I know I'm being meddlesome.❞",
+      "pt": "`Kud@❝Desculpe, eu sei que estou incomodando.❞"
+    },
+    {
+      "i": 532,
+      "id": "SEEN3900:150",
+      "en": "`Futaki@❝It's over for me if even you are starting to worry about me.❞",
+      "pt": "`Futaki@❝Está acabado para mim se até você está começando a se preocupar comigo.❞"
+    },
+    {
+      "i": 533,
+      "id": "SEEN3900:151",
+      "en": "`Kud@❝Don't you want it to be over?❞",
+      "pt": "`Kud@❝Você não quer que isso acabe?❞"
+    },
+    {
+      "i": 534,
+      "id": "SEEN3900:152",
+      "en": "Futaki-san seemed to flinch at Kud's words.",
+      "pt": "Futaki-san pareceu se encolher com as palavras de Kud."
+    },
+    {
+      "i": 543,
+      "id": "SEEN3900:153",
+      "en": "`Futaki@❝Wh, why would you say that...❞",
+      "pt": "`Futaki@❝Quê, por que você diria isso...❞"
+    },
+    {
+      "i": 552,
+      "id": "SEEN3900:154",
+      "en": "`Kud@❝No particular reason. Ahaha.❞",
+      "pt": "`Kud@❝Sem motivo específico. Ahaha.❞"
+    },
+    {
+      "i": 553,
+      "id": "SEEN3900:155",
+      "en": "`Kud@❝Just something that popped in my mind, that's all.❞",
+      "pt": "`Kud@❝Só algo que me veio à cabeça, só isso.❞"
+    },
+    {
+      "i": 562,
+      "id": "SEEN3900:156",
+      "en": "`Futaki@❝Please don't speak such things without any basis.❞",
+      "pt": "`Futaki@❝Por favor, não fale essas coisas sem nenhuma base.❞"
+    },
+    {
+      "i": 563,
+      "id": "SEEN3900:157",
+      "en": "`Kud@❝Wafu, I'm sorry...❞",
+      "pt": "`Kud@❝Wafu, desculpa...❞"
+    },
+    {
+      "i": 572,
+      "id": "SEEN3900:158",
+      "en": "`Kud@❝I thought I knew what to do, but I don't anymore...❞",
+      "pt": "`Kud@❝Eu achei que sabia o que fazer, mas agora já não sei mais...❞"
+    },
+    {
+      "i": 573,
+      "id": "SEEN3900:159",
+      "en": "`Kud@❝And I can't figure out what I should do now...❞",
+      "pt": "`Kud@❝E eu não consigo descobrir o que devo fazer agora...❞"
+    },
+    {
+      "i": 574,
+      "id": "SEEN3900:160",
+      "en": "Futaki-san snorted.",
+      "pt": "Futaki-san fungou."
+    },
+    {
+      "i": 575,
+      "id": "SEEN3900:161",
+      "en": "`Futaki@❝It's better if you don't do anything.❞",
+      "pt": "`Futaki@❝É melhor se você não fizer nada.❞"
+    },
+    {
+      "i": 576,
+      "id": "SEEN3900:162",
+      "en": "`Kud@❝...Really? Would that really be better...?❞",
+      "pt": "`Kud@❝...Sério? Is isso mesmo melhor...?❞"
+    },
+    {
+      "i": 585,
+      "id": "SEEN3900:163",
+      "en": "`Futaki@❝Kudryavka.❞",
+      "pt": "`Futaki@❝Kudryavka.❞"
+    },
+    {
+      "i": 586,
+      "id": "SEEN3900:164",
+      "en": "`Kud@❝I wanted to change myself.❞",
+      "pt": "`Kud@❝Eu queria me mudar.❞"
+    },
+    {
+      "i": 587,
+      "id": "SEEN3900:165",
+      "en": "`Kud@❝But, I haven't changed at all yet...❞",
+      "pt": "`Kud@❝Mas, eu ainda não mudei nada mesmo...❞"
+    },
+    {
+      "i": 596,
+      "id": "SEEN3900:166",
+      "en": "`Futaki@❝...You are fine as you are. You're just fine.❞",
+      "pt": "`Futaki@❝...Você está bem assim como está. Você é simplesmente ótimo.❞"
+    },
+    {
+      "i": 597,
+      "id": "SEEN3900:167",
+      "en": "`Futaki@❝It's hard to change one's self.❞",
+      "pt": "`Futaki@❝É difícil mudar a si mesmo.❞"
+    },
+    {
+      "i": 598,
+      "id": "SEEN3900:168",
+      "en": "`Kud@❝Isn't it even harder to not change?❞",
+      "pt": "`Kud@❝Não é ainda mais difícil não mudar?❞"
+    },
+    {
+      "i": 607,
+      "id": "SEEN3900:169",
+      "en": "`Futaki@❝That may... be so.❞",
+      "pt": "`Futaki@❝Isso pode... ser assim.❞"
+    },
+    {
+      "i": 608,
+      "id": "SEEN3900:170",
+      "en": "`Kud@❝So, maybe it would be better if Kanata-san could change too.❞",
+      "pt": "`Kud@❝Então, talvez seja melhor se Kanata-san também pudesse mudar.❞"
+    },
+    {
+      "i": 617,
+      "id": "SEEN3900:171",
+      "en": "`Futaki@❝...Are you that worried about me?❞",
+      "pt": "`Futaki@❝...Você está tão preocupado comigo?❞"
+    },
+    {
+      "i": 618,
+      "id": "SEEN3900:172",
+      "en": "`Kud@❝Though it must be troubling to be worried about by someone like me.❞",
+      "pt": "`Kud@❝Embora deva ser angustiante se preocupar com alguém como eu.❞"
+    },
+    {
+      "i": 627,
+      "id": "SEEN3900:173",
+      "en": "`Futaki@❝That's not so, Kudryavka.❞",
+      "pt": "`Futaki@❝Não é bem assim, Kudryavka.❞"
+    },
+    {
+      "i": 628,
+      "id": "SEEN3900:174",
+      "en": "`Futaki@❝...Thank you.❞",
+      "pt": "`Futaki@❝...Obrigado.❞"
+    },
+    {
+      "i": 637,
+      "id": "SEEN3900:175",
+      "en": "`Futaki@❝I should get going.❞",
+      "pt": "`Futaki@❝Eu preciso ir.❞"
+    },
+    {
+      "i": 638,
+      "id": "SEEN3900:176",
+      "en": "Kud called out to stop Futaki-san just as she started walking away.",
+      "pt": "Kud chamou para deter Futaki-san exatamente quando ela começou a se afastar."
+    },
+    {
+      "i": 639,
+      "id": "SEEN3900:177",
+      "en": "`Kud@❝Kanata-san.❞",
+      "pt": "`Kud@❝Kanata-san.❞"
+    },
+    {
+      "i": 648,
+      "id": "SEEN3900:178",
+      "en": "`Futaki@❝...Yes?❞",
+      "pt": "`Futaki@❝...Sim?❞"
+    },
+    {
+      "i": 649,
+      "id": "SEEN3900:179",
+      "en": "`Kud@❝If you don't mind, I'd like you to show her the same kindness you showed me, next time.❞",
+      "pt": "`Kud@❝Se você não se importar, gostaria que você mostrasse a ela a mesma gentileza que me demonstrou na próxima vez.❞"
+    },
+    {
+      "i": 650,
+      "id": "SEEN3900:180",
+      "en": "`Futaki@❝.........❞",
+      "pt": "`Futaki@❝.........❞"
+    },
+    {
+      "i": 651,
+      "id": "SEEN3900:181",
+      "en": "Futaki-san fixed Kud with her gaze.",
+      "pt": "Futaki-san fixou Kud com o olhar."
+    },
+    {
+      "i": 660,
+      "id": "SEEN3900:182",
+      "en": "`Futaki@❝...I see. If I feel like it.❞",
+      "pt": "`Futaki@❝...Entendi. Se eu quiser.❞"
+    },
+    {
+      "i": 661,
+      "id": "SEEN3900:183",
+      "en": "She walked off toward the school.",
+      "pt": "Ela se afastou em direção à escola."
+    },
+    {
+      "i": 662,
+      "id": "SEEN3900:184",
+      "en": "After watching her leave, Kud took notice of me.",
+      "pt": "Depois de verla sair, Kud notou meu rosto."
+    },
+    {
+      "i": 663,
+      "id": "SEEN3900:185",
+      "en": "I walked over to the bench.",
+      "pt": "Eu fui até o banco."
+    },
+    {
+      "i": 671,
+      "id": "SEEN3900:186",
+      "en": "`Kud@❝Haro-, Riki.❞",
+      "pt": "`Kud@❝Haro-, Riki.❞"
+    },
+    {
+      "i": 672,
+      "id": "SEEN3900:187",
+      "en": "`Kud@❝Is something the matter?❞",
+      "pt": "`Kud@❝Tem alguma coisa errada?❞"
+    },
+    {
+      "i": 673,
+      "id": "SEEN3900:188",
+      "en": "`Riki@❝It just made me curious when I saw you talking to Futaki-san.❞",
+      "pt": "`Riki@❝Só me deixou curioso quando vi você conversando com Futaki-san.❞"
+    },
+    {
+      "i": 681,
+      "id": "SEEN3900:189",
+      "en": "`Kud@❝She seems very worn out.❞",
+      "pt": "`Kud@❝Ela parece muito exausta.❞"
+    },
+    {
+      "i": 682,
+      "id": "SEEN3900:190",
+      "en": "`Kud@❝It doesn't look like I'm able to help her.❞",
+      "pt": "`Kud@❝Não parece que eu consigo ajudá-la.❞"
+    },
+    {
+      "i": 683,
+      "id": "SEEN3900:191",
+      "en": "`Kud@❝Maybe if it's Riki...?❞",
+      "pt": "`Kud@❝Talvez se for o Riki...?❞"
+    },
+    {
+      "i": 684,
+      "id": "SEEN3900:192",
+      "en": "`Riki@❝...?❞",
+      "pt": "`Riki@❝...?❞"
+    },
+    {
+      "i": 692,
+      "id": "SEEN3900:193",
+      "en": "`Kud@❝Ah, no, never mind me. Please forget I said anything!❞",
+      "pt": "`Kud@❝Ah, não, deixa pra lá, eu. Por favor, esqueça que eu disse alguma coisa!❞"
+    },
+    {
+      "i": 700,
+      "id": "SEEN3900:194",
+      "en": "`Kud@❝I'm just feeling a little down for not being able to help Kanata-san.❞",
+      "pt": "`Kud@❝Estou meio triste por não poder ajudar Kanata-san.❞"
+    },
+    {
+      "i": 708,
+      "id": "SEEN3900:195",
+      "en": "`Kud@❝Well, I should go now. Strelka's feeling ill, so I need to take her to the vet.❞",
+      "pt": "`Kud@❝Bem, agora eu preciso ir. Strelka está se sentindo mal, então preciso levá-la ao veterinário.❞"
+    },
+    {
+      "i": 709,
+      "id": "SEEN3900:196",
+      "en": "`Kud@❝Bai-bai desu, Riki.❞",
+      "pt": "`Kud@❝Tá bom, Riki.❞"
+    },
+    {
+      "i": 710,
+      "id": "SEEN3900:197",
+      "en": "`Kud@❝Shi- yu- nekusuto taimu-.❞",
+      "pt": "`Kud@❝Shi-yu-nekusuto taimu-.❞"
+    },
+    {
+      "i": 711,
+      "id": "SEEN3900:198",
+      "en": "I watched as Kud walked out of the courtyard.",
+      "pt": "Eu observei Kud sair do pátio."
+    },
+    {
+      "i": 737,
+      "id": "SEEN3900:199",
+      "en": "It was time for the next class.",
+      "pt": "Era hora da próxima aula."
+    },
+    {
+      "i": 745,
+      "id": "SEEN3900:200",
+      "en": "`Haruka@❝Booh!❞",
+      "pt": "`Haruka@❝Bah!❞"
+    },
+    {
+      "i": 746,
+      "id": "SEEN3900:201",
+      "en": "`Riki@❝Uwah!❞",
+      "pt": "`Riki@❝Uau!❞"
+    },
+    {
+      "i": 747,
+      "id": "SEEN3900:202",
+      "en": "Someone suddenly grabbed my arm from the side.",
+      "pt": "Alguém de repente agarrou meu braço pelo lado."
+    },
+    {
+      "i": 748,
+      "id": "SEEN3900:203",
+      "en": "`Riki@❝Wh, what! Oh, Haruka-san.❞",
+      "pt": "`Riki@❝Quê, o quê! Ah, Haruka-san.❞"
+    },
+    {
+      "i": 749,
+      "id": "SEEN3900:204",
+      "en": "`Riki@❝Please don't scare me like that.❞",
+      "pt": "`Riki@❝Por favor, não me assuste assim.❞"
+    },
+    {
+      "i": 757,
+      "id": "SEEN3900:205",
+      "en": "`Haruka@❝Sorry, sorry. Yahaha-.❞",
+      "pt": "`Haruka@❝Desculpa, desculpa. Hahaha-.❞"
+    },
+    {
+      "i": 758,
+      "id": "SEEN3900:206",
+      "en": "`Haruka@❝But, but, hello.❞",
+      "pt": "`Haruka@❝Mas, mas, olá.❞"
+    },
+    {
+      "i": 759,
+      "id": "SEEN3900:207",
+      "en": "`Riki@❝I was worried when you didn't come by the classroom.❞",
+      "pt": "`Riki@❝Fiquei preocupado quando você não apareceu na sala de aula.❞"
+    },
+    {
+      "i": 767,
+      "id": "SEEN3900:208",
+      "en": "`Haruka@❝Oh, were you waiting? My most humble apologies.❞",
+      "pt": "`Haruka@❝Ah, você estava esperando? Minhas mais humildes desculpas.❞"
+    },
+    {
+      "i": 768,
+      "id": "SEEN3900:209",
+      "en": "`Haruka@❝I just had a little something to do.❞",
+      "pt": "`Haruka@❝Eu só tive um pequeno assunto para resolver.❞"
+    },
+    {
+      "i": 769,
+      "id": "SEEN3900:210",
+      "en": "`Riki@❝I see...❞",
+      "pt": "`Riki@❝Entendi...❞"
+    },
+    {
+      "i": 770,
+      "id": "SEEN3900:211",
+      "en": "Haruka-san was just like she always was.",
+      "pt": "Haruka-san era exatamente como sempre foi."
+    },
+    {
+      "i": 771,
+      "id": "SEEN3900:212",
+      "en": "Seeing her smiling face set my heart at ease.",
+      "pt": "Ver a cara sorridente dela me deixou o coração mais tranquilo."
+    },
+    {
+      "i": 779,
+      "id": "SEEN3900:213",
+      "en": "`Haruka@❝Were you worried about me? Thanks.❞",
+      "pt": "`Haruka@❝Você estava preocupado comigo? Obrigado.❞"
+    },
+    {
+      "i": 780,
+      "id": "SEEN3900:214",
+      "en": "`Riki@❝H, hey, don't cling to me like that... we're in the hallway.❞",
+      "pt": "`Riki@❝H, ei, não se agarre a mim desse jeito... estamos no corredor.❞"
+    },
+    {
+      "i": 788,
+      "id": "SEEN3900:215",
+      "en": "`Haruka@❝It's fine, it's fine.❞",
+      "pt": "`Haruka@❝Tudo bem, tudo bem.❞"
+    },
+    {
+      "i": 796,
+      "id": "SEEN3900:216",
+      "en": "`Masato@❝Hey, it's almost time to go to class, Riki... Wha?❞",
+      "pt": "`Masato@❝Ei, já está quase na hora da aula, Riki... O quê?❞"
+    },
+    {
+      "i": 804,
+      "id": "SEEN3900:217",
+      "en": "`Masato@❝What the heck are you doing?❞",
+      "pt": "`Masato@❝O que diabos você tá fazendo?❞"
+    },
+    {
+      "i": 805,
+      "id": "SEEN3900:218",
+      "en": "`Riki@❝Ma, Masato... Is it that time already?❞",
+      "pt": "`Riki@❝Masato, Masato... Já é essa hora?❞"
+    },
+    {
+      "i": 813,
+      "id": "SEEN3900:219",
+      "en": "`Masato@❝Yeah. And according to Kyousuke's intelligence, we're gonna have a mini-test at start of class.❞",
+      "pt": "`Masato@❝Sim. E, segundo o intelecto de Kyousuke, vamos ter um mini-test no início da aula.❞"
+    },
+    {
+      "i": 821,
+      "id": "SEEN3900:220",
+      "en": "`Kengo@❝Though I have no idea why he even knows the content of the lower years' classes.❞",
+      "pt": "`Kengo@❝Embora eu não saiba de onde ele conhece o conteúdo das aulas do ano inferior, de qualquer forma.❞"
+    },
+    {
+      "i": 822,
+      "id": "SEEN3900:221",
+      "en": "Kengo was there too.",
+      "pt": "Kengo também estava lá."
+    },
+    {
+      "i": 829,
+      "id": "SEEN3900:222",
+      "en": "`Riki@❝Well, that's how it is, so I need to go now, Haruka-san.❞",
+      "pt": "`Riki@❝Bem, é assim que as coisas são, então preciso ir agora, Haruka-san.❞"
+    },
+    {
+      "i": 837,
+      "id": "SEEN3900:223",
+      "en": "`Haruka@❝Ehh, how boring. Skip with me.❞",
+      "pt": "`Haruka@❝Ehh, que chato. Pule comigo.❞"
+    },
+    {
+      "i": 838,
+      "id": "SEEN3900:224",
+      "en": "`Riki@❝I'm telling you I can't do that.❞",
+      "pt": "`Riki@❝Eu tô te dizendo que não posso fazer isso.❞"
+    },
+    {
+      "i": 846,
+      "id": "SEEN3900:225",
+      "en": "`Haruka@❝...No?❞",
+      "pt": "`Haruka@❝...Não?❞"
+    },
+    {
+      "i": 847,
+      "id": "SEEN3900:226",
+      "en": "`Riki@❝No.❞",
+      "pt": "`Riki@❝Não.❞"
+    },
+    {
+      "i": 855,
+      "id": "SEEN3900:227",
+      "en": "`Haruka@❝Can't be helped then, I guess.❞",
+      "pt": "`Haruka@❝Então não tem como evitar, acho.❞"
+    },
+    {
+      "i": 856,
+      "id": "SEEN3900:228",
+      "en": "Haruka-san released my arm.",
+      "pt": "Haruka-san soltou meu braço."
+    },
+    {
+      "i": 857,
+      "id": "SEEN3900:229",
+      "en": "`Haruka@❝I guess I'll go find something else to play with-.❞",
+      "pt": "`Haruka@❝Acho que vou procurar outra coisa para brincar com-.❞"
+    },
+    {
+      "i": 864,
+      "id": "SEEN3900:230",
+      "en": "That said, Haruka-san slipped around a corner and vanished.",
+      "pt": "No entanto, Haruka-san desapareceu por um canto."
+    },
+    {
+      "i": 865,
+      "id": "SEEN3900:231",
+      "en": "`Riki@❝Good grief, it can't be helped indeed...❞",
+      "pt": "`Riki@❝Meu Deus, realmente não há nada que se possa fazer...❞"
+    },
+    {
+      "i": 866,
+      "id": "SEEN3900:232",
+      "en": "I smiled wryly.",
+      "pt": "Eu sorri de forma irônica."
+    },
+    {
+      "i": 891,
+      "id": "SEEN3900:233",
+      "en": "`Teacher@❝...That's all for today.❞",
+      "pt": "`Teacher@❝...Isso é tudo por hoje.❞"
+    },
+    {
+      "i": 892,
+      "id": "SEEN3900:234",
+      "en": "Homeroom was over.",
+      "pt": "Aula de abertura terminou."
+    },
+    {
+      "i": 904,
+      "id": "SEEN3900:235",
+      "en": "The classroom was bustling.",
+      "pt": "A sala de aula estava agitada."
+    },
+    {
+      "i": 905,
+      "id": "SEEN3900:236",
+      "en": "I casually glanced toward the hallway and saw Haruka-san there.",
+      "pt": "Eu olhei casualmente em direção ao corredor e vi Haruka-san ali."
+    },
+    {
+      "i": 906,
+      "id": "SEEN3900:237",
+      "en": "She gave me a small wave and smiled.",
+      "pt": "Ela me deu um pequeno aceno com a mão e sorriu."
+    },
+    {
+      "i": 907,
+      "id": "SEEN3900:238",
+      "en": "It seemed like she needed something from me.",
+      "pt": "Parecia que ela precisava de algo de mim."
+    },
+    {
+      "i": 908,
+      "id": "SEEN3900:239",
+      "en": "`Riki@❝I wonder what's up.❞",
+      "pt": "`Riki@❝Me pergunto o que está acontecendo.❞"
+    },
+    {
+      "i": 909,
+      "id": "SEEN3900:240",
+      "en": "I took a look around the classroom.",
+      "pt": "Eu olhei ao redor da sala de aula."
+    },
+    {
+      "i": 910,
+      "id": "SEEN3900:241",
+      "en": "Kud and Komari-san were trying to wake up Masato, who'd fallen asleep during class.",
+      "pt": "Kud e Komari-san estavam tentando acordar Masato, que havia adormecido durante a aula."
+    },
+    {
+      "i": 911,
+      "id": "SEEN3900:242",
+      "en": "Rin and Kurugaya-san were talking about something.",
+      "pt": "Rin e Kurugaya-san estavam falando sobre alguma coisa."
+    },
+    {
+      "i": 912,
+      "id": "SEEN3900:243",
+      "en": "It was the same scene as usual.",
+      "pt": "Era a mesma cena de sempre."
+    },
+    {
+      "i": 913,
+      "id": "SEEN3900:244",
+      "en": "It was kind of relaxing.",
+      "pt": "Foi meio relaxante."
+    },
+    {
+      "i": 914,
+      "id": "SEEN3900:245",
+      "en": "I grabbed my bag and headed for the door.",
+      "pt": "Peguei minha mochila e fui em direção à porta."
+    },
+    {
+      "i": 915,
+      "id": "SEEN3900:246",
+      "en": "`Riki@❝What's up, Haruka-san?❞",
+      "pt": "`Riki@❝O que tá acontecendo, Haruka-san?❞"
+    },
+    {
+      "i": 923,
+      "id": "SEEN3900:247",
+      "en": "`Haruka@❝Hello, Riki-kun.❞",
+      "pt": "`Haruka@❝Oi, Riki-kun.❞"
+    },
+    {
+      "i": 931,
+      "id": "SEEN3900:248",
+      "en": "`Haruka@❝You couldn't hang out during lunch so I came by to invite out after school.❞",
+      "pt": "`Haruka@❝Você não conseguiu sair para almoçar, então eu vim aqui convidá-lo para sair depois da aula.❞"
+    },
+    {
+      "i": 932,
+      "id": "SEEN3900:249",
+      "en": "Oh, so that's it.",
+      "pt": "Ah, então é isso."
+    },
+    {
+      "i": 933,
+      "id": "SEEN3900:250",
+      "en": "`Riki@❝Sorry. I would have if I could, but...❞",
+      "pt": "`Riki@❝Desculpe. Eu teria se pudesse, mas...❞"
+    },
+    {
+      "i": 941,
+      "id": "SEEN3900:251",
+      "en": "`Haruka@❝It's fine. You had work to do.❞",
+      "pt": "`Haruka@❝Tudo bem. Você tinha trabalho para fazer.❞"
+    },
+    {
+      "i": 942,
+      "id": "SEEN3900:252",
+      "en": "`Haruka@❝School-work is a student's duty. You did the right thing.❞",
+      "pt": "`Haruka@❝Trabalho escolar é dever de estudante. Você fez a coisa certa.❞"
+    },
+    {
+      "i": 943,
+      "id": "SEEN3900:253",
+      "en": "Haruka-san smiled.",
+      "pt": "Haruka-san sorriu."
+    },
+    {
+      "i": 951,
+      "id": "SEEN3900:254",
+      "en": "`Haruka@❝That's what I like about you, Riki-kun.❞",
+      "pt": "`Haruka@❝É isso que eu gosto em você, Riki-kun.❞"
+    },
+    {
+      "i": 952,
+      "id": "SEEN3900:255",
+      "en": "`Riki@❝...Heh.❞",
+      "pt": "`Riki@❝...Heh.❞"
+    },
+    {
+      "i": 960,
+      "id": "SEEN3900:256",
+      "en": "`Haruka@❝Fufu, what's wrong, Riki-kun?❞",
+      "pt": "`Haruka@❝Fufu, o que foi, Riki-kun?❞"
+    },
+    {
+      "i": 961,
+      "id": "SEEN3900:257",
+      "en": "`Haruka@❝You're blushing.❞",
+      "pt": "`Haruka@❝Você está corando.❞"
+    },
+    {
+      "i": 962,
+      "id": "SEEN3900:258",
+      "en": "`Riki@❝T, that's because you said something like that...❞",
+      "pt": "`Riki@❝T, é porque você disse algo assim...❞"
+    },
+    {
+      "i": 970,
+      "id": "SEEN3900:259",
+      "en": "`Haruka@❝I like what I like.❞",
+      "pt": "`Haruka@❝Eu gosto do que eu gosto.❞"
+    },
+    {
+      "i": 971,
+      "id": "SEEN3900:260",
+      "en": "`Haruka@❝I can't control it. It's kinda annoying.❞",
+      "pt": "`Haruka@❝Não consigo controlar isso. É meio irritante.❞"
+    },
+    {
+      "i": 972,
+      "id": "SEEN3900:261",
+      "en": "`Riki@❝...Yeah, I know what you mean.❞",
+      "pt": "`Riki@❝...É, eu entendo o que você quer dizer.❞"
+    },
+    {
+      "i": 995,
+      "id": "SEEN3900:262",
+      "en": "We headed downstairs and toward the exit.",
+      "pt": "Descemos para baixo em direção à saída."
+    },
+    {
+      "i": 1018,
+      "id": "SEEN3900:263",
+      "en": "`Riki@❝So, what do you want to do?❞",
+      "pt": "`Riki@❝Então, o que você quer fazer?❞"
+    },
+    {
+      "i": 1026,
+      "id": "SEEN3900:264",
+      "en": "`Haruka@❝Good question.❞",
+      "pt": "`Haruka@❝Boa pergunta.❞"
+    },
+    {
+      "i": 1027,
+      "id": "SEEN3900:265",
+      "en": "Haruka-san thought about it.",
+      "pt": "Haruka-san pensou sobre isso."
+    },
+    {
+      "i": 1028,
+      "id": "SEEN3900:266",
+      "en": "`Haruka@❝Let's play with the doggy.❞",
+      "pt": "`Haruka@❝Vamos brincar com o cachorrinho.❞"
+    },
+    {
+      "i": 1029,
+      "id": "SEEN3900:267",
+      "en": "`Riki@❝Doggy?❞",
+      "pt": "`Riki@❝Cachorro?❞"
+    },
+    {
+      "i": 1036,
+      "id": "SEEN3900:268",
+      "en": "Haruka-san pulled out a whistle from her shirt.",
+      "pt": "Haruka-san tirou um apito da sua camisa."
+    },
+    {
+      "i": 1038,
+      "id": "SEEN3900:269",
+      "en": "Piiii-.",
+      "pt": "Piiiiii."
+    },
+    {
+      "i": 1039,
+      "id": "SEEN3900:270",
+      "en": "`Riki@(Huh, a whistle? The ones the prefects use?)",
+      "pt": "`Riki@(Hã, um apito? Aqueles que os diretores usam?)"
+    },
+    {
+      "i": 1041,
+      "id": "SEEN3900:271",
+      "en": "*Grr*!　",
+      "pt": "*Grr*!　"
+    },
+    {
+      "i": 1043,
+      "id": "SEEN3900:272",
+      "en": "*Woof*!",
+      "pt": "*Woof*!"
+    },
+    {
+      "i": 1044,
+      "id": "SEEN3900:273",
+      "en": "`Riki@❝Strelka?❞",
+      "pt": "`Riki@❝Strelka?❞"
+    },
+    {
+      "i": 1045,
+      "id": "SEEN3900:274",
+      "en": "Strelka was wagging her tail.",
+      "pt": "Strelka estava balançando o rabo."
+    },
+    {
+      "i": 1053,
+      "id": "SEEN3900:275",
+      "en": "`Haruka@❝Strelka～.❞",
+      "pt": "`Haruka@❝Strelka~❞"
+    },
+    {
+      "i": 1054,
+      "id": "SEEN3900:276",
+      "en": "Haruka-san stroked Strelka's head.",
+      "pt": "Haruka-san acariciou a cabeça de Strelka."
+    },
+    {
+      "i": 1056,
+      "id": "SEEN3900:277",
+      "en": "*Grrr*.",
+      "pt": "*Grrr*."
+    },
+    {
+      "i": 1057,
+      "id": "SEEN3900:278",
+      "en": "Strelka narrowed her eyes and let out a friendly growl.",
+      "pt": "Strelka entrechercou os olhos e soltou um rosnado amigável."
+    },
+    {
+      "i": 1058,
+      "id": "SEEN3900:279",
+      "en": "`Riki@❝You're friends with Strelka now?❞",
+      "pt": "`Riki@❝Você já é amigo de Strelka agora?❞"
+    },
+    {
+      "i": 1066,
+      "id": "SEEN3900:280",
+      "en": "`Haruka@❝I gave her sausages.❞",
+      "pt": "`Haruka@❝Eu dei carne seca para ela.❞"
+    },
+    {
+      "i": 1067,
+      "id": "SEEN3900:281",
+      "en": "`Riki@❝Heh, so that's it...❞",
+      "pt": "`Riki@❝Heh, então é isso...❞"
+    },
+    {
+      "i": 1068,
+      "id": "SEEN3900:282",
+      "en": "I didn't think Strelka would be so easily tricked.",
+      "pt": "Eu não achei que Strelka fosse tão fácil de enganar."
+    },
+    {
+      "i": 1076,
+      "id": "SEEN3900:283",
+      "en": "`Haruka@❝No, it was a pain. A real pain.❞",
+      "pt": "`Haruka@❝Não, foi uma dor. Uma dor de verdade.❞"
+    },
+    {
+      "i": 1084,
+      "id": "SEEN3900:284",
+      "en": "`Haruka@❝But now we get along even without the sausages, don't we.❞",
+      "pt": "`Haruka@❝Mas agora a gente se dá bem mesmo sem as salsichas, né?❞"
+    },
+    {
+      "i": 1092,
+      "id": "SEEN3900:285",
+      "en": "*Woof*.",
+      "pt": "*Woof*."
+    },
+    {
+      "i": 1093,
+      "id": "SEEN3900:286",
+      "en": "Strelka tilted her head to one side and barked.",
+      "pt": "Strelka inclinou a cabeça para um lado e latiu."
+    },
+    {
+      "i": 1094,
+      "id": "SEEN3900:287",
+      "en": "It was like she was saying ❝No, we don't.❞",
+      "pt": "Era como se ela estivesse dizendo: ❝Não, nós não.❞"
+    },
+    {
+      "i": 1095,
+      "id": "SEEN3900:288",
+      "en": "But she was still wagging her tail.",
+      "pt": "Mas ela ainda estava balançando o rabo."
+    },
+    {
+      "i": 1103,
+      "id": "SEEN3900:289",
+      "en": "`Haruka@❝We're friends now, so she comes when I blow the whistle.❞",
+      "pt": "`Haruka@❝Agora somos amigos, então ela vem quando eu soar o apito.❞"
+    },
+    {
+      "i": 1104,
+      "id": "SEEN3900:290",
+      "en": "`Riki@❝Did you get the whistle from Kud?❞",
+      "pt": "`Riki@❝Você pegou o apito de Kud?❞"
+    },
+    {
+      "i": 1112,
+      "id": "SEEN3900:291",
+      "en": "`Haruka@❝Yeah, that's right.❞",
+      "pt": "`Haruka@❝É, é verdade.❞"
+    },
+    {
+      "i": 1113,
+      "id": "SEEN3900:292",
+      "en": "`Haruka@❝I borrowed it from Little Kud.❞",
+      "pt": "`Haruka@❝Eu peguei isso emprestado do Little Kud.❞"
+    },
+    {
+      "i": 1121,
+      "id": "SEEN3900:293",
+      "en": "`Haruka@❝Good dog.❞",
+      "pt": "`Haruka@❝Bom cão.❞"
+    },
+    {
+      "i": 1122,
+      "id": "SEEN3900:294",
+      "en": "Haruka-san was playing with a dog.",
+      "pt": "Haruka-san estava brincando com um cachorro."
+    },
+    {
+      "i": 1123,
+      "id": "SEEN3900:295",
+      "en": "I didn't think I'd ever seen anything like it before.",
+      "pt": "Eu não achei que jamais teria visto algo parecido antes."
+    },
+    {
+      "i": 1131,
+      "id": "SEEN3900:296",
+      "en": "`Haruka@❝And now I present to you...❞",
+      "pt": "`Haruka@❝E agora eu apresento a vocês...❞"
+    },
+    {
+      "i": 1139,
+      "id": "SEEN3900:297",
+      "en": "`Haruka@❝Ta-da.❞",
+      "pt": "`Haruka@❝Ta-da.❞"
+    },
+    {
+      "i": 1140,
+      "id": "SEEN3900:298",
+      "en": "Haruka-san had produced a bone.",
+      "pt": "Haruka-san havia produzido um osso."
+    },
+    {
+      "i": 1141,
+      "id": "SEEN3900:299",
+      "en": "`Haruka@❝A lamb bone.❞",
+      "pt": "`Haruka@❝Um osso de cordeiro.❞"
+    },
+    {
+      "i": 1142,
+      "id": "SEEN3900:300",
+      "en": "Strelka appeared to be overflowing with interest.",
+      "pt": "Strelka parecia estar transbordando de interesse."
+    },
+    {
+      "i": 1150,
+      "id": "SEEN3900:301",
+      "en": "`Haruka@❝Here ya go.❞",
+      "pt": "`Haruka@❝Aqui está.❞"
+    },
+    {
+      "i": 1157,
+      "id": "SEEN3900:302",
+      "en": "*Woosh*.",
+      "pt": "*Woosh*."
+    },
+    {
+      "i": 1158,
+      "id": "SEEN3900:303",
+      "en": "She threw the bone.",
+      "pt": "Ela jogou o osso."
+    },
+    {
+      "i": 1160,
+      "id": "SEEN3900:304",
+      "en": "*Woof*!",
+      "pt": "*Au!*"
+    },
+    {
+      "i": 1161,
+      "id": "SEEN3900:305",
+      "en": "Strelka ran after it.",
+      "pt": "Strelka correu atrás dela."
+    },
+    {
+      "i": 1162,
+      "id": "SEEN3900:306",
+      "en": "She was back before long.",
+      "pt": "Ela voltou em pouco tempo."
+    },
+    {
+      "i": 1164,
+      "id": "SEEN3900:307",
+      "en": "*Grrrr*.",
+      "pt": "*Grrrr*."
+    },
+    {
+      "i": 1165,
+      "id": "SEEN3900:308",
+      "en": "`Riki@❝She sure is fast.❞",
+      "pt": "`Riki@❝Ela é realmente rápida.❞"
+    },
+    {
+      "i": 1167,
+      "id": "SEEN3900:309",
+      "en": "*Woof* ",
+      "pt": "*Woof* "
+    },
+    {
+      "i": 1170,
+      "id": "SEEN3900:310",
+      "en": "*Woof*.",
+      "pt": "*Woof*."
+    },
+    {
+      "i": 1171,
+      "id": "SEEN3900:311",
+      "en": "Strelka growled while still holding the bone in her mouth.",
+      "pt": "Strelka rosnou enquanto ainda segurava o osso na boca."
+    },
+    {
+      "i": 1172,
+      "id": "SEEN3900:312",
+      "en": "`Riki@❝...I wonder if she knows what she's supposed to do.❞",
+      "pt": "`Riki@❝...Eu me pergunto se ela sabe o que deve fazer.❞"
+    },
+    {
+      "i": 1180,
+      "id": "SEEN3900:313",
+      "en": "`Haruka@❝Eh, what is it, girl?❞",
+      "pt": "`Haruka@❝Eh, o que foi, garota?❞"
+    },
+    {
+      "i": 1188,
+      "id": "SEEN3900:314",
+      "en": "*Grr*!",
+      "pt": "*Grr*!"
+    },
+    {
+      "i": 1189,
+      "id": "SEEN3900:315",
+      "en": "*Woosh*.",
+      "pt": "*Uau*."
+    },
+    {
+      "i": 1190,
+      "id": "SEEN3900:316",
+      "en": "Strelka swung her neck around and threw the bone.",
+      "pt": "Strelka virou o pescoço e jogou o osso."
+    },
+    {
+      "i": 1191,
+      "id": "SEEN3900:317",
+      "en": "`Riki@❝Seriously!?❞",
+      "pt": "`Riki@❝Sério!?❞"
+    },
+    {
+      "i": 1199,
+      "id": "SEEN3900:318",
+      "en": "`Haruka@❝Eh? You want me to go get it?❞",
+      "pt": "`Haruka@❝Hã? Você quer que eu vá pegar isso?❞"
+    },
+    {
+      "i": 1206,
+      "id": "SEEN3900:319",
+      "en": "Unable to catch it, Haruka-san went over and picked up the bone lying on the lawn, and came back.",
+      "pt": "Não conseguindo pegá-lo, Haruka-san foi até lá, pegou o osso que estava no gramado e voltou."
+    },
+    {
+      "i": 1207,
+      "id": "SEEN3900:320",
+      "en": "*Grrrrrrr...*",
+      "pt": "*Grrrrrrr...*"
+    },
+    {
+      "i": 1208,
+      "id": "SEEN3900:321",
+      "en": "Strelka seemed a little upset.",
+      "pt": "Strelka parecia um pouco chateada."
+    },
+    {
+      "i": 1216,
+      "id": "SEEN3900:322",
+      "en": "`Haruka@❝Ahaha. I lose.❞",
+      "pt": "`Haruka@❝Ahaaha. Eu perco.❞"
+    },
+    {
+      "i": 1218,
+      "id": "SEEN3900:323",
+      "en": "*Woof*!",
+      "pt": "*Woof*!"
+    },
+    {
+      "i": 1226,
+      "id": "SEEN3900:324",
+      "en": "`Haruka@❝Okay, okay, I get it. I need to do it too.❞",
+      "pt": "`Haruka@❝Tá, tá, entendi. Eu também preciso fazer isso.❞"
+    },
+    {
+      "i": 1234,
+      "id": "SEEN3900:325",
+      "en": "`Haruka@❝Now, Strelka!❞",
+      "pt": "`Haruka@❝Agora, Strelka!❞"
+    },
+    {
+      "i": 1235,
+      "id": "SEEN3900:326",
+      "en": "*Woosh*.",
+      "pt": "*Woosh*."
+    },
+    {
+      "i": 1242,
+      "id": "SEEN3900:327",
+      "en": "Haruka-san ran after the bone.",
+      "pt": "Haruka-san correu atrás do osso."
+    },
+    {
+      "i": 1243,
+      "id": "SEEN3900:328",
+      "en": "`Riki@(Wow... she's fast...)",
+      "pt": "`Riki@(Uau... ela é rápida...)"
+    },
+    {
+      "i": 1244,
+      "id": "SEEN3900:329",
+      "en": "She planted her right foot and stretched out her right hand.",
+      "pt": "Ela posicionou o pé direito e esticou a mão direita."
+    },
+    {
+      "i": 1245,
+      "id": "SEEN3900:330",
+      "en": "The bone easily flew into her hand.",
+      "pt": "A ossada voou facilmente para dentro da mão dela."
+    },
+    {
+      "i": 1253,
+      "id": "SEEN3900:331",
+      "en": "`Haruka@❝Fufun.❞",
+      "pt": "`Haruka@❝Fufun.❞"
+    },
+    {
+      "i": 1254,
+      "id": "SEEN3900:332",
+      "en": "`Riki@❝...What's that look in your eye?❞",
+      "pt": "`Riki@❝...Que olhar é esse no seu olho?❞"
+    },
+    {
+      "i": 1262,
+      "id": "SEEN3900:333",
+      "en": "`Haruka@❝No～thing.❞",
+      "pt": "`Haruka@❝Nada.❞"
+    },
+    {
+      "i": 1263,
+      "id": "SEEN3900:334",
+      "en": "`Haruka@❝Strelka, throw it again for Riki-kun.❞",
+      "pt": "`Haruka@❝Strelka, joga de novo para o Riki-kun.❞"
+    },
+    {
+      "i": 1271,
+      "id": "SEEN3900:335",
+      "en": "*Woof*!",
+      "pt": "*Au!*"
+    },
+    {
+      "i": 1272,
+      "id": "SEEN3900:336",
+      "en": "*Woosh*.",
+      "pt": "*Uau*."
+    },
+    {
+      "i": 1273,
+      "id": "SEEN3900:337",
+      "en": "`Riki@❝Wah!❞",
+      "pt": "`Riki@❝Uau!❞"
+    },
+    {
+      "i": 1274,
+      "id": "SEEN3900:338",
+      "en": "I ran after it.",
+      "pt": "Eu corri atrás dele."
+    },
+    {
+      "i": 1286,
+      "id": "SEEN3900:339",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 1287,
+      "id": "SEEN3900:340",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 1306,
+      "id": "SEEN3900:341",
+      "en": "`Haruka@❝Fuuu. That was fun.❞",
+      "pt": "`Haruka@❝Fuuu. Isso foi divertido.❞"
+    },
+    {
+      "i": 1313,
+      "id": "SEEN3900:342",
+      "en": "`Riki@❝Haa, haa...❞",
+      "pt": "`Riki@❝Haa, haa...❞"
+    },
+    {
+      "i": 1314,
+      "id": "SEEN3900:343",
+      "en": "I was breathing heavily.",
+      "pt": "Eu estava respirando com dificuldade."
+    },
+    {
+      "i": 1315,
+      "id": "SEEN3900:344",
+      "en": "It was like I was the only who had actually ran...",
+      "pt": "Era como se eu fosse o único que realmente tivesse corrido..."
+    },
+    {
+      "i": 1323,
+      "id": "SEEN3900:345",
+      "en": "`Haruka@❝Hm...❞",
+      "pt": "`Haruka@❝Hm...❞"
+    },
+    {
+      "i": 1324,
+      "id": "SEEN3900:346",
+      "en": "Haruka-san grimaced a little.",
+      "pt": "Haruka-san fez uma pequena careta."
+    },
+    {
+      "i": 1325,
+      "id": "SEEN3900:347",
+      "en": "`Riki@❝What's wrong?❞",
+      "pt": "`Riki@❝O que houve?❞"
+    },
+    {
+      "i": 1333,
+      "id": "SEEN3900:348",
+      "en": "`Haruka@❝I think... I twisted my ankle a little.❞",
+      "pt": "`Haruka@❝Acho que... me tornei um pouco de joelho.❞"
+    },
+    {
+      "i": 1334,
+      "id": "SEEN3900:349",
+      "en": "`Haruka@❝It's throbbing.❞",
+      "pt": "`Haruka@❝Está doendo de forma latejante.❞"
+    },
+    {
+      "i": 1335,
+      "id": "SEEN3900:350",
+      "en": "`Riki@❝Where?❞",
+      "pt": "`Riki@❝Onde?❞"
+    },
+    {
+      "i": 1336,
+      "id": "SEEN3900:351",
+      "en": "I crouched down and touched Haruka-san's ankle.",
+      "pt": "Eu me agachei e toquei no tornozelo de Haruka-san."
+    },
+    {
+      "i": 1344,
+      "id": "SEEN3900:352",
+      "en": "`Haruka@❝Hm...❞",
+      "pt": "`Haruka@❝Hm...❞"
+    },
+    {
+      "i": 1345,
+      "id": "SEEN3900:353",
+      "en": "`Haruka@❝I don't think... it's that one.❞",
+      "pt": "`Haruka@❝Acho que... não é aquele.❞"
+    },
+    {
+      "i": 1352,
+      "id": "SEEN3900:354",
+      "en": "It didn't seem to be her left ankle.",
+      "pt": "Não parecia ser o tornozelo esquerdo dela."
+    },
+    {
+      "i": 1353,
+      "id": "SEEN3900:355",
+      "en": "I gently touched her right one.",
+      "pt": "Toquei suavemente o pé direito dela."
+    },
+    {
+      "i": 1361,
+      "id": "SEEN3900:356",
+      "en": "`Haruka@❝Tch...❞",
+      "pt": "`Haruka@❝Tch...❞"
+    },
+    {
+      "i": 1362,
+      "id": "SEEN3900:357",
+      "en": "`Riki@❝It doesn't seem to be swollen. If it were, you wouldn't be so cheery.❞",
+      "pt": "`Riki@❝Não parece estar inchado. Se estivesse, você não estaria tão alegre.❞"
+    },
+    {
+      "i": 1370,
+      "id": "SEEN3900:358",
+      "en": "`Haruka@❝Ahaha... my bad.❞",
+      "pt": "`Haruka@❝Ahaaha... desculpa.❞"
+    },
+    {
+      "i": 1371,
+      "id": "SEEN3900:359",
+      "en": "`Riki@❝Let's go to the infirmary.❞",
+      "pt": "`Riki@❝Vamos para a enfermaria.❞"
+    },
+    {
+      "i": 1379,
+      "id": "SEEN3900:360",
+      "en": "`Haruka@❝Thanks, Riki-kun.❞",
+      "pt": "`Haruka@❝Obrigado, Riki-kun.❞"
+    },
+    {
+      "i": 1380,
+      "id": "SEEN3900:361",
+      "en": "I lent her my shoulder and headed for the infirmary.",
+      "pt": "Eu dei meu ombro para ela e fui em direção à enfermaria."
+    },
+    {
+      "i": 1393,
+      "id": "SEEN3900:362",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 1394,
+      "id": "SEEN3900:363",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 1407,
+      "id": "SEEN3900:364",
+      "en": "The nurse wasn't there.",
+      "pt": "A enfermeira não estava lá."
+    },
+    {
+      "i": 1415,
+      "id": "SEEN3900:365",
+      "en": "`Haruka@❝She wouldn't be here at this time.❞",
+      "pt": "`Haruka@❝Ela não estaria aqui nesse horário.❞"
+    },
+    {
+      "i": 1416,
+      "id": "SEEN3900:366",
+      "en": "`Riki@❝Really?❞",
+      "pt": "`Riki@❝Sério?❞"
+    },
+    {
+      "i": 1417,
+      "id": "SEEN3900:367",
+      "en": "`Haruka@❝I think she's at the dorm counselling office.❞",
+      "pt": "`Haruka@❝Acho que ela está no consultório de aconselhamento do dormitório.❞"
+    },
+    {
+      "i": 1418,
+      "id": "SEEN3900:368",
+      "en": "`Riki@❝I see... um, I wonder where she keeps the warm towels...❞",
+      "pt": "`Riki@❝Entendi... hã, eu me pergunto onde ela guarda as toalhas quentes...❞"
+    },
+    {
+      "i": 1426,
+      "id": "SEEN3900:369",
+      "en": "`Haruka@❝Hey, Riki-kun.❞",
+      "pt": "`Haruka@❝Ei, Riki-kun.❞"
+    },
+    {
+      "i": 1427,
+      "id": "SEEN3900:370",
+      "en": "`Riki@❝Yeah?❞",
+      "pt": "`Riki@❝É?❞"
+    },
+    {
+      "i": 1428,
+      "id": "SEEN3900:371",
+      "en": "I looked at the bed.",
+      "pt": "Olhei para a cama."
+    },
+    {
+      "i": 1429,
+      "id": "SEEN3900:372",
+      "en": "Haruka-san was sitting there and had taken off her right knee sock.",
+      "pt": "Haruka-san estava sentada ali e tirou o meias do joelho direito."
+    },
+    {
+      "i": 1430,
+      "id": "SEEN3900:373",
+      "en": "She was idly swinging her legs.",
+      "pt": "Ela balançava as pernas sem fazer nada."
+    },
+    {
+      "i": 1438,
+      "id": "SEEN3900:374",
+      "en": "`Haruka@❝Let's talk until the nurse gets back.❞",
+      "pt": "`Haruka@❝Vamos conversar até a enfermeira voltar.❞"
+    },
+    {
+      "i": 1439,
+      "id": "SEEN3900:375",
+      "en": "`Riki@❝Sure, but shouldn't you treat it as soon as possible?❞",
+      "pt": "`Riki@❝Tá bom, mas você não deveria tratar isso o quanto antes?❞"
+    },
+    {
+      "i": 1447,
+      "id": "SEEN3900:376",
+      "en": "`Haruka@❝If I put something cold on it, it doesn't hurt that much.❞",
+      "pt": "`Haruka@❝Se eu colocar algo frio nisso, não dói tanto assim.❞"
+    },
+    {
+      "i": 1448,
+      "id": "SEEN3900:377",
+      "en": "`Riki@❝I see...❞",
+      "pt": "`Riki@❝Entendi...❞"
+    },
+    {
+      "i": 1455,
+      "id": "SEEN3900:378",
+      "en": "I was at a complete loss.",
+      "pt": "Eu estava completamente sem saber o que fazer."
+    },
+    {
+      "i": 1456,
+      "id": "SEEN3900:379",
+      "en": "I sat down next to Haruka-san.",
+      "pt": "Sentei ao lado de Haruka-san."
+    },
+    {
+      "i": 1457,
+      "id": "SEEN3900:380",
+      "en": "I could hear the voices of the students from the sports clubs running around.",
+      "pt": "Eu podia ouvir as vozes dos alunos dos clubes esportivos correndo por aí."
+    },
+    {
+      "i": 1458,
+      "id": "SEEN3900:381",
+      "en": "They seemed to be coming from some far off place... The room was quiet enough to invite that kind of delusion.",
+      "pt": "Parecia que vinham de algum lugar distante... O ambiente era silencioso o suficiente para provocar esse tipo de ilusão."
+    },
+    {
+      "i": 1459,
+      "id": "SEEN3900:382",
+      "en": "`Riki@❝...I wonder when she'll be back.❞",
+      "pt": "`Riki@❝...Eu me pergunto quando ela vai voltar.❞"
+    },
+    {
+      "i": 1467,
+      "id": "SEEN3900:383",
+      "en": "`Haruka@❝In about an hour, probably.❞",
+      "pt": "`Haruka@❝Provavelmente em cerca de uma hora.❞"
+    },
+    {
+      "i": 1468,
+      "id": "SEEN3900:384",
+      "en": "`Riki@❝You sure are well informed, Haruka-san.❞",
+      "pt": "`Riki@❝Você realmente está bem informada, Haruka-san.❞"
+    },
+    {
+      "i": 1476,
+      "id": "SEEN3900:385",
+      "en": "`Haruka@❝Yeah.❞",
+      "pt": "`Haruka@❝Sim.❞"
+    },
+    {
+      "i": 1477,
+      "id": "SEEN3900:386",
+      "en": "`Haruka@❝I often come here to sleep when I skip class.❞",
+      "pt": "`Haruka@❝Eu costumo vir aqui para dormir quando fico de folga da aula.❞"
+    },
+    {
+      "i": 1478,
+      "id": "SEEN3900:387",
+      "en": "`Riki@❝Haruka-san...❞",
+      "pt": "`Riki@❝Haruka-san...❞"
+    },
+    {
+      "i": 1486,
+      "id": "SEEN3900:388",
+      "en": "`Haruka@❝Yahaha, don't look at me like that.❞",
+      "pt": "`Haruka@❝Haha, não me olhe assim.❞"
+    },
+    {
+      "i": 1487,
+      "id": "SEEN3900:389",
+      "en": "`Haruka@❝Women have a lot of troubles, you know.❞",
+      "pt": "`Haruka@❝Mulheres têm muitos problemas, sabe?❞"
+    },
+    {
+      "i": 1488,
+      "id": "SEEN3900:390",
+      "en": "`Riki@❝Ah, y, you're right, sorry...❞",
+      "pt": "`Riki@❝Ah, é, você tem razão, desculpa...❞"
+    },
+    {
+      "i": 1489,
+      "id": "SEEN3900:391",
+      "en": "She probably rests here on those days.",
+      "pt": "Provavelmente ela descansa aqui nesses dias."
+    },
+    {
+      "i": 1490,
+      "id": "SEEN3900:392",
+      "en": "Come to think of it, Haruka-san said she hadn't been feeling well...",
+      "pt": "Pensando bem, Haruka-san disse que não estava se sentindo bem..."
+    },
+    {
+      "i": 1498,
+      "id": "SEEN3900:393",
+      "en": "`Haruka@❝It's fine, don't worry about it.❞",
+      "pt": "`Haruka@❝Tudo bem, não se preocupa com isso.❞"
+    },
+    {
+      "i": 1499,
+      "id": "SEEN3900:394",
+      "en": "`Riki@❝It sure is quiet...❞",
+      "pt": "`Riki@❝Está bem silencioso mesmo...❞"
+    },
+    {
+      "i": 1506,
+      "id": "SEEN3900:395",
+      "en": "A slight weight plopped onto my shoulder.",
+      "pt": "Um leve peso caiu no meu ombro."
+    },
+    {
+      "i": 1507,
+      "id": "SEEN3900:396",
+      "en": "Haruka-san's head was gently resting there.",
+      "pt": "A cabeça de Haruka-san descansava suavemente ali."
+    },
+    {
+      "i": 1508,
+      "id": "SEEN3900:397",
+      "en": "`Haruka@❝The infirmary is always quiet.❞",
+      "pt": "`Haruka@❝O posto de enfermagem está sempre silencioso.❞"
+    },
+    {
+      "i": 1509,
+      "id": "SEEN3900:398",
+      "en": "`Haruka@❝People rarely come here.❞",
+      "pt": "`Haruka@❝As pessoas raramente vêm aqui.❞"
+    },
+    {
+      "i": 1510,
+      "id": "SEEN3900:399",
+      "en": "`Haruka@❝That's why I like it.❞",
+      "pt": "`Haruka@❝É por isso que eu gosto.❞"
+    },
+    {
+      "i": 1511,
+      "id": "SEEN3900:400",
+      "en": "`Haruka@❝Because it's like a completely ❛different place.❜❞",
+      "pt": "`Haruka@❝Porque é como um lugar completamente ❛diferente.❜❞"
+    },
+    {
+      "i": 1512,
+      "id": "SEEN3900:401",
+      "en": "`Riki@❝...You've said something like that before, Haruka-san.❞",
+      "pt": "`Riki@❝...Você já disse algo assim antes, Haruka-san.❞"
+    },
+    {
+      "i": 1513,
+      "id": "SEEN3900:402",
+      "en": "As I spoke, Haruka-san smiled a little.",
+      "pt": "Enquanto falava, Haruka-san sorriu um pouco."
+    },
+    {
+      "i": 1521,
+      "id": "SEEN3900:403",
+      "en": "`Haruka@❝I said something like that?❞",
+      "pt": "`Haruka@❝Eu disse algo assim?❞"
+    },
+    {
+      "i": 1522,
+      "id": "SEEN3900:404",
+      "en": "`Riki@❝...Yeah. You did.❞",
+      "pt": "`Riki@❝...É. Você fez.❞"
+    },
+    {
+      "i": 1523,
+      "id": "SEEN3900:405",
+      "en": "Then I understood the meaning of that phrase.",
+      "pt": "Então eu entendi o significado daquela frase."
+    },
+    {
+      "i": 1524,
+      "id": "SEEN3900:406",
+      "en": "For Haruka-san it was a ❝different place❞ than her classroom.",
+      "pt": "Para Haruka-san, era um ❝lugar diferente❞ do seu sala de aula."
+    },
+    {
+      "i": 1525,
+      "id": "SEEN3900:407",
+      "en": "I understood the weight of those words.",
+      "pt": "Eu compreendi o peso daquelas palavras."
+    },
+    {
+      "i": 1533,
+      "id": "SEEN3900:408",
+      "en": "`Haruka@❝...I see.❞",
+      "pt": "`Haruka@❝...Entendi.❞"
+    },
+    {
+      "i": 1534,
+      "id": "SEEN3900:409",
+      "en": "`Haruka@❝The infirmary is a place you can come to to have your injuries healed.❞",
+      "pt": "`Haruka@❝O posto de enfermagem é um lugar onde você pode ir para se curar das suas feridas.❞"
+    },
+    {
+      "i": 1535,
+      "id": "SEEN3900:410",
+      "en": "`Haruka@❝But it's also a place you can take refuge in.❞",
+      "pt": "`Haruka@❝Mas também é um lugar onde você pode se refugiar.❞"
+    },
+    {
+      "i": 1536,
+      "id": "SEEN3900:411",
+      "en": "Haruka-san sighed as she whispered this.",
+      "pt": "Haruka-san suspirou enquanto sussurrava isso."
+    },
+    {
+      "i": 1544,
+      "id": "SEEN3900:412",
+      "en": "`Haruka@❝When I'm having a hard time, hurting, or sad...❞",
+      "pt": "`Haruka@❝Quando estou passando por um momento difícil, me machucando ou triste...❞"
+    },
+    {
+      "i": 1545,
+      "id": "SEEN3900:413",
+      "en": "`Haruka@❝When I can't even be in my dorm room, I sleep in this bed.❞",
+      "pt": "`Haruka@❝Quando nem consigo ficar no meu dormitório, durmo nesta cama.❞"
+    },
+    {
+      "i": 1546,
+      "id": "SEEN3900:414",
+      "en": "`Riki@❝Haruka-san...❞",
+      "pt": "`Riki@❝Haruka-san...❞"
+    },
+    {
+      "i": 1547,
+      "id": "SEEN3900:415",
+      "en": "The way she was whispering was so lonely.",
+      "pt": "A forma como ela sussurrava era tão solitária."
+    },
+    {
+      "i": 1548,
+      "id": "SEEN3900:416",
+      "en": "She looked up at me.",
+      "pt": "Ela olhou para mim."
+    },
+    {
+      "i": 1555,
+      "id": "SEEN3900:417",
+      "en": "Gently... our lips met.",
+      "pt": "Suavemente... nossos lábios se tocaram."
+    },
+    {
+      "i": 1556,
+      "id": "SEEN3900:418",
+      "en": "`Haruka@❝Ngh...❞",
+      "pt": "`Haruka@❝Hm...❞"
+    },
+    {
+      "i": 1557,
+      "id": "SEEN3900:419",
+      "en": "Haruka-san's body shook slightly.",
+      "pt": "O corpo de Haruka-san tremia levemente."
+    },
+    {
+      "i": 1558,
+      "id": "SEEN3900:420",
+      "en": "`Riki@❝...What's wrong?❞",
+      "pt": "`Riki@❝...O que foi?❞"
+    },
+    {
+      "i": 1559,
+      "id": "SEEN3900:421",
+      "en": "`Riki@❝Are you scared?❞",
+      "pt": "`Riki@❝Você está com medo?❞"
+    },
+    {
+      "i": 1567,
+      "id": "SEEN3900:422",
+      "en": "`Haruka@❝...Yeah, a little.❞",
+      "pt": "`Haruka@❝...É, um pouco.❞"
+    },
+    {
+      "i": 1568,
+      "id": "SEEN3900:423",
+      "en": "We had only kissed for a moment, but Haruka-san was shaking.",
+      "pt": "Nós só tínhamos nos beijado por um instante, mas Haruka-san estava tremendo."
+    },
+    {
+      "i": 1569,
+      "id": "SEEN3900:424",
+      "en": "It seemed like I was scaring her.",
+      "pt": "Parecia que eu estava assustando ela."
+    },
+    {
+      "i": 1570,
+      "id": "SEEN3900:425",
+      "en": "`Riki@❝I won't tease you, Haruka-san.❞",
+      "pt": "`Riki@❝Não vou provocar você, Haruka-san.❞"
+    },
+    {
+      "i": 1578,
+      "id": "SEEN3900:426",
+      "en": "`Haruka@❝......❞",
+      "pt": "`Haruka@❝......❞"
+    },
+    {
+      "i": 1579,
+      "id": "SEEN3900:427",
+      "en": "When I said that, Haruka-san hung her head for some reason.",
+      "pt": "Quando eu disse aquilo, Haruka-san baixou a cabeça por algum motivo."
+    },
+    {
+      "i": 1580,
+      "id": "SEEN3900:428",
+      "en": "`Riki@❝...?❞",
+      "pt": "`Riki@❝...?❞"
+    },
+    {
+      "i": 1588,
+      "id": "SEEN3900:429",
+      "en": "`Haruka@❝...Riki-kun.❞",
+      "pt": "`Haruka@❝...Riki-kun.❞"
+    },
+    {
+      "i": 1595,
+      "id": "SEEN3900:430",
+      "en": "`Riki@❝What... nnnngh!?❞",
+      "pt": "`Riki@❝O quê... nnnngh!?❞"
+    },
+    {
+      "i": 1596,
+      "id": "SEEN3900:431",
+      "en": "Haruka-san suddenly lifted her head and threw her lips against mine.",
+      "pt": "Haruka-san de repente levantou a cabeça e pressionou os lábios contra os meus."
+    },
+    {
+      "i": 1597,
+      "id": "SEEN3900:432",
+      "en": "Our teeth collided with a clack.",
+      "pt": "Nossos dentes se chocaram com um estalo."
+    },
+    {
+      "i": 1598,
+      "id": "SEEN3900:433",
+      "en": "The sudden kiss caused me to lose my balance.",
+      "pt": "O beijo repentino fez com que eu perdesse o equilíbrio."
+    },
+    {
+      "i": 1599,
+      "id": "SEEN3900:434",
+      "en": "`Riki@❝Ah.❞",
+      "pt": "`Riki@❝Ah.❞"
+    },
+    {
+      "i": 1600,
+      "id": "SEEN3900:435",
+      "en": "Haruka-san collapsed on top of me.",
+      "pt": "Haruka-san caiu em cima de mim."
+    },
+    {
+      "i": 1601,
+      "id": "SEEN3900:436",
+      "en": "`Riki@❝H, Haruka-san.❞",
+      "pt": "`Riki@❝H, Haruka-san.❞"
+    },
+    {
+      "i": 1602,
+      "id": "SEEN3900:437",
+      "en": "A tuft of her hair danced lightly in the air.",
+      "pt": "Um punhado de seu cabelo dançava levemente no ar."
+    },
+    {
+      "i": 1603,
+      "id": "SEEN3900:438",
+      "en": "She had a nice, refreshing smell.",
+      "pt": "Ela tinha um cheiro agradável e revigorante."
+    },
+    {
+      "i": 1615,
+      "id": "SEEN3900:439",
+      "en": "`Haruka@❝...Riki-kun.❞",
+      "pt": "`Haruka@❝...Riki-kun.❞"
+    },
+    {
+      "i": 1616,
+      "id": "SEEN3900:440",
+      "en": "`Riki@❝Haruka-san?❞",
+      "pt": "`Riki@❝Haruka-san?❞"
+    },
+    {
+      "i": 1617,
+      "id": "SEEN3900:441",
+      "en": "`Haruka@❝Are you thinking about something dirty?❞",
+      "pt": "`Haruka@❝Você está pensando em algo sujo?❞"
+    },
+    {
+      "i": 1618,
+      "id": "SEEN3900:442",
+      "en": "Her face was very close.",
+      "pt": "O rosto dela estava muito perto."
+    },
+    {
+      "i": 1619,
+      "id": "SEEN3900:443",
+      "en": "I was looking straight into her eyes, causing me to falter.",
+      "pt": "Eu estava olhando diretamente nos olhos dela, o que me fez hesitar."
+    },
+    {
+      "i": 1620,
+      "id": "SEEN3900:444",
+      "en": "`Riki@❝I, I'm not.❞",
+      "pt": "`Riki@❝Eu, eu não estou.❞"
+    },
+    {
+      "i": 1621,
+      "id": "SEEN3900:445",
+      "en": "`Haruka@❝Liar.❞",
+      "pt": "`Haruka@❝Mentira.❞"
+    },
+    {
+      "i": 1622,
+      "id": "SEEN3900:446",
+      "en": "`Haruka@❝Your heart is beating pretty fast.❞",
+      "pt": "`Haruka@❝Seu coração está batendo bem rápido.❞"
+    },
+    {
+      "i": 1623,
+      "id": "SEEN3900:447",
+      "en": "Her hand was pressed against my chest.",
+      "pt": "A mão dela estava pressionada contra o meu peito."
+    },
+    {
+      "i": 1624,
+      "id": "SEEN3900:448",
+      "en": "`Riki@❝...❞",
+      "pt": "`Riki@❝...❞"
+    },
+    {
+      "i": 1625,
+      "id": "SEEN3900:449",
+      "en": "It was embarrassing to think that she could feel my pulse through her right hand pressed against my chest.",
+      "pt": "Era embaraçoso pensar que ela podia sentir meu pulso através da mão direita pressionada contra o meu peito."
+    },
+    {
+      "i": 1626,
+      "id": "SEEN3900:450",
+      "en": "My heart was hammering.",
+      "pt": "Meu coração batia forte."
+    },
+    {
+      "i": 1628,
+      "id": "SEEN3900:451",
+      "en": "`Haruka@❝If it's what Riki-kun desires...❞",
+      "pt": "`Haruka@❝Se for o que Riki-kun deseja...❞"
+    },
+    {
+      "i": 1629,
+      "id": "SEEN3900:452",
+      "en": "`Haruka@❝...❛If it's what you desire, I will do anything.❜❞ ",
+      "pt": "`Haruka@❝...❛Se é o que você deseja, eu farei qualquer coisa.❜❞ "
+    },
+    {
+      "i": 1630,
+      "id": "SEEN3900:453",
+      "en": "`Haruka@❝❛That's how much I love you.❜❞",
+      "pt": "`Haruka@❝❛É tanto que eu te amo.❜❞"
+    },
+    {
+      "i": 1631,
+      "id": "SEEN3900:454",
+      "en": "`Riki@❝W-what are you talking about?❞",
+      "pt": "`Riki@❝O-o que você está falando?❞"
+    },
+    {
+      "i": 1632,
+      "id": "SEEN3900:455",
+      "en": "`Haruka@❝It's a line from a foreign drama.❞",
+      "pt": "`Haruka@❝É uma frase de um drama estrangeiro.❞"
+    },
+    {
+      "i": 1633,
+      "id": "SEEN3900:456",
+      "en": "`Haruka@❝A girl says it to a boy.❞",
+      "pt": "`Haruka@❝Uma garota diz isso para um rapaz.❞"
+    },
+    {
+      "i": 1634,
+      "id": "SEEN3900:457",
+      "en": "Haruka-san's expression was dead serious.",
+      "pt": "A expressão de Haruka-san era extremamente séria."
+    },
+    {
+      "i": 1635,
+      "id": "SEEN3900:458",
+      "en": "I want to$dI don't want to",
+      "pt": "Eu quero$dEu não quero"
+    },
+    {
+      "i": 1637,
+      "id": "SEEN3900:459",
+      "en": "`Riki@❝Okay...❞",
+      "pt": "`Riki@❝Tá bom...❞"
+    },
+    {
+      "i": 1638,
+      "id": "SEEN3900:460",
+      "en": "I nodded.",
+      "pt": "Eu assenti com a cabeça."
+    },
+    {
+      "i": 1639,
+      "id": "SEEN3900:461",
+      "en": "`Haruka@❝Are you sure?❞",
+      "pt": "`Haruka@❝Tem certeza?❞"
+    },
+    {
+      "i": 1640,
+      "id": "SEEN3900:462",
+      "en": "`Haruka@❝Are you really sure?❞",
+      "pt": "`Haruka@❝Você tem certeza mesmo?❞"
+    },
+    {
+      "i": 1641,
+      "id": "SEEN3900:463",
+      "en": "`Riki@❝Yeah...❞",
+      "pt": "`Riki@❝Sim...❞"
+    },
+    {
+      "i": 1642,
+      "id": "SEEN3900:464",
+      "en": "`Riki@❝Because I love you...❞",
+      "pt": "`Riki@❝Porque eu te amo...❞"
+    },
+    {
+      "i": 1643,
+      "id": "SEEN3900:465",
+      "en": "`Riki@❝And I want to do it...❞",
+      "pt": "`Riki@❝E eu quero fazer isso...❞"
+    },
+    {
+      "i": 1644,
+      "id": "SEEN3900:466",
+      "en": "`Haruka@❝Riki-kun...❞",
+      "pt": "`Haruka@❝Riki-kun...❞"
+    },
+    {
+      "i": 1645,
+      "id": "SEEN3900:467",
+      "en": "Haruka-san called my name in a somewhat strained voice.",
+      "pt": "Haruka-san chamou meu nome com uma voz um tanto tensa."
+    },
+    {
+      "i": 1646,
+      "id": "SEEN3900:468",
+      "en": "She shook her head a little.",
+      "pt": "Ela balançou um pouco a cabeça."
+    },
+    {
+      "i": 1647,
+      "id": "SEEN3900:469",
+      "en": "`Haruka@❝...So I was the girl that Riki-kun wanted.❞",
+      "pt": "`Haruka@❝...Então eu era a garota que Riki-kun queria.❞"
+    },
+    {
+      "i": 1648,
+      "id": "SEEN3900:470",
+      "en": "Haruka-san clumsily stroked my cheek.",
+      "pt": "Haruka-san acidentalmente acariciou minha bochecha."
+    },
+    {
+      "i": 1649,
+      "id": "SEEN3900:471",
+      "en": "Her fingers were shaking.",
+      "pt": "As suas dedos tremiam."
+    },
+    {
+      "i": 1650,
+      "id": "SEEN3900:472",
+      "en": "`Riki@❝What's wrong?❞",
+      "pt": "`Riki@❝O que houve?❞"
+    },
+    {
+      "i": 1651,
+      "id": "SEEN3900:473",
+      "en": "`Haruka@❝Having your wishes granted,❞",
+      "pt": "`Haruka@❝Com seus desejos realizados,❞"
+    },
+    {
+      "i": 1652,
+      "id": "SEEN3900:474",
+      "en": "`Haruka@❝isn't always a good thing.❞",
+      "pt": "`Haruka@❝Nem sempre é uma coisa boa.❞"
+    },
+    {
+      "i": 1653,
+      "id": "SEEN3900:475",
+      "en": "`Haruka@❝There are wishes you shouldn't have.❞",
+      "pt": "`Haruka@❝Há desejos que você não deveria ter.❞"
+    },
+    {
+      "i": 1654,
+      "id": "SEEN3900:476",
+      "en": "`Riki@❝...?❞",
+      "pt": "`Riki@❝...?❞"
+    },
+    {
+      "i": 1655,
+      "id": "SEEN3900:477",
+      "en": "`Haruka@❝Riki-kun.❞",
+      "pt": "`Haruka@❝Riki-kun.❞"
+    },
+    {
+      "i": 1656,
+      "id": "SEEN3900:478",
+      "en": "`Haruka@❝...I'm sorry.❞",
+      "pt": "`Haruka@❝...Sinto muito.❞"
+    },
+    {
+      "i": 1657,
+      "id": "SEEN3900:479",
+      "en": "`Haruka@❝...I'm... really sorry...❞",
+      "pt": "`Haruka@❝...Eu... sinto muito mesmo...❞"
+    },
+    {
+      "i": 1670,
+      "id": "SEEN3900:480",
+      "en": "She hung her head and started crying.",
+      "pt": "Ela baixou a cabeça e começou a chorar."
+    },
+    {
+      "i": 1671,
+      "id": "SEEN3900:481",
+      "en": "Why is she apologizing?",
+      "pt": "Por que ela está pedindo desculpas?"
+    },
+    {
+      "i": 1672,
+      "id": "SEEN3900:482",
+      "en": "Why is she crying?",
+      "pt": "Por que ela está chorando?"
+    },
+    {
+      "i": 1673,
+      "id": "SEEN3900:483",
+      "en": "These questions went round and round in my head.",
+      "pt": "Essas perguntas giravam sem parar na minha cabeça."
+    },
+    {
+      "i": 1674,
+      "id": "SEEN3900:484",
+      "en": "But, I couldn't find the words.",
+      "pt": "Mas eu não conseguia encontrar as palavras."
+    },
+    {
+      "i": 1675,
+      "id": "SEEN3900:485",
+      "en": "All I could do was watch Haruka-san as she sobbed.",
+      "pt": "Tudo o que eu podia fazer era observar Haruka-san enquanto ela soluçava."
+    },
+    {
+      "i": 1678,
+      "id": "SEEN3900:486",
+      "en": "`Riki@❝Haruka-san...❞",
+      "pt": "`Riki@❝Haruka-san...❞"
+    },
+    {
+      "i": 1679,
+      "id": "SEEN3900:487",
+      "en": "`Riki@❝...I'm not sure when the teacher will be back.❞",
+      "pt": "`Riki@❝...Não tenho certeza de quando o professor vai voltar.❞"
+    },
+    {
+      "i": 1680,
+      "id": "SEEN3900:488",
+      "en": "`Riki@❝So we shouldn't, Haruka-san.❞",
+      "pt": "`Riki@❝Então não deveríamos, Haruka-san.❞"
+    },
+    {
+      "i": 1681,
+      "id": "SEEN3900:489",
+      "en": "`Haruka@❝It's fine, Riki-kun... there's nobody here right ❛now.❜❞",
+      "pt": "`Haruka@❝Tudo bem, Riki-kun... aqui não tem ninguém agora ❛agora.❜❞"
+    },
+    {
+      "i": 1682,
+      "id": "SEEN3900:490",
+      "en": "`Riki@❝That's not the problem, Haruka-san.❞",
+      "pt": "`Riki@❝Isso não é o problema, Haruka-san.❞"
+    },
+    {
+      "i": 1683,
+      "id": "SEEN3900:491",
+      "en": "`Haruka@❝❛Nobody❜ is ❛watching,❜ so it's okay.❞",
+      "pt": "`Haruka@❝❛Ninguém❜ está ❛olhando,❜ então está tudo bem.❞"
+    },
+    {
+      "i": 1684,
+      "id": "SEEN3900:492",
+      "en": "`Riki@❝...?❞",
+      "pt": "`Riki@❝...?❞"
+    },
+    {
+      "i": 1685,
+      "id": "SEEN3900:493",
+      "en": "I suddenly noticed.",
+      "pt": "De repente percebi."
+    },
+    {
+      "i": 1686,
+      "id": "SEEN3900:494",
+      "en": "Her right hand pressed against my chest,",
+      "pt": "A mão direita dela pressionou contra o meu peito,"
+    },
+    {
+      "i": 1687,
+      "id": "SEEN3900:495",
+      "en": "It was still shaking.",
+      "pt": "Ainda estava tremendo."
+    },
+    {
+      "i": 1688,
+      "id": "SEEN3900:496",
+      "en": "I could smell it faintly―― a fragrance like mint.",
+      "pt": "Eu podia sentir isso de forma fraca―― um aroma como hortelã."
+    },
+    {
+      "i": 1689,
+      "id": "SEEN3900:497",
+      "en": "I finally noticed there was something a little different about ❝that.❞",
+      "pt": "Finalmente percebi que havia algo um pouco diferente em ❝aquilo.❞"
+    },
+    {
+      "i": 1690,
+      "id": "SEEN3900:498",
+      "en": "Didn't Haruka-san say that she hated the smell of mint?",
+      "pt": "Haruka-san não disse que detestava o cheiro de hortelã?"
+    },
+    {
+      "i": 1692,
+      "id": "SEEN3900:499",
+      "en": "`Riki@❝No way...❞",
+      "pt": "`Riki@❝De jeito nenhum...❞"
+    },
+    {
+      "i": 1693,
+      "id": "SEEN3900:500",
+      "en": "`Haruka@❝......❞",
+      "pt": "`Haruka@❝......❞"
+    },
+    {
+      "i": 1694,
+      "id": "SEEN3900:501",
+      "en": "`Riki@❝...Why?❞",
+      "pt": "`Riki@❝...Por quê?❞"
+    },
+    {
+      "i": 1707,
+      "id": "SEEN3900:502",
+      "en": "`Haruka@❝What's wrong, we can...❞",
+      "pt": "`Haruka@❝O que foi, a gente pode...❞"
+    },
+    {
+      "i": 1708,
+      "id": "SEEN3900:503",
+      "en": "`Haruka@❝So... you finally noticed.❞",
+      "pt": "`Haruka@❝Então... você finalmente percebeu.❞"
+    },
+    {
+      "i": 1709,
+      "id": "SEEN3900:504",
+      "en": "Her voice was flat.",
+      "pt": "A voz dela era monótona."
+    },
+    {
+      "i": 1710,
+      "id": "SEEN3900:505",
+      "en": "`Haruka@❝...Disgusting.❞",
+      "pt": "`Haruka@❝...Nojento.❞"
+    },
+    {
+      "i": 1711,
+      "id": "SEEN3900:506",
+      "en": "`Riki@❝...❞",
+      "pt": "`Riki@❝...❞"
+    },
+    {
+      "i": 1712,
+      "id": "SEEN3900:507",
+      "en": "`Haruka@❝Truly disgusting...❞",
+      "pt": "`Haruka@❝Realmente nojento...❞"
+    },
+    {
+      "i": 1713,
+      "id": "SEEN3900:508",
+      "en": "`Haruka@❝...You, and me...❞",
+      "pt": "`Haruka@❝...Você e eu...❞"
+    },
+    {
+      "i": 1714,
+      "id": "SEEN3900:509",
+      "en": "`Haruka@❝We're disgusting.❞",
+      "pt": "`Haruka@❝Estamos nojentos.❞"
+    },
+    {
+      "i": 1715,
+      "id": "SEEN3900:510",
+      "en": "This Haruka-san who wasn't Haruka-san whispered and covered her face.",
+      "pt": "Aquela Haruka-san que não era a Haruka-san, sussurrou e cobriu o rosto."
+    },
+    {
+      "i": 1716,
+      "id": "SEEN3900:511",
+      "en": "I got the feeling that I'd somehow hurt ❝both of them.❞",
+      "pt": "Eu tive a sensação de que, de alguma forma, eu feri ❝ambos eles.❞"
+    },
+    {
+      "i": 1717,
+      "id": "SEEN3900:512",
+      "en": "Why didn't I understand what was going on?",
+      "pt": "Por que eu não entendi o que estava acontecendo?"
+    },
+    {
+      "i": 1718,
+      "id": "SEEN3900:513",
+      "en": "Why...",
+      "pt": "Por que..."
+    },
+    {
+      "i": 1730,
+      "id": "SEEN3900:514",
+      "en": "`Haruka@❝...Welcome to being the lowest of the low.❞",
+      "pt": "`Haruka@❝...Bem-vindo ao ser o mais baixo dos mais baixos.❞"
+    },
+    {
+      "i": 1731,
+      "id": "SEEN3900:515",
+      "en": "She spoke in a very, very, sad voice.",
+      "pt": "Ela falou com uma voz muito, muito triste."
+    },
+    {
+      "i": 1732,
+      "id": "SEEN3900:516",
+      "en": "I felt a kiss on my cheek.",
+      "pt": "Senti um beijo na minha bochecha."
+    },
+    {
+      "i": 1733,
+      "id": "SEEN3900:517",
+      "en": "At that moment,",
+      "pt": "Naquele momento,"
+    },
+    {
+      "i": 1734,
+      "id": "SEEN3900:518",
+      "en": "My vision went completely dark.",
+      "pt": "A minha visão ficou completamente escura."
+    },
+    {
+      "i": 1735,
+      "id": "SEEN3900:519",
+      "en": "...An intense drowsiness... no, that wasn't it.",
+      "pt": "...Um sono intenso... não, não era isso."
+    },
+    {
+      "i": 1736,
+      "id": "SEEN3900:520",
+      "en": "It was more intense... like cloth being forcibly ripped.",
+      "pt": "Foi mais intenso... como se tecidos estivessem sendo arrancados à força."
+    },
+    {
+      "i": 1737,
+      "id": "SEEN3900:521",
+      "en": "*Tear*.",
+      "pt": "*Lágrima*."
+    },
+    {
+      "i": 1738,
+      "id": "SEEN3900:522",
+      "en": "It was the sound of the world being torn apart.",
+      "pt": "Era o som do mundo sendo rasgado ao meio."
+    },
+    {
+      "i": 1739,
+      "id": "SEEN3900:523",
+      "en": "`Voice@❝...Even so... you noticed.❞",
+      "pt": "`Voice@❝...Mesmo assim... você percebeu.❞"
+    },
+    {
+      "i": 1740,
+      "id": "SEEN3900:524",
+      "en": "`Voice@❝I apologize, Riki Naoe.❞",
+      "pt": "`Voice@❝Peço desculpas, Riki Naoe.❞"
+    },
+    {
+      "i": 1741,
+      "id": "SEEN3900:525",
+      "en": "`Voice@❝Even if going further wouldn't have been fair, you had to notice.❞",
+      "pt": "`Voice@❝Mesmo que ir mais longe não fosse justo, você precisava perceber.❞"
+    },
+    {
+      "i": 1742,
+      "id": "SEEN3900:526",
+      "en": "`Voice@❝...Maybe...❞",
+      "pt": "`Voice@❝...Talvez...❞"
+    },
+    {
+      "i": 1743,
+      "id": "SEEN3900:527",
+      "en": "`Voice@❝Maybe if it'd gone this far with you knowing it was me...❞",
+      "pt": "`Voice@❝Talvez, se isso tivesse ido tão longe com você sabendo que era eu...❞"
+    },
+    {
+      "i": 1744,
+      "id": "SEEN3900:528",
+      "en": "`Voice@❝Forget about me.❞",
+      "pt": "`Voice@❝Esqueça de mim.❞"
+    },
+    {
+      "i": 1745,
+      "id": "SEEN3900:529",
+      "en": "`Voice@❝Don't concern yourself with a disgusting person like me.❞",
+      "pt": "`Voice@❝Não se preocupe com uma pessoa nojenta como eu.❞"
+    },
+    {
+      "i": 1746,
+      "id": "SEEN3900:530",
+      "en": "`Voice@❝Don't come back.❞",
+      "pt": "`Voice@❝Não volte.❞"
+    },
+    {
+      "i": 1747,
+      "id": "SEEN3900:531",
+      "en": "`Voice@❝You can't save anyone.❞",
+      "pt": "`Voice@❝Você não pode salvar ninguém.❞"
+    },
+    {
+      "i": 1748,
+      "id": "SEEN3900:532",
+      "en": "`Voice@❝Stop this farce and run away together.❞",
+      "pt": "`Voice@❝Parem com essa farsa e fujam juntos.❞"
+    },
+    {
+      "i": 1749,
+      "id": "SEEN3900:533",
+      "en": "❝...Farewell.❞",
+      "pt": "❝...Adeus.❞"
+    },
+    {
+      "i": 1750,
+      "id": "SEEN3900:534",
+      "en": "❝You good-natured altruist.❞",
+      "pt": "❝Você, altruísta gentil.❞"
+    },
+    {
+      "i": 1752,
+      "id": "SEEN3900:535",
+      "en": "My vision became blotted with pure black.",
+      "pt": "A visão do meu olhar ficou coberta por um preto puro."
+    },
+    {
+      "i": 1753,
+      "id": "SEEN3900:536",
+      "en": "Before I could say anything, I was swallowed by the darkness.",
+      "pt": "Antes que eu pudesse dizer qualquer coisa, fui engolido pela escuridão."
+    },
+    {
+      "i": 1782,
+      "id": "SEEN3900:537",
+      "en": "The next day.",
+      "pt": "No dia seguinte."
+    },
+    {
+      "i": 1783,
+      "id": "SEEN3900:538",
+      "en": "I heard a single rumor.",
+      "pt": "Ouvi um único rumor."
+    },
+    {
+      "i": 1784,
+      "id": "SEEN3900:539",
+      "en": "The rumor was ❝Haruka-san withdrew from school.❞",
+      "pt": "O boato era: ❝Haruka-san se retirou da escola.❞"
+    },
+    {
+      "i": 1785,
+      "id": "SEEN3900:540",
+      "en": "`Female Student@❝...Did you hear, did you hear? About that girl.❞",
+      "pt": "`Female Student@❝...Você ouviu, você ouviu? Sobre aquela garota.❞"
+    },
+    {
+      "i": 1786,
+      "id": "SEEN3900:541",
+      "en": "`Female Student@❝Yeah, I can't say I'm surprised... Are they investigating it?❞",
+      "pt": "`Female Student@❝Sim, não posso dizer que fico surpreso... Eles estão investigando isso?❞"
+    },
+    {
+      "i": 1787,
+      "id": "SEEN3900:542",
+      "en": "`Female Student@❝No no, I heard they caught her red-handed.❞",
+      "pt": "`Female Student@❝Não, não, ouvi dizer que eles a pegaram na hora.❞"
+    },
+    {
+      "i": 1810,
+      "id": "SEEN3900:543",
+      "en": "`Female Student@❝So I guess she finally did it, eh?❞",
+      "pt": "`Female Student@❝Então acho que ela finalmente fez isso, né?❞"
+    },
+    {
+      "i": 1811,
+      "id": "SEEN3900:544",
+      "en": "`Female Student@❝...They said she was waving a knife around...❞",
+      "pt": "`Female Student@❝...Disseram que ela estava agitando uma faca por aí...❞"
+    },
+    {
+      "i": 1834,
+      "id": "SEEN3900:545",
+      "en": "`Female Student@❝I heard she was expelled when they found out...❞",
+      "pt": "`Female Student@❝Ouvi dizer que ela foi expulsa quando descobriram...❞"
+    },
+    {
+      "i": 1835,
+      "id": "SEEN3900:546",
+      "en": "`Female Student@❝Eh, really. I heard she was under house arrest...❞",
+      "pt": "`Female Student@❝Ah, sério. Ouvi dizer que ela estava em prisão domiciliar...❞"
+    },
+    {
+      "i": 1858,
+      "id": "SEEN3900:547",
+      "en": "`Riki@(She's not here...)",
+      "pt": "`Riki@(Ela não está aqui...)"
+    },
+    {
+      "i": 1859,
+      "id": "SEEN3900:548",
+      "en": "Just like I'd done before when I wanted to talk to her, I went to Haruka-san's classroom, but didn't find her there.",
+      "pt": "Assim como já tinha feito antes quando queria falar com ela, fui à sala de aula de Haruka-san, mas não a encontrei lá."
+    },
+    {
+      "i": 1860,
+      "id": "SEEN3900:549",
+      "en": "`Riki@❝...Excuse me?❞",
+      "pt": "`Riki@❝...Desculpe?❞"
+    },
+    {
+      "i": 1861,
+      "id": "SEEN3900:550",
+      "en": "`Female Student@❝Yes?❞",
+      "pt": "`Female Student@❝Sim?❞"
+    },
+    {
+      "i": 1862,
+      "id": "SEEN3900:551",
+      "en": "`Riki@❝Um... is Haru... Is Saigusa-san there?❞",
+      "pt": "`Riki@❝Um... é Haru... Está Saigusa-san aqui?❞"
+    },
+    {
+      "i": 1863,
+      "id": "SEEN3900:552",
+      "en": "The female student didn't hide her surprised look.",
+      "pt": "A estudante não escondeu sua expressão surpresa."
+    },
+    {
+      "i": 1864,
+      "id": "SEEN3900:553",
+      "en": "`Female Student@❝Haven't you heard? The rumors, I mean.❞",
+      "pt": "`Female Student@❝Você não ouviu? Os rumores, quero dizer.❞"
+    },
+    {
+      "i": 1865,
+      "id": "SEEN3900:554",
+      "en": "`Riki@❝...I know. I'm trying to find out the facts.❞",
+      "pt": "`Riki@❝...Eu sei. Estou tentando descobrir os fatos.❞"
+    },
+    {
+      "i": 1866,
+      "id": "SEEN3900:555",
+      "en": "`Female Student@❝She just suddenly vanished. That's why there're all those rumors now.❞",
+      "pt": "`Female Student@❝Ela simplesmente desapareceu de repente. É por isso que agora existem todas essas rumores.❞"
+    },
+    {
+      "i": 1867,
+      "id": "SEEN3900:556",
+      "en": "`Riki@❝I see... Thanks.❞",
+      "pt": "`Riki@❝Entendi... Obrigado.❞"
+    },
+    {
+      "i": 1868,
+      "id": "SEEN3900:557",
+      "en": "`Female Student@❝Ah, hey, I just remembered, aren't you that girl's...❞",
+      "pt": "`Female Student@❝Ah, ei, acabei de me lembrar: você não é a garota daquela...❞"
+    },
+    {
+      "i": 1869,
+      "id": "SEEN3900:558",
+      "en": "I walked away before she could finish her question.",
+      "pt": "Eu me afastei antes que ela pudesse terminar sua pergunta."
+    },
+    {
+      "i": 1882,
+      "id": "SEEN3900:559",
+      "en": "――As I thought, I'm not needed after all.",
+      "pt": "――Como eu pensava, na verdade não preciso mais de ninguém."
+    },
+    {
+      "i": 1883,
+      "id": "SEEN3900:560",
+      "en": "The person I love can't even tell if it's me or not.",
+      "pt": "A pessoa que eu amo nem consegue distinguir se é eu ou não."
+    },
+    {
+      "i": 1884,
+      "id": "SEEN3900:561",
+      "en": "`Haruka@(There's no reason for me to be here anymore.)",
+      "pt": "`Haruka@(Já não há motivo para eu estar aqui mais.)"
+    },
+    {
+      "i": 1885,
+      "id": "SEEN3900:562",
+      "en": "`Haruka@(There's no reason to respond when someone calls out to me...)",
+      "pt": "`Haruka@(Não há motivo para responder quando alguém me chama...)"
+    },
+    {
+      "i": 1886,
+      "id": "SEEN3900:563",
+      "en": "`Haruka@(It doesn't matter anymore. I've lost almost everything.)",
+      "pt": "`Haruka@(Já não importa mais. Perdi quase tudo.)"
+    },
+    {
+      "i": 1887,
+      "id": "SEEN3900:564",
+      "en": "`Haruka@(...I'll...)",
+      "pt": "`Haruka@(...Eu vou...)"
+    },
+    {
+      "i": 1888,
+      "id": "SEEN3900:565",
+      "en": "I heard the sound of a car horn.",
+      "pt": "Ouvi o som do buzzer de um carro."
+    },
+    {
+      "i": 1889,
+      "id": "SEEN3900:566",
+      "en": "I could see the asphalt very close by.",
+      "pt": "Eu conseguia ver o asfalto bem próximo."
+    },
+    {
+      "i": 1890,
+      "id": "SEEN3900:567",
+      "en": "The thought that went through my head at that moment was――",
+      "pt": "A ideia que passou pela minha cabeça naquele momento foi――"
+    },
+    {
+      "i": 1891,
+      "id": "SEEN3900:568",
+      "en": "`Haruka@(...disappear...)",
+      "pt": "`Haruka@(...desaparecer...)"
+    },
+    {
+      "i": 1892,
+      "id": "SEEN3900:569",
+      "en": "The sound of shoes striking a puddle violently reverberated in my ears.",
+      "pt": "O som de sapatos batendo violentamente em uma poça ecoou nos meus ouvidos."
+    },
+    {
+      "i": 1893,
+      "id": "SEEN3900:570",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 1894,
+      "id": "SEEN3900:571",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 1895,
+      "id": "SEEN3900:572",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 1909,
+      "id": "SEEN3900:573",
+      "en": "All over the school, rumors about why Haruka-san had left school were running rampant.",
+      "pt": "Por toda a escola, boatos sobre o motivo pelo qual Haruka-san havia saído da escola se espalhavam freneticamente."
+    },
+    {
+      "i": 1910,
+      "id": "SEEN3900:574",
+      "en": "They spread like wildfire, but after a few days people got tired of the topic.",
+      "pt": "Elas se espalharam como fogo selvagem, mas, após alguns dias, as pessoas ficaram cansadas do assunto."
+    },
+    {
+      "i": 1911,
+      "id": "SEEN3900:575",
+      "en": "Everything I heard was way too exaggerated to be considered seriously.",
+      "pt": "Tudo o que ouvi era muito exagerado para ser levado a sério."
+    },
+    {
+      "i": 1912,
+      "id": "SEEN3900:576",
+      "en": "I couldn't connect to her cell.",
+      "pt": "Eu não consegui me conectar ao celular dela."
+    },
+    {
+      "i": 1913,
+      "id": "SEEN3900:577",
+      "en": "She didn't respond to my messages.",
+      "pt": "Ela não respondeu às minhas mensagens."
+    },
+    {
+      "i": 1914,
+      "id": "SEEN3900:578",
+      "en": "I looked all over the school grounds for her, but Haruka-san was nowhere to be found.",
+      "pt": "Eu procurei por toda a escola em busca dela, mas Haruka-san não estava em lugar nenhum."
+    },
+    {
+      "i": 1924,
+      "id": "SEEN3900:579",
+      "en": "`Komari@❝...Haru-chan... what's wrong...❞",
+      "pt": "`Komari@❝...Haru-chan... o que está acontecendo...❞"
+    },
+    {
+      "i": 1925,
+      "id": "SEEN3900:580",
+      "en": "`Rin@❝...Did something happen to Haruka?❞",
+      "pt": "`Rin@❝...Alguma coisa aconteceu com Haruka?❞"
+    },
+    {
+      "i": 1926,
+      "id": "SEEN3900:581",
+      "en": "Komari-san and Rin spoke in worried tones.",
+      "pt": "Komari-san e Rin falaram com tom de preocupação."
+    },
+    {
+      "i": 1935,
+      "id": "SEEN3900:582",
+      "en": "`Komari@❝Riki-kun, do you know anything?❞",
+      "pt": "`Komari@❝Riki-kun, você sabe de alguma coisa?❞"
+    },
+    {
+      "i": 1936,
+      "id": "SEEN3900:583",
+      "en": "`Riki@❝...I don't know anything either...❞",
+      "pt": "`Riki@❝...Eu também não sei de nada...❞"
+    },
+    {
+      "i": 1967,
+      "id": "SEEN3900:584",
+      "en": "`Nishizono@❝Is that so.❞",
+      "pt": "`Nishizono@❝É mesmo?❞"
+    },
+    {
+      "i": 1968,
+      "id": "SEEN3900:585",
+      "en": "When asked, Nishizono-san shook her head a little.",
+      "pt": "Quando questionada, Nishizono-san balançou um pouco a cabeça."
+    },
+    {
+      "i": 1976,
+      "id": "SEEN3900:586",
+      "en": "`Nishizono@❝...How lonely.❞",
+      "pt": "`Nishizono@❝...Que solidão.❞"
+    },
+    {
+      "i": 1977,
+      "id": "SEEN3900:587",
+      "en": "It didn't seem like Nishizono-san knew anything either.",
+      "pt": "Não parecia que Nishizono-san também sabia de nada."
+    },
+    {
+      "i": 2009,
+      "id": "SEEN3900:588",
+      "en": "`Kud@❝......❞",
+      "pt": "`Kud@❝......❞"
+    },
+    {
+      "i": 2010,
+      "id": "SEEN3900:589",
+      "en": "Kud looked like she was about to cry.",
+      "pt": "Kud parecia prestes a chorar."
+    },
+    {
+      "i": 2011,
+      "id": "SEEN3900:590",
+      "en": "In a panic I tried to console her.",
+      "pt": "Em pânico, tentei consolá-la."
+    },
+    {
+      "i": 2018,
+      "id": "SEEN3900:591",
+      "en": "`Riki@❝Kud, don't cry...❞",
+      "pt": "`Riki@❝Kud, não chore...❞"
+    },
+    {
+      "i": 2026,
+      "id": "SEEN3900:592",
+      "en": "`Kud@❝...Riki...❞",
+      "pt": "`Kud@❝...Riki...❞"
+    },
+    {
+      "i": 2027,
+      "id": "SEEN3900:593",
+      "en": "She stopped mid-sentence and shook her head.",
+      "pt": "Ela parou no meio da frase e balançou a cabeça."
+    },
+    {
+      "i": 2035,
+      "id": "SEEN3900:594",
+      "en": "`Kud@❝I... couldn't help at all... I'm sorry.❞",
+      "pt": "`Kud@❝Eu... não consegui evitar de jeito nenhum... Desculpe.❞"
+    },
+    {
+      "i": 2036,
+      "id": "SEEN3900:595",
+      "en": "She bowed deeply and apologized to me.",
+      "pt": "Ela fez uma reverência profunda e pediu desculpas a mim."
+    },
+    {
+      "i": 2068,
+      "id": "SEEN3900:596",
+      "en": "`Kurugaya@❝...I see.❞",
+      "pt": "`Kurugaya@❝...Entendi.❞"
+    },
+    {
+      "i": 2069,
+      "id": "SEEN3900:597",
+      "en": "Kurugaya-san silently nodded.",
+      "pt": "Kurugaya-san assentiu em silêncio."
+    },
+    {
+      "i": 2070,
+      "id": "SEEN3900:598",
+      "en": "`Riki@❝Maybe you know something, Kurugaya.❞",
+      "pt": "`Riki@❝Talvez você saiba de algo, Kurugaya.❞"
+    },
+    {
+      "i": 2078,
+      "id": "SEEN3900:599",
+      "en": "`Kurugaya@❝No, I don't.❞",
+      "pt": "`Kurugaya@❝Não, eu não sei.❞"
+    },
+    {
+      "i": 2079,
+      "id": "SEEN3900:600",
+      "en": "`Riki@❝Oh. Thanks anyway.❞",
+      "pt": "`Riki@❝Ah. De qualquer forma, obrigado.❞"
+    },
+    {
+      "i": 2086,
+      "id": "SEEN3900:601",
+      "en": "Kurugaya-san called out to me after I had turned around.",
+      "pt": "Kurugaya-san me chamou depois que eu me virei."
+    },
+    {
+      "i": 2094,
+      "id": "SEEN3900:602",
+      "en": "`Kurugaya@❝Young man.❞",
+      "pt": "`Kurugaya@❝Jovem.❞"
+    },
+    {
+      "i": 2095,
+      "id": "SEEN3900:603",
+      "en": "`Riki@❝What? Did you remember something?❞",
+      "pt": "`Riki@❝O quê? Você se lembrou de alguma coisa?❞"
+    },
+    {
+      "i": 2103,
+      "id": "SEEN3900:604",
+      "en": "`Kurugaya@❝No... I think it's going to rain soon.❞",
+      "pt": "`Kurugaya@❝Não... Acho que vai chover em breve.❞"
+    },
+    {
+      "i": 2104,
+      "id": "SEEN3900:605",
+      "en": "`Kurugaya@❝If you're going to go out and look for Haruka-kun, you should take an umbrella.❞",
+      "pt": "`Kurugaya@❝Se você vai sair procurar o Haruka-kun, deve levar um guarda-chuva.❞"
+    },
+    {
+      "i": 2112,
+      "id": "SEEN3900:606",
+      "en": "`Kurugaya@❝That's all.❞",
+      "pt": "`Kurugaya@❝É só isso.❞"
+    },
+    {
+      "i": 2113,
+      "id": "SEEN3900:607",
+      "en": "`Riki@❝Okay. Thanks, Kurugaya-san.❞",
+      "pt": "`Riki@❝Tudo bem. Obrigado, Kurugaya-san.❞"
+    },
+    {
+      "i": 2114,
+      "id": "SEEN3900:608",
+      "en": "We parted ways.",
+      "pt": "Nós nos separamos."
+    },
+    {
+      "i": 2138,
+      "id": "SEEN3900:609",
+      "en": "I asked the prefects whenever I ran into them, but their response was always icy.",
+      "pt": "Sempre que encontrava os diretores, eu perguntava, mas a resposta deles era sempre gelada."
+    },
+    {
+      "i": 2139,
+      "id": "SEEN3900:610",
+      "en": "Without even stopping to think, they all answered like:",
+      "pt": "Sem nem parar para pensar, todos responderam da seguinte forma:"
+    },
+    {
+      "i": 2140,
+      "id": "SEEN3900:611",
+      "en": "❛Saigusa? I have no idea.❜",
+      "pt": "❛Saigusa? Não faço ideia.❜"
+    },
+    {
+      "i": 2141,
+      "id": "SEEN3900:612",
+      "en": "❛Huh? Was there someone like that here...?❜",
+      "pt": "❛Hã? Tinha alguém assim aqui...?❜"
+    },
+    {
+      "i": 2142,
+      "id": "SEEN3900:613",
+      "en": "`Riki@(Haruka-san...)",
+      "pt": "`Riki@(Haruka-san...)"
+    },
+    {
+      "i": 2143,
+      "id": "SEEN3900:614",
+      "en": "I felt a chill on my spine.",
+      "pt": "Senti um arrepio na minha espinha."
+    },
+    {
+      "i": 2169,
+      "id": "SEEN3900:615",
+      "en": "`Riki@(Looks like it started to rain...)",
+      "pt": "`Riki@(Parece que começou a chover...)"
+    },
+    {
+      "i": 2170,
+      "id": "SEEN3900:616",
+      "en": "I looked out from the school entrance.",
+      "pt": "Eu olhei para fora da entrada da escola."
+    },
+    {
+      "i": 2171,
+      "id": "SEEN3900:617",
+      "en": "As I watched, huge ashen clouds drew together and heavy raindrops began to fall.",
+      "pt": "Enquanto observava, nuvens enormes e cinzentas se juntaram, e gotas de chuva pesadas começaram a cair."
+    },
+    {
+      "i": 2172,
+      "id": "SEEN3900:618",
+      "en": "`Riki@❝...Ah...❞",
+      "pt": "`Riki@❝...Ah...❞"
+    },
+    {
+      "i": 2173,
+      "id": "SEEN3900:619",
+      "en": "At the school gates, I saw a figure holding up an umbrella.",
+      "pt": "Na entrada da escola, vi uma figura segurando um guarda-chuva."
+    },
+    {
+      "i": 2174,
+      "id": "SEEN3900:620",
+      "en": "Looking at that person's back as they stood in the rain gave me a feeling of solitude.",
+      "pt": "Olhar para as costas daquela pessoa enquanto ela ficava sob a chuva me causou uma sensação de solidão."
+    },
+    {
+      "i": 2175,
+      "id": "SEEN3900:621",
+      "en": "I started walking that way.",
+      "pt": "Comecei a caminhar naquela direção."
+    },
+    {
+      "i": 2176,
+      "id": "SEEN3900:622",
+      "en": "`Riki@❝...Haruka-san?❞",
+      "pt": "`Riki@❝...Haruka-san?❞"
+    },
+    {
+      "i": 2200,
+      "id": "SEEN3900:623",
+      "en": "As I drew near the gate, I recognized her characteristic twin tails.",
+      "pt": "Ao me aproximar do portão, reconheci suas características tranças duplas."
+    },
+    {
+      "i": 2208,
+      "id": "SEEN3900:624",
+      "en": "`Haruka@❝......❞",
+      "pt": "`Haruka@❝......❞"
+    },
+    {
+      "i": 2209,
+      "id": "SEEN3900:625",
+      "en": "Slowly...",
+      "pt": "Lentamente..."
+    },
+    {
+      "i": 2210,
+      "id": "SEEN3900:626",
+      "en": "Haruka-san turned to look at me.",
+      "pt": "Haruka-san se virou para olhar para mim."
+    },
+    {
+      "i": 2218,
+      "id": "SEEN3900:627",
+      "en": "`Haruka@❝Yaha, hello, Riki-kun.❞",
+      "pt": "`Haruka@❝E aí, olá, Riki-kun.❞"
+    },
+    {
+      "i": 2219,
+      "id": "SEEN3900:628",
+      "en": "`Riki@❝Don't just ❛hello❜ me!❞",
+      "pt": "`Riki@❝Não me diga só \"olá\"!❞"
+    },
+    {
+      "i": 2220,
+      "id": "SEEN3900:629",
+      "en": "Where had she been until now? And why hadn't I been able to contact her?",
+      "pt": "Onde ela estava até agora? E por que eu não tinha conseguido entrar em contato com ela?"
+    },
+    {
+      "i": 2221,
+      "id": "SEEN3900:630",
+      "en": "The questions and doubts were rushing through my head.",
+      "pt": "As questões e dúvidas passavam pela minha cabeça em rápida sucessão."
+    },
+    {
+      "i": 2222,
+      "id": "SEEN3900:631",
+      "en": "`Haruka@❝Why are you making that face?❞",
+      "pt": "`Haruka@❝Por que você está fazendo essa cara?❞"
+    },
+    {
+      "i": 2223,
+      "id": "SEEN3900:632",
+      "en": "`Riki@❝Why...❞",
+      "pt": "`Riki@❝Por que...❞"
+    },
+    {
+      "i": 2224,
+      "id": "SEEN3900:633",
+      "en": "I was confounded by the smiling Haruka-san.",
+      "pt": "Eu fiquei perplexo com a Haruka-san sorrindo."
+    },
+    {
+      "i": 2225,
+      "id": "SEEN3900:634",
+      "en": "The rain was pattering loudly on the plastic of her umbrella.",
+      "pt": "A chuva batia alto no plástico do guarda-chuva dela."
+    },
+    {
+      "i": 2226,
+      "id": "SEEN3900:635",
+      "en": "`Haruka@❝There's nothing wrong with me.❞",
+      "pt": "`Haruka@❝Não tem nada de errado comigo.❞"
+    },
+    {
+      "i": 2234,
+      "id": "SEEN3900:636",
+      "en": "`Haruka@❝I guess it's you... that has something wrong with you.❞",
+      "pt": "`Haruka@❝Acho que é você... que tem alguma coisa de errado com você.❞"
+    },
+    {
+      "i": 2235,
+      "id": "SEEN3900:637",
+      "en": "`Haruka@❝It's not me, but you.❞",
+      "pt": "`Haruka@❝Não sou eu, mas você.❞"
+    },
+    {
+      "i": 2236,
+      "id": "SEEN3900:638",
+      "en": "`Riki@❝...What... are you talking about?❞",
+      "pt": "`Riki@❝...O que... você está falando?❞"
+    },
+    {
+      "i": 2237,
+      "id": "SEEN3900:639",
+      "en": "The ❛Haruka-san❜ before my eyes gave a smile that was not Haruka-san's.",
+      "pt": "O ❛Haruka-san❜ diante dos meus olhos sorriu um sorriso que não era o de Haruka-san."
+    },
+    {
+      "i": 2239,
+      "id": "SEEN3900:640",
+      "en": "`??@❝You can't tell?❞",
+      "pt": "`??@❝Você não consegue dizer?❞"
+    },
+    {
+      "i": 2240,
+      "id": "SEEN3900:641",
+      "en": "`Riki@❝...No way...❞",
+      "pt": "`Riki@❝...De jeito que não...❞"
+    },
+    {
+      "i": 2241,
+      "id": "SEEN3900:642",
+      "en": "`??@❝That's right. I'm... not Haruka.❞",
+      "pt": "`??@❝Isso mesmo. Eu... não sou Haruka.❞"
+    },
+    {
+      "i": 2242,
+      "id": "SEEN3900:643",
+      "en": "`??@❝――I'm Kanata.❞",
+      "pt": "`??@❝――Eu sou Kanata.❞"
+    },
+    {
+      "i": 2245,
+      "id": "SEEN3900:644",
+      "en": "`??@❝So you really can't tell?❞",
+      "pt": "`??@❝Então você realmente não consegue perceber?❞"
+    },
+    {
+      "i": 2246,
+      "id": "SEEN3900:645",
+      "en": "`??@❝It seems you don't remember the last thing I told you...❞",
+      "pt": "`??@❝Parece que você não se lembra do último que eu disse a você...❞"
+    },
+    {
+      "i": 2247,
+      "id": "SEEN3900:646",
+      "en": "`??@❝That's right. I'm... not Haruka.❞",
+      "pt": "`??@❝Isso mesmo. Eu... não sou Haruka.❞"
+    },
+    {
+      "i": 2248,
+      "id": "SEEN3900:647",
+      "en": "`Riki@❝...No way...❞",
+      "pt": "`Riki@❝...De jeito nenhum...❞"
+    },
+    {
+      "i": 2249,
+      "id": "SEEN3900:648",
+      "en": "`??@❝――I'm Kanata.❞",
+      "pt": "`??@❝――Eu sou Kanata.❞"
+    },
+    {
+      "i": 2251,
+      "id": "SEEN3900:649",
+      "en": "`Riki@❝Wha-...!?❞",
+      "pt": "`Riki@❝Quê...?!❞"
+    },
+    {
+      "i": 2252,
+      "id": "SEEN3900:650",
+      "en": "`Riki@❝Wha, wha, what the hell are you saying!?❞",
+      "pt": "`Riki@❝O quê, o quê, o que diabos você está dizendo!?❞"
+    },
+    {
+      "i": 2253,
+      "id": "SEEN3900:651",
+      "en": "`Riki@❝Where's Haruka-san? Where did Haruka-san go...❞",
+      "pt": "`Riki@❝Onde está Haruka-san? Para onde foi Haruka-san...❞"
+    },
+    {
+      "i": 2261,
+      "id": "SEEN3900:652",
+      "en": "`Futaki@❝She's gone.❞",
+      "pt": "`Futaki@❝Ela se foi.❞"
+    },
+    {
+      "i": 2262,
+      "id": "SEEN3900:653",
+      "en": "Even with the sound of the rain, I heard her clearly.",
+      "pt": "Mesmo com o som da chuva, ouvi-a claramente."
+    },
+    {
+      "i": 2263,
+      "id": "SEEN3900:654",
+      "en": "`Futaki@❝From here. From this place.❞",
+      "pt": "`Futaki@❝A partir daqui. Desse lugar.❞"
+    },
+    {
+      "i": 2264,
+      "id": "SEEN3900:655",
+      "en": "`Riki@❝You chased her away?❞",
+      "pt": "`Riki@❝Você a afastou?❞"
+    },
+    {
+      "i": 2265,
+      "id": "SEEN3900:656",
+      "en": "Even as I said it, I answered my own question.",
+      "pt": "Mesmo enquanto eu dizia isso, respondi à minha própria pergunta."
+    },
+    {
+      "i": 2266,
+      "id": "SEEN3900:657",
+      "en": "`Riki@❝...No... that's not right... I...❞",
+      "pt": "`Riki@❝...Não... isso não está certo... Eu...❞"
+    },
+    {
+      "i": 2267,
+      "id": "SEEN3900:658",
+      "en": "❛I didn't notice❜...!",
+      "pt": "❛Eu não percebi❜...!"
+    },
+    {
+      "i": 2268,
+      "id": "SEEN3900:659",
+      "en": "Futaki-san had just sprung her trap.",
+      "pt": "Futaki-san acabara de lançar sua armadilha."
+    },
+    {
+      "i": 2269,
+      "id": "SEEN3900:660",
+      "en": "Having been caught in that trap, the ❛reason❜ Haruka-san had run―― was me.",
+      "pt": "Tendo sido pego naquela armadilha, a ❛razão❜ pela qual Haruka-san havia fugido―― era eu."
+    },
+    {
+      "i": 2277,
+      "id": "SEEN3900:661",
+      "en": "`Futaki@❝Right. You never noticed.❞",
+      "pt": "`Futaki@❝Certo. Você nunca percebeu.❞"
+    },
+    {
+      "i": 2278,
+      "id": "SEEN3900:662",
+      "en": "`Futaki@❝You didn't recognize Haruka Saigusa.❞",
+      "pt": "`Futaki@❝Você não reconheceu Haruka Saigusa.❞"
+    },
+    {
+      "i": 2279,
+      "id": "SEEN3900:663",
+      "en": "`Futaki@❝...In other words, she wasn't needed.❞",
+      "pt": "`Futaki@❝...Em outras palavras, ela não era necessária.❞"
+    },
+    {
+      "i": 2280,
+      "id": "SEEN3900:664",
+      "en": "`Futaki@❝That's why... she's ❛gone.❜❞",
+      "pt": "`Futaki@❝É por isso que... ela ❛desapareceu.❞❞"
+    },
+    {
+      "i": 2281,
+      "id": "SEEN3900:665",
+      "en": "I glared at Futaki-san.",
+      "pt": "Eu olhei fixamente para Futaki-san."
+    },
+    {
+      "i": 2282,
+      "id": "SEEN3900:666",
+      "en": "But my glare lacked venom.",
+      "pt": "Mas meu olhar de raiva não tinha veneno."
+    },
+    {
+      "i": 2283,
+      "id": "SEEN3900:667",
+      "en": "Because her face was so much like Haruka-san's.",
+      "pt": "Porque o rosto dela era muito parecido com o de Haruka-san."
+    },
+    {
+      "i": 2284,
+      "id": "SEEN3900:668",
+      "en": "`Riki@❝...You had to snatch it all away from Haruka-san...❞",
+      "pt": "`Riki@❝...Você teve que arrancar tudo de Haruka-san...❞"
+    },
+    {
+      "i": 2285,
+      "id": "SEEN3900:669",
+      "en": "The Haruka-san that had made that claim... had not been Haruka-san.",
+      "pt": "A Haruka-san que fez aquela afirmação... não era a Haruka-san."
+    },
+    {
+      "i": 2286,
+      "id": "SEEN3900:670",
+      "en": "I cursed my own stupidity.",
+      "pt": "Eu amaldiçoei minha própria estupidez."
+    },
+    {
+      "i": 2287,
+      "id": "SEEN3900:671",
+      "en": "`Futaki@❝You're the one who finally gave her the last push.❞",
+      "pt": "`Futaki@❝Foi você quem finalmente deu o último empurrão nela.❞"
+    },
+    {
+      "i": 2288,
+      "id": "SEEN3900:672",
+      "en": "`Riki@❝...Why did you...❞",
+      "pt": "`Riki@❝...Por que você...❞"
+    },
+    {
+      "i": 2289,
+      "id": "SEEN3900:673",
+      "en": "`Futaki@❝Why? You're asking me why?❞",
+      "pt": "`Futaki@❝Por quê? Você está me perguntando por quê?❞"
+    },
+    {
+      "i": 2290,
+      "id": "SEEN3900:674",
+      "en": "`Futaki@❝I told you before, didn't I? My reason.❞",
+      "pt": "`Futaki@❝Eu já te disse antes, não foi? Minha razão.❞"
+    },
+    {
+      "i": 2291,
+      "id": "SEEN3900:675",
+      "en": "`Futaki@❝That if I didn't do this, that child would be broken.❞",
+      "pt": "`Futaki@❝Que se eu não fizesse isso, aquela criança estaria arruinada.❞"
+    },
+    {
+      "i": 2298,
+      "id": "SEEN3900:676",
+      "en": "I couldn't comprehend it.",
+      "pt": "Eu não conseguia compreender isso."
+    },
+    {
+      "i": 2299,
+      "id": "SEEN3900:677",
+      "en": "Her reasoning was alien to me.",
+      "pt": "O raciocínio dele era estranho para mim."
+    },
+    {
+      "i": 2300,
+      "id": "SEEN3900:678",
+      "en": "Her umbrella rolled on the asphalt.",
+      "pt": "O guarda-chuva dela rolou no asfalto."
+    },
+    {
+      "i": 2301,
+      "id": "SEEN3900:679",
+      "en": "She raised her right hand to her hair.",
+      "pt": "Ela levantou a mão direita até o cabelo."
+    },
+    {
+      "i": 2302,
+      "id": "SEEN3900:680",
+      "en": "And with a soft sound, like water falling down to a puddle――",
+      "pt": "E com um som suave, como água caindo em uma poça――"
+    },
+    {
+      "i": 2303,
+      "id": "SEEN3900:681",
+      "en": "――*swish*.",
+      "pt": "――*swish*."
+    },
+    {
+      "i": 2304,
+      "id": "SEEN3900:682",
+      "en": "Seeing her hair flow free, I groaned.",
+      "pt": "Vendo seu cabelo fluir livremente, eu gemeu."
+    },
+    {
+      "i": 2305,
+      "id": "SEEN3900:683",
+      "en": "`Riki@❝Aaaaa... I... I...❞",
+      "pt": "`Riki@❝Aaaaa... Eu... Eu...❞"
+    },
+    {
+      "i": 2306,
+      "id": "SEEN3900:684",
+      "en": "What had I done.",
+      "pt": "O que eu tinha feito?"
+    },
+    {
+      "i": 2307,
+      "id": "SEEN3900:685",
+      "en": "What on earth had I done.",
+      "pt": "O que diabos eu tinha feito?"
+    },
+    {
+      "i": 2319,
+      "id": "SEEN3900:686",
+      "en": "`Futaki@❝There's no need for you to worry.❞",
+      "pt": "`Futaki@❝Não há necessidade de você se preocupar.❞"
+    },
+    {
+      "i": 2320,
+      "id": "SEEN3900:687",
+      "en": "`Futaki@❝There's no way you could have saved her anyway.❞",
+      "pt": "`Futaki@❝De jeito nenhum você poderia ter salvado ela de qualquer forma.❞"
+    },
+    {
+      "i": 2321,
+      "id": "SEEN3900:688",
+      "en": "`Riki@❝...What are you saying... Do you even understand what you're saying?❞",
+      "pt": "`Riki@❝...O que você está dizendo... Você sequer entende o que está dizendo?❞"
+    },
+    {
+      "i": 2322,
+      "id": "SEEN3900:689",
+      "en": "Haruka-san's circumstances.",
+      "pt": "As circunstâncias de Haruka-san."
+    },
+    {
+      "i": 2323,
+      "id": "SEEN3900:690",
+      "en": "I couldn't believe Futaki-san, who should have best understood Haruka-san's situation, could say such things.",
+      "pt": "Eu não conseguia acreditar que Futaki-san, que deveria entender perfeitamente a situação de Haruka-san, pudesse dizer coisas assim."
+    },
+    {
+      "i": 2324,
+      "id": "SEEN3900:691",
+      "en": "`Futaki@❝I understand perfectly.❞",
+      "pt": "`Futaki@❝Eu entendo perfeitamente.❞"
+    },
+    {
+      "i": 2325,
+      "id": "SEEN3900:692",
+      "en": "`Futaki@❝A place to exist is something rare. It's something special.❞",
+      "pt": "`Futaki@❝Um lugar para existir é algo raro. É algo especial.❞"
+    },
+    {
+      "i": 2326,
+      "id": "SEEN3900:693",
+      "en": "`Futaki@❝There are plenty of people in this world who aren't given one.❞",
+      "pt": "`Futaki@❝Há muitas pessoas neste mundo que não recebem uma.❞"
+    },
+    {
+      "i": 2327,
+      "id": "SEEN3900:694",
+      "en": "`Futaki@❝Based on your looks, personality, even how healthy your body is...❞",
+      "pt": "`Futaki@❝Com base no seu visual, na sua personalidade, até mesmo na saúde do seu corpo...❞"
+    },
+    {
+      "i": 2328,
+      "id": "SEEN3900:695",
+      "en": "`Futaki@❝How fast your legs are, how well or poorly you get along with others.❞",
+      "pt": "`Futaki@❝Quão rápidas são suas pernas, quão bem ou mal você se dá com os outros.❞"
+    },
+    {
+      "i": 2329,
+      "id": "SEEN3900:696",
+      "en": "`Futaki@❝Depending on all those various things, humans are given a place to exist... or they aren't.❞",
+      "pt": "`Futaki@❝Dependendo de todas essas diversas coisas, os humanos recebem um lugar para existir... ou não recebem.❞"
+    },
+    {
+      "i": 2330,
+      "id": "SEEN3900:697",
+      "en": "`Futaki@❝And those others are hurt, stepped on, and cast aside. It happens everywhere.❞",
+      "pt": "`Futaki@❝E aqueles outros são machucados, pisoteados e descartados. Isso acontece em toda parte.❞"
+    },
+    {
+      "i": 2331,
+      "id": "SEEN3900:698",
+      "en": "`Futaki@❝Behind the school building.❞",
+      "pt": "`Futaki@❝Atrás do prédio da escola.❞"
+    },
+    {
+      "i": 2332,
+      "id": "SEEN3900:699",
+      "en": "`Futaki@❝In the shadow under the stairs.❞",
+      "pt": "`Futaki@❝Na sombra sob a escada.❞"
+    },
+    {
+      "i": 2333,
+      "id": "SEEN3900:700",
+      "en": "`Futaki@❝In the corner of the classroom.❞",
+      "pt": "`Futaki@❝No canto da sala de aula.❞"
+    },
+    {
+      "i": 2334,
+      "id": "SEEN3900:701",
+      "en": "`Futaki@❝Those things take place everywhere. They're obvious, nothing out of the ordinary.❞",
+      "pt": "`Futaki@❝Essas coisas acontecem em todos os lugares. São óbvias, nada fora do comum.❞"
+    },
+    {
+      "i": 2335,
+      "id": "SEEN3900:702",
+      "en": "`Futaki@❝The world overflows with diversity. However, it's simply society repeating itself to infinity.❞",
+      "pt": "`Futaki@❝O mundo transborda com diversidade. No entanto, é simplesmente a sociedade repetindo-se infinitamente.❞"
+    },
+    {
+      "i": 2336,
+      "id": "SEEN3900:703",
+      "en": "`Futaki@❝Boring days. Ever-repeating, ordinary days... Not everyone can have that.❞",
+      "pt": "`Futaki@❝Dias monótonos. Dias que se repetem sem fim, triviais... Nem todo mundo pode ter isso.❞"
+    },
+    {
+      "i": 2337,
+      "id": "SEEN3900:704",
+      "en": "`Futaki@❝There has to be someone who receives all the negatives.❞",
+      "pt": "`Futaki@❝Tem que haver alguém que recebe todas as negativas.❞"
+    },
+    {
+      "i": 2338,
+      "id": "SEEN3900:705",
+      "en": "`Futaki@❝...Haruka Saigusa is one of those, just one example.❞",
+      "pt": "`Futaki@❝...Haruka Saigusa é uma delas, apenas um exemplo.❞"
+    },
+    {
+      "i": 2339,
+      "id": "SEEN3900:706",
+      "en": "Her words were cold.",
+      "pt": "As palavras dela eram frias."
+    },
+    {
+      "i": 2340,
+      "id": "SEEN3900:707",
+      "en": "`Riki@❝How can you say something like that...❞",
+      "pt": "`Riki@❝Como você pode dizer algo assim...❞"
+    },
+    {
+      "i": 2341,
+      "id": "SEEN3900:708",
+      "en": "`Futaki@❝You think like that too.❞",
+      "pt": "`Futaki@❝Você também pensa assim.❞"
+    },
+    {
+      "i": 2342,
+      "id": "SEEN3900:709",
+      "en": "`Futaki@❝Everyone has had something taken by someone else, and has taken from another themselves.❞",
+      "pt": "`Futaki@❝Todos já tiveram algo tomado por outra pessoa e também tomaram de outra pessoa.❞"
+    },
+    {
+      "i": 2343,
+      "id": "SEEN3900:710",
+      "en": "`Futaki@❝And that little ❛something❜ is the cause. It's obvious.❞",
+      "pt": "`Futaki@❝E aquela pequena ❛coisa❜ é a causa. É óbvio.❞"
+    },
+    {
+      "i": 2344,
+      "id": "SEEN3900:711",
+      "en": "`Futaki@❝Someone has to suffer, someone has to be hurt...❞",
+      "pt": "`Futaki@❝Alguém precisa sofrer, alguém precisa ser machucado...❞"
+    },
+    {
+      "i": 2345,
+      "id": "SEEN3900:712",
+      "en": "`Futaki@❝...For that person, there's no way to be saved.❞",
+      "pt": "`Futaki@❝...Para aquela pessoa, não há como ser salva.❞"
+    },
+    {
+      "i": 2346,
+      "id": "SEEN3900:713",
+      "en": "`Futaki@❝You and me, we aren't gods.❞",
+      "pt": "`Futaki@❝Você e eu, não somos deuses.❞"
+    },
+    {
+      "i": 2347,
+      "id": "SEEN3900:714",
+      "en": "`Futaki@❝We can't save anyone. There's no way we could.❞",
+      "pt": "`Futaki@❝Não podemos salvar ninguém. Não há como pudéssemos.❞"
+    },
+    {
+      "i": 2348,
+      "id": "SEEN3900:715",
+      "en": "`Futaki@❝...That's why there's no way for her to be saved.❞",
+      "pt": "`Futaki@❝...É por isso que ela não tem como ser salva.❞"
+    },
+    {
+      "i": 2349,
+      "id": "SEEN3900:716",
+      "en": "The rain was pouring down fiercer and fiercer.",
+      "pt": "A chuva caía cada vez mais forte e intensa."
+    },
+    {
+      "i": 2350,
+      "id": "SEEN3900:717",
+      "en": "`Futaki@❝...But even though she can't be saved... just maintaining the status quo is good enough.❞",
+      "pt": "`Futaki@❝...Mas, embora ela não possa ser salva... manter o status quo é suficiente.❞"
+    },
+    {
+      "i": 2351,
+      "id": "SEEN3900:718",
+      "en": "Words colder than ice.",
+      "pt": "Palavras mais frias que gelo."
+    },
+    {
+      "i": 2352,
+      "id": "SEEN3900:719",
+      "en": "`Futaki@❝That's the ❛happier❜ way for things to be.❞",
+      "pt": "`Futaki@❝Esse é o modo mais ❛feliz❜ para as coisas serem.❞"
+    },
+    {
+      "i": 2353,
+      "id": "SEEN3900:720",
+      "en": "`Futaki@❝That's why our days can repeat. That's why nothing changes, and our days don't have to end.❞",
+      "pt": "`Futaki@❝É por isso que nossos dias podem se repetir. É por isso que nada muda, e nossos dias não precisam terminar.❞"
+    },
+    {
+      "i": 2354,
+      "id": "SEEN3900:721",
+      "en": "`Riki@❝What are you saying...? I don't understand... I don't... Futaki-san...❞",
+      "pt": "`Riki@❝O que você está dizendo...? Não entendi... Eu não... Futaki-san...❞"
+    },
+    {
+      "i": 2355,
+      "id": "SEEN3900:722",
+      "en": "`Futaki@❝Someone always has to hurt.❞",
+      "pt": "`Futaki@❝Alguém sempre precisa ser machucado.❞"
+    },
+    {
+      "i": 2356,
+      "id": "SEEN3900:723",
+      "en": "`Futaki@❝Someone always has to have their precious things taken away.❞",
+      "pt": "`Futaki@❝Alguém sempre tem que ter suas coisas preciosas tiradas.❞"
+    },
+    {
+      "i": 2357,
+      "id": "SEEN3900:724",
+      "en": "`Futaki@❝And someone always has to lose... I'm trying to teach you such a natural fact.❞",
+      "pt": "`Futaki@❝E alguém sempre tem que perder... Estou tentando ensinar a você um fato tão básico assim.❞"
+    },
+    {
+      "i": 2358,
+      "id": "SEEN3900:725",
+      "en": "`Futaki@❝Even searching for a place to exist is meaningless.❞",
+      "pt": "`Futaki@❝Mesmo procurar um lugar para existir é sem sentido.❞"
+    },
+    {
+      "i": 2359,
+      "id": "SEEN3900:726",
+      "en": "`Futaki@❝That fact is a given.❞",
+      "pt": "`Futaki@❝Esse fato é um dado adquirido.❞"
+    },
+    {
+      "i": 2360,
+      "id": "SEEN3900:727",
+      "en": "`Futaki@❝Even if you learn that truth, nothing changes.❞",
+      "pt": "`Futaki@❝Mesmo que você descubra essa verdade, nada muda.❞"
+    },
+    {
+      "i": 2361,
+      "id": "SEEN3900:728",
+      "en": "`Futaki@❝That's why it's better to go on without knowing... To just hate someone, without thinking about the whys.❞",
+      "pt": "`Futaki@❝É por isso que é melhor continuar sem saber... Apenas odiar alguém, sem pensar nos motivos.❞"
+    },
+    {
+      "i": 2362,
+      "id": "SEEN3900:729",
+      "en": "`Futaki@❝She held that hatred tight, and kept looking ahead...❞",
+      "pt": "`Futaki@❝Ela segurou aquele ódio com força e continuou olhando para frente...❞"
+    },
+    {
+      "i": 2363,
+      "id": "SEEN3900:730",
+      "en": "`Futaki@❝And maybe that way she was able to find a little bit of happiness.❞",
+      "pt": "`Futaki@❝E talvez, dessa forma, ela tenha conseguido encontrar um pouco de felicidade.❞"
+    },
+    {
+      "i": 2364,
+      "id": "SEEN3900:731",
+      "en": "`Riki@❝You are...❞",
+      "pt": "`Riki@❝Você é...❞"
+    },
+    {
+      "i": 2376,
+      "id": "SEEN3900:732",
+      "en": "Somewhere I heard the wail of an ambulance siren.",
+      "pt": "Em algum lugar, ouvi o apito de uma sirene de ambulância."
+    },
+    {
+      "i": 2377,
+      "id": "SEEN3900:733",
+      "en": "The rain was getting worse.",
+      "pt": "A chuva estava piorando."
+    },
+    {
+      "i": 2378,
+      "id": "SEEN3900:734",
+      "en": "I couldn't make out Futaki-san's expression.",
+      "pt": "Eu não consegui distinguir a expressão de Futaki-san."
+    },
+    {
+      "i": 2379,
+      "id": "SEEN3900:735",
+      "en": "Her face was blurred... covered with what might have been rain... or maybe tears.",
+      "pt": "O rosto dela estava borrado... coberto com algo que poderia ser chuva... ou talvez lágrimas."
+    },
+    {
+      "i": 2380,
+      "id": "SEEN3900:736",
+      "en": "`Riki@❝...Ah...❞",
+      "pt": "`Riki@❝...Ah...❞"
+    },
+    {
+      "i": 2381,
+      "id": "SEEN3900:737",
+      "en": "Strength left my body.",
+      "pt": "A força deixou meu corpo."
+    },
+    {
+      "i": 2382,
+      "id": "SEEN3900:738",
+      "en": "The scenery warped.",
+      "pt": "A cena distorcida."
+    },
+    {
+      "i": 2383,
+      "id": "SEEN3900:739",
+      "en": "`Riki@❝At a... time like this...❞",
+      "pt": "`Riki@❝Em um momento como este...❞"
+    },
+    {
+      "i": 2384,
+      "id": "SEEN3900:740",
+      "en": "My narcolepsy was suddenly kicking in, robbing me of consciousness.",
+      "pt": "Minha narcolepsia de repente entrou em ação, roubando minha consciência."
+    },
+    {
+      "i": 2385,
+      "id": "SEEN3900:741",
+      "en": "I couldn't hear anything from the world around me.",
+      "pt": "Eu não conseguia ouvir nada do mundo ao meu redor."
+    },
+    {
+      "i": 2386,
+      "id": "SEEN3900:742",
+      "en": "Not the sound of the siren...",
+      "pt": "Não o som da sirene..."
+    },
+    {
+      "i": 2387,
+      "id": "SEEN3900:743",
+      "en": "Nor the sound of the rain...",
+      "pt": "Nem o som da chuva..."
+    },
+    {
+      "i": 2388,
+      "id": "SEEN3900:744",
+      "en": "Just as my consciousness was fading to nothing, I heard a voice.",
+      "pt": "Assim que minha consciência estava desaparecendo em nada, ouvi uma voz."
+    },
+    {
+      "i": 2400,
+      "id": "SEEN3900:745",
+      "en": "`Futaki@❝...Don't get close to Haruka Saigusa.❞",
+      "pt": "`Futaki@❝...Não se aproxime de Haruka Saigusa.❞"
+    },
+    {
+      "i": 2401,
+      "id": "SEEN3900:746",
+      "en": "`Futaki@❝You can't save that girl.❞",
+      "pt": "`Futaki@❝Você não pode salvar aquela garota.❞"
+    },
+    {
+      "i": 2402,
+      "id": "SEEN3900:747",
+      "en": "`Futaki@❝You can't even recognize her.❞",
+      "pt": "`Futaki@❝Você nem a reconhece.❞"
+    },
+    {
+      "i": 2403,
+      "id": "SEEN3900:748",
+      "en": "`Futaki@❝Just by losing one thing, that girl gives up... She's that kind of person.❞",
+      "pt": "`Futaki@❝Só perdendo uma coisa, aquela garota desiste... Ela é esse tipo de pessoa.❞"
+    },
+    {
+      "i": 2404,
+      "id": "SEEN3900:749",
+      "en": "`Futaki@❝I'd rather not smell that stench of blood anymore.❞",
+      "pt": "`Futaki@❝Prefiro não sentir mais aquele fedor de sangue.❞"
+    },
+    {
+      "i": 2405,
+      "id": "SEEN3900:750",
+      "en": "`Futaki@❝I don't want to see that flower of blood on the asphalt.❞",
+      "pt": "`Futaki@❝Eu não quero ver aquela flor de sangue no asfalto.❞"
+    },
+    {
+      "i": 2406,
+      "id": "SEEN3900:751",
+      "en": "`Futaki@❝So, stay away from her...❞",
+      "pt": "`Futaki@❝Então, fica longe dela...❞"
+    },
+    {
+      "i": 2407,
+      "id": "SEEN3900:752",
+      "en": "`Futaki@❝Don't ever get close to her again.❞",
+      "pt": "`Futaki@❝Nunca mais se aproxime dela de novo.❞"
+    },
+    {
+      "i": 2409,
+      "id": "SEEN3900:753",
+      "en": "After hearing those final words, the bottomless darkness took me.",
+      "pt": "Depois de ouvir aquelas palavras finais, a escuridão sem fim me engoliu."
+    }
+  ]
+}

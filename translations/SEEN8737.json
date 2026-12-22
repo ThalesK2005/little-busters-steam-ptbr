@@ -1,0 +1,17 @@
+{
+  "script": "SEEN8737",
+  "entries": [
+    {
+      "i": 0,
+      "id": "SEEN8737:1",
+      "en": "Bururururu... Bururururu...",
+      "pt": "Bururururu... Bururururu..."
+    },
+    {
+      "i": 4,
+      "id": "SEEN8737:2",
+      "en": "A battle is about to begin between Mystery Man《??》and $(6,1)《Rank $v(#6451[#6139[#6153]]+1)》$(5,1).",
+      "pt": "Uma batalha está prestes a começar entre o Homem Misterioso《??》e $(6,1)《Rank $v(#6451[#6139[#6153]]+1)》$(5,1)."
+    }
+  ]
+}

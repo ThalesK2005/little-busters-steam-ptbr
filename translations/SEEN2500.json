@@ -1,0 +1,803 @@
+{
+  "script": "SEEN2500",
+  "entries": [
+    {
+      "i": 1,
+      "id": "SEEN2500:1",
+      "en": "`Riki@❝Yahoo, Masato - muscles, muscles!❞",
+      "pt": "`Riki@❝Yahoo, Masato — músculos, músculos!❞"
+    },
+    {
+      "i": 9,
+      "id": "SEEN2500:2",
+      "en": "`Masato@❝Well, aren't you in good spirits today, Riki!❞",
+      "pt": "`Masato@❝Bem, você não está com muita disposição hoje, Riki!❞"
+    },
+    {
+      "i": 11,
+      "id": "SEEN2500:3",
+      "en": "`Masato@❝Alright, muscles, muscles!❞",
+      "pt": "`Masato@❝Tá bom, músculos, músculos!❞"
+    },
+    {
+      "i": 76,
+      "id": "SEEN2500:4",
+      "en": "I fooled around with Masato.",
+      "pt": "Eu brinquei com o Masato."
+    },
+    {
+      "i": 108,
+      "id": "SEEN2500:5",
+      "en": "`Masato@❝Phew, that was fun.❞",
+      "pt": "`Masato@❝Ufa, foi divertido.❞"
+    },
+    {
+      "i": 109,
+      "id": "SEEN2500:6",
+      "en": "`Riki@❝Yep.❞",
+      "pt": "`Riki@❝Isso aí.❞"
+    },
+    {
+      "i": 132,
+      "id": "SEEN2500:7",
+      "en": "`Masato@❝Riki.❞",
+      "pt": "`Masato@❝Riki.❞"
+    },
+    {
+      "i": 133,
+      "id": "SEEN2500:8",
+      "en": "`Riki@❝What?❞",
+      "pt": "`Riki@❝O quê?❞"
+    },
+    {
+      "i": 134,
+      "id": "SEEN2500:9",
+      "en": "`Masato@❝I'll give this to you.❞",
+      "pt": "`Masato@❝Vou te dar isso.❞"
+    },
+    {
+      "i": 135,
+      "id": "SEEN2500:10",
+      "en": "He carefully passed me something.",
+      "pt": "Ele passou algo para mim com cuidado."
+    },
+    {
+      "i": 136,
+      "id": "SEEN2500:11",
+      "en": "What could it be...?",
+      "pt": "O que poderia ser...?"
+    },
+    {
+      "i": 191,
+      "id": "SEEN2500:12",
+      "en": "`Riki@❝Masato, it's a Muscle Festival now!❞",
+      "pt": "`Riki@❝Masato, agora é o Festival de Músculos!❞"
+    },
+    {
+      "i": 200,
+      "id": "SEEN2500:13",
+      "en": "`Masato@❝Are you for real? Damn, I'm getting a nosebleed just from hearing its name.❞",
+      "pt": "`Masato@❝Você tá falando sério? Droga, já tô dando sangria só de ouvir o nome dele.❞"
+    },
+    {
+      "i": 201,
+      "id": "SEEN2500:14",
+      "en": "`Riki@❝Muscles wasshoi! Muscles wasshoi!❞",
+      "pt": "`Riki@❝Musculação é demais! Musculação é demais!❞"
+    },
+    {
+      "i": 209,
+      "id": "SEEN2500:15",
+      "en": "`Masato@❝Muscles wasshoi! Muscles wasshoi!❞",
+      "pt": "`Masato@❝Músculos wasshoi! Músculos wasshoi!❞"
+    },
+    {
+      "i": 281,
+      "id": "SEEN2500:16",
+      "en": "`Kud@❝It's a blood-boiling meat festival!❞",
+      "pt": "`Kud@❝É um festival de carne que faz sangrar!❞"
+    },
+    {
+      "i": 289,
+      "id": "SEEN2500:17",
+      "en": "I fooled around with Masato.",
+      "pt": "Eu brincava com o Masato."
+    },
+    {
+      "i": 297,
+      "id": "SEEN2500:18",
+      "en": "`Masato@❝Phew, that was fun.❞",
+      "pt": "`Masato@❝Ufa, foi divertido.❞"
+    },
+    {
+      "i": 298,
+      "id": "SEEN2500:19",
+      "en": "`Riki@❝Yep.❞",
+      "pt": "`Riki@❝É.❞"
+    },
+    {
+      "i": 322,
+      "id": "SEEN2500:20",
+      "en": "`Masato@❝Riki.❞",
+      "pt": "`Masato@❝Riki.❞"
+    },
+    {
+      "i": 323,
+      "id": "SEEN2500:21",
+      "en": "`Riki@❝What?❞",
+      "pt": "`Riki@❝O quê?❞"
+    },
+    {
+      "i": 324,
+      "id": "SEEN2500:22",
+      "en": "`Masato@❝I'll give this to you.❞",
+      "pt": "`Masato@❝Vou te dar isso.❞"
+    },
+    {
+      "i": 325,
+      "id": "SEEN2500:23",
+      "en": "He carefully passed me something.",
+      "pt": "Ele me passou algo com cuidado."
+    },
+    {
+      "i": 326,
+      "id": "SEEN2500:24",
+      "en": "What could it be...?",
+      "pt": "O que poderia ser...?"
+    },
+    {
+      "i": 381,
+      "id": "SEEN2500:25",
+      "en": "`Riki@❝Masato, did you forget it's Muscles Day today?❞",
+      "pt": "`Riki@❝Masato, você esqueceu que hoje é Dia dos Músculos?❞"
+    },
+    {
+      "i": 390,
+      "id": "SEEN2500:26",
+      "en": "`Masato@❝Say what!? I have no idea what you're talking about but I'm getting excited just hearing about it!❞",
+      "pt": "`Masato@❝Diga logo!? Não faço ideia do que você tá falando, mas já tô animado só de ouvir falar disso!❞"
+    },
+    {
+      "i": 391,
+      "id": "SEEN2500:27",
+      "en": "`Riki@❝The carnival... No, the Muscle Fest is about to start.❞",
+      "pt": "`Riki@❝O carnaval... Não, o Muscle Fest está prestes a começar.❞"
+    },
+    {
+      "i": 399,
+      "id": "SEEN2500:28",
+      "en": "`Masato@❝I have no clue what that means, but I'm all for it...❞",
+      "pt": "`Masato@❝Não faço ideia do que isso significa, mas eu tô totalmente a favor...❞"
+    },
+    {
+      "i": 400,
+      "id": "SEEN2500:29",
+      "en": "`Riki@❝Alright, let's get started...❞",
+      "pt": "`Riki@❝Tá bom, vamos começar...❞"
+    },
+    {
+      "i": 401,
+      "id": "SEEN2500:30",
+      "en": "`Riki@❝Haa! Still your anger, O great Muscle God!❞",
+      "pt": "`Riki@❝Haa! Ainda é a sua raiva, ó grande Deus dos Musculados!❞"
+    },
+    {
+      "i": 409,
+      "id": "SEEN2500:31",
+      "en": "`Masato@❝U, uwaaaa!❞",
+      "pt": "`Masato@❝U, uwaaaa!❞"
+    },
+    {
+      "i": 417,
+      "id": "SEEN2500:32",
+      "en": "`Kud@❝Wafuuu! It's so exhilarating!❞",
+      "pt": "`Kud@❝Wafu! Is tão emocionante!❞"
+    },
+    {
+      "i": 425,
+      "id": "SEEN2500:33",
+      "en": "I fooled around with Masato.",
+      "pt": "Eu brinquei com o Masato."
+    },
+    {
+      "i": 433,
+      "id": "SEEN2500:34",
+      "en": "`Masato@❝Phew, that was fun.❞",
+      "pt": "`Masato@❝Ufa, foi divertido.❞"
+    },
+    {
+      "i": 434,
+      "id": "SEEN2500:35",
+      "en": "`Riki@❝Yep.❞",
+      "pt": "`Riki@❝É.❞"
+    },
+    {
+      "i": 458,
+      "id": "SEEN2500:36",
+      "en": "`Masato@❝Riki.❞",
+      "pt": "`Masato@❝Riki.❞"
+    },
+    {
+      "i": 459,
+      "id": "SEEN2500:37",
+      "en": "`Riki@❝What?❞",
+      "pt": "`Riki@❝O quê?❞"
+    },
+    {
+      "i": 460,
+      "id": "SEEN2500:38",
+      "en": "`Masato@❝I'll give this to you.❞",
+      "pt": "`Masato@❝Vou te dar isso.❞"
+    },
+    {
+      "i": 461,
+      "id": "SEEN2500:39",
+      "en": "He carefully passed me something.",
+      "pt": "Ele passou algo para mim com cuidado."
+    },
+    {
+      "i": 462,
+      "id": "SEEN2500:40",
+      "en": "What could it be...?",
+      "pt": "Será que pode ser o quê...?"
+    },
+    {
+      "i": 517,
+      "id": "SEEN2500:41",
+      "en": "What should I do...",
+      "pt": "O que eu devo fazer..."
+    },
+    {
+      "i": 519,
+      "id": "SEEN2500:42",
+      "en": "I ran out of ideas to fool around with Masato...",
+      "pt": "Eu não tinha mais ideias para brincar com o Masato..."
+    },
+    {
+      "i": 527,
+      "id": "SEEN2500:43",
+      "en": "`Masato@❝What's wrong, Riki? Let's play.❞",
+      "pt": "`Masato@❝O que houve, Riki? Vamos jogar.❞"
+    },
+    {
+      "i": 528,
+      "id": "SEEN2500:44",
+      "en": "There he is waiting for me...",
+      "pt": "Aí está ele me esperando..."
+    },
+    {
+      "i": 529,
+      "id": "SEEN2500:45",
+      "en": "Ugh... What should I do? I'm pathetic...",
+      "pt": "Ugh... O que devo fazer? Sou patético..."
+    },
+    {
+      "i": 530,
+      "id": "SEEN2500:46",
+      "en": "Someone patted me on the shoulder.",
+      "pt": "Alguém deu um tapinha no meu ombro."
+    },
+    {
+      "i": 531,
+      "id": "SEEN2500:47",
+      "en": "Of course, it was Masato.",
+      "pt": "Claro, era o Masato."
+    },
+    {
+      "i": 540,
+      "id": "SEEN2500:48",
+      "en": "`Masato@❝You don't have to come up with anything new. Thank you for everything until now.❞",
+      "pt": "`Masato@❝Você não precisa inventar nada novo. Obrigado por tudo até agora.❞"
+    },
+    {
+      "i": 542,
+      "id": "SEEN2500:49",
+      "en": "`Riki@❝Masato...❞",
+      "pt": "`Riki@❝Masato...❞"
+    },
+    {
+      "i": 543,
+      "id": "SEEN2500:50",
+      "en": "`Masato@❝I'll be happy so long as you just say ❛muscles❜ for me.❞",
+      "pt": "`Masato@❝Ficarei feliz desde que você simplesmente diga ❛músculos❜ para mim.❞"
+    },
+    {
+      "i": 544,
+      "id": "SEEN2500:51",
+      "en": "`Masato@❝Alright, let's play.❞",
+      "pt": "`Masato@❝Tá bom, vamos jogar.❞"
+    },
+    {
+      "i": 546,
+      "id": "SEEN2500:52",
+      "en": "`Riki@❝Yeah.❞",
+      "pt": "`Riki@❝Sim.❞"
+    },
+    {
+      "i": 555,
+      "id": "SEEN2500:53",
+      "en": "`Masato@❝Alright, muscles, muscles!❞",
+      "pt": "`Masato@❝Tá bom, músculos, músculos!❞"
+    },
+    {
+      "i": 556,
+      "id": "SEEN2500:54",
+      "en": "`Riki@❝Yahoo, muscles, muscles!❞",
+      "pt": "`Riki@❝Yahoo, músculos, músculos!❞"
+    },
+    {
+      "i": 557,
+      "id": "SEEN2500:55",
+      "en": "`Masato@❝Muscles, muscles!❞",
+      "pt": "`Masato@❝Músculos, músculos!❞"
+    },
+    {
+      "i": 622,
+      "id": "SEEN2500:56",
+      "en": "I fooled around with Masato.",
+      "pt": "Eu brinquei com o Masato."
+    },
+    {
+      "i": 653,
+      "id": "SEEN2500:57",
+      "en": "`Masato@❝Phew, that was fun.❞",
+      "pt": "`Masato@❝Ufa, foi divertido.❞"
+    },
+    {
+      "i": 654,
+      "id": "SEEN2500:58",
+      "en": "`Riki@❝Yep.❞",
+      "pt": "`Riki@❝É.❞"
+    },
+    {
+      "i": 678,
+      "id": "SEEN2500:59",
+      "en": "`Masato@❝Riki.❞",
+      "pt": "`Masato@❝Riki.❞"
+    },
+    {
+      "i": 679,
+      "id": "SEEN2500:60",
+      "en": "`Riki@❝What?❞",
+      "pt": "`Riki@❝O quê?❞"
+    },
+    {
+      "i": 680,
+      "id": "SEEN2500:61",
+      "en": "`Masato@❝I'll give this to you.❞",
+      "pt": "`Masato@❝Vou te dar isso.❞"
+    },
+    {
+      "i": 681,
+      "id": "SEEN2500:62",
+      "en": "He carefully passed me something.",
+      "pt": "Ele passou algo para mim com cuidado."
+    },
+    {
+      "i": 682,
+      "id": "SEEN2500:63",
+      "en": "What could it be...?",
+      "pt": "O que pode ser...?"
+    },
+    {
+      "i": 744,
+      "id": "SEEN2500:64",
+      "en": "`Masato@❝Let's play, Riki.❞",
+      "pt": "`Masato@❝Vamos jogar, Riki.❞"
+    },
+    {
+      "i": 746,
+      "id": "SEEN2500:65",
+      "en": "`Riki@❝Yeah... But before that I want to tell you something.❞",
+      "pt": "`Riki@❝É... Mas antes disso, quero contar uma coisa para você.❞"
+    },
+    {
+      "i": 754,
+      "id": "SEEN2500:66",
+      "en": "`Masato@❝What are you being all formal about?❞",
+      "pt": "`Masato@❝Tá todo formal demais pra quê?❞"
+    },
+    {
+      "i": 755,
+      "id": "SEEN2500:67",
+      "en": "`Riki@❝I thought a lot during class... About muscle.❞",
+      "pt": "`Riki@❝Eu pensei muito durante a aula... Sobre músculo.❞"
+    },
+    {
+      "i": 763,
+      "id": "SEEN2500:68",
+      "en": "`Masato@❝Hoo.❞",
+      "pt": "`Masato@❝Huu.❞"
+    },
+    {
+      "i": 764,
+      "id": "SEEN2500:69",
+      "en": "`Riki@❝You usually just dismiss muscle as simply muscle, right? Even if you try and look at it from a different angle... all it is, is muscle.❞",
+      "pt": "`Riki@❝Você normalmente simplesmente ignora músculo como sendo só músculo, né? Mesmo que tente enxergar de um ângulo diferente... o que ele é, é músculo.❞"
+    },
+    {
+      "i": 772,
+      "id": "SEEN2500:70",
+      "en": "`Masato@❝That's right.❞",
+      "pt": "`Masato@❝Isso mesmo.❞"
+    },
+    {
+      "i": 773,
+      "id": "SEEN2500:71",
+      "en": "`Riki@❝Then, what about this... When the muscle is no longer anything but muscle, won't it be... solid muscle.❞",
+      "pt": "`Riki@❝Então, e quanto a isso... Quando o músculo não for mais nada além de músculo, não será... músculo sólido?❞"
+    },
+    {
+      "i": 774,
+      "id": "SEEN2500:72",
+      "en": "`Masato@❝Yeah... Maybe.❞",
+      "pt": "`Masato@❝É... Talvez.❞"
+    },
+    {
+      "i": 775,
+      "id": "SEEN2500:73",
+      "en": "`Riki@❝So, Masato. What I'm trying to say is that your muscle... is that kind of muscle. Solid muscle.❞",
+      "pt": "`Riki@❝Então, Masato. O que eu tô tentando dizer é que o seu músculo... é esse tipo de músculo. Músculo sólido.❞"
+    },
+    {
+      "i": 783,
+      "id": "SEEN2500:74",
+      "en": "`Masato@❝Haha... Hold on, are you sure you're not just trying to flatter me?❞",
+      "pt": "`Masato@❝Haha... Espera aí, você tem certeza de que não está só tentando me elogiar?❞"
+    },
+    {
+      "i": 784,
+      "id": "SEEN2500:75",
+      "en": "`Riki@❝This is no flattery, I'm only trying to establish a Muscle Theory here.❞",
+      "pt": "`Riki@❝Isso não é lisonja, estou apenas tentando estabelecer uma Teoria do Músculo aqui.❞"
+    },
+    {
+      "i": 786,
+      "id": "SEEN2500:76",
+      "en": "`Riki@❝Alright, let me play with your muscles today too. I need to pay my respects, so to say.❞",
+      "pt": "`Riki@❝Tá bom, hoje eu vou brincar com seus músculos também. Preciso prestar homenagem a eles, por assim dizer.❞"
+    },
+    {
+      "i": 795,
+      "id": "SEEN2500:77",
+      "en": "`Masato@❝Alright bring it on, muscles, muscles!❞",
+      "pt": "`Masato@❝Tá bom, vai com tudo, músculos, músculos!❞"
+    },
+    {
+      "i": 796,
+      "id": "SEEN2500:78",
+      "en": "`Riki@❝Yahoo, muscles, muscles!❞",
+      "pt": "`Riki@❝Yahoo, músculos, músculos!❞"
+    },
+    {
+      "i": 797,
+      "id": "SEEN2500:79",
+      "en": "`Masato@❝Muscles, muscles!❞",
+      "pt": "`Masato@❝Músculos, músculos!❞"
+    },
+    {
+      "i": 862,
+      "id": "SEEN2500:80",
+      "en": "I fooled around with Masato.",
+      "pt": "Eu brinquei com o Masato."
+    },
+    {
+      "i": 893,
+      "id": "SEEN2500:81",
+      "en": "`Masato@❝Phew, that was fun.❞",
+      "pt": "`Masato@❝Ufa, isso foi divertido.❞"
+    },
+    {
+      "i": 894,
+      "id": "SEEN2500:82",
+      "en": "`Riki@❝Yep.❞",
+      "pt": "`Riki@❝Isso aí.❞"
+    },
+    {
+      "i": 918,
+      "id": "SEEN2500:83",
+      "en": "`Masato@❝Riki.❞",
+      "pt": "`Masato@❝Riki.❞"
+    },
+    {
+      "i": 919,
+      "id": "SEEN2500:84",
+      "en": "`Riki@❝What?❞",
+      "pt": "`Riki@❝O quê?❞"
+    },
+    {
+      "i": 920,
+      "id": "SEEN2500:85",
+      "en": "`Masato@❝I'll give this to you.❞",
+      "pt": "`Masato@❝Vou te dar isso.❞"
+    },
+    {
+      "i": 921,
+      "id": "SEEN2500:86",
+      "en": "He carefully passed me something.",
+      "pt": "Ele passou algo para mim com cuidado."
+    },
+    {
+      "i": 922,
+      "id": "SEEN2500:87",
+      "en": "What could it be...?",
+      "pt": "O que poderia ser...?"
+    },
+    {
+      "i": 983,
+      "id": "SEEN2500:88",
+      "en": "`Masato@❝Let's play, Riki.❞",
+      "pt": "`Masato@❝Vamos jogar, Riki.❞"
+    },
+    {
+      "i": 984,
+      "id": "SEEN2500:89",
+      "en": "`Riki@❝Yeah... I gotta hand it to you, your muscles sure are something, Masato. I'm afraid to even touch them now. Oh, in a good sense of course.❞",
+      "pt": "`Riki@❝É... Tenho que admitir que seus músculos são mesmo impressionantes, Masato. Agora eu até tenho medo de tocá-los. Ah, claro, em um sentido positivo.❞"
+    },
+    {
+      "i": 993,
+      "id": "SEEN2500:90",
+      "en": "`Masato@❝Come on, you're praising me too much, stop that.❞",
+      "pt": "`Masato@❝Anda, você tá me elogiando demais, pare com isso.❞"
+    },
+    {
+      "i": 995,
+      "id": "SEEN2500:91",
+      "en": "`Riki@❝Who knows, maybe your muscles... could start a muscle revolution?❞",
+      "pt": "`Riki@❝Quem sabe, talvez seus músculos... possam dar início a uma revolução muscular?❞"
+    },
+    {
+      "i": 1003,
+      "id": "SEEN2500:92",
+      "en": "`Masato@❝Nah, that's too much even for me...❞",
+      "pt": "`Masato@❝Não, isso é demais até para mim...❞"
+    },
+    {
+      "i": 1004,
+      "id": "SEEN2500:93",
+      "en": "`Riki@❝No, I'm sure it's not completely impossible.❞",
+      "pt": "`Riki@❝Não, tenho certeza de que não é completamente impossível.❞"
+    },
+    {
+      "i": 1012,
+      "id": "SEEN2500:94",
+      "en": "`Masato@❝Even if it were possible, that's not how I want to make a name for myself in the annals of history.❞",
+      "pt": "`Masato@❝Mesmo que fosse possível, não é assim que eu quero me tornar famoso nos anais da história.❞"
+    },
+    {
+      "i": 1013,
+      "id": "SEEN2500:95",
+      "en": "`Riki@❝I see...❞",
+      "pt": "`Riki@❝Entendi...❞"
+    },
+    {
+      "i": 1014,
+      "id": "SEEN2500:96",
+      "en": "`Riki@❝If you don't want to, then forget I said anything.❞",
+      "pt": "`Riki@❝Se você não quiser, então esqueça que eu disse alguma coisa.❞"
+    },
+    {
+      "i": 1015,
+      "id": "SEEN2500:97",
+      "en": "`Riki@❝It's a shame though.❞",
+      "pt": "`Riki@❝Mas é uma pena, ainda assim.❞"
+    },
+    {
+      "i": 1017,
+      "id": "SEEN2500:98",
+      "en": "`Riki@❝Anyway, let's get it started.❞",
+      "pt": "`Riki@❝De qualquer forma, vamos começar.❞"
+    },
+    {
+      "i": 1019,
+      "id": "SEEN2500:99",
+      "en": "`Riki@❝Yahoo, muscles, muscles!❞",
+      "pt": "`Riki@❝Yahoo, músculos, músculos!❞"
+    },
+    {
+      "i": 1020,
+      "id": "SEEN2500:100",
+      "en": "`Masato@❝Muscles, muscles!❞",
+      "pt": "`Masato@❝Músculos, músculos!❞"
+    },
+    {
+      "i": 1085,
+      "id": "SEEN2500:101",
+      "en": "I fooled around with Masato.",
+      "pt": "Eu brinquei com o Masato."
+    },
+    {
+      "i": 1116,
+      "id": "SEEN2500:102",
+      "en": "`Masato@❝Phew, that was fun.❞",
+      "pt": "`Masato@❝Ufa, foi divertido.❞"
+    },
+    {
+      "i": 1117,
+      "id": "SEEN2500:103",
+      "en": "`Riki@❝Yep.❞",
+      "pt": "`Riki@❝É.❞"
+    },
+    {
+      "i": 1141,
+      "id": "SEEN2500:104",
+      "en": "`Masato@❝Riki.❞",
+      "pt": "`Masato@❝Riki.❞"
+    },
+    {
+      "i": 1142,
+      "id": "SEEN2500:105",
+      "en": "`Riki@❝What?❞",
+      "pt": "`Riki@❝O quê?❞"
+    },
+    {
+      "i": 1143,
+      "id": "SEEN2500:106",
+      "en": "`Masato@❝I'll give this to you.❞",
+      "pt": "`Masato@❝Vou te dar isso.❞"
+    },
+    {
+      "i": 1144,
+      "id": "SEEN2500:107",
+      "en": "He carefully passed me something.",
+      "pt": "Ele me passou algo com cuidado."
+    },
+    {
+      "i": 1145,
+      "id": "SEEN2500:108",
+      "en": "What could it be...?",
+      "pt": "O que poderia ser...?"
+    },
+    {
+      "i": 1206,
+      "id": "SEEN2500:109",
+      "en": "`Masato@❝Let's play, Riki.❞",
+      "pt": "`Masato@❝Vamos jogar, Riki.❞"
+    },
+    {
+      "i": 1207,
+      "id": "SEEN2500:110",
+      "en": "`Riki@❝Okay, but, Masato... I'd like to propose something, how about we try and play with MY muscles?❞",
+      "pt": "`Riki@❝Tá bom, mas, Masato... eu gostaria de propor algo: que tal tentarmos brincar com MEUS músculos?❞"
+    },
+    {
+      "i": 1215,
+      "id": "SEEN2500:111",
+      "en": "`Masato@❝Where does this confidence come from... Did you even have any muscles?❞",
+      "pt": "`Masato@❝De onde vem essa confiança... Você sequer tinha músculos?❞"
+    },
+    {
+      "i": 1216,
+      "id": "SEEN2500:112",
+      "en": "`Riki@❝Are you sure you can tell without even looking?❞",
+      "pt": "`Riki@❝Tem certeza de que consegue dizer sem nem olhar?❞"
+    },
+    {
+      "i": 1224,
+      "id": "SEEN2500:113",
+      "en": "`Masato@❝Hoo... Alright, let me see.❞",
+      "pt": "`Masato@❝Hoo... Tá bom, vou ver.❞"
+    },
+    {
+      "i": 1225,
+      "id": "SEEN2500:114",
+      "en": "`Riki@❝Okay, I'm going to undress now.❞",
+      "pt": "`Riki@❝Tá bom, agora vou tirar a roupa.❞"
+    },
+    {
+      "i": 1256,
+      "id": "SEEN2500:115",
+      "en": "`Masato@❝Forgive me, Riki. I shouldn't have made fun of your muscles...❞",
+      "pt": "`Masato@❝Perdoe-me, Riki. Eu não deveria ter brincado dos seus músculos...❞"
+    },
+    {
+      "i": 1257,
+      "id": "SEEN2500:116",
+      "en": "`Masato@❝You're slim, but... You do have wonderful muscles...❞",
+      "pt": "`Masato@❝Você é magro, mas... Você realmente tem músculos maravilhosos...❞"
+    },
+    {
+      "i": 1258,
+      "id": "SEEN2500:117",
+      "en": "`Riki@❝I suppose. I've been secretly working out during P.E. classes.❞",
+      "pt": "`Riki@❝Acho que sim. Eu venho treinando secretamente durante as aulas de educação física.❞"
+    },
+    {
+      "i": 1259,
+      "id": "SEEN2500:118",
+      "en": "`Riki@❝But of course, I can't even hold a candle to you.❞",
+      "pt": "`Riki@❝Mas claro, eu nem posso competir com você.❞"
+    },
+    {
+      "i": 1267,
+      "id": "SEEN2500:119",
+      "en": "`Masato@❝No, no, that's quite impressive in its own way...❞",
+      "pt": "`Masato@❝Não, não, isso é bastante impressionante à sua própria maneira...❞"
+    },
+    {
+      "i": 1268,
+      "id": "SEEN2500:120",
+      "en": "`Riki@❝Thank you, Masato.❞",
+      "pt": "`Riki@❝Obrigado, Masato.❞"
+    },
+    {
+      "i": 1269,
+      "id": "SEEN2500:121",
+      "en": "`Riki@❝But please don't look at me too much. I was the one who brought it up, but it's still kinda embarrassing.❞",
+      "pt": "`Riki@❝Mas por favor, não fique olhando para mim demais. Fui eu que mencionou isso, mas ainda é meio constrangedor.❞"
+    },
+    {
+      "i": 1270,
+      "id": "SEEN2500:122",
+      "en": "`Masato@❝Okay...❞",
+      "pt": "`Masato@❝Tá bom...❞"
+    },
+    {
+      "i": 1279,
+      "id": "SEEN2500:123",
+      "en": "`Masato@❝Alright, let's play. I'll start this time.❞",
+      "pt": "`Masato@❝Tá bom, vamos jogar. Dessa vez eu começo.❞"
+    },
+    {
+      "i": 1281,
+      "id": "SEEN2500:124",
+      "en": "`Masato@❝Yahoo, muscles, muscles!❞",
+      "pt": "`Masato@❝Yahoo, músculos, músculos!❞"
+    },
+    {
+      "i": 1346,
+      "id": "SEEN2500:125",
+      "en": "`Riki@❝Muscles, muscles!❞",
+      "pt": "`Riki@❝Músculos, músculos!❞"
+    },
+    {
+      "i": 1347,
+      "id": "SEEN2500:126",
+      "en": "I fooled around with Masato.",
+      "pt": "Eu brinquei com o Masato."
+    },
+    {
+      "i": 1378,
+      "id": "SEEN2500:127",
+      "en": "`Masato@❝Phew, that was fun.❞",
+      "pt": "`Masato@❝Ufa, foi divertido.❞"
+    },
+    {
+      "i": 1379,
+      "id": "SEEN2500:128",
+      "en": "`Riki@❝Yep.❞",
+      "pt": "`Riki@❝É.❞"
+    },
+    {
+      "i": 1403,
+      "id": "SEEN2500:129",
+      "en": "`Masato@❝Riki.❞",
+      "pt": "`Masato@❝Riki.❞"
+    },
+    {
+      "i": 1404,
+      "id": "SEEN2500:130",
+      "en": "`Riki@❝What?❞",
+      "pt": "`Riki@❝O quê?❞"
+    },
+    {
+      "i": 1405,
+      "id": "SEEN2500:131",
+      "en": "`Masato@❝I'll give this to you.❞",
+      "pt": "`Masato@❝Vou te dar isso.❞"
+    },
+    {
+      "i": 1406,
+      "id": "SEEN2500:132",
+      "en": "He carefully passed me something.",
+      "pt": "Ele passou algo para mim com cuidado."
+    },
+    {
+      "i": 1407,
+      "id": "SEEN2500:133",
+      "en": "What could it be...?",
+      "pt": "O que poderia ser...?"
+    }
+  ]
+}

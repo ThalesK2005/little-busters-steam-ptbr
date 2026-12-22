@@ -1,0 +1,917 @@
+{
+  "script": "SEEN2814",
+  "entries": [
+    {
+      "i": 569,
+      "id": "SEEN2814:1",
+      "en": "So there were only enemies in this room...",
+      "pt": "Então só havia inimigos nesse quarto..."
+    },
+    {
+      "i": 570,
+      "id": "SEEN2814:2",
+      "en": "So it was not supposed to be in the same room, huh?",
+      "pt": "Então não era para estar no mesmo cômodo, né?"
+    },
+    {
+      "i": 580,
+      "id": "SEEN2814:3",
+      "en": "I heard the sound of something cutting through the air.",
+      "pt": "Ouvi o som de algo cortando o ar."
+    },
+    {
+      "i": 589,
+      "id": "SEEN2814:4",
+      "en": "A second later, my upper body slid off and hung in the air for a second.",
+      "pt": "Em um segundo, meu corpo superior escorregou e ficou pendurado no ar por um instante."
+    },
+    {
+      "i": 590,
+      "id": "SEEN2814:5",
+      "en": "Was this for real...?",
+      "pt": "Isso foi de verdade...?"
+    },
+    {
+      "i": 591,
+      "id": "SEEN2814:6",
+      "en": "I had only just started...",
+      "pt": "Eu só tinha acabado de começar..."
+    },
+    {
+      "i": 595,
+      "id": "SEEN2814:7",
+      "en": "Hold on. Wasn't this the trap ro-...",
+      "pt": "Espera. Não era essa a armadilha que..."
+    },
+    {
+      "i": 596,
+      "id": "SEEN2814:8",
+      "en": "*Slaaaaash!!*",
+      "pt": "*Slaaaaash!!*"
+    },
+    {
+      "i": 606,
+      "id": "SEEN2814:9",
+      "en": "I was so stupid...",
+      "pt": "Eu fui tão idiota..."
+    },
+    {
+      "i": 609,
+      "id": "SEEN2814:10",
+      "en": "Like scythes could do me in!",
+      "pt": "Como as foices poderiam me matar!"
+    },
+    {
+      "i": 611,
+      "id": "SEEN2814:11",
+      "en": "`Saya@❝Come on, bring it!!❞",
+      "pt": "`Saya@❝Vamos lá, dá prazer!!❞"
+    },
+    {
+      "i": 612,
+      "id": "SEEN2814:12",
+      "en": "*Slaaaaash!!*",
+      "pt": "*Slaaaaash!!*"
+    },
+    {
+      "i": 622,
+      "id": "SEEN2814:13",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 686,
+      "id": "SEEN2814:14",
+      "en": "There was a stone statue sitting in the room waiting for us.",
+      "pt": "Havia uma estátua de pedra sentada no quarto, esperando por nós."
+    },
+    {
+      "i": 689,
+      "id": "SEEN2814:15",
+      "en": "`Saya@❝A statue, huh?❞",
+      "pt": "`Saya@❝Uma estátua, hein?❞"
+    },
+    {
+      "i": 692,
+      "id": "SEEN2814:16",
+      "en": "`Saya@❝A statue!?❞",
+      "pt": "`Saya@❝Uma estátua!?❞"
+    },
+    {
+      "i": 693,
+      "id": "SEEN2814:17",
+      "en": "There was something like that this close to the entrance?",
+      "pt": "Tinha algo assim bem perto da entrada?"
+    },
+    {
+      "i": 694,
+      "id": "SEEN2814:18",
+      "en": "I was being underestimated...",
+      "pt": "Eu estava sendo subestimado..."
+    },
+    {
+      "i": 702,
+      "id": "SEEN2814:19",
+      "en": "`Riki@❝What's that doing here?❞",
+      "pt": "`Riki@❝O que está fazendo aqui?❞"
+    },
+    {
+      "i": 703,
+      "id": "SEEN2814:20",
+      "en": "`Saya@❝It's probably here to stop us from advancing.❞",
+      "pt": "`Saya@❝Provavelmente está aqui para nos impedir de avançar.❞"
+    },
+    {
+      "i": 704,
+      "id": "SEEN2814:21",
+      "en": "It had legs unlike ❛my version.❜",
+      "pt": "Ela tinha pernas diferentes da minha versão."
+    },
+    {
+      "i": 714,
+      "id": "SEEN2814:22",
+      "en": "`Riki@❝It moved!❞",
+      "pt": "`Riki@❝Ele se mexeu!❞"
+    },
+    {
+      "i": 717,
+      "id": "SEEN2814:23",
+      "en": "The giant statue shook from side to side.",
+      "pt": "A estátua gigante tremia de lado a lado."
+    },
+    {
+      "i": 730,
+      "id": "SEEN2814:24",
+      "en": "It made a groaning sound as it lifted one leg and took a step.",
+      "pt": "Ele emitiu um ruído de grunhido ao levantar uma perna e dar um passo."
+    },
+    {
+      "i": 738,
+      "id": "SEEN2814:25",
+      "en": "`Riki@❝It's moving...❞",
+      "pt": "`Riki@❝Está se movendo...❞"
+    },
+    {
+      "i": 739,
+      "id": "SEEN2814:26",
+      "en": "`Saya@❝I don't think we can just force our way through...❞",
+      "pt": "`Saya@❝Acho que não podemos simplesmente forçar o caminho para passar por aí...❞"
+    },
+    {
+      "i": 742,
+      "id": "SEEN2814:27",
+      "en": "How were we supposed to fight this thing?",
+      "pt": "Como é que íamos lutar contra essa coisa?"
+    },
+    {
+      "i": 743,
+      "id": "SEEN2814:28",
+      "en": "It wasn't like we could play a silly game like hit-and-cover rock-paper-scissors with it.",
+      "pt": "Não era como se pudéssemos jogar um jogo bobo tipo xadrez, papel e tesoura, atingindo e cobrindo com aquilo."
+    },
+    {
+      "i": 745,
+      "id": "SEEN2814:29",
+      "en": "There was a sound of something bending under pressure.",
+      "pt": "Houve um som de algo dobrando sob pressão."
+    },
+    {
+      "i": 746,
+      "id": "SEEN2814:30",
+      "en": "The wall?",
+      "pt": "A parede?"
+    },
+    {
+      "i": 755,
+      "id": "SEEN2814:31",
+      "en": "`Riki@❝It moved!❞",
+      "pt": "`Riki@❝Ele se moveu!❞"
+    },
+    {
+      "i": 756,
+      "id": "SEEN2814:32",
+      "en": "`Saya@❝Eh?❞",
+      "pt": "`Saya@❝Hã?❞"
+    },
+    {
+      "i": 766,
+      "id": "SEEN2814:33",
+      "en": "When I looked back to the statue, it was shaking from side to side.",
+      "pt": "Quando olhei de volta para a estátua, ela estava tremendo de lado a lado."
+    },
+    {
+      "i": 767,
+      "id": "SEEN2814:34",
+      "en": "`Saya@❝No way...❞",
+      "pt": "`Saya@❝De jeito nenhum...❞"
+    },
+    {
+      "i": 779,
+      "id": "SEEN2814:35",
+      "en": "It made a groaning sound as it lifted one leg and took a step.",
+      "pt": "Ele emitiu um som de gemido enquanto levantava uma perna e dava um passo."
+    },
+    {
+      "i": 787,
+      "id": "SEEN2814:36",
+      "en": "`Riki@❝It's moving...❞",
+      "pt": "`Riki@❝Está se movendo...❞"
+    },
+    {
+      "i": 788,
+      "id": "SEEN2814:37",
+      "en": "`Saya@❝Ahaha... a straight-up battle of strength, is it?❞",
+      "pt": "`Saya@❝Ahaha... uma verdadeira batalha de força, né?❞"
+    },
+    {
+      "i": 797,
+      "id": "SEEN2814:38",
+      "en": "Right. A sword. I looked around for a sword...",
+      "pt": "Certo. Uma espada. Eu olhei ao redor em busca de uma espada..."
+    },
+    {
+      "i": 798,
+      "id": "SEEN2814:39",
+      "en": "Where would one be?",
+      "pt": "Onde ficaria alguém?"
+    },
+    {
+      "i": 799,
+      "id": "SEEN2814:40",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 800,
+      "id": "SEEN2814:41",
+      "en": "Where did Riki-kun find it?",
+      "pt": "Riki-kun encontrou isso onde?"
+    },
+    {
+      "i": 801,
+      "id": "SEEN2814:42",
+      "en": "It would be pointless to ask him now...",
+      "pt": "Agora seria inútil perguntar a ele..."
+    },
+    {
+      "i": 805,
+      "id": "SEEN2814:43",
+      "en": "Crap, this wasn't the time to be looking around.",
+      "pt": "Merda, não era hora de estar procurando por aí."
+    },
+    {
+      "i": 806,
+      "id": "SEEN2814:44",
+      "en": "Maybe Riki-kun was the only one who could find the sword.",
+      "pt": "Talvez Riki-kun fosse o único que conseguia encontrar a espada."
+    },
+    {
+      "i": 807,
+      "id": "SEEN2814:45",
+      "en": "...If so, I needed to buy him time.",
+      "pt": "...Se for isso, eu precisava ganhar tempo para ele."
+    },
+    {
+      "i": 817,
+      "id": "SEEN2814:46",
+      "en": "`Riki@❝You're going to fight it?❞",
+      "pt": "`Riki@❝Você vai lutar contra isso?❞"
+    },
+    {
+      "i": 818,
+      "id": "SEEN2814:47",
+      "en": "`Saya@❝Looks that way.❞",
+      "pt": "`Saya@❝Parece que sim.❞"
+    },
+    {
+      "i": 826,
+      "id": "SEEN2814:48",
+      "en": "`Riki@❝So you have something that would be effective against a block of stone?❞",
+      "pt": "`Riki@❝Então você tem algo que seria eficaz contra um bloco de pedra?❞"
+    },
+    {
+      "i": 830,
+      "id": "SEEN2814:49",
+      "en": "*Thud*.",
+      "pt": "*Estrondo*."
+    },
+    {
+      "i": 831,
+      "id": "SEEN2814:50",
+      "en": "`Saya@❝Well, it looks like bullets won't work.❞",
+      "pt": "`Saya@❝Bem, parece que balas não vão funcionar.❞"
+    },
+    {
+      "i": 835,
+      "id": "SEEN2814:51",
+      "en": "*Thud*.",
+      "pt": "*Thud*."
+    },
+    {
+      "i": 843,
+      "id": "SEEN2814:52",
+      "en": "`Riki@❝Aah, it's coming this way!❞",
+      "pt": "`Riki@❝Ah, ele está vindo por aqui!❞"
+    },
+    {
+      "i": 863,
+      "id": "SEEN2814:53",
+      "en": "*Thud*.",
+      "pt": "*Thud*."
+    },
+    {
+      "i": 864,
+      "id": "SEEN2814:54",
+      "en": "The statue advanced toward me.",
+      "pt": "A estátua avançou em minha direção."
+    },
+    {
+      "i": 865,
+      "id": "SEEN2814:55",
+      "en": "`Saya@❝Riki-kun, go around it and hide directly opposite me.❞",
+      "pt": "`Saya@❝Riki-kun, rodeie ao redor e esconda-se bem em frente a mim.❞"
+    },
+    {
+      "i": 878,
+      "id": "SEEN2814:56",
+      "en": "`Riki@❝What about you!?❞",
+      "pt": "`Riki@❝E você, então?!❞"
+    },
+    {
+      "i": 879,
+      "id": "SEEN2814:57",
+      "en": "`Saya@❝If I don't fight, who will...?❞",
+      "pt": "`Saya@❝Se eu não lutar, quem vai...?❞"
+    },
+    {
+      "i": 887,
+      "id": "SEEN2814:58",
+      "en": "`Riki@❝We can fight together!❞",
+      "pt": "`Riki@❝Podemos lutar juntos!❞"
+    },
+    {
+      "i": 888,
+      "id": "SEEN2814:59",
+      "en": "`Saya@❝You're just a hindrance. Get out of the way...❞",
+      "pt": "`Saya@❝Você é só um obstáculo. Sai do caminho...❞"
+    },
+    {
+      "i": 896,
+      "id": "SEEN2814:60",
+      "en": "`Riki@❝But it's too dangerous to fight it alone!❞",
+      "pt": "`Riki@❝Mas é muito perigoso lutar contra isso sozinho!❞"
+    },
+    {
+      "i": 897,
+      "id": "SEEN2814:61",
+      "en": "`Saya@❝I'm not an amateur. I won't go down that easily.❞",
+      "pt": "`Saya@❝Eu não sou um amador. Não vou cair tão facilmente.❞"
+    },
+    {
+      "i": 909,
+      "id": "SEEN2814:62",
+      "en": "It raised its arm high.",
+      "pt": "Ele levantou o braço bem alto."
+    },
+    {
+      "i": 910,
+      "id": "SEEN2814:63",
+      "en": "Then brought it crashing down.",
+      "pt": "Então o derrubei com força."
+    },
+    {
+      "i": 924,
+      "id": "SEEN2814:64",
+      "en": "*Bam!*",
+      "pt": "*Bam!*"
+    },
+    {
+      "i": 946,
+      "id": "SEEN2814:65",
+      "en": "I dodged to the side, but the shockwave from it slamming the floor knocked me over.",
+      "pt": "Eu me afastei para o lado, mas a onda de choque do impacto no chão me derrubou."
+    },
+    {
+      "i": 954,
+      "id": "SEEN2814:66",
+      "en": "`Riki@❝Saya-san!❞",
+      "pt": "`Riki@❝Saya-san!❞"
+    },
+    {
+      "i": 955,
+      "id": "SEEN2814:67",
+      "en": "`Saya@❝I told you to shut up.❞",
+      "pt": "`Saya@❝Eu te disse para calar a boca.❞"
+    },
+    {
+      "i": 967,
+      "id": "SEEN2814:68",
+      "en": "I grabbed my gun, aimed at its forehead, and fired a number of rounds.",
+      "pt": "Peguei minha arma, apontei-a para o fronto dela e disparei várias balas."
+    },
+    {
+      "i": 986,
+      "id": "SEEN2814:69",
+      "en": "It did little more than scratch it.",
+      "pt": "Isso mal fez mais do que arranhar."
+    },
+    {
+      "i": 994,
+      "id": "SEEN2814:70",
+      "en": "*Bam!*",
+      "pt": "*Bam!*"
+    },
+    {
+      "i": 995,
+      "id": "SEEN2814:71",
+      "en": "It immediately turned toward me and brought its hand down.",
+      "pt": "Ele imediatamente se virou para mim e baixou a mão."
+    },
+    {
+      "i": 997,
+      "id": "SEEN2814:72",
+      "en": "With this, my only choice would be to jump straight at him!",
+      "pt": "Com isso, minha única escolha seria pular direto em cima dele!"
+    },
+    {
+      "i": 1003,
+      "id": "SEEN2814:73",
+      "en": "Counter with your gun$dJump back",
+      "pt": "Contra-ataque com sua arma$dRecuperei"
+    },
+    {
+      "i": 1037,
+      "id": "SEEN2814:74",
+      "en": "*Bam*bam*bam*bam*bam!*",
+      "pt": "*Bam*bam*bam*bam*bam!*"
+    },
+    {
+      "i": 1038,
+      "id": "SEEN2814:75",
+      "en": "It only scratched his fist.",
+      "pt": "Isso só arranhou o punho dele."
+    },
+    {
+      "i": 1039,
+      "id": "SEEN2814:76",
+      "en": "I wasn't going to make it in time...",
+      "pt": "Eu não ia conseguir chegar a tempo..."
+    },
+    {
+      "i": 1047,
+      "id": "SEEN2814:77",
+      "en": "*Squish.*",
+      "pt": "*Squish.*"
+    },
+    {
+      "i": 1057,
+      "id": "SEEN2814:78",
+      "en": "I was crushed to death.",
+      "pt": "Eu fui esmagado até a morte."
+    },
+    {
+      "i": 1112,
+      "id": "SEEN2814:79",
+      "en": "I jump back, but...",
+      "pt": "Eu pulo para trás, mas..."
+    },
+    {
+      "i": 1128,
+      "id": "SEEN2814:80",
+      "en": "*Bam!*",
+      "pt": "*Bam!*"
+    },
+    {
+      "i": 1129,
+      "id": "SEEN2814:81",
+      "en": "After hitting the floor, it swept sideways toward me.",
+      "pt": "Depois de bater no chão, ele avançou para o lado em minha direção."
+    },
+    {
+      "i": 1160,
+      "id": "SEEN2814:82",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 1161,
+      "id": "SEEN2814:83",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 1192,
+      "id": "SEEN2814:84",
+      "en": "I ducked and dove toward its chest.",
+      "pt": "Eu me agachei e mergulhei em direção ao peito dele."
+    },
+    {
+      "i": 1193,
+      "id": "SEEN2814:85",
+      "en": "Without delay, I turned toward the joint of the arm and fired.",
+      "pt": "Sem demora, virei-me em direção à articulação do braço e atirei."
+    },
+    {
+      "i": 1206,
+      "id": "SEEN2814:86",
+      "en": "*Bang!*",
+      "pt": "*Bang!*"
+    },
+    {
+      "i": 1207,
+      "id": "SEEN2814:87",
+      "en": "Same as before, it merely scratched the surface.",
+      "pt": "Assim como antes, ele apenas esbarrou na superfície."
+    },
+    {
+      "i": 1208,
+      "id": "SEEN2814:88",
+      "en": "Shit...",
+      "pt": "Merda..."
+    },
+    {
+      "i": 1209,
+      "id": "SEEN2814:89",
+      "en": "`Riki@❝Saya-san, I'll get him!❞",
+      "pt": "`Riki@❝Saya-san, eu vou pegar ele!❞"
+    },
+    {
+      "i": 1210,
+      "id": "SEEN2814:90",
+      "en": "It was Riki-kun's voice.",
+      "pt": "Era a voz de Riki-kun."
+    },
+    {
+      "i": 1211,
+      "id": "SEEN2814:91",
+      "en": "I swept the room for him and saw him standing behind the statue wielding a sword.",
+      "pt": "Eu varrii o quarto em busca dele e o vi parado atrás da estátua, brandindo uma espada."
+    },
+    {
+      "i": 1219,
+      "id": "SEEN2814:92",
+      "en": "`Saya@❝Where'd you find that!?❞",
+      "pt": "`Saya@❝Você encontrou isso onde?!❞"
+    },
+    {
+      "i": 1227,
+      "id": "SEEN2814:93",
+      "en": "`Riki@❝It was just lying there.❞",
+      "pt": "`Riki@❝Ele estava apenas deitado ali.❞"
+    },
+    {
+      "i": 1228,
+      "id": "SEEN2814:94",
+      "en": "Well, fighting with that was the right choice.",
+      "pt": "Bem, lutar com aquilo foi a escolha certa."
+    },
+    {
+      "i": 1230,
+      "id": "SEEN2814:95",
+      "en": "Alright.",
+      "pt": "Tá bom."
+    },
+    {
+      "i": 1237,
+      "id": "SEEN2814:96",
+      "en": "`Saya@❝Let me borrow it! Woah!❞",
+      "pt": "`Saya@❝Deixe que eu pegue emprestado! Uau!❞"
+    },
+    {
+      "i": 1246,
+      "id": "SEEN2814:97",
+      "en": "I was about to get a face full of statue.",
+      "pt": "Eu estava prestes a levar um rosto cheio de estátua."
+    },
+    {
+      "i": 1247,
+      "id": "SEEN2814:98",
+      "en": "I escaped around its flank.",
+      "pt": "Eu escapei pela lateral."
+    },
+    {
+      "i": 1248,
+      "id": "SEEN2814:99",
+      "en": "`Saya@❝Riki-kun, give me the sword!❞",
+      "pt": "`Saya@❝Riki-kun, me dê a espada!❞"
+    },
+    {
+      "i": 1256,
+      "id": "SEEN2814:100",
+      "en": "`Riki@❝No, you run!❞",
+      "pt": "`Riki@❝Não, você corre!❞"
+    },
+    {
+      "i": 1257,
+      "id": "SEEN2814:101",
+      "en": "`Saya@❝You're the one who should be running! Now give me the sword, you idiot!❞",
+      "pt": "`Saya@❝Você é quem deveria estar correndo! Agora me dá a espada, idiota!❞"
+    },
+    {
+      "i": 1265,
+      "id": "SEEN2814:102",
+      "en": "`Riki@❝Watch out!❞",
+      "pt": "`Riki@❝Cuidado!❞"
+    },
+    {
+      "i": 1287,
+      "id": "SEEN2814:103",
+      "en": "*Bam!*",
+      "pt": "*Bam!*"
+    },
+    {
+      "i": 1304,
+      "id": "SEEN2814:104",
+      "en": "I crouched, and a stone arm immediately passed overhead.",
+      "pt": "Eu me agachei, e um braço de pedra passou imediatamente por cima da minha cabeça."
+    },
+    {
+      "i": 1306,
+      "id": "SEEN2814:105",
+      "en": "Shit, the sword will have to wait.",
+      "pt": "Merda, acho que vou ter que esperar pelo espada."
+    },
+    {
+      "i": 1309,
+      "id": "SEEN2814:106",
+      "en": "Get the sword$dClimb the statue",
+      "pt": "Pegue a espada$dSuba na estátua"
+    },
+    {
+      "i": 1311,
+      "id": "SEEN2814:107",
+      "en": "`Saya@❝Give me the sword! If you don't, I'll knock you out and take it!❞",
+      "pt": "`Saya@❝Dê-me a espada! Se você não fizer isso, vou te derrubar e pegá-la!❞"
+    },
+    {
+      "i": 1324,
+      "id": "SEEN2814:108",
+      "en": "`Riki@❝Okay, I'm gonna throw it...❞",
+      "pt": "`Riki@❝Tá bom, vou jogar a espada...❞"
+    },
+    {
+      "i": 1325,
+      "id": "SEEN2814:109",
+      "en": "My threat worked.",
+      "pt": "A minha ameaça funcionou."
+    },
+    {
+      "i": 1326,
+      "id": "SEEN2814:110",
+      "en": "`Riki@❝Here I go!❞",
+      "pt": "`Riki@❝Vamos lá!❞"
+    },
+    {
+      "i": 1358,
+      "id": "SEEN2814:111",
+      "en": "*Clang!*",
+      "pt": "*Clang!*"
+    },
+    {
+      "i": 1359,
+      "id": "SEEN2814:112",
+      "en": "The statue's hand intercepted the sword that Riki-kun threw.",
+      "pt": "A mão da estátua interceptou a espada que Riki-kun lançou."
+    },
+    {
+      "i": 1360,
+      "id": "SEEN2814:113",
+      "en": "I definitely needed that to defeat this guy.",
+      "pt": "Eu precisava definitivamente disso para derrotar esse cara."
+    },
+    {
+      "i": 1361,
+      "id": "SEEN2814:114",
+      "en": "I might die again, but I was going to go for it!",
+      "pt": "Eu posso morrer de novo, mas eu ia tentar mesmo assim!"
+    },
+    {
+      "i": 1363,
+      "id": "SEEN2814:115",
+      "en": "I tried to duck and squeeze myself under the statue's arm.",
+      "pt": "Tentei me esquivar e me espremer debaixo do braço da estátua."
+    },
+    {
+      "i": 1364,
+      "id": "SEEN2814:116",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 1366,
+      "id": "SEEN2814:117",
+      "en": "*Squish.*",
+      "pt": "*Squish.*"
+    },
+    {
+      "i": 1407,
+      "id": "SEEN2814:118",
+      "en": "If you think about it, what good would a sword do against an opponent that guns don't work on?",
+      "pt": "Se você pensar bem, de que adianta uma espada contra um adversário para o qual as armas não funcionam?"
+    },
+    {
+      "i": 1414,
+      "id": "SEEN2814:119",
+      "en": "I put the gun in my mouth and clung to the statue's body.",
+      "pt": "Coloquei a arma na boca e me agarrei ao corpo da estátua."
+    },
+    {
+      "i": 1416,
+      "id": "SEEN2814:120",
+      "en": "I climbed up using the basics of free climbing.",
+      "pt": "Eu subi usando os fundamentos do escalamento livre."
+    },
+    {
+      "i": 1421,
+      "id": "SEEN2814:121",
+      "en": "When I reached the shoulders, it stretched out its arms to try and knock me off.",
+      "pt": "Quando cheguei aos ombros, ele esticou os braços para tentar derrubar-me."
+    },
+    {
+      "i": 1425,
+      "id": "SEEN2814:122",
+      "en": "In order to dodge, I climbed to the head.",
+      "pt": "Para esquivar, subi até a cabeça."
+    },
+    {
+      "i": 1426,
+      "id": "SEEN2814:123",
+      "en": "Upon arrival, I finally figured out how to defeat this opponent.",
+      "pt": "Ao chegar, finalmente descobri como derrotar esse adversário."
+    },
+    {
+      "i": 1427,
+      "id": "SEEN2814:124",
+      "en": "`Saya@❝Riki-kun, throw me the sword!❞",
+      "pt": "`Saya@❝Riki-kun, joga a espada para mim!❞"
+    },
+    {
+      "i": 1441,
+      "id": "SEEN2814:125",
+      "en": "`Riki@❝But... I might hit you!❞",
+      "pt": "`Riki@❝Mas... eu posso te acertar!❞"
+    },
+    {
+      "i": 1442,
+      "id": "SEEN2814:126",
+      "en": "`Saya@❝Whatever, just throw it! I mean, give me a break! You damn simpleton!❞",
+      "pt": "`Saya@❝Tanto faz, solta-o logo! Quer dizer, deixa pra lá! Você, idiota maldito!❞"
+    },
+    {
+      "i": 1450,
+      "id": "SEEN2814:127",
+      "en": "`Riki@❝Eh... simpleton?❞",
+      "pt": "`Riki@❝Hã... tolo?❞"
+    },
+    {
+      "i": 1457,
+      "id": "SEEN2814:128",
+      "en": "He hesitated, but eventually threw it toward me like he didn't care anymore.",
+      "pt": "Ele hesitou, mas acabou jogando-a em minha direção como se não se importasse mais."
+    },
+    {
+      "i": 1459,
+      "id": "SEEN2814:129",
+      "en": "*Grab!*",
+      "pt": "*Pegue!*"
+    },
+    {
+      "i": 1460,
+      "id": "SEEN2814:130",
+      "en": "I caught the sword in midair.",
+      "pt": "Eu agarrei a espada no ar."
+    },
+    {
+      "i": 1466,
+      "id": "SEEN2814:131",
+      "en": "The statue violently shook its head as if it were adamantly denying something.",
+      "pt": "A estátua balançou violentamente a cabeça, como se negasse obstinadamente algo."
+    },
+    {
+      "i": 1469,
+      "id": "SEEN2814:132",
+      "en": "I desperately held on with one hand so I wouldn't fall off.",
+      "pt": "Eu segurei desesperadamente com uma mão para não cair."
+    },
+    {
+      "i": 1472,
+      "id": "SEEN2814:133",
+      "en": "The shaking finally subsided, so I grabbed the sword with both hands and thrust straight down into the ❛slit❜ on the statue's head.",
+      "pt": "O tremor finalmente cessou, então eu agarrei a espada com as duas mãos e a enfiei diretamente para baixo na ❛fenda❜ na cabeça da estátua."
+    },
+    {
+      "i": 1474,
+      "id": "SEEN2814:134",
+      "en": "It slid in deep with no resistance.",
+      "pt": "Ele deslizou fundo sem resistência alguma."
+    },
+    {
+      "i": 1475,
+      "id": "SEEN2814:135",
+      "en": "I gave one last push. I put all my power into it and it definitely triggered something.",
+      "pt": "Eu dei um último empurrão. Coloquei toda a minha força nele e definitivamente algo foi acionado."
+    },
+    {
+      "i": 1479,
+      "id": "SEEN2814:136",
+      "en": "I held firm.",
+      "pt": "Eu me agarrei com firmeza."
+    },
+    {
+      "i": 1480,
+      "id": "SEEN2814:137",
+      "en": "The statue stopped moving, like a toy whose battery had run dry.",
+      "pt": "A estátua parou de se mover, como um brinquedo cuja bateria havia acabado."
+    },
+    {
+      "i": 1492,
+      "id": "SEEN2814:138",
+      "en": "A second later, I heard the sound of the lock opening.",
+      "pt": "Um segundo depois, ouvi o som da fechadura se abrindo."
+    },
+    {
+      "i": 1494,
+      "id": "SEEN2814:139",
+      "en": "...We did it.",
+      "pt": "...Conseguimos."
+    },
+    {
+      "i": 1502,
+      "id": "SEEN2814:140",
+      "en": "`Riki@❝Saya-san... you're amazing...❞",
+      "pt": "`Riki@❝Saya-san... você é incrível...❞"
+    },
+    {
+      "i": 1503,
+      "id": "SEEN2814:141",
+      "en": "`Saya@❝It's not like I stabbed him through sheer strength alone. I put the sword in a slit.❞",
+      "pt": "`Saya@❝Não foi só pela força bruta que eu o perfurei. Coloquei a espada num furo.❞"
+    },
+    {
+      "i": 1511,
+      "id": "SEEN2814:142",
+      "en": "`Riki@❝Yeah, but it's still amazing... sports is one thing, but seeing a girl fight is beautiful. You were cool and amazing.❞",
+      "pt": "`Riki@❝É, mas ainda é incrível... esportes é uma coisa, mas ver uma garota lutando é lindo. Você foi legal e incrível.❞"
+    },
+    {
+      "i": 1512,
+      "id": "SEEN2814:143",
+      "en": "What?! Did I just earn points with him?!",
+      "pt": "O quê?! Eu acabei de ganhar pontos com ele?!"
+    },
+    {
+      "i": 1513,
+      "id": "SEEN2814:144",
+      "en": "Riki-kun, what's with your taste in women?",
+      "pt": "Riki-kun, qual é o seu gosto por mulheres?"
+    },
+    {
+      "i": 1514,
+      "id": "SEEN2814:145",
+      "en": "I even called you a simpleton...",
+      "pt": "Eu até te chamei de simplório..."
+    },
+    {
+      "i": 1515,
+      "id": "SEEN2814:146",
+      "en": "Maybe he still had his ❛memories❜...",
+      "pt": "Talvez ele ainda tivesse as ❛lembranças❜..."
+    },
+    {
+      "i": 1516,
+      "id": "SEEN2814:147",
+      "en": "Riki-kun...",
+      "pt": "Riki-kun..."
+    },
+    {
+      "i": 1517,
+      "id": "SEEN2814:148",
+      "en": "Do you remember when we were together...?",
+      "pt": "Você se lembra quando estávamos juntos...?"
+    },
+    {
+      "i": 1518,
+      "id": "SEEN2814:149",
+      "en": "I was still on the statue's head wallowing in romanticism.",
+      "pt": "Eu ainda estava na parede da estátua, mergulhado no romantismo."
+    },
+    {
+      "i": 1519,
+      "id": "SEEN2814:150",
+      "en": "I dropped to the floor.",
+      "pt": "Eu caí no chão."
+    },
+    {
+      "i": 1541,
+      "id": "SEEN2814:151",
+      "en": "`Saya@❝Okay, let's go to the next floor.❞",
+      "pt": "`Saya@❝Ok, vamos para o próximo andar.❞"
+    },
+    {
+      "i": 1549,
+      "id": "SEEN2814:152",
+      "en": "`Riki@❝Sure.❞",
+      "pt": "`Riki@❝Claro.❞"
+    }
+  ]
+}

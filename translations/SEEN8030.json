@@ -1,0 +1,3479 @@
+{
+  "script": "SEEN8030",
+  "entries": [
+    {
+      "i": 180,
+      "id": "SEEN8030:1",
+      "en": "End of the match, the Captains' Team wins!",
+      "pt": "Fim da partida, a equipe dos capitães vence!"
+    },
+    {
+      "i": 183,
+      "id": "SEEN8030:2",
+      "en": "End of the match, the Little Busters win!",
+      "pt": "Fim da partida, o Little Busters venceu!"
+    },
+    {
+      "i": 186,
+      "id": "SEEN8030:3",
+      "en": "End of the match, it's a draw.",
+      "pt": "Fim da partida, é empate."
+    },
+    {
+      "i": 220,
+      "id": "SEEN8030:4",
+      "en": "Top of the 1st, Captains' Team's offense.",
+      "pt": "No topo da primeira rodada, ataque da Equipe dos Capitães."
+    },
+    {
+      "i": 235,
+      "id": "SEEN8030:5",
+      "en": "Top of the 1st, Captains' Team's offense.",
+      "pt": "Topo da 1ª rodada, ataque da Equipe dos Capitães."
+    },
+    {
+      "i": 238,
+      "id": "SEEN8030:6",
+      "en": "Bottom of the 1st, Little Busters' offense.",
+      "pt": "Fim do 1º tempo, ataque do Little Busters"
+    },
+    {
+      "i": 243,
+      "id": "SEEN8030:7",
+      "en": "Top of the 2nd, Captains' Team's offense.",
+      "pt": "Topo do 2º turno, ataque da Equipe dos Capitães."
+    },
+    {
+      "i": 246,
+      "id": "SEEN8030:8",
+      "en": "Bottom of the 2nd, Little Busters' offense.",
+      "pt": "Baixo da 2ª rodada, ataque do Little Busters."
+    },
+    {
+      "i": 251,
+      "id": "SEEN8030:9",
+      "en": "Top of the 3rd, Captains' Team's offense.",
+      "pt": "Topo do 3º, ataque da Equipe dos Capitães."
+    },
+    {
+      "i": 254,
+      "id": "SEEN8030:10",
+      "en": "Bottom of the 3rd, Little Busters' offense.",
+      "pt": "BOTTOM do 3º, ataque de Little Busters"
+    },
+    {
+      "i": 259,
+      "id": "SEEN8030:11",
+      "en": "Top of the 4th, Captains' Team's offense.",
+      "pt": "Topo do 4º, ataque da Equipe Capitães."
+    },
+    {
+      "i": 262,
+      "id": "SEEN8030:12",
+      "en": "Bottom of the 4th, Little Busters' offense.",
+      "pt": "Bottom of the 4th, Little Busters"
+    },
+    {
+      "i": 267,
+      "id": "SEEN8030:13",
+      "en": "Top of the last, Captains' Team's offense.",
+      "pt": "Topo da última, ataque da Equipe dos Capitães."
+    },
+    {
+      "i": 270,
+      "id": "SEEN8030:14",
+      "en": "Bottom of the last, Little Busters' offense.",
+      "pt": "Final do último, ataque de Little Busters."
+    },
+    {
+      "i": 300,
+      "id": "SEEN8030:15",
+      "en": "$(7,1) throws a pickoff to first――!",
+      "pt": "$(7,1) lança um pickoff para o primeiro —!"
+    },
+    {
+      "i": 309,
+      "id": "SEEN8030:16",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 321,
+      "id": "SEEN8030:17",
+      "en": "Out!",
+      "pt": "Fora!"
+    },
+    {
+      "i": 339,
+      "id": "SEEN8030:18",
+      "en": "$(7,1) throws a pickoff to second――!",
+      "pt": "$(7,1) lança uma pickoff para o segundo――!"
+    },
+    {
+      "i": 348,
+      "id": "SEEN8030:19",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 360,
+      "id": "SEEN8030:20",
+      "en": "Out!",
+      "pt": "Fora!"
+    },
+    {
+      "i": 378,
+      "id": "SEEN8030:21",
+      "en": "$(7,1) throws a pickoff to third――!",
+      "pt": "$(7,1) lança um pickoff para o terceiro――!"
+    },
+    {
+      "i": 387,
+      "id": "SEEN8030:22",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 399,
+      "id": "SEEN8030:23",
+      "en": "Out!",
+      "pt": "Fora!"
+    },
+    {
+      "i": 418,
+      "id": "SEEN8030:24",
+      "en": "Third base runner takes off!",
+      "pt": "O corredor da terceira base parte!"
+    },
+    {
+      "i": 433,
+      "id": "SEEN8030:25",
+      "en": "Second base runner takes off!",
+      "pt": "Corredor da segunda base parte!"
+    },
+    {
+      "i": 448,
+      "id": "SEEN8030:26",
+      "en": "First base runner takes off!",
+      "pt": "Corredor da primeira base parte!"
+    },
+    {
+      "i": 468,
+      "id": "SEEN8030:27",
+      "en": "It's thrown! ",
+      "pt": "É jogado! "
+    },
+    {
+      "i": 528,
+      "id": "SEEN8030:28",
+      "en": "It's thrown! ",
+      "pt": "É lançado! "
+    },
+    {
+      "i": 530,
+      "id": "SEEN8030:29",
+      "en": "Changeup!",
+      "pt": "Changement!"
+    },
+    {
+      "i": 533,
+      "id": "SEEN8030:30",
+      "en": "Purrve!",
+      "pt": "Purrrve!"
+    },
+    {
+      "i": 536,
+      "id": "SEEN8030:31",
+      "en": "Shoot!",
+      "pt": "Dispara!"
+    },
+    {
+      "i": 539,
+      "id": "SEEN8030:32",
+      "en": "Sly-nya!",
+      "pt": "Sly-nya!"
+    },
+    {
+      "i": 542,
+      "id": "SEEN8030:33",
+      "en": "Sinker!",
+      "pt": "Sinker!"
+    },
+    {
+      "i": 545,
+      "id": "SEEN8030:34",
+      "en": "Nyackle!",
+      "pt": "Nyackle!"
+    },
+    {
+      "i": 548,
+      "id": "SEEN8030:35",
+      "en": "Raging Meow Ball!",
+      "pt": "Bola de Murmúrio Furioso!"
+    },
+    {
+      "i": 551,
+      "id": "SEEN8030:36",
+      "en": "True Raging Meow Ball!!!",
+      "pt": "Bola de Miado Furiosa de verdade!!!"
+    },
+    {
+      "i": 613,
+      "id": "SEEN8030:37",
+      "en": "Ball.",
+      "pt": "Bola."
+    },
+    {
+      "i": 623,
+      "id": "SEEN8030:38",
+      "en": "Ball.",
+      "pt": "Bola."
+    },
+    {
+      "i": 627,
+      "id": "SEEN8030:39",
+      "en": " Four balls, walk.",
+      "pt": " Quatro bolas, caminhe."
+    },
+    {
+      "i": 634,
+      "id": "SEEN8030:40",
+      "en": "Batter walks to first.",
+      "pt": "O batedor caminha para o primeiro."
+    },
+    {
+      "i": 646,
+      "id": "SEEN8030:41",
+      "en": "First base runner walks to second.",
+      "pt": "Corredor da primeira base vai para a segunda."
+    },
+    {
+      "i": 658,
+      "id": "SEEN8030:42",
+      "en": "Batter walks to first.",
+      "pt": "Batter caminha para a primeira."
+    },
+    {
+      "i": 670,
+      "id": "SEEN8030:43",
+      "en": "Second base runner walks to third.",
+      "pt": "Corredor da terceira base caminha para a terceira."
+    },
+    {
+      "i": 682,
+      "id": "SEEN8030:44",
+      "en": "First base runner walks to second.",
+      "pt": "Corredor da primeira base caminha para a segunda."
+    },
+    {
+      "i": 694,
+      "id": "SEEN8030:45",
+      "en": "Batter walks to first.",
+      "pt": "O batedor caminha para a primeira base."
+    },
+    {
+      "i": 705,
+      "id": "SEEN8030:46",
+      "en": "A walk in run. Third base runner scores.",
+      "pt": "Uma corrida de passeio. Corredor da terceira base marca."
+    },
+    {
+      "i": 737,
+      "id": "SEEN8030:47",
+      "en": "Second base runner walks to third.",
+      "pt": "O corredor da terceira base caminha para a terceira."
+    },
+    {
+      "i": 749,
+      "id": "SEEN8030:48",
+      "en": "First base runner walks to second.",
+      "pt": "O corredor da primeira base vai para a segunda."
+    },
+    {
+      "i": 761,
+      "id": "SEEN8030:49",
+      "en": "Batter walks to first.",
+      "pt": "O batedor caminha para a primeira base."
+    },
+    {
+      "i": 795,
+      "id": "SEEN8030:50",
+      "en": "Didn't swing. Strike. ",
+      "pt": "Não acertei o swing. Acerto. "
+    },
+    {
+      "i": 805,
+      "id": "SEEN8030:51",
+      "en": "Didn't swing. Strike. ",
+      "pt": "Não acertou. Acerto. "
+    },
+    {
+      "i": 809,
+      "id": "SEEN8030:52",
+      "en": " Batter out!",
+      "pt": " Bateiro saiu!"
+    },
+    {
+      "i": 829,
+      "id": "SEEN8030:53",
+      "en": "$(6,1) swings the bat――\n",
+      "pt": "$(6,1) balança o bastão――\n"
+    },
+    {
+      "i": 839,
+      "id": "SEEN8030:54",
+      "en": "$(6,1) attempts a bunt――\n",
+      "pt": "$(6,1) tenta fazer um bunt――\n"
+    },
+    {
+      "i": 848,
+      "id": "SEEN8030:55",
+      "en": "...but the swing is wide. Strike.",
+      "pt": "...mas o golpe está largo. Golpe."
+    },
+    {
+      "i": 856,
+      "id": "SEEN8030:56",
+      "en": "...but the swing is wide. Strike.",
+      "pt": "...mas o golpe é amplo. Golpe."
+    },
+    {
+      "i": 860,
+      "id": "SEEN8030:57",
+      "en": " Batter out!",
+      "pt": " Entra em ação!"
+    },
+    {
+      "i": 880,
+      "id": "SEEN8030:58",
+      "en": "$(6,1) swings the bat――\n",
+      "pt": "$(6,1) balança o bastão――\n"
+    },
+    {
+      "i": 890,
+      "id": "SEEN8030:59",
+      "en": "$(6,1) attempts a bunt――\n",
+      "pt": "$(6,1) tenta fazer um bunt――\n"
+    },
+    {
+      "i": 962,
+      "id": "SEEN8030:60",
+      "en": "Dead ball!",
+      "pt": "Bola morta!"
+    },
+    {
+      "i": 975,
+      "id": "SEEN8030:61",
+      "en": "The pitch goes way off! Ball.",
+      "pt": "A bola sai completamente fora! Bola."
+    },
+    {
+      "i": 985,
+      "id": "SEEN8030:62",
+      "en": "Ball.",
+      "pt": "Bola."
+    },
+    {
+      "i": 989,
+      "id": "SEEN8030:63",
+      "en": " Four balls, walk.",
+      "pt": " Quatro bolas, caminhar."
+    },
+    {
+      "i": 998,
+      "id": "SEEN8030:64",
+      "en": "The pitch is way off! Four balls, walk.",
+      "pt": "O passe está longe demais! Quatro bolas, caminhe."
+    },
+    {
+      "i": 1006,
+      "id": "SEEN8030:65",
+      "en": "Catcher misses the ball and runs after it!",
+      "pt": "O catcher perde a bola e corre atrás dela!"
+    },
+    {
+      "i": 1013,
+      "id": "SEEN8030:66",
+      "en": "Third base runner scores.",
+      "pt": "O corredor da terceira base marca."
+    },
+    {
+      "i": 1047,
+      "id": "SEEN8030:67",
+      "en": "Second base runner advances to third.",
+      "pt": "O corredor da segunda base avança para a terceira."
+    },
+    {
+      "i": 1061,
+      "id": "SEEN8030:68",
+      "en": "First base runner advances to second.",
+      "pt": "O corredor da primeira base avança para a segunda."
+    },
+    {
+      "i": 1080,
+      "id": "SEEN8030:69",
+      "en": "Batter walks to first.",
+      "pt": "O batedor caminha para a primeira base."
+    },
+    {
+      "i": 1099,
+      "id": "SEEN8030:70",
+      "en": "Third base runner dashes!",
+      "pt": "O corredor da terceira base corre!"
+    },
+    {
+      "i": 1104,
+      "id": "SEEN8030:71",
+      "en": "$dTagged out!",
+      "pt": "$dTagado!"
+    },
+    {
+      "i": 1124,
+      "id": "SEEN8030:72",
+      "en": "$(7,1) throws the ball to third―― ",
+      "pt": "$(7,1) joga a bola para o terceiro―― "
+    },
+    {
+      "i": 1129,
+      "id": "SEEN8030:73",
+      "en": "$(7,1) throws the ball to third――!",
+      "pt": "$(7,1) joga a bola para o terceiro――!"
+    },
+    {
+      "i": 1135,
+      "id": "SEEN8030:74",
+      "en": "$(7,1) throws the ball to third! It's a close race――",
+      "pt": "$(7,1) joga a bola para o terceiro! É uma corrida apertada――"
+    },
+    {
+      "i": 1153,
+      "id": "SEEN8030:75",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 1169,
+      "id": "SEEN8030:76",
+      "en": "Tagged out!",
+      "pt": "Tagado!"
+    },
+    {
+      "i": 1189,
+      "id": "SEEN8030:77",
+      "en": "$(7,1) throws the ball to second―― ",
+      "pt": "$(7,1) joga a bola para o segundo―― "
+    },
+    {
+      "i": 1194,
+      "id": "SEEN8030:78",
+      "en": "$(7,1) throws the ball to second!",
+      "pt": "$(7,1) joga a bola para o segundo!"
+    },
+    {
+      "i": 1200,
+      "id": "SEEN8030:79",
+      "en": "$(7,1) throws the ball to second! It's a close race――",
+      "pt": "$(7,1) joga a bola para o segundo! É uma corrida apertada――"
+    },
+    {
+      "i": 1218,
+      "id": "SEEN8030:80",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 1234,
+      "id": "SEEN8030:81",
+      "en": "Tagged out!",
+      "pt": "Tagado!"
+    },
+    {
+      "i": 1250,
+      "id": "SEEN8030:82",
+      "en": "Second base runner advances to third.",
+      "pt": "O corredor da segunda base avança para a terceira."
+    },
+    {
+      "i": 1264,
+      "id": "SEEN8030:83",
+      "en": "First base runner advances to second.",
+      "pt": "O corredor da primeira base avança para a segunda."
+    },
+    {
+      "i": 1285,
+      "id": "SEEN8030:84",
+      "en": "Just as the catcher returns the ball, third base runner dashes home!",
+      "pt": "Assim que o recebedor devolve a bola, o corredor da terceira base corre para a casa!"
+    },
+    {
+      "i": 1305,
+      "id": "SEEN8030:85",
+      "en": "$(7,1) hurries to throw the ball home―― ",
+      "pt": "$(7,1) apressa-se para arremessar a bola para casa―― "
+    },
+    {
+      "i": 1310,
+      "id": "SEEN8030:86",
+      "en": "$(7,1) hurries to throw the ball home――!",
+      "pt": "$(7,1) apressa-se para arremessar a bola para o campo!"
+    },
+    {
+      "i": 1316,
+      "id": "SEEN8030:87",
+      "en": "$(7,1) hurries to throw the ball home! It's a close race――",
+      "pt": "$(7,1) corre para arremessar a bola para o campo! É uma corrida apertada――"
+    },
+    {
+      "i": 1334,
+      "id": "SEEN8030:88",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 1346,
+      "id": "SEEN8030:89",
+      "en": "Third base runner scores!",
+      "pt": "O corredor da terceira base marca!"
+    },
+    {
+      "i": 1374,
+      "id": "SEEN8030:90",
+      "en": "Tagged out!",
+      "pt": "Marcado!"
+    },
+    {
+      "i": 1445,
+      "id": "SEEN8030:91",
+      "en": "Three outs, change!",
+      "pt": "Três outs, mudança!"
+    },
+    {
+      "i": 1452,
+      "id": "SEEN8030:92",
+      "en": "Game set!",
+      "pt": "Jogo iniciado!"
+    },
+    {
+      "i": 1459,
+      "id": "SEEN8030:93",
+      "en": "Game set!",
+      "pt": "Jogo iniciado!"
+    },
+    {
+      "i": 1466,
+      "id": "SEEN8030:94",
+      "en": "Game set!",
+      "pt": "Jogo iniciado!"
+    },
+    {
+      "i": 1485,
+      "id": "SEEN8030:95",
+      "en": "Foul...\nThe ball flies into foul territory.",
+      "pt": "Foule..."
+    },
+    {
+      "i": 1511,
+      "id": "SEEN8030:96",
+      "en": "Foul territory...\n",
+      "pt": "Território de falta...\n"
+    },
+    {
+      "i": 1514,
+      "id": "SEEN8030:97",
+      "en": "The ball flies over the head of the catcher...",
+      "pt": "A bola voa sobre a cabeça do catcher..."
+    },
+    {
+      "i": 1518,
+      "id": "SEEN8030:98",
+      "en": "The ball flies over the head of the first baseman...",
+      "pt": "A bola voa sobre a cabeça do primeira-baseiro..."
+    },
+    {
+      "i": 1522,
+      "id": "SEEN8030:99",
+      "en": "The ball flies over the head of the third baseman...",
+      "pt": "A bola voa sobre a cabeça do terceiro base..."
+    },
+    {
+      "i": 1549,
+      "id": "SEEN8030:100",
+      "en": "$(7,1) catches the ball!",
+      "pt": "$(7,1) pega a bola!"
+    },
+    {
+      "i": 1569,
+      "id": "SEEN8030:101",
+      "en": "Amazingly, $(7,1) drops the ball!",
+      "pt": "Surpreendentemente, $(7,1) larga a bola!"
+    },
+    {
+      "i": 1580,
+      "id": "SEEN8030:102",
+      "en": "Foul...\nThe ball flies into foul territory.",
+      "pt": "Foule..."
+    },
+    {
+      "i": 1605,
+      "id": "SEEN8030:103",
+      "en": "Foul...\n",
+      "pt": "Foule...\n"
+    },
+    {
+      "i": 1611,
+      "id": "SEEN8030:104",
+      "en": "Failed attempt at a bunt after two strikes! Batter out!",
+      "pt": "Tentativa fracassada de bunt após dois strikes! Bateiro expulso!"
+    },
+    {
+      "i": 1641,
+      "id": "SEEN8030:105",
+      "en": "The fly ball goes into foul territory...\n",
+      "pt": "O arremesso voador vai para território de falta...\n"
+    },
+    {
+      "i": 1644,
+      "id": "SEEN8030:106",
+      "en": "Catcher prepares their glove―― ",
+      "pt": "O catcher prepara seu guante―― "
+    },
+    {
+      "i": 1671,
+      "id": "SEEN8030:107",
+      "en": "$(7,1) catches the ball!",
+      "pt": "$(7,1) pega a bola!"
+    },
+    {
+      "i": 1691,
+      "id": "SEEN8030:108",
+      "en": "Amazingly, $(7,1) drops the ball!",
+      "pt": "Inacreditável, $(7,1) larga a bola!"
+    },
+    {
+      "i": 1702,
+      "id": "SEEN8030:109",
+      "en": "Foul...\n",
+      "pt": "Foule...\n"
+    },
+    {
+      "i": 1708,
+      "id": "SEEN8030:110",
+      "en": "Failed attempt at a bunt after two strikes! Batter out!",
+      "pt": "Tentativa fracassada de bunt após dois strikes! O batedor sai!"
+    },
+    {
+      "i": 1736,
+      "id": "SEEN8030:111",
+      "en": "Slam...\nThe bat hits the bottom of the ball, it's a fly ball...",
+      "pt": "Estoura..."
+    },
+    {
+      "i": 1751,
+      "id": "SEEN8030:112",
+      "en": "Pitcher prepares their glove―― ",
+      "pt": "Arremessador prepara seu guante―― "
+    },
+    {
+      "i": 1755,
+      "id": "SEEN8030:113",
+      "en": "Catcher prepares their glove―― ",
+      "pt": "O catcher prepara seu guante―― "
+    },
+    {
+      "i": 1770,
+      "id": "SEEN8030:114",
+      "en": "$(7,1) catches the ball!",
+      "pt": "$(7,1) pega a bola!"
+    },
+    {
+      "i": 1790,
+      "id": "SEEN8030:115",
+      "en": "$(7,1) drops the ball and picks it up in a panic!",
+      "pt": "$(7,1) larga a bola e a pega em pânico!"
+    },
+    {
+      "i": 1797,
+      "id": "SEEN8030:116",
+      "en": "❝Fake fumble,❞ batter-runner's out!\n",
+      "pt": "❝Falso fumble,❞ rebatedor é eliminado!\n"
+    },
+    {
+      "i": 1799,
+      "id": "SEEN8030:117",
+      "en": "The runner stays at base.",
+      "pt": "O corredor permanece na base."
+    },
+    {
+      "i": 1813,
+      "id": "SEEN8030:118",
+      "en": " And first base is safe!\n",
+      "pt": " E a primeira base está segura!\n"
+    },
+    {
+      "i": 1815,
+      "id": "SEEN8030:119",
+      "en": "The runner stays at base.",
+      "pt": "O corredor fica na base."
+    },
+    {
+      "i": 1830,
+      "id": "SEEN8030:120",
+      "en": "Third base runner scores!",
+      "pt": "O corredor da terceira base marca!"
+    },
+    {
+      "i": 1864,
+      "id": "SEEN8030:121",
+      "en": "Second base runner advances to third.",
+      "pt": "O corredor da segunda base avança para a terceira."
+    },
+    {
+      "i": 1878,
+      "id": "SEEN8030:122",
+      "en": "First base runner advances to second.",
+      "pt": "O corredor da primeira base avança para a segunda."
+    },
+    {
+      "i": 1891,
+      "id": "SEEN8030:123",
+      "en": "And first base is safe!",
+      "pt": "E a primeira base está segura!"
+    },
+    {
+      "i": 1905,
+      "id": "SEEN8030:124",
+      "en": "Slam...\nThe bat hits the bottom of the ball, it's a fly ball...",
+      "pt": "Batida..."
+    },
+    {
+      "i": 1920,
+      "id": "SEEN8030:125",
+      "en": "Pitcher prepares their glove―― ",
+      "pt": "Arremessador prepara seu guante―― "
+    },
+    {
+      "i": 1924,
+      "id": "SEEN8030:126",
+      "en": "Catcher prepares their glove―― ",
+      "pt": "O catcher prepara seu guante―― "
+    },
+    {
+      "i": 1935,
+      "id": "SEEN8030:127",
+      "en": "$(7,1) catches the ball!",
+      "pt": "$(7,1) pega a bola!"
+    },
+    {
+      "i": 1950,
+      "id": "SEEN8030:128",
+      "en": "Third base runner attempts to return to base but doesn't make it!",
+      "pt": "O corredor da terceira base tenta voltar para a base, mas não consegue!"
+    },
+    {
+      "i": 1955,
+      "id": "SEEN8030:129",
+      "en": "$dOut!",
+      "pt": "$dSai!"
+    },
+    {
+      "i": 1971,
+      "id": "SEEN8030:130",
+      "en": "Slam\nA weak grounder...",
+      "pt": "Slam"
+    },
+    {
+      "i": 1980,
+      "id": "SEEN8030:131",
+      "en": "It bounces right to the pitcher...",
+      "pt": "Ele salta direto para o lançador..."
+    },
+    {
+      "i": 1984,
+      "id": "SEEN8030:132",
+      "en": "It bounces to first base...",
+      "pt": "Ele salta para a primeira base..."
+    },
+    {
+      "i": 1988,
+      "id": "SEEN8030:133",
+      "en": "It bounces to third base...",
+      "pt": "Ele balança até a terceira base..."
+    },
+    {
+      "i": 1992,
+      "id": "SEEN8030:134",
+      "en": "It barely bounces toward the first base line...",
+      "pt": "Ele mal balança em direção à linha da primeira base..."
+    },
+    {
+      "i": 1996,
+      "id": "SEEN8030:135",
+      "en": "It barely bounces toward the third base line...",
+      "pt": "Ele mal balança em direção à linha da terceira base..."
+    },
+    {
+      "i": 2002,
+      "id": "SEEN8030:136",
+      "en": "Slam\nA weak grounder...",
+      "pt": "Slam"
+    },
+    {
+      "i": 2011,
+      "id": "SEEN8030:137",
+      "en": "It bounces right to the pitcher...",
+      "pt": "Ele salta direto para o lançador..."
+    },
+    {
+      "i": 2015,
+      "id": "SEEN8030:138",
+      "en": "It bounces to first base...",
+      "pt": "Ele salta para a primeira base..."
+    },
+    {
+      "i": 2019,
+      "id": "SEEN8030:139",
+      "en": "It bounces to third base...",
+      "pt": "Ele salta para a terceira base..."
+    },
+    {
+      "i": 2023,
+      "id": "SEEN8030:140",
+      "en": "It barely bounces toward the first base line...",
+      "pt": "Ele mal balança em direção à linha da primeira base..."
+    },
+    {
+      "i": 2027,
+      "id": "SEEN8030:141",
+      "en": "It barely bounces toward the third base line...",
+      "pt": "Ele mal balança em direção à linha da terceira base..."
+    },
+    {
+      "i": 2033,
+      "id": "SEEN8030:142",
+      "en": "Slam\nA weak grounder...",
+      "pt": "Slam"
+    },
+    {
+      "i": 2042,
+      "id": "SEEN8030:143",
+      "en": "It bounces right to the pitcher...",
+      "pt": "Ele salta direto para o lançador..."
+    },
+    {
+      "i": 2046,
+      "id": "SEEN8030:144",
+      "en": "It bounces to first base...",
+      "pt": "Ele salta para a primeira base..."
+    },
+    {
+      "i": 2050,
+      "id": "SEEN8030:145",
+      "en": "It bounces to third base...",
+      "pt": "Ele salta para a terceira base..."
+    },
+    {
+      "i": 2054,
+      "id": "SEEN8030:146",
+      "en": "It barely bounces toward the first base line...",
+      "pt": "Ele mal balança em direção à linha da primeira base..."
+    },
+    {
+      "i": 2058,
+      "id": "SEEN8030:147",
+      "en": "It barely bounces toward the third base line...",
+      "pt": "Ele mal balança em direção à linha de terceira base..."
+    },
+    {
+      "i": 2064,
+      "id": "SEEN8030:148",
+      "en": "Slam...\n",
+      "pt": "Batida...\n"
+    },
+    {
+      "i": 2067,
+      "id": "SEEN8030:149",
+      "en": "It connects. Weak hit.",
+      "pt": "Conecta. Impacto fraco."
+    },
+    {
+      "i": 2070,
+      "id": "SEEN8030:150",
+      "en": "It connects. Soft hit.",
+      "pt": "Conecta. Acerto suave."
+    },
+    {
+      "i": 2073,
+      "id": "SEEN8030:151",
+      "en": "It connects. Mishit. ",
+      "pt": "Conecta. Mischit. "
+    },
+    {
+      "i": 2083,
+      "id": "SEEN8030:152",
+      "en": "The grounder bounces toward the pitcher...",
+      "pt": "O grounder balança em direção ao lançador..."
+    },
+    {
+      "i": 2087,
+      "id": "SEEN8030:153",
+      "en": "The grounder bounces right to first base...",
+      "pt": "O grounder salta direto para a primeira base..."
+    },
+    {
+      "i": 2091,
+      "id": "SEEN8030:154",
+      "en": "The grounder bounces right to second base...",
+      "pt": "O grounder salta direto para a segunda base..."
+    },
+    {
+      "i": 2095,
+      "id": "SEEN8030:155",
+      "en": "The grounder bounces right to the shortstop...",
+      "pt": "O grounder salta direto para o shortstop..."
+    },
+    {
+      "i": 2099,
+      "id": "SEEN8030:156",
+      "en": "The grounder bounces right to third base...",
+      "pt": "O grounder salta direto para a terceira base..."
+    },
+    {
+      "i": 2103,
+      "id": "SEEN8030:157",
+      "en": "The grounder bounces right to first base...",
+      "pt": "O grounder salta direto para a primeira base..."
+    },
+    {
+      "i": 2107,
+      "id": "SEEN8030:158",
+      "en": "The grounder bounces right to second base...",
+      "pt": "O grounder salta direto para a segunda base..."
+    },
+    {
+      "i": 2111,
+      "id": "SEEN8030:159",
+      "en": "The grounder bounces right to the shortstop...",
+      "pt": "O grounder salta direto para o shortstop..."
+    },
+    {
+      "i": 2115,
+      "id": "SEEN8030:160",
+      "en": "The grounder bounces right to third base...",
+      "pt": "O grounder balança direto para a terceira base..."
+    },
+    {
+      "i": 2119,
+      "id": "SEEN8030:161",
+      "en": "The grounder barely bounces toward the first base line...",
+      "pt": "O grounder mal se move em direção à linha da primeira base..."
+    },
+    {
+      "i": 2128,
+      "id": "SEEN8030:162",
+      "en": "The grounder bounces toward the line between the first and second...",
+      "pt": "O grounder balança em direção à linha entre a primeira e a segunda..."
+    },
+    {
+      "i": 2137,
+      "id": "SEEN8030:163",
+      "en": "The grounder bounces to the gap between the shortstop and second...",
+      "pt": "O grounder balança até o espaço entre o shortstop e a segunda base..."
+    },
+    {
+      "i": 2146,
+      "id": "SEEN8030:164",
+      "en": "The grounder bounces to the gap between the shortstop and third...",
+      "pt": "O grounder balança até o espaço entre o shortstop e o terceiro..."
+    },
+    {
+      "i": 2150,
+      "id": "SEEN8030:165",
+      "en": "The grounder barely bounces toward the third base line...",
+      "pt": "O grounder mal balança em direção à linha de terceira base..."
+    },
+    {
+      "i": 2156,
+      "id": "SEEN8030:166",
+      "en": "Slam!\nIt connects. A strong hit.",
+      "pt": "Estoura!"
+    },
+    {
+      "i": 2165,
+      "id": "SEEN8030:167",
+      "en": "Sharp grounder rolls right to the pitcher...",
+      "pt": "O grounder rápido rola para a direita até o arremessador..."
+    },
+    {
+      "i": 2169,
+      "id": "SEEN8030:168",
+      "en": "Sharp grounder rolls right to the first baseman...",
+      "pt": "O grounder afiado rola para a primeira base..."
+    },
+    {
+      "i": 2173,
+      "id": "SEEN8030:169",
+      "en": "Sharp grounder rolls right to the second baseman...",
+      "pt": "O grounder afiado rola para a segunda base..."
+    },
+    {
+      "i": 2177,
+      "id": "SEEN8030:170",
+      "en": "Sharp grounder rolls right to the shortstop...",
+      "pt": "O grounder afiado rola para a posição de shortstop..."
+    },
+    {
+      "i": 2181,
+      "id": "SEEN8030:171",
+      "en": "Sharp grounder rolls right to the third baseman...",
+      "pt": "O grounder afiado rola para o terceiro base..."
+    },
+    {
+      "i": 2185,
+      "id": "SEEN8030:172",
+      "en": "Sharp grounder rolls toward the first baseman...",
+      "pt": "O grounder rápido rola em direção ao primeira-baseiro..."
+    },
+    {
+      "i": 2189,
+      "id": "SEEN8030:173",
+      "en": "Sharp grounder rolls toward the second baseman...",
+      "pt": "O grounder rápido rola em direção ao baseador do segundo..."
+    },
+    {
+      "i": 2193,
+      "id": "SEEN8030:174",
+      "en": "Sharp grounder rolls toward the shortstop...",
+      "pt": "O grounder afiado rola em direção ao shortstop..."
+    },
+    {
+      "i": 2197,
+      "id": "SEEN8030:175",
+      "en": "Sharp grounder rolls toward the third baseman...",
+      "pt": "O grounder agressivo rola em direção ao terceiro baseador..."
+    },
+    {
+      "i": 2201,
+      "id": "SEEN8030:176",
+      "en": "Sharp grounder barely bounces toward the first base line...",
+      "pt": "O grounder agilíssimo mal balança em direção à linha da primeira base..."
+    },
+    {
+      "i": 2210,
+      "id": "SEEN8030:177",
+      "en": "Sharp grounder barely bounces toward the gap between the first and second...",
+      "pt": "Golpe de bola que quase rebate em direção à abertura entre a primeira e a segunda..."
+    },
+    {
+      "i": 2219,
+      "id": "SEEN8030:178",
+      "en": "Sharp grounder bounces toward the gap between the shortstop and second...",
+      "pt": "O grounder agressivo salta em direção à abertura entre o shortstop e o segundo..."
+    },
+    {
+      "i": 2228,
+      "id": "SEEN8030:179",
+      "en": "Sharp grounder bounces toward the gap between the shortstop and third...",
+      "pt": "O grounder cortante balança em direção à abertura entre o shortstop e o terceiro..."
+    },
+    {
+      "i": 2232,
+      "id": "SEEN8030:180",
+      "en": "Sharp grounder barely bounces toward the third base line...",
+      "pt": "O grounder afiado mal balança em direção à linha da terceira base..."
+    },
+    {
+      "i": 2238,
+      "id": "SEEN8030:181",
+      "en": "Slam!\nIt connects. Exceptionally strong.",
+      "pt": "Impacto!"
+    },
+    {
+      "i": 2247,
+      "id": "SEEN8030:182",
+      "en": "Hard grounder rolls right to the pitcher...",
+      "pt": "O grounder forte rola para a direita até o lançador..."
+    },
+    {
+      "i": 2251,
+      "id": "SEEN8030:183",
+      "en": "Hard grounder rolls right to the first baseman...",
+      "pt": "O grounder forte rola para o primeira-baseiro..."
+    },
+    {
+      "i": 2255,
+      "id": "SEEN8030:184",
+      "en": "Hard grounder rolls right to the second baseman...",
+      "pt": "O grounder forte rola para o jogador da segunda base..."
+    },
+    {
+      "i": 2259,
+      "id": "SEEN8030:185",
+      "en": "Hard grounder rolls right to the shortstop...",
+      "pt": "O grounder forte rola para o shortstop..."
+    },
+    {
+      "i": 2263,
+      "id": "SEEN8030:186",
+      "en": "Hard grounder rolls right to the third baseman...",
+      "pt": "O grounder forte rola para o terceiro base..."
+    },
+    {
+      "i": 2267,
+      "id": "SEEN8030:187",
+      "en": "Hard grounder rolls toward the first baseman...",
+      "pt": "O grounder pesado rola em direção ao primeiro baseiro..."
+    },
+    {
+      "i": 2271,
+      "id": "SEEN8030:188",
+      "en": "Hard grounder rolls toward the second baseman...",
+      "pt": "O grounder duro rola em direção ao baseador do segundo..."
+    },
+    {
+      "i": 2275,
+      "id": "SEEN8030:189",
+      "en": "Hard grounder rolls toward the shortstop...",
+      "pt": "O grounder pesado rola em direção ao shortstop..."
+    },
+    {
+      "i": 2279,
+      "id": "SEEN8030:190",
+      "en": "Hard grounder rolls toward the third baseman...",
+      "pt": "O grounder duro rola em direção ao terceiro baseador..."
+    },
+    {
+      "i": 2283,
+      "id": "SEEN8030:191",
+      "en": "Hard grounder barely bounces toward the first base line...",
+      "pt": "O grounder duro mal balança em direção à linha da primeira base..."
+    },
+    {
+      "i": 2292,
+      "id": "SEEN8030:192",
+      "en": "Hard grounder barely bounces toward the gap between first and second...",
+      "pt": "O grounder pesado mal ressalta em direção à abertura entre a primeira e a segunda base..."
+    },
+    {
+      "i": 2301,
+      "id": "SEEN8030:193",
+      "en": "Hard grounder bounces toward the gap between the shortstop and second...",
+      "pt": "O grounder duro rebate em direção à abertura entre o shortstop e o segundo..."
+    },
+    {
+      "i": 2310,
+      "id": "SEEN8030:194",
+      "en": "Hard grounder bounces toward the gap between the shortstop and third...",
+      "pt": "O grounder duro balança em direção à abertura entre o shortstop e o terceiro..."
+    },
+    {
+      "i": 2314,
+      "id": "SEEN8030:195",
+      "en": "Hard grounder barely bounces toward the third base line...",
+      "pt": "O grounder duro mal balança em direção à linha de terceira base..."
+    },
+    {
+      "i": 2327,
+      "id": "SEEN8030:196",
+      "en": "$(7,1) frantically chases the ball but can't reach it!",
+      "pt": "$(7,1) persegue freneticamente a bola, mas não consegue alcançá-la!"
+    },
+    {
+      "i": 2333,
+      "id": "SEEN8030:197",
+      "en": "The ball goes to the outfield.",
+      "pt": "A bola vai para o campo externo."
+    },
+    {
+      "i": 2338,
+      "id": "SEEN8030:198",
+      "en": "Third base runner scores!",
+      "pt": "Corredor da terceira base marca!"
+    },
+    {
+      "i": 2372,
+      "id": "SEEN8030:199",
+      "en": "Second base runner stops at third.",
+      "pt": "O corredor da terceira base para no na terceira."
+    },
+    {
+      "i": 2386,
+      "id": "SEEN8030:200",
+      "en": "First base runner stops at second.",
+      "pt": "O corredor da primeira base para no segundo."
+    },
+    {
+      "i": 2399,
+      "id": "SEEN8030:201",
+      "en": "Batter-runner advances to first and stops.",
+      "pt": "O corredor de primeira-base avança para a primeira e para."
+    },
+    {
+      "i": 2413,
+      "id": "SEEN8030:202",
+      "en": "$(7,1) instantly reacts to the ball!",
+      "pt": "$(7,1) reage instantaneamente à bola!"
+    },
+    {
+      "i": 2424,
+      "id": "SEEN8030:203",
+      "en": "$(7,1) catches the ball!",
+      "pt": "$(7,1) pega a bola!"
+    },
+    {
+      "i": 2430,
+      "id": "SEEN8030:204",
+      "en": "Third base runner hurries back to base. No chance of getting him out.",
+      "pt": "O corredor da terceira base corre de volta para a base. Não há chance de pegá-lo."
+    },
+    {
+      "i": 2446,
+      "id": "SEEN8030:205",
+      "en": "Second base runner hurries back to base. No chance of getting him out.",
+      "pt": "O corredor da segunda base se apressa de volta à base. Não há chance de tirá-lo."
+    },
+    {
+      "i": 2469,
+      "id": "SEEN8030:206",
+      "en": "$(7,1) throws to home plate―― ",
+      "pt": "$(7,1) lança para o prato da casa―― "
+    },
+    {
+      "i": 2485,
+      "id": "SEEN8030:207",
+      "en": "The runner is out!",
+      "pt": "O corredor foi eliminado!"
+    },
+    {
+      "i": 2505,
+      "id": "SEEN8030:208",
+      "en": "$(7,1) throws to third―― ",
+      "pt": "$(7,1) lança para o terceiro―― "
+    },
+    {
+      "i": 2521,
+      "id": "SEEN8030:209",
+      "en": "The runner is out!",
+      "pt": "O corredor saiu!"
+    },
+    {
+      "i": 2541,
+      "id": "SEEN8030:210",
+      "en": "$(7,1) throws to second―― ",
+      "pt": "$(7,1) joga para a segunda―― "
+    },
+    {
+      "i": 2557,
+      "id": "SEEN8030:211",
+      "en": "The runner is out!",
+      "pt": "O corredor saiu!"
+    },
+    {
+      "i": 2581,
+      "id": "SEEN8030:212",
+      "en": "$(7,1) throws to first―― ",
+      "pt": "$(7,1) joga para a primeira―― "
+    },
+    {
+      "i": 2586,
+      "id": "SEEN8030:213",
+      "en": "$(7,1) throws to first―― ",
+      "pt": "$(7,1) joga para o primeiro―― "
+    },
+    {
+      "i": 2592,
+      "id": "SEEN8030:214",
+      "en": "$(7,1) throws to first! It's a close race――",
+      "pt": "$(7,1) lança para o primeiro! É uma corrida apertada――"
+    },
+    {
+      "i": 2610,
+      "id": "SEEN8030:215",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 2617,
+      "id": "SEEN8030:216",
+      "en": "Third base runner scores!",
+      "pt": "O corredor da terceira base marca!"
+    },
+    {
+      "i": 2651,
+      "id": "SEEN8030:217",
+      "en": "Second base runner advances to third.",
+      "pt": "O corredor da segunda base avança para a terceira."
+    },
+    {
+      "i": 2665,
+      "id": "SEEN8030:218",
+      "en": "First base runner advances to second.",
+      "pt": "O corredor da primeira base avança para a segunda."
+    },
+    {
+      "i": 2685,
+      "id": "SEEN8030:219",
+      "en": "Out!",
+      "pt": "Fora!"
+    },
+    {
+      "i": 2707,
+      "id": "SEEN8030:220",
+      "en": "$(7,1) throws to first―― ",
+      "pt": "$(7,1) lança para a primeira — "
+    },
+    {
+      "i": 2723,
+      "id": "SEEN8030:221",
+      "en": "Out!",
+      "pt": "Fora!"
+    },
+    {
+      "i": 2741,
+      "id": "SEEN8030:222",
+      "en": "$(7,1) throws to home plate―― ",
+      "pt": "$(7,1) lança para o home plate―― "
+    },
+    {
+      "i": 2757,
+      "id": "SEEN8030:223",
+      "en": "The runner is out!",
+      "pt": "O corredor saiu!"
+    },
+    {
+      "i": 2775,
+      "id": "SEEN8030:224",
+      "en": "$(7,1) throws to third―― ",
+      "pt": "$(7,1) lança para o terceiro―― "
+    },
+    {
+      "i": 2791,
+      "id": "SEEN8030:225",
+      "en": "The runner is out!",
+      "pt": "O corredor saiu!"
+    },
+    {
+      "i": 2809,
+      "id": "SEEN8030:226",
+      "en": "$(7,1) throws to second―― ",
+      "pt": "$(7,1) joga para o segundo―― "
+    },
+    {
+      "i": 2825,
+      "id": "SEEN8030:227",
+      "en": "The runner is out!",
+      "pt": "O corredor está fora!"
+    },
+    {
+      "i": 2843,
+      "id": "SEEN8030:228",
+      "en": "$(7,1) throws to first―― ",
+      "pt": "$(7,1) joga para o primeiro―― "
+    },
+    {
+      "i": 2859,
+      "id": "SEEN8030:229",
+      "en": "Out!",
+      "pt": "Fora!"
+    },
+    {
+      "i": 2877,
+      "id": "SEEN8030:230",
+      "en": "$(7,1) throws to home plate―― ",
+      "pt": "$(7,1) lança para o home plate―― "
+    },
+    {
+      "i": 2893,
+      "id": "SEEN8030:231",
+      "en": "The runner is out!",
+      "pt": "O corredor saiu!"
+    },
+    {
+      "i": 2911,
+      "id": "SEEN8030:232",
+      "en": "$(7,1) throws to third―― ",
+      "pt": "$(7,1) lança para o terceiro―― "
+    },
+    {
+      "i": 2927,
+      "id": "SEEN8030:233",
+      "en": "The runner is out!",
+      "pt": "O corredor está fora!"
+    },
+    {
+      "i": 2945,
+      "id": "SEEN8030:234",
+      "en": "$(7,1) throws to second―― ",
+      "pt": "$(7,1) lança para o segundo―― "
+    },
+    {
+      "i": 2961,
+      "id": "SEEN8030:235",
+      "en": "The runner is out!",
+      "pt": "O corredor está fora!"
+    },
+    {
+      "i": 2980,
+      "id": "SEEN8030:236",
+      "en": "$(7,1) throws to first―― ",
+      "pt": "$(7,1) joga para o primeiro―― "
+    },
+    {
+      "i": 2985,
+      "id": "SEEN8030:237",
+      "en": "$(7,1) throws to first―― ",
+      "pt": "$(7,1) joga para o primeiro―― "
+    },
+    {
+      "i": 2991,
+      "id": "SEEN8030:238",
+      "en": "$(7,1) throws to first! It's a close race――",
+      "pt": "$(7,1) lança para o primeiro! É uma corrida acirrada――"
+    },
+    {
+      "i": 3009,
+      "id": "SEEN8030:239",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 3017,
+      "id": "SEEN8030:240",
+      "en": "Third base runner scores!",
+      "pt": "O corredor da terceira base marca!"
+    },
+    {
+      "i": 3051,
+      "id": "SEEN8030:241",
+      "en": "Second base runner advances to third.",
+      "pt": "O corredor da segunda base avança para a terceira."
+    },
+    {
+      "i": 3065,
+      "id": "SEEN8030:242",
+      "en": "First base runner advances to second.",
+      "pt": "O corredor da primeira base avança para a segunda."
+    },
+    {
+      "i": 3085,
+      "id": "SEEN8030:243",
+      "en": "Out!",
+      "pt": "Lá fora!"
+    },
+    {
+      "i": 3105,
+      "id": "SEEN8030:244",
+      "en": "Third base runner takes off for home plate. No chance of getting him out.",
+      "pt": "O corredor da terceira base vai em direção ao home plate. Não há chance de tirá-lo do campo."
+    },
+    {
+      "i": 3125,
+      "id": "SEEN8030:245",
+      "en": "$(7,1) throws to home plate!",
+      "pt": "$(7,1) lança para o home plate!"
+    },
+    {
+      "i": 3131,
+      "id": "SEEN8030:246",
+      "en": "$(7,1) throws to home plate! It's a close race――",
+      "pt": "$(7,1) lança para o home plate! É uma corrida apertada――"
+    },
+    {
+      "i": 3150,
+      "id": "SEEN8030:247",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 3153,
+      "id": "SEEN8030:248",
+      "en": "Failed to tag up! Safe!",
+      "pt": "Não conseguiu fazer tag-up! Seguro!"
+    },
+    {
+      "i": 3157,
+      "id": "SEEN8030:249",
+      "en": "$dThird base runner crosses home plate.",
+      "pt": "$dO corredor da terceira base cruza o home plate."
+    },
+    {
+      "i": 3184,
+      "id": "SEEN8030:250",
+      "en": "Third base runner scores!",
+      "pt": "O corredor da terceira base marca!"
+    },
+    {
+      "i": 3210,
+      "id": "SEEN8030:251",
+      "en": "$dThird base runner crosses home plate.",
+      "pt": "$dO corredor da terceira base cruza a linha de home plate."
+    },
+    {
+      "i": 3237,
+      "id": "SEEN8030:252",
+      "en": "Third base runner scores!",
+      "pt": "O corredor da terceira base marca!"
+    },
+    {
+      "i": 3278,
+      "id": "SEEN8030:253",
+      "en": "Third base runner is forced out!",
+      "pt": "O corredor da terceira base é forçado a ser eliminado!"
+    },
+    {
+      "i": 3281,
+      "id": "SEEN8030:254",
+      "en": "Third base runner is tagged out!",
+      "pt": "O corredor da terceira base foi eliminado!"
+    },
+    {
+      "i": 3310,
+      "id": "SEEN8030:255",
+      "en": "Second base runner takes off to third. No chance of getting him out.",
+      "pt": "O corredor da segunda base vai para o terceiro base. Não há chance de tirá-lo."
+    },
+    {
+      "i": 3327,
+      "id": "SEEN8030:256",
+      "en": "$(7,1) throws to third!",
+      "pt": "$(7,1) joga para o terceiro!"
+    },
+    {
+      "i": 3333,
+      "id": "SEEN8030:257",
+      "en": "$(7,1) throws the ball to third! It's a close race――",
+      "pt": "$(7,1) lança a bola para o terceiro base! É uma corrida acirrada――"
+    },
+    {
+      "i": 3352,
+      "id": "SEEN8030:258",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 3355,
+      "id": "SEEN8030:259",
+      "en": "Failed to tag up! Safe!",
+      "pt": "Não conseguiu marcar para cima! Seguro!"
+    },
+    {
+      "i": 3382,
+      "id": "SEEN8030:260",
+      "en": "Second base runner is forced out!",
+      "pt": "O corredor da segunda base é forçado a sair!"
+    },
+    {
+      "i": 3385,
+      "id": "SEEN8030:261",
+      "en": "Second base runner is tagged out!",
+      "pt": "O corredor da segunda base é marcado e eliminado!"
+    },
+    {
+      "i": 3414,
+      "id": "SEEN8030:262",
+      "en": "First base runner takes off for the second. No chance of getting him out.",
+      "pt": "O corredor da primeira base vai em direção à segunda base. Não há chance de tirá-lo."
+    },
+    {
+      "i": 3431,
+      "id": "SEEN8030:263",
+      "en": "$(7,1) throws to second! ",
+      "pt": "$(7,1) joga para o segundo! "
+    },
+    {
+      "i": 3437,
+      "id": "SEEN8030:264",
+      "en": "$(7,1) throws the ball to second! It's a close race――",
+      "pt": "$(7,1) lança a bola para o segundo! É uma corrida apertada――"
+    },
+    {
+      "i": 3456,
+      "id": "SEEN8030:265",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 3459,
+      "id": "SEEN8030:266",
+      "en": "Failed to tag up! Safe!",
+      "pt": "Não consegui marcar para cima! Seguro!"
+    },
+    {
+      "i": 3486,
+      "id": "SEEN8030:267",
+      "en": "First base runner is forced out!",
+      "pt": "O corredor da primeira base é forçado a sair!"
+    },
+    {
+      "i": 3489,
+      "id": "SEEN8030:268",
+      "en": "First base runner is tagged out!",
+      "pt": "O corredor da primeira base foi marcado para fora!"
+    },
+    {
+      "i": 3519,
+      "id": "SEEN8030:269",
+      "en": "$(7,1) throws to first―― ",
+      "pt": "$(7,1) joga para a primeira base―― "
+    },
+    {
+      "i": 3524,
+      "id": "SEEN8030:270",
+      "en": "$(7,1) throws to first! ",
+      "pt": "$(7,1) lança para o primeiro! "
+    },
+    {
+      "i": 3530,
+      "id": "SEEN8030:271",
+      "en": "$(7,1) throws to first! It's a close race――",
+      "pt": "$(7,1) lança para o primeiro! É uma corrida apertada――"
+    },
+    {
+      "i": 3549,
+      "id": "SEEN8030:272",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 3567,
+      "id": "SEEN8030:273",
+      "en": "Out!",
+      "pt": "Fora!"
+    },
+    {
+      "i": 3588,
+      "id": "SEEN8030:274",
+      "en": "Third base runner scores!",
+      "pt": "O corredor da terceira base marca!"
+    },
+    {
+      "i": 3621,
+      "id": "SEEN8030:275",
+      "en": "$(7,1) has dropped the ball! What a thing to happen! It's being picked up in a panic.",
+      "pt": "$(7,1) falhou! Que situação absurda! Ele está sendo recolhido em pânico."
+    },
+    {
+      "i": 3626,
+      "id": "SEEN8030:276",
+      "en": "Third base runner scores!",
+      "pt": "O corredor da terceira base marca!"
+    },
+    {
+      "i": 3660,
+      "id": "SEEN8030:277",
+      "en": "Second base runner advances to third.",
+      "pt": "O corredor da segunda base avança para a terceira."
+    },
+    {
+      "i": 3674,
+      "id": "SEEN8030:278",
+      "en": "First base runner advances to second.",
+      "pt": "O corredor da primeira base avança para a segunda."
+    },
+    {
+      "i": 3687,
+      "id": "SEEN8030:279",
+      "en": "And first base is safe!",
+      "pt": "E a primeira base está segura!"
+    },
+    {
+      "i": 3705,
+      "id": "SEEN8030:280",
+      "en": "$(7,1) fails to catch the ball!",
+      "pt": "$(7,1) não consegue pegar a bola!"
+    },
+    {
+      "i": 3710,
+      "id": "SEEN8030:281",
+      "en": "The ball goes to the outfield.",
+      "pt": "A bola vai para o campo externo."
+    },
+    {
+      "i": 3715,
+      "id": "SEEN8030:282",
+      "en": "Third base runner scores!",
+      "pt": "Corredor da terceira base marca!"
+    },
+    {
+      "i": 3749,
+      "id": "SEEN8030:283",
+      "en": "Second base runner stops at third.",
+      "pt": "O corredor da terceira base para na terceira base."
+    },
+    {
+      "i": 3763,
+      "id": "SEEN8030:284",
+      "en": "First base runner stops at second.",
+      "pt": "O corredor da primeira base para no segundo."
+    },
+    {
+      "i": 3776,
+      "id": "SEEN8030:285",
+      "en": "Batter-runner advances to first and stops.",
+      "pt": "O corredor de base avança para o primeiro e para."
+    },
+    {
+      "i": 3792,
+      "id": "SEEN8030:286",
+      "en": "$(7,1) fumbles the ball and picks it up in a panic!",
+      "pt": "$(7,1) ele erra o bola e a pega em pânico!"
+    },
+    {
+      "i": 3798,
+      "id": "SEEN8030:287",
+      "en": "Third base runner scores!",
+      "pt": "O corredor da terceira base marca!"
+    },
+    {
+      "i": 3832,
+      "id": "SEEN8030:288",
+      "en": "Second base runner advances to third.",
+      "pt": "O corredor da segunda base avança para a terceira."
+    },
+    {
+      "i": 3846,
+      "id": "SEEN8030:289",
+      "en": "First base runner advances to second.",
+      "pt": "O corredor da primeira base avança para a segunda."
+    },
+    {
+      "i": 3859,
+      "id": "SEEN8030:290",
+      "en": "And first base is safe!",
+      "pt": "E a primeira base está segura!"
+    },
+    {
+      "i": 3872,
+      "id": "SEEN8030:291",
+      "en": "Slam!\nIt connects. A strong hit.",
+      "pt": "Estouro!"
+    },
+    {
+      "i": 3881,
+      "id": "SEEN8030:292",
+      "en": "A line drive right back to the pitcher...",
+      "pt": "Um arremesso curto para a direita de volta ao lançador..."
+    },
+    {
+      "i": 3885,
+      "id": "SEEN8030:293",
+      "en": "A line drive right to the first baseman...",
+      "pt": "Uma bola de rebatida direta para o primeira-baseiro..."
+    },
+    {
+      "i": 3889,
+      "id": "SEEN8030:294",
+      "en": "A line drive right to the second baseman...",
+      "pt": "Uma bola de rebatida direita para o jogador da segunda base..."
+    },
+    {
+      "i": 3893,
+      "id": "SEEN8030:295",
+      "en": "A line drive right to the shortstop...",
+      "pt": "Uma bola de linha direta para o shortstop..."
+    },
+    {
+      "i": 3897,
+      "id": "SEEN8030:296",
+      "en": "A line drive right to the third baseman...",
+      "pt": "Uma bola de rebatida direta para o terceiro base..."
+    },
+    {
+      "i": 3901,
+      "id": "SEEN8030:297",
+      "en": "A line drive toward the first baseman...",
+      "pt": "Uma bola de rebatida em direção ao primeiro baseiro..."
+    },
+    {
+      "i": 3905,
+      "id": "SEEN8030:298",
+      "en": "A line drive toward the second baseman...",
+      "pt": "Uma rebatida em direção ao baseador do segundo..."
+    },
+    {
+      "i": 3909,
+      "id": "SEEN8030:299",
+      "en": "A line drive toward the shortstop...",
+      "pt": "Uma bola de rebatida em direção ao shortstop..."
+    },
+    {
+      "i": 3913,
+      "id": "SEEN8030:300",
+      "en": "A line drive toward the third baseman...",
+      "pt": "Uma rebatida em direção ao terceiro baseiro..."
+    },
+    {
+      "i": 3917,
+      "id": "SEEN8030:301",
+      "en": "A line drive toward the first base line...",
+      "pt": "Uma bola de rebatida em direção à linha da primeira base..."
+    },
+    {
+      "i": 3926,
+      "id": "SEEN8030:302",
+      "en": "A line drive toward the gap between first and second...",
+      "pt": "Um arremesso de linha em direção à lacuna entre a primeira e a segunda..."
+    },
+    {
+      "i": 3935,
+      "id": "SEEN8030:303",
+      "en": "A line drive toward the gap between the shortstop and second...",
+      "pt": "Um arremesso de linha em direção à abertura entre o shortstop e o segundo..."
+    },
+    {
+      "i": 3944,
+      "id": "SEEN8030:304",
+      "en": "A line drive toward the gap between the shortstop and third...",
+      "pt": "Uma rebatida em direção à distância entre o shortstop e o terceiro..."
+    },
+    {
+      "i": 3948,
+      "id": "SEEN8030:305",
+      "en": "A line drive toward the third base line...",
+      "pt": "Uma bola de rebatida em direção à linha da terceira base..."
+    },
+    {
+      "i": 3954,
+      "id": "SEEN8030:306",
+      "en": "Slam!\nIt connects. Exceptionally strong.",
+      "pt": "Impacto!"
+    },
+    {
+      "i": 3963,
+      "id": "SEEN8030:307",
+      "en": "A hard line drive right back to the pitcher...",
+      "pt": "Um arremesso de linha forte direto de volta para o lançador..."
+    },
+    {
+      "i": 3967,
+      "id": "SEEN8030:308",
+      "en": "A hard line drive right to the first baseman...",
+      "pt": "Um drive forte direto para o primeira-baseiro..."
+    },
+    {
+      "i": 3971,
+      "id": "SEEN8030:309",
+      "en": "A hard line drive right to the second baseman...",
+      "pt": "Uma linha de bola dura direto para o jogador da segunda base..."
+    },
+    {
+      "i": 3975,
+      "id": "SEEN8030:310",
+      "en": "A hard line drive right to the shortstop...",
+      "pt": "Um arremesso de linha forte para o shortstop..."
+    },
+    {
+      "i": 3979,
+      "id": "SEEN8030:311",
+      "en": "A hard line drive right to the third baseman...",
+      "pt": "Um drive de linha forte direto para o terceiro base..."
+    },
+    {
+      "i": 3983,
+      "id": "SEEN8030:312",
+      "en": "A hard line drive toward the first baseman...",
+      "pt": "Um drive de linha forte em direção ao primeiro base..."
+    },
+    {
+      "i": 3987,
+      "id": "SEEN8030:313",
+      "en": "A hard line drive toward the second baseman...",
+      "pt": "Um drive de linha forte em direção ao baseador do segundo..."
+    },
+    {
+      "i": 3991,
+      "id": "SEEN8030:314",
+      "en": "A hard line drive toward the shortstop...",
+      "pt": "Um drive de bola forte em direção ao shortstop..."
+    },
+    {
+      "i": 3995,
+      "id": "SEEN8030:315",
+      "en": "A hard line drive toward the third baseman...",
+      "pt": "Um drive de bola forte em direção ao terceiro baseador..."
+    },
+    {
+      "i": 3999,
+      "id": "SEEN8030:316",
+      "en": "A hard line drive toward the first base line...",
+      "pt": "Um drive de bola forte em direção à linha da primeira base..."
+    },
+    {
+      "i": 4008,
+      "id": "SEEN8030:317",
+      "en": "A hard line drive toward the gap between the first and second...",
+      "pt": "Um movimento rápido em direção à lacuna entre a primeira e a segunda..."
+    },
+    {
+      "i": 4017,
+      "id": "SEEN8030:318",
+      "en": "A hard line drive toward the gap between the shortstop and second...",
+      "pt": "Um drive firme em direção à lacuna entre o shortstop e o segundo..."
+    },
+    {
+      "i": 4026,
+      "id": "SEEN8030:319",
+      "en": "A hard line drive toward the gap between the shortstop and third...",
+      "pt": "Um drive firme em direção à lacuna entre o shortstop e o terceiro..."
+    },
+    {
+      "i": 4030,
+      "id": "SEEN8030:320",
+      "en": "A hard line drive toward the third base line...",
+      "pt": "Uma corrida firme em direção à linha da terceira base..."
+    },
+    {
+      "i": 4043,
+      "id": "SEEN8030:321",
+      "en": "$(7,1) frantically chases the ball but can't reach it!",
+      "pt": "$(7,1) persegue freneticamente a bola, mas não consegue alcançá-la!"
+    },
+    {
+      "i": 4049,
+      "id": "SEEN8030:322",
+      "en": "The ball goes to the outfield.",
+      "pt": "A bola vai para o campo externo."
+    },
+    {
+      "i": 4054,
+      "id": "SEEN8030:323",
+      "en": "Third base runner scores!",
+      "pt": "Corredor da terceira base marca!"
+    },
+    {
+      "i": 4088,
+      "id": "SEEN8030:324",
+      "en": "Second base runner stops at third.",
+      "pt": "O corredor da terceira base para no na terceira base."
+    },
+    {
+      "i": 4102,
+      "id": "SEEN8030:325",
+      "en": "First base runner stops at second.",
+      "pt": "Corredor da primeira base para na segunda."
+    },
+    {
+      "i": 4115,
+      "id": "SEEN8030:326",
+      "en": "Batter-runner advances to first and stops.",
+      "pt": "O corredor de primeira avança para a primeira e para."
+    },
+    {
+      "i": 4131,
+      "id": "SEEN8030:327",
+      "en": "$(7,1) has dropped the ball! What a thing to happen! It's being picked up in a panic.",
+      "pt": "$(7,1) deixou a bola cair! Que situação tão ruim! Ela está sendo pegada em pânico."
+    },
+    {
+      "i": 4136,
+      "id": "SEEN8030:328",
+      "en": "Third base runner scores!",
+      "pt": "Corredor da terceira base marca!"
+    },
+    {
+      "i": 4170,
+      "id": "SEEN8030:329",
+      "en": "Second base runner advances to third.",
+      "pt": "O corredor da segunda base avança para a terceira."
+    },
+    {
+      "i": 4184,
+      "id": "SEEN8030:330",
+      "en": "First base runner advances to second.",
+      "pt": "O corredor da primeira base avança para a segunda."
+    },
+    {
+      "i": 4197,
+      "id": "SEEN8030:331",
+      "en": "And first base is safe!",
+      "pt": "E a primeira base está segura!"
+    },
+    {
+      "i": 4213,
+      "id": "SEEN8030:332",
+      "en": "$(7,1) instantly reacts to the ball!",
+      "pt": "$(7,1) reage instantaneamente à bola!"
+    },
+    {
+      "i": 4224,
+      "id": "SEEN8030:333",
+      "en": "$(7,1) catches the ball!",
+      "pt": "$(7,1) agarra a bola!"
+    },
+    {
+      "i": 4248,
+      "id": "SEEN8030:334",
+      "en": "Third base runner hurries back to base!",
+      "pt": "O corredor da terceira base corre de volta para a base!"
+    },
+    {
+      "i": 4257,
+      "id": "SEEN8030:335",
+      "en": "Second base runner hurries back to base!",
+      "pt": "O corredor da segunda base corre de volta para a base!"
+    },
+    {
+      "i": 4268,
+      "id": "SEEN8030:336",
+      "en": "First base runner hurries back to base!",
+      "pt": "O corredor da primeira base corre de volta para a base!"
+    },
+    {
+      "i": 4284,
+      "id": "SEEN8030:337",
+      "en": "The runner is back on third.",
+      "pt": "O corredor voltou para o terceiro."
+    },
+    {
+      "i": 4298,
+      "id": "SEEN8030:338",
+      "en": "The runner is back on second.",
+      "pt": "O corredor está de volta no segundo."
+    },
+    {
+      "i": 4312,
+      "id": "SEEN8030:339",
+      "en": "The runner is back on first.",
+      "pt": "O corredor voltou para a primeira base."
+    },
+    {
+      "i": 4328,
+      "id": "SEEN8030:340",
+      "en": "$(7,1) throws to third―― ",
+      "pt": "$(7,1) lança para o terceiro―― "
+    },
+    {
+      "i": 4344,
+      "id": "SEEN8030:341",
+      "en": "Out!",
+      "pt": "Saiu!"
+    },
+    {
+      "i": 4364,
+      "id": "SEEN8030:342",
+      "en": "$(7,1) throws to second―― ",
+      "pt": "$(7,1) joga para o segundo―― "
+    },
+    {
+      "i": 4380,
+      "id": "SEEN8030:343",
+      "en": "Out!",
+      "pt": "Fora!"
+    },
+    {
+      "i": 4400,
+      "id": "SEEN8030:344",
+      "en": "$(7,1) throws to first―― ",
+      "pt": "$(7,1) joga para a primeira―― "
+    },
+    {
+      "i": 4416,
+      "id": "SEEN8030:345",
+      "en": "Out!",
+      "pt": "Fora!"
+    },
+    {
+      "i": 4436,
+      "id": "SEEN8030:346",
+      "en": "$(7,1) throws to third! It's a close race――",
+      "pt": "$(7,1) joga para o terceiro! É uma disputa acirrada――"
+    },
+    {
+      "i": 4453,
+      "id": "SEEN8030:347",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 4470,
+      "id": "SEEN8030:348",
+      "en": "Out!",
+      "pt": "Fora!"
+    },
+    {
+      "i": 4491,
+      "id": "SEEN8030:349",
+      "en": "$(7,1) throws to second! It's a close race――",
+      "pt": "$(7,1) joga para o segundo! É uma disputa acirrada――"
+    },
+    {
+      "i": 4508,
+      "id": "SEEN8030:350",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 4525,
+      "id": "SEEN8030:351",
+      "en": "Out!",
+      "pt": "Fora!"
+    },
+    {
+      "i": 4546,
+      "id": "SEEN8030:352",
+      "en": "$(7,1) throws to first! It's a close race――",
+      "pt": "$(7,1) lança para o primeiro! É uma corrida apertada――"
+    },
+    {
+      "i": 4563,
+      "id": "SEEN8030:353",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 4580,
+      "id": "SEEN8030:354",
+      "en": "Out!",
+      "pt": "Saiu!"
+    },
+    {
+      "i": 4607,
+      "id": "SEEN8030:355",
+      "en": "$(7,1) fails to catch the ball!",
+      "pt": "$(7,1) não consegue pegar a bola!"
+    },
+    {
+      "i": 4612,
+      "id": "SEEN8030:356",
+      "en": "The ball goes to the outfield.",
+      "pt": "A bola vai para o campo de jogada."
+    },
+    {
+      "i": 4617,
+      "id": "SEEN8030:357",
+      "en": "Third base runner scores!",
+      "pt": "Corredor da terceira base marca!"
+    },
+    {
+      "i": 4651,
+      "id": "SEEN8030:358",
+      "en": "Second base runner stops at third.",
+      "pt": "O corredor da segunda base para na terceira."
+    },
+    {
+      "i": 4665,
+      "id": "SEEN8030:359",
+      "en": "First base runner stops at second.",
+      "pt": "O corredor da primeira base para no segundo."
+    },
+    {
+      "i": 4678,
+      "id": "SEEN8030:360",
+      "en": "Batter-runner advances to first and stops.",
+      "pt": "O corredor de rebatida avança para o primeiro e para."
+    },
+    {
+      "i": 4694,
+      "id": "SEEN8030:361",
+      "en": "$(7,1) fumbles the ball and picks it up in a panic!",
+      "pt": "$(7,1) ele perde o bola e a pega em pânico!"
+    },
+    {
+      "i": 4700,
+      "id": "SEEN8030:362",
+      "en": "Third base runner scores!",
+      "pt": "Corredor da terceira base marca!"
+    },
+    {
+      "i": 4734,
+      "id": "SEEN8030:363",
+      "en": "Second base runner advances to third.",
+      "pt": "O corredor da segunda base avança para a terceira."
+    },
+    {
+      "i": 4748,
+      "id": "SEEN8030:364",
+      "en": "First base runner advances to second.",
+      "pt": "O corredor da primeira base avança para a segunda."
+    },
+    {
+      "i": 4761,
+      "id": "SEEN8030:365",
+      "en": "And first base is safe!",
+      "pt": "E a primeira base está segura!"
+    },
+    {
+      "i": 4774,
+      "id": "SEEN8030:366",
+      "en": "Slam! A hit on the underside of the ball.\nIt flies high but doesn't travel far.",
+      "pt": "Slam! Um golpe na parte inferior da bola."
+    },
+    {
+      "i": 4789,
+      "id": "SEEN8030:367",
+      "en": "An average fly ball, soaring over the head of the pitcher...",
+      "pt": "Um bola de voo comum, voando sobre a cabeça do arremessador..."
+    },
+    {
+      "i": 4793,
+      "id": "SEEN8030:368",
+      "en": "An average fly ball, soaring over the head of the first baseman...",
+      "pt": "Um bola de voo mediana, pairando sobre a cabeça do primeira-baseiro..."
+    },
+    {
+      "i": 4797,
+      "id": "SEEN8030:369",
+      "en": "An average fly ball, soaring over the head of the second baseman...",
+      "pt": "Um bola de voo mediana, pairando sobre a cabeça do jogador da segunda base..."
+    },
+    {
+      "i": 4801,
+      "id": "SEEN8030:370",
+      "en": "An average fly ball, soaring over the head of the shortstop...",
+      "pt": "Um bola de voo mediana, pairando sobre a cabeça do shortstop..."
+    },
+    {
+      "i": 4805,
+      "id": "SEEN8030:371",
+      "en": "An average fly ball, soaring over the head of the third baseman...",
+      "pt": "Um bola de voo mediana, voando sobre a cabeça do terceiro base..."
+    },
+    {
+      "i": 4821,
+      "id": "SEEN8030:372",
+      "en": "$(7,1) catches the ball!",
+      "pt": "$(7,1) pega a bola!"
+    },
+    {
+      "i": 4841,
+      "id": "SEEN8030:373",
+      "en": "$(7,1) drops the ball and picks it up in a panic!",
+      "pt": "$(7,1) larga a bola e a pega em pânico!"
+    },
+    {
+      "i": 4848,
+      "id": "SEEN8030:374",
+      "en": "❝Infield fly, batter out,❞ the umpire shouts his verdict!\n",
+      "pt": "❝Bola voadora no campo interno, rebatedor eliminado,❞ o árbitro grita seu veredicto!\n"
+    },
+    {
+      "i": 4850,
+      "id": "SEEN8030:375",
+      "en": "The runner stays at base.",
+      "pt": "O corredor permanece na base."
+    },
+    {
+      "i": 4865,
+      "id": "SEEN8030:376",
+      "en": "❝Fake fumble,❞ batter-runner's out!\n",
+      "pt": "❝Fumble falso,❞ rebatedor-corredor está fora!\n"
+    },
+    {
+      "i": 4867,
+      "id": "SEEN8030:377",
+      "en": "The runner stays at base.",
+      "pt": "O corredor fica na base."
+    },
+    {
+      "i": 4881,
+      "id": "SEEN8030:378",
+      "en": " And first base is safe!\n",
+      "pt": " E a primeira base está segura!\n"
+    },
+    {
+      "i": 4883,
+      "id": "SEEN8030:379",
+      "en": "The runner stays at base.",
+      "pt": "O corredor fica na base."
+    },
+    {
+      "i": 4898,
+      "id": "SEEN8030:380",
+      "en": "Third base runner scores!",
+      "pt": "O corredor da terceira base marca!"
+    },
+    {
+      "i": 4932,
+      "id": "SEEN8030:381",
+      "en": "Second base runner advances to third.",
+      "pt": "O corredor da segunda base avança para a terceira."
+    },
+    {
+      "i": 4946,
+      "id": "SEEN8030:382",
+      "en": "First base runner advances to second.",
+      "pt": "O corredor da primeira base avança para a segunda."
+    },
+    {
+      "i": 4959,
+      "id": "SEEN8030:383",
+      "en": "And first base is safe!",
+      "pt": "E a primeira base está segura!"
+    },
+    {
+      "i": 4973,
+      "id": "SEEN8030:384",
+      "en": "Slam!\n It connects. A high fly to the outfield.",
+      "pt": "Slam!"
+    },
+    {
+      "i": 4982,
+      "id": "SEEN8030:385",
+      "en": "A long fly ball, soaring over the head of the right fielder...",
+      "pt": "Um longo bola de voo, pairando sobre a cabeça do campista direito..."
+    },
+    {
+      "i": 4986,
+      "id": "SEEN8030:386",
+      "en": "A long fly ball, soaring over the head of the center fielder...",
+      "pt": "Um longo arremesso de fly, pairando sobre a cabeça do jogador central..."
+    },
+    {
+      "i": 4990,
+      "id": "SEEN8030:387",
+      "en": "A long fly ball, soaring over the head of the left fielder...",
+      "pt": "Um longo boleiro voador, passando sobre a cabeça do lançador esquerdo..."
+    },
+    {
+      "i": 4994,
+      "id": "SEEN8030:388",
+      "en": "A long fly ball, going toward right field...",
+      "pt": "Um longo boleiro voador, indo em direção à área do campo direito..."
+    },
+    {
+      "i": 4998,
+      "id": "SEEN8030:389",
+      "en": "A long fly ball, going toward center field...",
+      "pt": "Um longo bola de voo, indo em direção ao campo central..."
+    },
+    {
+      "i": 5002,
+      "id": "SEEN8030:390",
+      "en": "A long fly ball, going toward left field...",
+      "pt": "Um longo bola de voo, indo em direção ao campo esquerdo..."
+    },
+    {
+      "i": 5006,
+      "id": "SEEN8030:391",
+      "en": "A long fly ball, going down the right field line...",
+      "pt": "Um longo bola de voo, indo pela linha do campo direito..."
+    },
+    {
+      "i": 5018,
+      "id": "SEEN8030:392",
+      "en": "A long fly ball, going to the gap between right field and center field...",
+      "pt": "Um longo bola de voo, indo para o espaço entre o campo direito e o campo central..."
+    },
+    {
+      "i": 5030,
+      "id": "SEEN8030:393",
+      "en": "A long fly ball, going to the gap between left field and center field...",
+      "pt": "Um longo bola de voo, indo para o espaço entre a área de left field e a área de center field..."
+    },
+    {
+      "i": 5034,
+      "id": "SEEN8030:394",
+      "en": "A long fly ball, going down the left field line...",
+      "pt": "Um longo bola de voo, indo pela linha do campo esquerdo..."
+    },
+    {
+      "i": 5046,
+      "id": "SEEN8030:395",
+      "en": "$(7,1) catches the ball in flight!",
+      "pt": "$(7,1) agarra a bola em voo!"
+    },
+    {
+      "i": 5068,
+      "id": "SEEN8030:396",
+      "en": "$(7,1) drops the ball and picks it up in a panic!",
+      "pt": "$(7,1) larga a bola e a pega em pânico!"
+    },
+    {
+      "i": 5077,
+      "id": "SEEN8030:397",
+      "en": "The ball falls in the empty center field!",
+      "pt": "A bola cai no campo central vazio!"
+    },
+    {
+      "i": 5093,
+      "id": "SEEN8030:398",
+      "en": "$(7,1) catches up with the ball and picks it up!",
+      "pt": "$(7,1) alcança a bola e a pega!"
+    },
+    {
+      "i": 5099,
+      "id": "SEEN8030:399",
+      "en": "Slam!\nIt connects. A fly toward the outfield.",
+      "pt": "Estouro!"
+    },
+    {
+      "i": 5108,
+      "id": "SEEN8030:400",
+      "en": "A fly ball, going straight for right field...",
+      "pt": "Um bola de voo, indo direto para o campo direito..."
+    },
+    {
+      "i": 5112,
+      "id": "SEEN8030:401",
+      "en": "A fly ball, going straight for center field...",
+      "pt": "Um bola de voo, indo direto para o campo central..."
+    },
+    {
+      "i": 5116,
+      "id": "SEEN8030:402",
+      "en": "A fly ball, going straight for left field...",
+      "pt": "Um bola voadora indo direto para o campo esquerdo..."
+    },
+    {
+      "i": 5120,
+      "id": "SEEN8030:403",
+      "en": "A fly ball, going toward right field...",
+      "pt": "Um bola de voo indo em direção ao campo do home..."
+    },
+    {
+      "i": 5124,
+      "id": "SEEN8030:404",
+      "en": "A fly ball, going toward center field...",
+      "pt": "Um bola de voo indo em direção ao campo central..."
+    },
+    {
+      "i": 5128,
+      "id": "SEEN8030:405",
+      "en": "A fly ball, going toward left field...",
+      "pt": "Um bola de beisebol indo em direção à área de campo esquerdo..."
+    },
+    {
+      "i": 5132,
+      "id": "SEEN8030:406",
+      "en": "A fly ball, landing before right field...",
+      "pt": "Uma bola de beisebol aterrando antes do campo direito..."
+    },
+    {
+      "i": 5136,
+      "id": "SEEN8030:407",
+      "en": "A fly ball, landing before center field...",
+      "pt": "Um bola de vôlei chega a pousar antes do campo central..."
+    },
+    {
+      "i": 5140,
+      "id": "SEEN8030:408",
+      "en": "A fly ball, landing before left field...",
+      "pt": "Uma bola de beisebol, entrando antes do campo esquerdo..."
+    },
+    {
+      "i": 5144,
+      "id": "SEEN8030:409",
+      "en": "A fly ball, going down the right field line...",
+      "pt": "Um bola de beisebol indo pela linha do campo direito..."
+    },
+    {
+      "i": 5156,
+      "id": "SEEN8030:410",
+      "en": "A fly ball, going to the gap between right field and center field...",
+      "pt": "Uma bola de beisebol indo para o espaço entre o campo direito e o campo central..."
+    },
+    {
+      "i": 5168,
+      "id": "SEEN8030:411",
+      "en": "A fly ball, going to the gap between left field and center field...",
+      "pt": "Um bola de beisebol vai para o espaço entre a área de left field e a área central..."
+    },
+    {
+      "i": 5172,
+      "id": "SEEN8030:412",
+      "en": "A fly ball, going down the left field line...",
+      "pt": "Uma bola de fly, indo pela linha do campo esquerdo..."
+    },
+    {
+      "i": 5184,
+      "id": "SEEN8030:413",
+      "en": "$(7,1) frantically chases the ball but can't reach it!",
+      "pt": "$(7,1) persegue freneticamente a bola, mas não consegue alcançá-la!"
+    },
+    {
+      "i": 5190,
+      "id": "SEEN8030:414",
+      "en": "The ball slips through!",
+      "pt": "A bola escorrega!"
+    },
+    {
+      "i": 5200,
+      "id": "SEEN8030:415",
+      "en": "$(7,1) catches up with the ball and picks it up!",
+      "pt": "$(7,1) alcança a bola e a pega!"
+    },
+    {
+      "i": 5212,
+      "id": "SEEN8030:416",
+      "en": "$(7,1) catches the ball on the first bounce.",
+      "pt": "$(7,1) pega a bola no primeiro rebote."
+    },
+    {
+      "i": 5222,
+      "id": "SEEN8030:417",
+      "en": "$(7,1) hastily chases after the ball!",
+      "pt": "$(7,1) corre apressadamente atrás da bola!"
+    },
+    {
+      "i": 5233,
+      "id": "SEEN8030:418",
+      "en": "$(7,1) catches the ball in flight!",
+      "pt": "$(7,1) agarra a bola em voo!"
+    },
+    {
+      "i": 5254,
+      "id": "SEEN8030:419",
+      "en": "$(7,1) fails to catch the ball!",
+      "pt": "$(7,1) não consegue pegar a bola!"
+    },
+    {
+      "i": 5259,
+      "id": "SEEN8030:420",
+      "en": "The ball slips through!",
+      "pt": "A bola escorrega!"
+    },
+    {
+      "i": 5269,
+      "id": "SEEN8030:421",
+      "en": "$(7,1) catches up with the ball and picks it up!",
+      "pt": "$(7,1) alcança a bola e a pega!"
+    },
+    {
+      "i": 5281,
+      "id": "SEEN8030:422",
+      "en": "$(7,1) fumbles the ball and picks it up in a panic!",
+      "pt": "$(7,1) erra ao pegar na bola e a recolhe em pânico!"
+    },
+    {
+      "i": 5289,
+      "id": "SEEN8030:423",
+      "en": "The ball falls in the empty center field!",
+      "pt": "A bola cai no campo central vazio!"
+    },
+    {
+      "i": 5305,
+      "id": "SEEN8030:424",
+      "en": "$(7,1) catches up with the ball and picks it up!",
+      "pt": "$(7,1) alcança a bola e a pega!"
+    },
+    {
+      "i": 5311,
+      "id": "SEEN8030:425",
+      "en": "Slam!\nIt connects. The ball flies sharply into the outfield.",
+      "pt": "Slam!"
+    },
+    {
+      "i": 5320,
+      "id": "SEEN8030:426",
+      "en": "A line drive, going straight for right field...",
+      "pt": "Um arremesso direto para o campo direito..."
+    },
+    {
+      "i": 5324,
+      "id": "SEEN8030:427",
+      "en": "A line drive, going straight for center field...",
+      "pt": "Uma bola de linha, indo direto para o campo central..."
+    },
+    {
+      "i": 5328,
+      "id": "SEEN8030:428",
+      "en": "A line drive, going straight for left field...",
+      "pt": "Uma bola de corrida, indo direto para o campo esquerdo..."
+    },
+    {
+      "i": 5332,
+      "id": "SEEN8030:429",
+      "en": "A line drive, going toward right field...",
+      "pt": "Uma bola de rebatida em direção ao campo do home..."
+    },
+    {
+      "i": 5336,
+      "id": "SEEN8030:430",
+      "en": "A line drive, going toward center field...",
+      "pt": "Uma bola de rebatida, indo em direção ao campo central..."
+    },
+    {
+      "i": 5340,
+      "id": "SEEN8030:431",
+      "en": "A line drive, going toward left field...",
+      "pt": "Uma bola de rebatida em direção à área do campo esquerdo..."
+    },
+    {
+      "i": 5344,
+      "id": "SEEN8030:432",
+      "en": "A line drive, going down the right field line...",
+      "pt": "Uma bola de rebatida indo pela linha do campo direito..."
+    },
+    {
+      "i": 5356,
+      "id": "SEEN8030:433",
+      "en": "A line drive, going to the gap between right field and center field...",
+      "pt": "Uma bola de rebatida que vai para a lacuna entre o campo direito e o campo central..."
+    },
+    {
+      "i": 5368,
+      "id": "SEEN8030:434",
+      "en": "A line drive, going to the gap between left field and center field...",
+      "pt": "Uma batida de linha, indo para o espaço entre o campo esquerdo e o centro..."
+    },
+    {
+      "i": 5372,
+      "id": "SEEN8030:435",
+      "en": "A line drive, going down the left field line...",
+      "pt": "Uma bola de linha que vai pela linha do campo esquerdo..."
+    },
+    {
+      "i": 5384,
+      "id": "SEEN8030:436",
+      "en": "$(7,1) frantically chases the ball but can't reach it!",
+      "pt": "$(7,1) persegue freneticamente a bola, mas não consegue alcançá-la!"
+    },
+    {
+      "i": 5390,
+      "id": "SEEN8030:437",
+      "en": "The ball slips through!",
+      "pt": "A bola escorrega!"
+    },
+    {
+      "i": 5400,
+      "id": "SEEN8030:438",
+      "en": "$(7,1) catches up with the ball and picks it up!",
+      "pt": "$(7,1) alcança a bola e a pega!"
+    },
+    {
+      "i": 5410,
+      "id": "SEEN8030:439",
+      "en": "$(7,1) hastily chases after the ball!",
+      "pt": "$(7,1) corre apressadamente atrás da bola!"
+    },
+    {
+      "i": 5421,
+      "id": "SEEN8030:440",
+      "en": "$(7,1) catches the ball in flight!",
+      "pt": "$(7,1) agarra a bola em voo!"
+    },
+    {
+      "i": 5442,
+      "id": "SEEN8030:441",
+      "en": "$(7,1) fails to catch the ball!",
+      "pt": "$(7,1) não consegue pegar a bola!"
+    },
+    {
+      "i": 5447,
+      "id": "SEEN8030:442",
+      "en": "The ball slips through!",
+      "pt": "A bola escorrega!"
+    },
+    {
+      "i": 5457,
+      "id": "SEEN8030:443",
+      "en": "$(7,1) catches up with the ball and picks it up!",
+      "pt": "$(7,1) alcança a bola e a pega!"
+    },
+    {
+      "i": 5469,
+      "id": "SEEN8030:444",
+      "en": "$(7,1) fumbles the ball and picks it up in a panic!",
+      "pt": "$(7,1) erra na bola e a pega em pânico!"
+    },
+    {
+      "i": 5477,
+      "id": "SEEN8030:445",
+      "en": "The ball falls in the empty center field!",
+      "pt": "A bola cai no campo central vazio!"
+    },
+    {
+      "i": 5493,
+      "id": "SEEN8030:446",
+      "en": "$(7,1) catches up with the ball and picks it up!",
+      "pt": "$(7,1) alcança a bola e a pega!"
+    },
+    {
+      "i": 5499,
+      "id": "SEEN8030:447",
+      "en": "Slam!\nIt connects. The ball is hit hard into the outfield.",
+      "pt": "Estoura!"
+    },
+    {
+      "i": 5508,
+      "id": "SEEN8030:448",
+      "en": "The ball flies behind right field...",
+      "pt": "A bola voa para trás do campo direito..."
+    },
+    {
+      "i": 5512,
+      "id": "SEEN8030:449",
+      "en": "The ball flies behind center field...",
+      "pt": "A bola voa para trás, para o campo central..."
+    },
+    {
+      "i": 5516,
+      "id": "SEEN8030:450",
+      "en": "The ball flies behind left field...",
+      "pt": "A bola voa para trás do campo esquerdo..."
+    },
+    {
+      "i": 5520,
+      "id": "SEEN8030:451",
+      "en": "The ball flies far beyond the right field line...",
+      "pt": "A bola voa muito além da linha do campo direito..."
+    },
+    {
+      "i": 5532,
+      "id": "SEEN8030:452",
+      "en": "The ball flies deep into the gap between right field and center field...",
+      "pt": "A bola voa profundamente para dentro da abertura entre o campo direito e o centro..."
+    },
+    {
+      "i": 5544,
+      "id": "SEEN8030:453",
+      "en": "The ball flies deep into the gap between left field and center field...",
+      "pt": "A bola voa profundamente para dentro da abertura entre o campo esquerdo e o campo central..."
+    },
+    {
+      "i": 5548,
+      "id": "SEEN8030:454",
+      "en": "The ball flies far beyond the left field line...",
+      "pt": "A bola voa muito além da linha do campo esquerdo..."
+    },
+    {
+      "i": 5561,
+      "id": "SEEN8030:455",
+      "en": "$(7,1) frantically chases the ball but can't reach it!",
+      "pt": "$(7,1) persegue freneticamente a bola, mas não consegue alcançá-la!"
+    },
+    {
+      "i": 5567,
+      "id": "SEEN8030:456",
+      "en": "The ball slips through!",
+      "pt": "A bola escorrega!"
+    },
+    {
+      "i": 5578,
+      "id": "SEEN8030:457",
+      "en": "$(7,1) catches up with the ball and picks it up!",
+      "pt": "$(7,1) alcança a bola e a pega!"
+    },
+    {
+      "i": 5588,
+      "id": "SEEN8030:458",
+      "en": "$(7,1) hastily chases after the ball!",
+      "pt": "$(7,1) corre apressadamente atrás da bola!"
+    },
+    {
+      "i": 5599,
+      "id": "SEEN8030:459",
+      "en": "$(7,1) catches the ball in flight!",
+      "pt": "$(7,1) agarra a bola em voo!"
+    },
+    {
+      "i": 5621,
+      "id": "SEEN8030:460",
+      "en": "$(7,1) fumbles the ball and picks it up in a panic!",
+      "pt": "$(7,1) arremessa mal a bola e pega-a em pânico!"
+    },
+    {
+      "i": 5630,
+      "id": "SEEN8030:461",
+      "en": "The ball falls in the empty center field!",
+      "pt": "A bola cai no campo central vazio!"
+    },
+    {
+      "i": 5647,
+      "id": "SEEN8030:462",
+      "en": "$(7,1) catches up with the ball and picks it up!",
+      "pt": "$(7,1) alcança a bola e a pega!"
+    },
+    {
+      "i": 5653,
+      "id": "SEEN8030:463",
+      "en": "Slam!\nIt connects. The ball is hit deep into the outfield.",
+      "pt": "Estoura!"
+    },
+    {
+      "i": 5662,
+      "id": "SEEN8030:464",
+      "en": "The ball flies well behind right field...",
+      "pt": "A bola voa bem para trás, no campo direito..."
+    },
+    {
+      "i": 5666,
+      "id": "SEEN8030:465",
+      "en": "The ball flies well behind center field...",
+      "pt": "A bola voa bem para trás, atrás do campo central..."
+    },
+    {
+      "i": 5670,
+      "id": "SEEN8030:466",
+      "en": "The ball flies well behind left field...",
+      "pt": "A bola voa bem para trás do campo esquerdo..."
+    },
+    {
+      "i": 5674,
+      "id": "SEEN8030:467",
+      "en": "The ball flies very far beyond the right field line...",
+      "pt": "A bola voa muito além da linha do campo direito..."
+    },
+    {
+      "i": 5686,
+      "id": "SEEN8030:468",
+      "en": "The ball flies very deep into the gap between right field and center field...",
+      "pt": "A bola voa muito fundo para dentro da lacuna entre o campo direito e o campo central..."
+    },
+    {
+      "i": 5698,
+      "id": "SEEN8030:469",
+      "en": "The ball flies very deep into the gap between left field and center field...",
+      "pt": "A bola voa muito fundo para dentro do espaço entre o campo esquerdo e o centro..."
+    },
+    {
+      "i": 5702,
+      "id": "SEEN8030:470",
+      "en": "The ball flies very far beyond the left field line...",
+      "pt": "A bola voa muito além da linha do campo esquerdo..."
+    },
+    {
+      "i": 5715,
+      "id": "SEEN8030:471",
+      "en": "$(7,1) hastily chases after the ball but can't reach it!",
+      "pt": "$(7,1) corre apressadamente atrás da bola, mas não consegue alcançá-la!"
+    },
+    {
+      "i": 5722,
+      "id": "SEEN8030:472",
+      "en": "A home run!!!",
+      "pt": "Um home run!!!"
+    },
+    {
+      "i": 5735,
+      "id": "SEEN8030:473",
+      "en": "$(7,1) hastily chases after the ball!",
+      "pt": "$(7,1) corre apressadamente atrás do bola!"
+    },
+    {
+      "i": 5746,
+      "id": "SEEN8030:474",
+      "en": "$(7,1) runs for the ball and catches it!",
+      "pt": "$(7,1) corre em direção à bola e a pega!"
+    },
+    {
+      "i": 5763,
+      "id": "SEEN8030:475",
+      "en": "No one can catch up to the ball! It's a home run!!!",
+      "pt": "Ninguém consegue alcançar a bola! É um home run!!!"
+    },
+    {
+      "i": 5775,
+      "id": "SEEN8030:476",
+      "en": "Batter-runner advances to first and continues to second.",
+      "pt": "O batedor avança para o primeiro e continua até o segundo."
+    },
+    {
+      "i": 5790,
+      "id": "SEEN8030:477",
+      "en": "Batter-runner advances to first and analyzes the situation.",
+      "pt": "O batedor avança para o primeiro e analisa a situação."
+    },
+    {
+      "i": 5811,
+      "id": "SEEN8030:478",
+      "en": "Third base runner crosses home plate.",
+      "pt": "O corredor da terceira base cruza o plato."
+    },
+    {
+      "i": 5814,
+      "id": "SEEN8030:479",
+      "en": "Second base runner crosses home plate.",
+      "pt": "O corredor da segunda base cruza o plato."
+    },
+    {
+      "i": 5817,
+      "id": "SEEN8030:480",
+      "en": "First base runner crosses home plate.",
+      "pt": "O corredor da primeira base cruza o plato."
+    },
+    {
+      "i": 5820,
+      "id": "SEEN8030:481",
+      "en": "Batter-runner crosses home plate.",
+      "pt": "O corredor de bateria cruza o home plate."
+    },
+    {
+      "i": 5838,
+      "id": "SEEN8030:482",
+      "en": "Second base runner advances to third base and races home.",
+      "pt": "O corredor da segunda base avança para a terceira base e corre em direção ao home plate."
+    },
+    {
+      "i": 5841,
+      "id": "SEEN8030:483",
+      "en": "First base runner advances to third and races home.",
+      "pt": "O corredor da primeira base avança para a terceira e corre em direção ao home plate."
+    },
+    {
+      "i": 5844,
+      "id": "SEEN8030:484",
+      "en": "Batter-runner advances to third and races home.",
+      "pt": "O batedor avança para a terceira e corre para casa."
+    },
+    {
+      "i": 5868,
+      "id": "SEEN8030:485",
+      "en": "First base runner advances to second and continues to third.",
+      "pt": "O corredor da primeira base avança para a segunda e continua até a terceira."
+    },
+    {
+      "i": 5871,
+      "id": "SEEN8030:486",
+      "en": "Batter-runner advances to second and continues to third.",
+      "pt": "O batedor avança para a segunda e continua para a terceira."
+    },
+    {
+      "i": 5896,
+      "id": "SEEN8030:487",
+      "en": "Batter-runner advances to first and continues to second.",
+      "pt": "O corredor de rebatida avança para a primeira e continua para a segunda."
+    },
+    {
+      "i": 5920,
+      "id": "SEEN8030:488",
+      "en": "Third base runner scores!",
+      "pt": "Corredor da terceira base marca!"
+    },
+    {
+      "i": 5984,
+      "id": "SEEN8030:489",
+      "en": "Third base runner scores!",
+      "pt": "Corredor da terceira base marca!"
+    },
+    {
+      "i": 5987,
+      "id": "SEEN8030:490",
+      "en": "Second base runner scores!",
+      "pt": "Corredor da segunda base marca!"
+    },
+    {
+      "i": 5991,
+      "id": "SEEN8030:491",
+      "en": "First base runner scores!",
+      "pt": "Corredor da primeira base marca!"
+    },
+    {
+      "i": 5994,
+      "id": "SEEN8030:492",
+      "en": "Batter-runner scores!",
+      "pt": "Baterista marca!"
+    },
+    {
+      "i": 5998,
+      "id": "SEEN8030:493",
+      "en": "Batter-runner scores!",
+      "pt": "Batedor marca!"
+    },
+    {
+      "i": 6035,
+      "id": "SEEN8030:494",
+      "en": "Second base runner advances to third and races home!",
+      "pt": "O corredor da segunda base avança para a terceira e corre em direção à casa!"
+    },
+    {
+      "i": 6039,
+      "id": "SEEN8030:495",
+      "en": "First base runner advances to third and races home!",
+      "pt": "O corredor da primeira base avança para o terceiro e corre para casa!"
+    },
+    {
+      "i": 6042,
+      "id": "SEEN8030:496",
+      "en": "Batter-runner advances to third and races home!",
+      "pt": "O batedor avança para o terceiro e corre para casa!"
+    },
+    {
+      "i": 6046,
+      "id": "SEEN8030:497",
+      "en": "Batter-runner advances to third and races home!",
+      "pt": "O batedor avança para o terceiro e corre para casa!"
+    },
+    {
+      "i": 6071,
+      "id": "SEEN8030:498",
+      "en": "First base runner advances to second and continues to third!",
+      "pt": "O corredor da primeira base avança para a segunda e continua até a terceira!"
+    },
+    {
+      "i": 6074,
+      "id": "SEEN8030:499",
+      "en": "Batter-runner advances to second and continues to third!",
+      "pt": "Corredor de bateria avança para a segunda e continua até a terceira!"
+    },
+    {
+      "i": 6078,
+      "id": "SEEN8030:500",
+      "en": "Batter-runner advances to second and continues to third!",
+      "pt": "Corredor de bateria avança para o segundo e continua para o terceiro!"
+    },
+    {
+      "i": 6105,
+      "id": "SEEN8030:501",
+      "en": "Batter-runner advances to first and continues to second!",
+      "pt": "O corredor avança para a primeira e continua para a segunda!"
+    },
+    {
+      "i": 6131,
+      "id": "SEEN8030:502",
+      "en": "Third base runner scores!",
+      "pt": "Corredor da terceira base marca!"
+    },
+    {
+      "i": 6134,
+      "id": "SEEN8030:503",
+      "en": "Second base runner scores!",
+      "pt": "Corredor da segunda base marca!"
+    },
+    {
+      "i": 6138,
+      "id": "SEEN8030:504",
+      "en": "First base runner scores!",
+      "pt": "Corredor da primeira base marca!"
+    },
+    {
+      "i": 6141,
+      "id": "SEEN8030:505",
+      "en": "Batter-runner scores!",
+      "pt": "Batter-runner marca!"
+    },
+    {
+      "i": 6145,
+      "id": "SEEN8030:506",
+      "en": "Batter-runner scores!",
+      "pt": "Baterista marca!"
+    },
+    {
+      "i": 6181,
+      "id": "SEEN8030:507",
+      "en": "Second base runner stops at third.",
+      "pt": "O corredor da segunda base para no terceiro."
+    },
+    {
+      "i": 6185,
+      "id": "SEEN8030:508",
+      "en": "First base runner stops at third.",
+      "pt": "O corredor da primeira base para no terceiro."
+    },
+    {
+      "i": 6188,
+      "id": "SEEN8030:509",
+      "en": "Batter-runner stops at third.",
+      "pt": "O batedor-paragolpe para no terceiro."
+    },
+    {
+      "i": 6192,
+      "id": "SEEN8030:510",
+      "en": "Batter-runner stops at third.",
+      "pt": "O batedor para no terceiro."
+    },
+    {
+      "i": 6208,
+      "id": "SEEN8030:511",
+      "en": "Second base runner advances to third and races home!",
+      "pt": "O corredor da segunda base avança para o terceiro e corre em direção à casa!"
+    },
+    {
+      "i": 6212,
+      "id": "SEEN8030:512",
+      "en": "First base runner advances to third and races home!",
+      "pt": "O corredor da primeira base avança para o terceiro e corre para casa!"
+    },
+    {
+      "i": 6215,
+      "id": "SEEN8030:513",
+      "en": "Batter-runner advances to third and races home!",
+      "pt": "O batedor avança para o terceiro e corre para casa!"
+    },
+    {
+      "i": 6219,
+      "id": "SEEN8030:514",
+      "en": "Batter-runner advances to third and races home!",
+      "pt": "O batedor avança para o terceiro e corre para casa!"
+    },
+    {
+      "i": 6238,
+      "id": "SEEN8030:515",
+      "en": "First base runner stops at second.",
+      "pt": "O corredor da primeira base para no segundo."
+    },
+    {
+      "i": 6241,
+      "id": "SEEN8030:516",
+      "en": "Batter-runner stops at second.",
+      "pt": "O corredor de bateria para no segundo."
+    },
+    {
+      "i": 6245,
+      "id": "SEEN8030:517",
+      "en": "Batter-runner stops at second.",
+      "pt": "Corredor de bateria para no segundo."
+    },
+    {
+      "i": 6264,
+      "id": "SEEN8030:518",
+      "en": "First base runner advances to second and continues to third!",
+      "pt": "O corredor da primeira base avança para a segunda e continua até a terceira!"
+    },
+    {
+      "i": 6267,
+      "id": "SEEN8030:519",
+      "en": "Batter-runner advances to second and continues to third!",
+      "pt": "O corredor avança para a segunda e continua para o terceiro!"
+    },
+    {
+      "i": 6271,
+      "id": "SEEN8030:520",
+      "en": "Batter-runner advances to second and continues to third!",
+      "pt": "O batedor avança para o segundo e continua para o terceiro!"
+    },
+    {
+      "i": 6300,
+      "id": "SEEN8030:521",
+      "en": "Batter-runner advances to first and stops.",
+      "pt": "O corredor avança para o primeiro e para."
+    },
+    {
+      "i": 6317,
+      "id": "SEEN8030:522",
+      "en": "Batter-runner advances to first and continues to second!",
+      "pt": "O lançador avança para a primeira base e continua para a segunda!"
+    },
+    {
+      "i": 6346,
+      "id": "SEEN8030:523",
+      "en": "$(7,1) throws to home plate―― ",
+      "pt": "$(7,1) joga para o home plate―― "
+    },
+    {
+      "i": 6351,
+      "id": "SEEN8030:524",
+      "en": "$(7,1) throws to home plate!",
+      "pt": "$(7,1) joga para o home plate!"
+    },
+    {
+      "i": 6357,
+      "id": "SEEN8030:525",
+      "en": "$(7,1) throws to home plate! It's a close race――",
+      "pt": "$(7,1) joga para o home plate! É uma disputa acirrada――"
+    },
+    {
+      "i": 6374,
+      "id": "SEEN8030:526",
+      "en": "$(7,1) throws the ball to third―― ",
+      "pt": "$(7,1) lança a bola para o terceiro! "
+    },
+    {
+      "i": 6379,
+      "id": "SEEN8030:527",
+      "en": "$(7,1) throws to third!",
+      "pt": "$(7,1) joga para o terceiro!"
+    },
+    {
+      "i": 6385,
+      "id": "SEEN8030:528",
+      "en": "$(7,1) throws the ball to third! It's a close race――",
+      "pt": "$(7,1) joga a bola para o terceiro! É uma corrida apertada――"
+    },
+    {
+      "i": 6402,
+      "id": "SEEN8030:529",
+      "en": "$(7,1) throws the ball to second―― ",
+      "pt": "$(7,1) joga a bola para o segundo— "
+    },
+    {
+      "i": 6407,
+      "id": "SEEN8030:530",
+      "en": "$(7,1) throws to second! ",
+      "pt": "$(7,1) joga para o segundo! "
+    },
+    {
+      "i": 6413,
+      "id": "SEEN8030:531",
+      "en": "$(7,1) throws the ball to second! It's a close race――",
+      "pt": "$(7,1) joga a bola para o segundo! É uma disputa acirrada――"
+    },
+    {
+      "i": 6431,
+      "id": "SEEN8030:532",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 6446,
+      "id": "SEEN8030:533",
+      "en": "Second base runner scores!",
+      "pt": "Corredor da segunda base marca!"
+    },
+    {
+      "i": 6450,
+      "id": "SEEN8030:534",
+      "en": "First base runner scores!",
+      "pt": "Corredor da primeira base marca!"
+    },
+    {
+      "i": 6453,
+      "id": "SEEN8030:535",
+      "en": "Batter-runner scores!",
+      "pt": "Batedor marca!"
+    },
+    {
+      "i": 6457,
+      "id": "SEEN8030:536",
+      "en": "Batter-runner scores!",
+      "pt": "Batedor marca!"
+    },
+    {
+      "i": 6461,
+      "id": "SEEN8030:537",
+      "en": "$dInside-the-park home run!!!",
+      "pt": "$dHome run dentro do parque!!!"
+    },
+    {
+      "i": 6498,
+      "id": "SEEN8030:538",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 6515,
+      "id": "SEEN8030:539",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 6534,
+      "id": "SEEN8030:540",
+      "en": "Out!",
+      "pt": "Fora!"
+    },
+    {
+      "i": 6546,
+      "id": "SEEN8030:541",
+      "en": "Out!",
+      "pt": "Fora!"
+    },
+    {
+      "i": 6558,
+      "id": "SEEN8030:542",
+      "en": "Out!",
+      "pt": "Fora!"
+    },
+    {
+      "i": 6577,
+      "id": "SEEN8030:543",
+      "en": "Second base runner scores!",
+      "pt": "O corredor da segunda base marca!"
+    },
+    {
+      "i": 6581,
+      "id": "SEEN8030:544",
+      "en": "First base runner scores!",
+      "pt": "Corredor da primeira base marca!"
+    },
+    {
+      "i": 6584,
+      "id": "SEEN8030:545",
+      "en": "Batter-runner scores!",
+      "pt": "Batedor marca!"
+    },
+    {
+      "i": 6588,
+      "id": "SEEN8030:546",
+      "en": "Batter-runner scores!",
+      "pt": "Baterista marca!"
+    },
+    {
+      "i": 6624,
+      "id": "SEEN8030:547",
+      "en": "First base runner stops at third.",
+      "pt": "O corredor da primeira base para no terceiro."
+    },
+    {
+      "i": 6627,
+      "id": "SEEN8030:548",
+      "en": "Batter-runner stops at third.",
+      "pt": "O batedor-paratiro para no terceiro."
+    },
+    {
+      "i": 6631,
+      "id": "SEEN8030:549",
+      "en": "Batter-runner stops at third.",
+      "pt": "Batter-runner para no terceiro."
+    },
+    {
+      "i": 6646,
+      "id": "SEEN8030:550",
+      "en": "Batter-runner stops at second.",
+      "pt": "O corredor de rebatida para no segundo."
+    },
+    {
+      "i": 6677,
+      "id": "SEEN8030:551",
+      "en": "The runner hurries back to base.",
+      "pt": "O corredor corre de volta para a base."
+    },
+    {
+      "i": 6701,
+      "id": "SEEN8030:552",
+      "en": "Third base runner is tagged out!",
+      "pt": "O corredor da terceira base foi marcado para fora!"
+    },
+    {
+      "i": 6717,
+      "id": "SEEN8030:553",
+      "en": "Second base runner is tagged out!",
+      "pt": "O corredor da segunda base foi marcado!"
+    },
+    {
+      "i": 6733,
+      "id": "SEEN8030:554",
+      "en": "First base runner is tagged out!",
+      "pt": "O corredor da primeira base foi marcado!"
+    },
+    {
+      "i": 6753,
+      "id": "SEEN8030:555",
+      "en": "$(7,1) throws to home plate―― ",
+      "pt": "$(7,1) lança para o home plate―― "
+    },
+    {
+      "i": 6758,
+      "id": "SEEN8030:556",
+      "en": "$(7,1) throws to home plate!",
+      "pt": "$(7,1) joga para o home plate!"
+    },
+    {
+      "i": 6764,
+      "id": "SEEN8030:557",
+      "en": "$(7,1) throws to home plate! It's a close race――",
+      "pt": "$(7,1) joga para o home plate! É uma corrida apertada――"
+    },
+    {
+      "i": 6781,
+      "id": "SEEN8030:558",
+      "en": "$(7,1) throws the ball to third―― ",
+      "pt": "$(7,1) lança a bola para o terceiro―― "
+    },
+    {
+      "i": 6786,
+      "id": "SEEN8030:559",
+      "en": "$(7,1) throws to third!",
+      "pt": "$(7,1) joga para o terceiro!"
+    },
+    {
+      "i": 6792,
+      "id": "SEEN8030:560",
+      "en": "$(7,1) throws the ball to third! It's a close race――",
+      "pt": "$(7,1) joga a bola para o terceiro! É uma disputa acirrada――"
+    },
+    {
+      "i": 6809,
+      "id": "SEEN8030:561",
+      "en": "$(7,1) throws the ball to second―― ",
+      "pt": "$(7,1) joga a bola para o segundo! "
+    },
+    {
+      "i": 6814,
+      "id": "SEEN8030:562",
+      "en": "$(7,1) throws to second! ",
+      "pt": "$(7,1) joga para o segundo! "
+    },
+    {
+      "i": 6820,
+      "id": "SEEN8030:563",
+      "en": "$(7,1) throws the ball to second! It's a close race――",
+      "pt": "$(7,1) joga a bola para o segundo! É uma corrida apertada――"
+    },
+    {
+      "i": 6838,
+      "id": "SEEN8030:564",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 6850,
+      "id": "SEEN8030:565",
+      "en": "Third base runner scores!",
+      "pt": "O corredor da terceira base marca!"
+    },
+    {
+      "i": 6879,
+      "id": "SEEN8030:566",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 6896,
+      "id": "SEEN8030:567",
+      "en": "Safe!",
+      "pt": "Seguro!"
+    },
+    {
+      "i": 6915,
+      "id": "SEEN8030:568",
+      "en": "Out!",
+      "pt": "Fora!"
+    },
+    {
+      "i": 6927,
+      "id": "SEEN8030:569",
+      "en": "Out!",
+      "pt": "Saiu!"
+    },
+    {
+      "i": 6939,
+      "id": "SEEN8030:570",
+      "en": "Out!",
+      "pt": "Fora!"
+    },
+    {
+      "i": 6955,
+      "id": "SEEN8030:571",
+      "en": "Third base runner scores!",
+      "pt": "Corredor da terceira base marca!"
+    },
+    {
+      "i": 6989,
+      "id": "SEEN8030:572",
+      "en": "Second base runner stops at third.",
+      "pt": "O corredor da segunda base para no terceiro."
+    },
+    {
+      "i": 7003,
+      "id": "SEEN8030:573",
+      "en": "First base runner stops at second.",
+      "pt": "O corredor da primeira base para no segundo."
+    },
+    {
+      "i": 7017,
+      "id": "SEEN8030:574",
+      "en": "The runner stays at base.",
+      "pt": "O corredor fica na base."
+    },
+    {
+      "i": 7057,
+      "id": "SEEN8030:575",
+      "en": "Third base runner scores!",
+      "pt": "O corredor da terceira base marca!"
+    },
+    {
+      "i": 7060,
+      "id": "SEEN8030:576",
+      "en": "Second base runner scores!",
+      "pt": "Corredor da segunda base marca!"
+    },
+    {
+      "i": 7064,
+      "id": "SEEN8030:577",
+      "en": "First base runner scores!",
+      "pt": "Corredor da primeira base marca!"
+    },
+    {
+      "i": 7067,
+      "id": "SEEN8030:578",
+      "en": "Batter-runner scores!",
+      "pt": "Bater-runner marca!"
+    },
+    {
+      "i": 7071,
+      "id": "SEEN8030:579",
+      "en": "Batter-runner scores!",
+      "pt": "Batedor marca!"
+    }
+  ]
+}

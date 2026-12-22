@@ -1,0 +1,1889 @@
+{
+  "script": "SEEN2830",
+  "entries": [
+    {
+      "i": 31,
+      "id": "SEEN2830:1",
+      "en": "I had no mother.",
+      "pt": "Eu não tinha mãe."
+    },
+    {
+      "i": 32,
+      "id": "SEEN2830:2",
+      "en": "$dEither she couldn't keep up with my father, or she died.",
+      "pt": "$dOu ela não conseguiu acompanhar o meu pai, ou morreu."
+    },
+    {
+      "i": 33,
+      "id": "SEEN2830:3",
+      "en": "$dFather was a doctor.",
+      "pt": "$dO pai era médico."
+    },
+    {
+      "i": 34,
+      "id": "SEEN2830:4",
+      "en": "$dHe treated people in devastated countries... he was the ideal passionate doctor.",
+      "pt": "$dEle tratava pessoas em países devastados... ele era o médico ideal e apaixonado."
+    },
+    {
+      "i": 35,
+      "id": "SEEN2830:5",
+      "en": "$dI don't know if that was good for me or not.",
+      "pt": "$dNão sei se isso foi bom para mim ou não."
+    },
+    {
+      "i": 36,
+      "id": "SEEN2830:6",
+      "en": "$dI wasn't close to anyone but him and would do little but cling to his coat sleeves.",
+      "pt": "$dEu não tinha proximidade com ninguém, exceto dele, e fazia pouco mais do que me agarrar às mangas do casaco dele."
+    },
+    {
+      "i": 48,
+      "id": "SEEN2830:7",
+      "en": "These were old memories I had of when I first started to understand the world around me.",
+      "pt": "Essas eram memórias antigas que eu tinha quando comecei a compreender o mundo ao meu redor pela primeira vez."
+    },
+    {
+      "i": 49,
+      "id": "SEEN2830:8",
+      "en": "$dFrom the window of the plane, I saw what looked like faded white snow stretched out below the blue sky.",
+      "pt": "$dDo vidro do avião, vi algo que parecia neve branca desbotada estendendo-se abaixo do céu azul."
+    },
+    {
+      "i": 50,
+      "id": "SEEN2830:9",
+      "en": "$dWhen we landed, it turned out to be a country of scorching heat and vast deserts.",
+      "pt": "$dQuando pousamos, descobrimos que era um país de calor abrasador e desertos imensos."
+    },
+    {
+      "i": 73,
+      "id": "SEEN2830:10",
+      "en": "The clinic was a shabby hut with nothing but a roof.",
+      "pt": "O consultório era uma cabana desleixada, com apenas um telhado."
+    },
+    {
+      "i": 74,
+      "id": "SEEN2830:11",
+      "en": "$dI was four years old and would spend my days sitting quietly in the corner of that room.",
+      "pt": "$dEu tinha quatro anos e passava os dias sentado em silêncio no canto daquela sala."
+    },
+    {
+      "i": 75,
+      "id": "SEEN2830:12",
+      "en": "$dDay after day, babies, children, and mothers would die of malnutrition and infectious diseases.",
+      "pt": "$dDia após dia, bebês, crianças e mães morriam de desnutrição e doenças infecciosas."
+    },
+    {
+      "i": 76,
+      "id": "SEEN2830:13",
+      "en": "$dSurrounded by savage doctors, all I could do was not get in my father's way.",
+      "pt": "$dCercado por médicos selvagens, tudo o que eu podia fazer era não atrapalhar meu pai."
+    },
+    {
+      "i": 77,
+      "id": "SEEN2830:14",
+      "en": "After my father achieved a measure of success, we would move on to the next country.",
+      "pt": "Depois que meu pai alcançou algum sucesso, nós passávamos para o próximo país."
+    },
+    {
+      "i": 78,
+      "id": "SEEN2830:15",
+      "en": "$dNot being able to speak the local language, It was difficult for me to make friends with the the little time we had.",
+      "pt": "$dPor não conseguir falar a língua local, era difícil para mim fazer amizades com os pequenos, pelo pouco tempo que tínhamos juntos."
+    },
+    {
+      "i": 79,
+      "id": "SEEN2830:16",
+      "en": "$dI could have mustered the courage to play with the other kids.",
+      "pt": "$dEu poderia ter reunido coragem para brincar com as outras crianças."
+    },
+    {
+      "i": 80,
+      "id": "SEEN2830:17",
+      "en": "$dBut I would soon leave them anyway.",
+      "pt": "$dMas eu logo deixaria eles de qualquer forma."
+    },
+    {
+      "i": 81,
+      "id": "SEEN2830:18",
+      "en": "$dOn top of that, public order was non-existent and kidnapping was always a danger.",
+      "pt": "$dAlém disso, a ordem pública não existia e o sequestro era sempre uma ameaça."
+    },
+    {
+      "i": 82,
+      "id": "SEEN2830:19",
+      "en": "$dIf I got too close, it would only lead to heartache, so I intentionally kept my distance.",
+      "pt": "$dSe eu me aproximasse demais, isso só levaria a dor de coração, então eu intencionalmente mantinha distância."
+    },
+    {
+      "i": 83,
+      "id": "SEEN2830:20",
+      "en": "$dI would just sit there surrounded by the few medical instruments, patiently waiting for my father to finish work.",
+      "pt": "$dEu simplesmente ficava sentado ali, cercado pelos poucos instrumentos médicos, esperando pacientemente que meu pai terminasse o trabalho."
+    },
+    {
+      "i": 84,
+      "id": "SEEN2830:21",
+      "en": "Occasionally, another doctor would come to help my father.",
+      "pt": "De vez em quando, outro médico vinha ajudar meu pai."
+    },
+    {
+      "i": 85,
+      "id": "SEEN2830:22",
+      "en": "$dA few people came from places like Europe, America, and Japan.",
+      "pt": "$dAlgumas pessoas vieram de lugares como Europa, América e Japão."
+    },
+    {
+      "i": 86,
+      "id": "SEEN2830:23",
+      "en": "$dNaturally, being surrounded by so many doctors and nurses, I picked up a few things.",
+      "pt": "$dNaturalmente, cercado por tantos médicos e enfermeiros, aprendi algumas coisas."
+    },
+    {
+      "i": 87,
+      "id": "SEEN2830:24",
+      "en": "$dWhen I think back on those times, I smile even now.",
+      "pt": "$dQuando penso naqueles tempos, ainda sorrio agora."
+    },
+    {
+      "i": 88,
+      "id": "SEEN2830:25",
+      "en": "$dJapanese, English, French, and local languages were all mixed together, and I couldn't discern which I was speaking.",
+      "pt": "$dJaponês, inglês, francês e línguas locais estavam todos misturados, e eu não conseguia distinguir qual era a minha língua."
+    },
+    {
+      "i": 89,
+      "id": "SEEN2830:26",
+      "en": "$dWhile I was mixing English and French, I would also throw in Japanese when reporting to my dad.",
+      "pt": "$dEnquanto misturava inglês e francês, eu também acrescentava japonês ao falar com meu pai."
+    },
+    {
+      "i": 90,
+      "id": "SEEN2830:27",
+      "en": "$dEventually, my father took the time to teach me proper Japanese and it became my native tongue.",
+      "pt": "$dPor fim, meu pai se deu ao trabalho de me ensinar o japonês correto, e ele se tornou minha língua nativa."
+    },
+    {
+      "i": 102,
+      "id": "SEEN2830:28",
+      "en": "There were still languages that I didn't know, though.",
+      "pt": "Mas ainda havia idiomas que eu não conhecia."
+    },
+    {
+      "i": 103,
+      "id": "SEEN2830:29",
+      "en": "$dLike the local ones for starters.",
+      "pt": "$dComo as línguas locais, para começar."
+    },
+    {
+      "i": 104,
+      "id": "SEEN2830:30",
+      "en": "$dSomeone would translate into English, but I'd struggle with that too.",
+      "pt": "$dAlguém traduziria para o inglês, mas eu também teria dificuldade com isso."
+    },
+    {
+      "i": 105,
+      "id": "SEEN2830:31",
+      "en": "$dWords are often remembered by associating them with real things, so it felt like I was searching for something I did not know.",
+      "pt": "$dPalavras costumam ser lembradas associando-as a coisas reais, então parecia que eu estava procurando algo que não sabia."
+    },
+    {
+      "i": 106,
+      "id": "SEEN2830:32",
+      "en": "$dEven now I remember when the adults' faces, which were always smiling, would frown.",
+      "pt": "$dMesmo agora lembro de quando os rostos dos adultos, que sempre estavam sorrindo, franziam a testa."
+    },
+    {
+      "i": 107,
+      "id": "SEEN2830:33",
+      "en": "$dOver a single question.",
+      "pt": "$dSobre uma única pergunta."
+    },
+    {
+      "i": 108,
+      "id": "SEEN2830:34",
+      "en": "$dHey, what does ❛friend❜ mean? Where can I find one?",
+      "pt": "$dEi, o que significa ❛amigo❜? Onde posso encontrar um?"
+    },
+    {
+      "i": 109,
+      "id": "SEEN2830:35",
+      "en": "$dHey, tell me. Hey...",
+      "pt": "$dEi, me diz. Ei..."
+    },
+    {
+      "i": 110,
+      "id": "SEEN2830:36",
+      "en": "$dWhen I asked that, a big bear-like doctor with a beard hugged me tightly.",
+      "pt": "$dQuando perguntei isso, um médico grande parecido com um urso, com barba, me abraçou firmemente."
+    },
+    {
+      "i": 111,
+      "id": "SEEN2830:37",
+      "en": "❛Here's your friend, sweetheart!❜",
+      "pt": "❛Aqui está o seu amigo, querida!❜"
+    },
+    {
+      "i": 112,
+      "id": "SEEN2830:38",
+      "en": "$dI was confused and responded falteringly.",
+      "pt": "$dEu estava confuso e respondi de forma hesitante."
+    },
+    {
+      "i": 113,
+      "id": "SEEN2830:39",
+      "en": "$d❛...Why do you cry? Do you have a stomach ache?❜",
+      "pt": "$d❛...Por que você está chorando? Você está com dor de estômago?❜"
+    },
+    {
+      "i": 114,
+      "id": "SEEN2830:40",
+      "en": "$dFor me, my friends were my father's colleagues and patients.",
+      "pt": "$dPara mim, meus amigos eram colegas e pacientes do meu pai."
+    },
+    {
+      "i": 126,
+      "id": "SEEN2830:41",
+      "en": "Then I learned a new word.",
+      "pt": "Então eu aprendi uma nova palavra."
+    },
+    {
+      "i": 127,
+      "id": "SEEN2830:42",
+      "en": "$dSomething called ❛school.❜ It was somewhere people went.",
+      "pt": "$dAlgo chamado ❛escola.❜ Era um lugar onde as pessoas iam."
+    },
+    {
+      "i": 128,
+      "id": "SEEN2830:43",
+      "en": "$dWhen I asked what it was, I was told it was where kids of similar age were brought together to learn and play.",
+      "pt": "$dQuando perguntei o que era, me disseram que era onde crianças da mesma idade eram reunidas para aprender e brincar."
+    },
+    {
+      "i": 129,
+      "id": "SEEN2830:44",
+      "en": "$dThere would be a lot of kids my age!",
+      "pt": "$dHaveria muitas crianças da minha idade!"
+    },
+    {
+      "i": 130,
+      "id": "SEEN2830:45",
+      "en": "$dI could play with them!",
+      "pt": "$dEu poderia brincar com eles!"
+    },
+    {
+      "i": 131,
+      "id": "SEEN2830:46",
+      "en": "$dWith just that, my imagination ran wild.",
+      "pt": "$dCom apenas isso, a minha imaginação disparou."
+    },
+    {
+      "i": 132,
+      "id": "SEEN2830:47",
+      "en": "$dHowever, I rarely got to go.",
+      "pt": "$dNo entanto, eu raramente tinha oportunidade de ir."
+    },
+    {
+      "i": 133,
+      "id": "SEEN2830:48",
+      "en": "$dThere weren't many schools in politically unstable countries.",
+      "pt": "$dEm países politicamente instáveis, não havia muitas escolas."
+    },
+    {
+      "i": 134,
+      "id": "SEEN2830:49",
+      "en": "$dAnd my father didn't seem to care if I didn't go.",
+      "pt": "$dE meu pai não parecia se importar se eu não ia."
+    },
+    {
+      "i": 135,
+      "id": "SEEN2830:50",
+      "en": "$dI could learn the ways of the world by talking to people and reading books.",
+      "pt": "$dEu poderia aprender os caminhos do mundo falando com as pessoas e lendo livros."
+    },
+    {
+      "i": 158,
+      "id": "SEEN2830:51",
+      "en": "In the middle of the night, a series of small explosions sounded. They were relatively close.",
+      "pt": "Noite adentro, uma série de pequenos estouros foi ouvida. Eles estavam relativamente próximos."
+    },
+    {
+      "i": 159,
+      "id": "SEEN2830:52",
+      "en": "$dI jumped out of bed scared and nervous, but most people just found it annoying.",
+      "pt": "$dEu pulei da cama assustado e nervoso, mas a maioria das pessoas achou isso apenas irritante."
+    },
+    {
+      "i": 160,
+      "id": "SEEN2830:53",
+      "en": "$dThe guerrillas were probably attacking the government's army. Or perhaps it was the other way around.",
+      "pt": "$dOs guerrilheiros provavelmente estavam atacando o exército do governo. Ou talvez fosse o contrário."
+    },
+    {
+      "i": 161,
+      "id": "SEEN2830:54",
+      "en": "$dAs practiced, I put on my shoes and grabbed my backpack.",
+      "pt": "$dConforme o esperado, coloquei os sapatos e peguei minha mochila."
+    },
+    {
+      "i": 162,
+      "id": "SEEN2830:55",
+      "en": "$dMy father had told me what to do when danger approached.",
+      "pt": "$dMeu pai me disse o que fazer quando o perigo se aproximasse."
+    },
+    {
+      "i": 163,
+      "id": "SEEN2830:56",
+      "en": "$dWhen I came out of my room there was an old man, who was serving as a bodyguard as thanks for saving his grandchild, waiting and holding an AK47.",
+      "pt": "$dQuando saí do meu quarto, havia um velho que atuava como guarda-costas, em agradecimento por ter salvado seu neto, esperando e segurando uma AK47."
+    },
+    {
+      "i": 164,
+      "id": "SEEN2830:57",
+      "en": "❛Hi, Aya. Is everything all right?❜",
+      "pt": "❛Oi, Aya. Tudo bem?❜"
+    },
+    {
+      "i": 165,
+      "id": "SEEN2830:58",
+      "en": "$d❛I'm fine, but I'm sleepy.❜",
+      "pt": "$d❛Estou bem, mas estou com sono.❜"
+    },
+    {
+      "i": 166,
+      "id": "SEEN2830:59",
+      "en": "$d❛If you can say that, then you are okay.❜",
+      "pt": "$d❛Se você pode dizer isso, então está tudo bem.❜"
+    },
+    {
+      "i": 167,
+      "id": "SEEN2830:60",
+      "en": "$dWhile the old man was keeping watch out the window, my father came in.",
+      "pt": "$dEnquanto o velho vigiava pela janela, meu pai entrou."
+    },
+    {
+      "i": 168,
+      "id": "SEEN2830:61",
+      "en": "$dDepending on the situation, we would run, but first we needed to understand it.",
+      "pt": "$dDependendo da situação, nós correríamos, mas primeiro precisávamos entender o que estava acontecendo."
+    },
+    {
+      "i": 169,
+      "id": "SEEN2830:62",
+      "en": "$dFirst off, people who knew this was a ❛hospital❜ wouldn't attack it.",
+      "pt": "$dPrimeiramente, as pessoas que sabiam que este era um ❛hospital❜ não o atacariam."
+    },
+    {
+      "i": 170,
+      "id": "SEEN2830:63",
+      "en": "$dWe had helped and saved the families of quite a few people.",
+      "pt": "$dTínhamos ajudado e salvado as famílias de bastante gente."
+    },
+    {
+      "i": 171,
+      "id": "SEEN2830:64",
+      "en": "$dEven so, amidst the intense stress that arises in the chaos of battle, people sometimes forget themselves.",
+      "pt": "$dMesmo assim, em meio ao estresse intenso que surge no caos da batalha, às vezes as pessoas esquecem de si mesmas."
+    },
+    {
+      "i": 194,
+      "id": "SEEN2830:65",
+      "en": "Fear can render you powerless.",
+      "pt": "O medo pode deixar você impotente."
+    },
+    {
+      "i": 195,
+      "id": "SEEN2830:66",
+      "en": "$dA gun can kill no matter who fires it.",
+      "pt": "$dUma arma pode matar, não importa quem a dispare."
+    },
+    {
+      "i": 196,
+      "id": "SEEN2830:67",
+      "en": "$dIf you don't think you can help, you should just not get in the way.",
+      "pt": "$dSe você acha que não consegue ajudar, então é melhor simplesmente não atrapalhar."
+    },
+    {
+      "i": 197,
+      "id": "SEEN2830:68",
+      "en": "$dIf you want to be free, you have no choice but to fight.",
+      "pt": "$dSe você quer ser livre, não tem escolha a não ser lutar."
+    },
+    {
+      "i": 198,
+      "id": "SEEN2830:69",
+      "en": "$dThe people fighting here taught me that.",
+      "pt": "$dAs pessoas que lutam aqui me ensinaram isso."
+    },
+    {
+      "i": 210,
+      "id": "SEEN2830:70",
+      "en": "The battle continued sporadically throughout the night and ended at dawn.",
+      "pt": "A batalha continuou de forma esporádica durante toda a noite e terminou ao amanhecer."
+    },
+    {
+      "i": 211,
+      "id": "SEEN2830:71",
+      "en": "$dThe old man went to pick up a corpse and disappeared into the smoldering battlefield.",
+      "pt": "$dO velho homem foi buscar um cadáver e desapareceu no campo de batalha em chamas."
+    },
+    {
+      "i": 212,
+      "id": "SEEN2830:72",
+      "en": "$dMy father's hands were shaking.",
+      "pt": "$dAs mãos do meu pai tremiam."
+    },
+    {
+      "i": 213,
+      "id": "SEEN2830:73",
+      "en": "$dWhen I asked why, he said it was nothing.",
+      "pt": "$dQuando perguntei por quê, ele disse que não era nada."
+    },
+    {
+      "i": 214,
+      "id": "SEEN2830:74",
+      "en": "$dWhen I think back on it, my father was probably frustrated.",
+      "pt": "$dQuando penso sobre isso, meu pai provavelmente estava frustrado."
+    },
+    {
+      "i": 215,
+      "id": "SEEN2830:75",
+      "en": "$dBy all the lives being thrown away and the people who returned to fight once more after receiving treatment.",
+      "pt": "$dPor todas as vidas sendo jogadas fora e pelas pessoas que voltaram a lutar mais uma vez após receberem tratamento."
+    },
+    {
+      "i": 216,
+      "id": "SEEN2830:76",
+      "en": "$dAnd his not being able to change anything.",
+      "pt": "$dE o fato de ele não ter conseguido mudar nada."
+    },
+    {
+      "i": 228,
+      "id": "SEEN2830:77",
+      "en": "It was then that he asked himself if we should go home.",
+      "pt": "Foi então que ele se perguntou se deveríamos ir para casa."
+    },
+    {
+      "i": 229,
+      "id": "SEEN2830:78",
+      "en": "$dI didn't know what he meant by going home.",
+      "pt": "$dEu não sabia o que ele queria dizer com ir para casa."
+    },
+    {
+      "i": 230,
+      "id": "SEEN2830:79",
+      "en": "$dTo me, the clinic and the vast desert were home.",
+      "pt": "$dPara mim, o hospital e o vasto deserto eram casa."
+    },
+    {
+      "i": 231,
+      "id": "SEEN2830:80",
+      "en": "$dAfter that, every night he would tell me about the country he was born and raised in.",
+      "pt": "$dDepois disso, todas as noites ele me contava sobre o país onde nasceu e cresceu."
+    },
+    {
+      "i": 254,
+      "id": "SEEN2830:81",
+      "en": "It was like a country out of a dream.",
+      "pt": "Era como um país vindo de um sonho."
+    },
+    {
+      "i": 255,
+      "id": "SEEN2830:82",
+      "en": "$dThere were innumerable cars and tall buildings that seemed to pierce the sky.",
+      "pt": "$dHavia inúmeros carros e prédios altos que pareciam perfurar o céu."
+    },
+    {
+      "i": 256,
+      "id": "SEEN2830:83",
+      "en": "$dThere were stores where you could buy anything you wanted within walking distance.",
+      "pt": "$dHavia lojas onde você podia comprar qualquer coisa que quisesse a uma curta distância a pé."
+    },
+    {
+      "i": 257,
+      "id": "SEEN2830:84",
+      "en": "$dThere was drinking water for everyone, wherever you went.",
+      "pt": "$dHavia água potável para todos, onde quer que você fosse."
+    },
+    {
+      "i": 258,
+      "id": "SEEN2830:85",
+      "en": "$dThere was always electricity.",
+      "pt": "$dSempre havia eletricidade."
+    },
+    {
+      "i": 259,
+      "id": "SEEN2830:86",
+      "en": "$dNobody had to worry about getting caught up in mayhem.",
+      "pt": "$dNinguém precisava se preocupar em ser envolvido no caos."
+    },
+    {
+      "i": 260,
+      "id": "SEEN2830:87",
+      "en": "$dI learned that peace really does exist.",
+      "pt": "$dEu descobri que a paz realmente existe."
+    },
+    {
+      "i": 272,
+      "id": "SEEN2830:88",
+      "en": "I also got to go out and play by myself for the first time.",
+      "pt": "Também pude sair e brincar sozinho pela primeira vez."
+    },
+    {
+      "i": 273,
+      "id": "SEEN2830:89",
+      "en": "$dI went to a nearby park with a soccer ball in hand. Soccer was the go to in that country. If you had a ball, anyone would play with you. And there was a boy my age there.",
+      "pt": "$dEu fui a um parque próximo com uma bola de futebol na mão. No país daquele lugar, o futebol era o principal esporte. Se você tivesse uma bola, qualquer pessoa jogaria com você. E havia um garoto da minha idade ali."
+    },
+    {
+      "i": 274,
+      "id": "SEEN2830:90",
+      "en": "$dHe was a sensitive boy whose smile left an impression.",
+      "pt": "$dEle era um garoto sensível cuja sorriso deixava uma impressão."
+    },
+    {
+      "i": 275,
+      "id": "SEEN2830:91",
+      "en": "$dCompared to me, who had a tan from living in a tropical desert, he was more ❛girly.❜",
+      "pt": "$dEm comparação comigo, que tinha um bronzeado por ter vivido em um deserto tropical, ele era mais ❛fofinho.❜"
+    },
+    {
+      "i": 276,
+      "id": "SEEN2830:92",
+      "en": "When I mustered the courage to ask him to play, he gladly joined me.",
+      "pt": "Quando consegui reunir coragem para pedir que ele jogasse, ele se juntou a mim de bom grado."
+    },
+    {
+      "i": 277,
+      "id": "SEEN2830:93",
+      "en": "$dAt dusk he said he needed to be going home.",
+      "pt": "$dAo entardecer, ele disse que precisava ir para casa."
+    },
+    {
+      "i": 278,
+      "id": "SEEN2830:94",
+      "en": "$dIt was time to go home, but I was sad to go.",
+      "pt": "$dEra hora de ir para casa, mas eu estava triste por partir."
+    },
+    {
+      "i": 279,
+      "id": "SEEN2830:95",
+      "en": "$dI probably looked far sadder than I should have.",
+      "pt": "$dEu provavelmente parecia muito mais triste do que deveria ter sido."
+    },
+    {
+      "i": 280,
+      "id": "SEEN2830:96",
+      "en": "$d❛I live right over there, so we can play anytime.❜",
+      "pt": "$d❛Eu moro bem ali, então podemos jogar a qualquer momento.❜"
+    },
+    {
+      "i": 281,
+      "id": "SEEN2830:97",
+      "en": "$d*Pat pat*",
+      "pt": "$d*Pata-pata*"
+    },
+    {
+      "i": 282,
+      "id": "SEEN2830:98",
+      "en": "$dHe patted my head to comfort me.",
+      "pt": "$dEle acariciou minha cabeça para me confortar."
+    },
+    {
+      "i": 283,
+      "id": "SEEN2830:99",
+      "en": "From then on, we played together every day.",
+      "pt": "A partir daí, brincamos juntos todos os dias."
+    },
+    {
+      "i": 284,
+      "id": "SEEN2830:100",
+      "en": "$dSometimes it'd be just the two of us and sometimes other neighborhood kids would join.",
+      "pt": "$dÀs vezes eram só nós dois, e às vezes outros garotos da vizinhança se juntavam."
+    },
+    {
+      "i": 285,
+      "id": "SEEN2830:101",
+      "en": "$dWe'd have fun chasing after each other all day.",
+      "pt": "$dNós nos divertíamos perseguindo um ao outro o dia todo."
+    },
+    {
+      "i": 286,
+      "id": "SEEN2830:102",
+      "en": "$dWe would go down the slide again and again.",
+      "pt": "$dNós íamos descer a escada de corrida uma e outra vez."
+    },
+    {
+      "i": 287,
+      "id": "SEEN2830:103",
+      "en": "$dI taught him how to play soccer and he taught me Japanese games.",
+      "pt": "$dEu ensinei ele a jogar futebol e ele me ensinou jogos japoneses."
+    },
+    {
+      "i": 288,
+      "id": "SEEN2830:104",
+      "en": "$dI was clumsy and not very good, but it was fun anyway.",
+      "pt": "$dEu era desajeitado e não muito bom, mas de qualquer forma era divertido."
+    },
+    {
+      "i": 289,
+      "id": "SEEN2830:105",
+      "en": "$dI thought those days would last forever.",
+      "pt": "$dEu achei que aqueles dias durariam para sempre."
+    },
+    {
+      "i": 290,
+      "id": "SEEN2830:106",
+      "en": "When I'd get home, my father would be watching the news intently.",
+      "pt": "Quando eu chegasse em casa, meu pai ficaria assistindo às notícias atentamente."
+    },
+    {
+      "i": 291,
+      "id": "SEEN2830:107",
+      "en": "$dThere were stories about bombs raining down in far off places, thousands of miles away.",
+      "pt": "$dHavia histórias de bombas caindo em lugares distantes, a milhares de quilômetros de distância."
+    },
+    {
+      "i": 292,
+      "id": "SEEN2830:108",
+      "en": "$dWhen I looked into my father's eyes, I saw he had decided.",
+      "pt": "$dQuando olhei nos olhos do meu pai, vi que ele já havia decidido."
+    },
+    {
+      "i": 315,
+      "id": "SEEN2830:109",
+      "en": "We traveled to a country at the center of a peninsula, where the climate was unbelievably serene.",
+      "pt": "Viajamos para um país no centro de uma península, onde o clima era incrivelmente sereno."
+    },
+    {
+      "i": 316,
+      "id": "SEEN2830:110",
+      "en": "$dBut within the country was the smell of gunpowder and burning.",
+      "pt": "$dMas dentro do país havia o cheiro de pólvora e fogo."
+    },
+    {
+      "i": 317,
+      "id": "SEEN2830:111",
+      "en": "$dEntry into the country was extremely chaotic and we had no choice but to enter from a neighboring country.",
+      "pt": "$dA entrada no país foi extremamente caótica, e não tivemos escolha a não ser entrar por um país vizinho."
+    },
+    {
+      "i": 318,
+      "id": "SEEN2830:112",
+      "en": "I don't remember much after that.",
+      "pt": "Depois disso, não me lembro muito."
+    },
+    {
+      "i": 319,
+      "id": "SEEN2830:113",
+      "en": "$dI was battling my suffocating terror.",
+      "pt": "$dEu estava lutando contra meu terror sufocante."
+    },
+    {
+      "i": 320,
+      "id": "SEEN2830:114",
+      "en": "$dI knew why.",
+      "pt": "$dEu sabia por quê."
+    },
+    {
+      "i": 321,
+      "id": "SEEN2830:115",
+      "en": "$dThe happy days I'd spent in Japan had made me weak.",
+      "pt": "$dOs dias felizes que passei no Japão me haviam enfraquecido."
+    },
+    {
+      "i": 322,
+      "id": "SEEN2830:116",
+      "en": "Why are we doing this?",
+      "pt": "Por que estamos fazendo isso?"
+    },
+    {
+      "i": 323,
+      "id": "SEEN2830:117",
+      "en": "$dWhen I asked my father, he told me it was because people needed help.",
+      "pt": "$dQuando perguntei ao meu pai, ele me disse que era porque as pessoas precisavam de ajuda."
+    },
+    {
+      "i": 324,
+      "id": "SEEN2830:118",
+      "en": "$dHearing that shut me up.",
+      "pt": "$dOuvir isso me fez calar."
+    },
+    {
+      "i": 325,
+      "id": "SEEN2830:119",
+      "en": "$dWhat I saw made voicing my own hopes seem absurdly cowardly.",
+      "pt": "$dO que eu vi fez com que expressar minhas próprias esperanças parecesse absurdamente covarde."
+    },
+    {
+      "i": 326,
+      "id": "SEEN2830:120",
+      "en": "$dMany had lost their homes and families.",
+      "pt": "$dMuitos haviam perdido suas casas e famílias."
+    },
+    {
+      "i": 327,
+      "id": "SEEN2830:121",
+      "en": "$dJust getting enough food to make it through the day was hard, and they had no means of survival.",
+      "pt": "$dSó conseguir comida suficiente para sobreviver ao dia já era difícil, e eles não tinham meios de subsistência."
+    },
+    {
+      "i": 328,
+      "id": "SEEN2830:122",
+      "en": "$dSurrounded by that, my desire to live in Japan made me feel guilty.",
+      "pt": "$dEm meio a isso tudo, o desejo de viver no Japão me fez sentir culpado."
+    },
+    {
+      "i": 329,
+      "id": "SEEN2830:123",
+      "en": "$dEven so, I wanted to defy my father, who had forced this on me.",
+      "pt": "$dMesmo assim, eu queria desafiar meu pai, que me forçou a isso."
+    },
+    {
+      "i": 341,
+      "id": "SEEN2830:124",
+      "en": "I couldn't stop the desires from rising within me.",
+      "pt": "Eu não conseguia impedir que os desejos crescessem dentro de mim."
+    },
+    {
+      "i": 342,
+      "id": "SEEN2830:125",
+      "en": "$dI wanted friends.",
+      "pt": "$dEu queria amigos."
+    },
+    {
+      "i": 343,
+      "id": "SEEN2830:126",
+      "en": "$dI wanted to go to school regularly.",
+      "pt": "$dEu queria ir à escola regularmente."
+    },
+    {
+      "i": 344,
+      "id": "SEEN2830:127",
+      "en": "$dI wanted to see and play with that kid again.",
+      "pt": "$dEu queria ver e brincar com aquela criança de novo."
+    },
+    {
+      "i": 345,
+      "id": "SEEN2830:128",
+      "en": "$dI don't know how many times I thought of telling him.",
+      "pt": "$dEu não sei quantas vezes pensei em contar a ele."
+    },
+    {
+      "i": 346,
+      "id": "SEEN2830:129",
+      "en": "$dBut.",
+      "pt": "$dMas."
+    },
+    {
+      "i": 347,
+      "id": "SEEN2830:130",
+      "en": "$dIn the end I said nothing.",
+      "pt": "$dNo final, eu não disse nada."
+    },
+    {
+      "i": 348,
+      "id": "SEEN2830:131",
+      "en": "Why? I wonder...",
+      "pt": "Por quê? Eu me pergunto..."
+    },
+    {
+      "i": 349,
+      "id": "SEEN2830:132",
+      "en": "$dA myriad of reasons, I think.",
+      "pt": "$dEu acho que são inúmeras razões."
+    },
+    {
+      "i": 350,
+      "id": "SEEN2830:133",
+      "en": "$dWas it seeing a mother cry tears of joy after having her child cured by antibiotics?",
+      "pt": "$dFoi ao ver uma mãe chorando lágrimas de alegria depois de seu filho ter sido curado com antibióticos?"
+    },
+    {
+      "i": 351,
+      "id": "SEEN2830:134",
+      "en": "$dWas it seeing the adults lament the people they couldn't save because they didn't have enough help?",
+      "pt": "$dFoi ver os adultos lamentarem as pessoas que não conseguiram salvar porque não tinham ajuda suficiente?"
+    },
+    {
+      "i": 352,
+      "id": "SEEN2830:135",
+      "en": "$dWas it the smiling face of the old lady who'd bring vegetables and thank the doctors every day?",
+      "pt": "$dFoi o rosto sorridente da senhora idosa que trazia vegetais e agradecia aos médicos todos os dias?"
+    },
+    {
+      "i": 353,
+      "id": "SEEN2830:136",
+      "en": "$dThe limited reach of a hand.",
+      "pt": "$dO alcance limitado de uma mão."
+    },
+    {
+      "i": 354,
+      "id": "SEEN2830:137",
+      "en": "$dIn that small space, people smiled and were grateful.",
+      "pt": "$dNaquele pequeno espaço, as pessoas sorriam e eram gratas."
+    },
+    {
+      "i": 355,
+      "id": "SEEN2830:138",
+      "en": "$dLooked at one way, my father subjecting his daughter to a harsh life because of his ideals.",
+      "pt": "$dOlhei de um jeito: meu pai submetendo sua filha a uma vida dura por causa de seus ideais."
+    },
+    {
+      "i": 356,
+      "id": "SEEN2830:139",
+      "en": "$dI wasn't able to get a formal education, and we existed outside the framework of society.",
+      "pt": "$dEu não consegui ter uma educação formal, e nós existíamos fora do quadro da sociedade."
+    },
+    {
+      "i": 357,
+      "id": "SEEN2830:140",
+      "en": "$dI didn't hate him.",
+      "pt": "$dEu não o odiava."
+    },
+    {
+      "i": 358,
+      "id": "SEEN2830:141",
+      "en": "Rather, I kind of respected him.",
+      "pt": "Em vez disso, eu meio que respeitava ele."
+    },
+    {
+      "i": 359,
+      "id": "SEEN2830:142",
+      "en": "$dHe was fully devoted and had no regrets. Even a child like me understood that.",
+      "pt": "$dEle era completamente devoto e não tinha arrependimentos. Até uma criança como eu entendia isso."
+    },
+    {
+      "i": 360,
+      "id": "SEEN2830:143",
+      "en": "But one thing had always pained me.",
+      "pt": "Mas havia uma coisa que sempre me causava dor."
+    },
+    {
+      "i": 361,
+      "id": "SEEN2830:144",
+      "en": "$dIt was how people would thank me and my father with tears on their faces.",
+      "pt": "$dEra assim que as pessoas agradeciam a mim e ao meu pai, com lágrimas nos olhos."
+    },
+    {
+      "i": 362,
+      "id": "SEEN2830:145",
+      "en": "$dStop.",
+      "pt": "$dPare."
+    },
+    {
+      "i": 363,
+      "id": "SEEN2830:146",
+      "en": "$dI'm not that good of a kid.",
+      "pt": "$dEu não sou tão bom garoto assim."
+    },
+    {
+      "i": 364,
+      "id": "SEEN2830:147",
+      "en": "$dI'm just hiding it.",
+      "pt": "$dEu só estou escondendo isso."
+    },
+    {
+      "i": 365,
+      "id": "SEEN2830:148",
+      "en": "From then on, I decided to stop voicing my thoughts.",
+      "pt": "A partir daí, decidi parar de expressar meus pensamentos."
+    },
+    {
+      "i": 366,
+      "id": "SEEN2830:149",
+      "en": "$dI would be a girl who just made sure to do as she was told.",
+      "pt": "$dEu seria uma garota que simplesmente se certificava de fazer o que lhe diziam."
+    },
+    {
+      "i": 367,
+      "id": "SEEN2830:150",
+      "en": "$dThat wasn't difficult.",
+      "pt": "$dIsso não foi difícil."
+    },
+    {
+      "i": 390,
+      "id": "SEEN2830:151",
+      "en": "We lived in a lot of different places.",
+      "pt": "Nós moramos em muitos lugares diferentes."
+    },
+    {
+      "i": 391,
+      "id": "SEEN2830:152",
+      "en": "$dThere were times when we'd have a house, sometimes we'd live on the second floor above the clinic.",
+      "pt": "$dHavia momentos em que tínhamos uma casa; às vezes morávamos no segundo andar acima da clínica."
+    },
+    {
+      "i": 392,
+      "id": "SEEN2830:153",
+      "en": "$dThere were also times where we would live with my father's co-workers in a villa owned by a local person of affluence.",
+      "pt": "$dTambém houve momentos em que morávamos com os colegas do meu pai, numa vila pertencente a um homem local de alta renda."
+    },
+    {
+      "i": 393,
+      "id": "SEEN2830:154",
+      "en": "$dBut there was one place even more interesting.",
+      "pt": "$dMas havia um lugar ainda mais interessante."
+    },
+    {
+      "i": 394,
+      "id": "SEEN2830:155",
+      "en": "$dA military base.",
+      "pt": "$dUma base militar."
+    },
+    {
+      "i": 395,
+      "id": "SEEN2830:156",
+      "en": "My father had exhausted himself and been hospitalized.",
+      "pt": "Meu pai estava exausto e internado."
+    },
+    {
+      "i": 396,
+      "id": "SEEN2830:157",
+      "en": "$dHe needed to stay in the hospital while they ran some tests and I needed somewhere to stay.",
+      "pt": "$dEle precisava ficar no hospital enquanto eles faziam alguns exames, e eu precisava de um lugar para ficar."
+    },
+    {
+      "i": 397,
+      "id": "SEEN2830:158",
+      "en": "That military base with all sorts of adults working in it was a rare treat for me.",
+      "pt": "Aquela base militar, com todo tipo de adultos trabalhando lá, foi um prazer raro para mim."
+    },
+    {
+      "i": 398,
+      "id": "SEEN2830:159",
+      "en": "$dWhile I was trying not to get in the way of training, an elderly officer came up to me.",
+      "pt": "$dEnquanto eu tentava não atrapalhar o treinamento, um oficial idoso se aproximou de mim."
+    },
+    {
+      "i": 399,
+      "id": "SEEN2830:160",
+      "en": "$d❝I'm free right now. Would you like to talk?❞",
+      "pt": "$d❝Eu estou livre agora. Gostaria de conversar?❞"
+    },
+    {
+      "i": 400,
+      "id": "SEEN2830:161",
+      "en": "$dI nodded and he took me to an air-conditioned room and brought in some powdered orange juice.",
+      "pt": "$d Eu assenti e ele me levou para um quarto com ar-condicionado e trouxe um pouco de suco de laranja em pó."
+    },
+    {
+      "i": 401,
+      "id": "SEEN2830:162",
+      "en": "There, I asked him about all sort of things and talked about myself as well.",
+      "pt": "Lá, perguntei a ele sobre todo tipo de coisas e também falei sobre mim mesmo."
+    },
+    {
+      "i": 402,
+      "id": "SEEN2830:163",
+      "en": "$dWhat were the major powers up to?",
+      "pt": "$dQuais eram as principais potências fazendo o que estavam fazendo?"
+    },
+    {
+      "i": 403,
+      "id": "SEEN2830:164",
+      "en": "$dWhat kind of weapons were they using to protect everyone?",
+      "pt": "$dQue tipo de armas estavam usando para proteger todos?"
+    },
+    {
+      "i": 404,
+      "id": "SEEN2830:165",
+      "en": "$dI was a child, but I had an interest in weapons.",
+      "pt": "$dEu era criança, mas tinha interesse por armas."
+    },
+    {
+      "i": 405,
+      "id": "SEEN2830:166",
+      "en": "$dHe took me to the shooting range and let me participate in firing practice.",
+      "pt": "$dEle me levou ao campo de tiro e me permitiu participar da prática de disparo."
+    },
+    {
+      "i": 406,
+      "id": "SEEN2830:167",
+      "en": "$dI was taught that guns are not for shooting people, but for protecting yourself.",
+      "pt": "$dFui ensinado que armas não servem para atirar em pessoas, mas para proteger a si mesmo."
+    },
+    {
+      "i": 407,
+      "id": "SEEN2830:168",
+      "en": "One exceptionally skilled soldier let me fire his gun once, but I was blown away by the recoil and he laughed at me.",
+      "pt": "Um soldado excepcionalmente habilidoso me permitiu atirar uma vez com sua arma, mas fui arremessado pelo recuo e ele riu de mim."
+    },
+    {
+      "i": 408,
+      "id": "SEEN2830:169",
+      "en": "$dHe told me that someday when I grew up I could shoot this well too and drew a picture out of bullet holes on the target a couple of dozen meters away.",
+      "pt": "$dEle me disse que, um dia quando eu crescesse, também poderia atirar bem nessa arma e desenhar um retrato dos buracos de balas no alvo, a vários metros de distância."
+    },
+    {
+      "i": 409,
+      "id": "SEEN2830:170",
+      "en": "$dWhen I asked which weapon was the best, he happily told me that it was this oddly shaped gun called the M134.",
+      "pt": "$dQuando perguntei qual arma era a melhor, ele me disse alegremente que era esta arma de formato estranho chamada M134."
+    },
+    {
+      "i": 410,
+      "id": "SEEN2830:171",
+      "en": "$dIt looked impressive, gave off a noise that sounded like the earth trembling, and cut through metal like it was paper.",
+      "pt": "$dParecia impressionante, emitia um som que soava como o tremor da terra, e cortava o metal como se fosse papel."
+    },
+    {
+      "i": 411,
+      "id": "SEEN2830:172",
+      "en": "After my father got out of the hospital, I went back to my normal life.",
+      "pt": "Depois que meu pai saiu do hospital, voltei à minha vida normal."
+    },
+    {
+      "i": 434,
+      "id": "SEEN2830:173",
+      "en": "We used all kinds of different means of transportation to get to the places we needed to.",
+      "pt": "Usamos todos os tipos de meios de transporte diferentes para chegar aos lugares que precisávamos."
+    },
+    {
+      "i": 435,
+      "id": "SEEN2830:174",
+      "en": "$dThere was only one main road and we had to speed through while worrying about minefields and antitank guns.",
+      "pt": "$dHavia apenas uma estrada principal e tivemos que acelerar enquanto nos preocupávamos com campos minados e armas antitanque."
+    },
+    {
+      "i": 436,
+      "id": "SEEN2830:175",
+      "en": "$dOne night, the military troops we were working with took us to the front lines via helicopter. Everyone had a look of despair on their faces.",
+      "pt": "$dNuma noite, as tropas militares com quem trabalhávamos nos levou para o front por helicóptero. Todos tinham um olhar de desespero no rosto."
+    },
+    {
+      "i": 437,
+      "id": "SEEN2830:176",
+      "en": "$dIt wasn't often, but occasionally there would be danger and we weren't allowed near.",
+      "pt": "$dNão era frequente, mas de vez em quando surgia perigo e não éramos autorizados a nos aproximar."
+    },
+    {
+      "i": 438,
+      "id": "SEEN2830:177",
+      "en": "$dIn those situations we would wait at a relay point until things cleared.",
+      "pt": "$dNessas situações, esperávamos em um ponto de retransmissão até que as coisas se resolvessem."
+    },
+    {
+      "i": 439,
+      "id": "SEEN2830:178",
+      "en": "The houses we were provided, to be honest, were old and run down.",
+      "pt": "Para ser honesto, as casas que recebemos eram antigas e em ruínas."
+    },
+    {
+      "i": 440,
+      "id": "SEEN2830:179",
+      "en": "$dOn top of all that, when the seasonal sand storms hit you couldn't see more than a meter in front of you.",
+      "pt": "$dAlém de tudo isso, quando as tempestades de areia sazonais atingiam você, não conseguia ver mais do que um metro à sua frente."
+    },
+    {
+      "i": 441,
+      "id": "SEEN2830:180",
+      "en": "$dEverything would be colored orange and the sand would get in the room and even in my mouth.",
+      "pt": "$dTudo ficaria cor de laranja, e a areia entraria no quarto e até na minha boca."
+    },
+    {
+      "i": 442,
+      "id": "SEEN2830:181",
+      "en": "But that town was a refined city and stimulated my curiosity to no end.",
+      "pt": "Mas aquela cidade era uma cidade refinada e estimulou minha curiosidade sem limites."
+    },
+    {
+      "i": 443,
+      "id": "SEEN2830:182",
+      "en": "$dWhat especially intrigued me were the nearby pyramids and ancient ruins, located on the other side of the desert.",
+      "pt": "$dO que me intrigou especialmente foram as pirâmides e ruínas antigas nas proximidades, localizadas do outro lado do deserto."
+    },
+    {
+      "i": 444,
+      "id": "SEEN2830:183",
+      "en": "The sacred carvings (hieroglyphics) and solar calendar that were made thousands of years ago.",
+      "pt": "As esculturas sagradas (hipergráficos) e o calendário solar feitos há milhares de anos."
+    },
+    {
+      "i": 445,
+      "id": "SEEN2830:184",
+      "en": "$dThe numerous pyramids that ancient kings had constructed.",
+      "pt": "$dAs inúmeras pirâmides que os reis antigos haviam construído."
+    },
+    {
+      "i": 446,
+      "id": "SEEN2830:185",
+      "en": "$dI was captivated by the guide telling us about the history of that foreign country in English with an Arabic accent.",
+      "pt": "$dFiquei fascinado pelo guia que nos contava a história daquele país estrangeiro em inglês, com sotaque árabe."
+    },
+    {
+      "i": 447,
+      "id": "SEEN2830:186",
+      "en": "A few days later in the truck, I held in my hand a book.",
+      "pt": "Alguns dias depois, no caminhão, eu segurava em minha mão um livro."
+    },
+    {
+      "i": 448,
+      "id": "SEEN2830:187",
+      "en": "$dI never did learn to read Arabic, but I remember staring endlessly at the pictures within.",
+      "pt": "$dEu nunca aprendi a ler árabe, mas me lembro de ficar olhando sem parar para as imagens dentro do livro."
+    },
+    {
+      "i": 471,
+      "id": "SEEN2830:188",
+      "en": "Many years passed, but we didn't return to Japan.",
+      "pt": "Muitos anos se passaram, mas não voltamos ao Japão."
+    },
+    {
+      "i": 472,
+      "id": "SEEN2830:189",
+      "en": "$dThere were times when I went to school, but most of the countries we went to I wasn't able to.",
+      "pt": "$dHavia momentos em que eu ia à escola, mas na maioria dos países para onde íamos, eu não conseguia ir."
+    },
+    {
+      "i": 473,
+      "id": "SEEN2830:190",
+      "en": "As I got bigger, I was able to take on more responsibilities.",
+      "pt": "Conforme fui ficando mais velho, consegui assumir mais responsabilidades."
+    },
+    {
+      "i": 474,
+      "id": "SEEN2830:191",
+      "en": "$dI became an apprentice nurse helping my father.",
+      "pt": "$dEu me tornei aprendiz de enfermeiro, ajudando meu pai."
+    },
+    {
+      "i": 475,
+      "id": "SEEN2830:192",
+      "en": "$dI was also a babysitter who took care of the children in place of their sick mothers.",
+      "pt": "$dEu também era babá, cuidando das crianças em vez de suas mães doentes."
+    },
+    {
+      "i": 476,
+      "id": "SEEN2830:193",
+      "en": "$dOnce I was even a teacher for the local children.",
+      "pt": "$dUma vez, até mesmo trabalhei como professor para as crianças locais."
+    },
+    {
+      "i": 477,
+      "id": "SEEN2830:194",
+      "en": "$dThe busier I got, the easier it was to keep my mind away from things that bothered me.",
+      "pt": "$dQuanto mais ocupado eu ficava, mais fácil era manter minha mente longe das coisas que me incomodavam."
+    },
+    {
+      "i": 478,
+      "id": "SEEN2830:195",
+      "en": "In other words, I was still a kid and wanted to learn.",
+      "pt": "Em outras palavras, eu ainda era criança e queria aprender."
+    },
+    {
+      "i": 479,
+      "id": "SEEN2830:196",
+      "en": "$dThere were many people to learn from: my father's fellow doctors, local coordinators, nurses, interpreters, and teachers.",
+      "pt": "$dHavia muitas pessoas das quais eu podia aprender: colegas médicos do meu pai, coordenadores locais, enfermeiros, intérpretes e professores."
+    },
+    {
+      "i": 480,
+      "id": "SEEN2830:197",
+      "en": "$dI would learn anything that might be helpful, but I would also learn a lot things that had no immediate application just in case.",
+      "pt": "$dEu aprenderia qualquer coisa que pudesse ser útil, mas também aprenderia muitas coisas que não tinham aplicação imediata, só por precaução."
+    },
+    {
+      "i": 481,
+      "id": "SEEN2830:198",
+      "en": "$dAs a result I learned a lot of about sex related topics.",
+      "pt": "$dComo resultado, aprendi muitas coisas sobre temas relacionados ao sexo."
+    },
+    {
+      "i": 482,
+      "id": "SEEN2830:199",
+      "en": "$dI was at that age, so it was only natural I had an interest in those things.",
+      "pt": "$dEu tinha essa idade, então era natural que eu tivesse interesse por essas coisas."
+    },
+    {
+      "i": 505,
+      "id": "SEEN2830:200",
+      "en": "One day, when my father had been summoned somewhere far away, someone called out to me awkwardly in the local language.",
+      "pt": "Um dia, quando meu pai foi chamado para algum lugar distante, alguém me chamou de forma desconfortável na língua local."
+    },
+    {
+      "i": 506,
+      "id": "SEEN2830:201",
+      "en": "$dHer skin had become tanned from the sun, but she was clearly yellow skinned.",
+      "pt": "$dSua pele estava bronzeada pelo sol, mas ela era claramente de pele amarelada."
+    },
+    {
+      "i": 507,
+      "id": "SEEN2830:202",
+      "en": "$dHer hair was a deep black.",
+      "pt": "$dSeu cabelo era preto profundo."
+    },
+    {
+      "i": 508,
+      "id": "SEEN2830:203",
+      "en": "$dCompared to the people around us, her facial features were more superficial.",
+      "pt": "$dEm comparação com as pessoas ao nosso redor, suas características faciais eram mais superficiais."
+    },
+    {
+      "i": 509,
+      "id": "SEEN2830:204",
+      "en": "$dIt was the first Japanese person I'd seen in years.",
+      "pt": "$dEra a primeira pessoa japonesa que eu via há anos."
+    },
+    {
+      "i": 510,
+      "id": "SEEN2830:205",
+      "en": "$dI was flustered and started speaking English like I was used to doing.",
+      "pt": "$dEu fiquei desconfortável e comecei a falar inglês como costumava fazer."
+    },
+    {
+      "i": 511,
+      "id": "SEEN2830:206",
+      "en": "$dHer pronunciation when she said 'I can manage in English. I want to go here,' was very Japanese.",
+      "pt": "$dA pronúncia dela ao dizer \"Eu consigo falar em inglês. Quero ir aqui\" era muito japonesa."
+    },
+    {
+      "i": 512,
+      "id": "SEEN2830:207",
+      "en": "$dWhen I responded that it was okay to use Japanese, she was very surprised.",
+      "pt": "$dQuando respondi que era ok usar o japonês, ela ficou muito surpresa."
+    },
+    {
+      "i": 513,
+      "id": "SEEN2830:208",
+      "en": "It seemed she was backpacking from country to country.",
+      "pt": "Parecia que ela estava viajando de mochila de país em país."
+    },
+    {
+      "i": 514,
+      "id": "SEEN2830:209",
+      "en": "$dI stopped her and assaulted her with questions about what was going on in Japan.",
+      "pt": "$dEu a interrompi e a atropelei com perguntas sobre o que estava acontecendo no Japão."
+    },
+    {
+      "i": 515,
+      "id": "SEEN2830:210",
+      "en": "$dAccording to her, it was a very boring country.",
+      "pt": "$dSegundo ela, era um país muito entediante."
+    },
+    {
+      "i": 516,
+      "id": "SEEN2830:211",
+      "en": "$dShe went to school with no goal in mind and killed time with friends.",
+      "pt": "$dEla foi à escola sem nenhum objetivo em mente e passava o tempo com amigos."
+    },
+    {
+      "i": 517,
+      "id": "SEEN2830:212",
+      "en": "$dThe days blended together.",
+      "pt": "$dOs dias se misturaram."
+    },
+    {
+      "i": 518,
+      "id": "SEEN2830:213",
+      "en": "$dIt was peaceful, but that was it.",
+      "pt": "$dEra pacífico, mas só isso."
+    },
+    {
+      "i": 519,
+      "id": "SEEN2830:214",
+      "en": "$dIn her eyes it seemed like a life of mediocrity and idleness.",
+      "pt": "$dEm seus olhos, parecia uma vida de mediocridade e ociosidade."
+    },
+    {
+      "i": 520,
+      "id": "SEEN2830:215",
+      "en": "$dBut for me it sounded like something out of a dream.",
+      "pt": "$dMas para mim, parecia algo saído de um sonho."
+    },
+    {
+      "i": 521,
+      "id": "SEEN2830:216",
+      "en": "She asked me what my life was like.",
+      "pt": "Ela me perguntou como era a minha vida."
+    },
+    {
+      "i": 522,
+      "id": "SEEN2830:217",
+      "en": "$dI responded without exaggeration as she had.",
+      "pt": "$dEu respondi sem exagerar, como ela havia feito."
+    },
+    {
+      "i": 523,
+      "id": "SEEN2830:218",
+      "en": "$dThat it was a life lived in fear of fighting and land mines.",
+      "pt": "$dQue era uma vida vivida com medo de lutar e minas terrestres."
+    },
+    {
+      "i": 524,
+      "id": "SEEN2830:219",
+      "en": "$dThat it was a land where going to fetch water took all day.",
+      "pt": "$dQue era um país onde ir buscar água levava todo o dia."
+    },
+    {
+      "i": 525,
+      "id": "SEEN2830:220",
+      "en": "$dThat it was a country where a person's life was worth less than the gun he held.",
+      "pt": "$dQue era um país onde a vida de uma pessoa valia menos do que a arma que ele segurava."
+    },
+    {
+      "i": 526,
+      "id": "SEEN2830:221",
+      "en": "$dBefore long she was at a loss for words.",
+      "pt": "$dEm pouco tempo, ela ficou sem palavras."
+    },
+    {
+      "i": 527,
+      "id": "SEEN2830:222",
+      "en": "We shared a simple meal that I prepared and I asked her a question.",
+      "pt": "Compartilhamos uma refeição simples que eu preparei e fiz a ela uma pergunta."
+    },
+    {
+      "i": 528,
+      "id": "SEEN2830:223",
+      "en": "$dWhat will you do now?",
+      "pt": "$dO que você vai fazer agora?"
+    },
+    {
+      "i": 529,
+      "id": "SEEN2830:224",
+      "en": "$dA bitter smile came to her lips and she said in a small voice that she'd work toward world peace.",
+      "pt": "$dUm sorriso amargo apareceu em seus lábios, e ela disse em voz baixa que trabalharia pela paz mundial."
+    },
+    {
+      "i": 530,
+      "id": "SEEN2830:225",
+      "en": "$dShe added that she'd been influenced by my story and the manga she was reading.",
+      "pt": "$dEla acrescentou que havia sido influenciada pela minha história e pelo mangá que estava lendo."
+    },
+    {
+      "i": 531,
+      "id": "SEEN2830:226",
+      "en": "$dIt didn't really fit her grown-up appearance, but her sweetness made me smile.",
+      "pt": "$dNão combinava muito com sua aparência adulta, mas sua doçura me fez sorrir."
+    },
+    {
+      "i": 532,
+      "id": "SEEN2830:227",
+      "en": "When she left, she gave me a single volume of manga.",
+      "pt": "Quando ela foi embora, ela me deu um único volume de mangá."
+    },
+    {
+      "i": 533,
+      "id": "SEEN2830:228",
+      "en": "$dShe smiled and said that someone like me would do just fine in the world of that manga.",
+      "pt": "$dEla sorriu e disse que alguém como eu seria perfeitamente adequado no mundo daquele mangá."
+    },
+    {
+      "i": 534,
+      "id": "SEEN2830:229",
+      "en": "$dAt the time, I couldn't read Japanese very well so I only understood part of the title.",
+      "pt": "$dNaquela época, eu não lia japonês muito bem, então só consegui entender parte do título."
+    },
+    {
+      "i": 535,
+      "id": "SEEN2830:230",
+      "en": "$dEven so, I read that manga, ❛School Revolution,❜ innumerable times.",
+      "pt": "$dMesmo assim, leio aquele mangá, ❛Revolução Escolar❜ inúmeras vezes."
+    },
+    {
+      "i": 558,
+      "id": "SEEN2830:231",
+      "en": "A few years passed.",
+      "pt": "Alguns anos se passaram."
+    },
+    {
+      "i": 559,
+      "id": "SEEN2830:232",
+      "en": "$dOne evening, I was summoned to my father's clinic.",
+      "pt": "$dUma noite, fui chamado à clínica do meu pai."
+    },
+    {
+      "i": 560,
+      "id": "SEEN2830:233",
+      "en": "$dMy father silently handed me a letter.",
+      "pt": "$dMeu pai entregou silenciosamente uma carta para mim."
+    },
+    {
+      "i": 561,
+      "id": "SEEN2830:234",
+      "en": "$dIt was a letter from his teacher, who had been supporting his medical work in the third world.",
+      "pt": "$dEra uma carta do seu professor, que vinha apoiando o trabalho médico dele no terceiro mundo."
+    },
+    {
+      "i": 562,
+      "id": "SEEN2830:235",
+      "en": "$dFather's work required a lot of labor and money.",
+      "pt": "$dO trabalho do meu pai exigia muito esforço e dinheiro."
+    },
+    {
+      "i": 563,
+      "id": "SEEN2830:236",
+      "en": "$dAll of that was being single-handedly taken care of by his teacher.",
+      "pt": "$dTudo aquilo estava sendo cuidado sozinho pelo seu professor."
+    },
+    {
+      "i": 564,
+      "id": "SEEN2830:237",
+      "en": "Actually, he was old, had lost his wife, and was asking my father to succeed him since he had no one else.",
+      "pt": "Na verdade, ele era velho, havia perdido a esposa e estava pedindo ao meu pai que o sucedesse, já que não tinha mais ninguém."
+    },
+    {
+      "i": 565,
+      "id": "SEEN2830:238",
+      "en": "$dYou've fought plenty. Why not worry about your own happiness now?",
+      "pt": "$dVocê já lutou muito. Por que não se preocupar com sua própria felicidade agora?"
+    },
+    {
+      "i": 566,
+      "id": "SEEN2830:239",
+      "en": "$dPlease grant this old man's selfish request.",
+      "pt": "$dPor favor, atenda ao pedido egoísta deste velho homem."
+    },
+    {
+      "i": 567,
+      "id": "SEEN2830:240",
+      "en": "$dHe'd given my father an unprecedented amount of support and freedom and had asked only for this.",
+      "pt": "$dEle havia dado ao meu pai uma quantidade sem precedentes de apoio e liberdade, e só pediu isso."
+    },
+    {
+      "i": 568,
+      "id": "SEEN2830:241",
+      "en": "$dMy father wasn't so ungrateful as to refuse him.",
+      "pt": "$dMeu pai não era tão ingrato a ponto de recusá-lo."
+    },
+    {
+      "i": 569,
+      "id": "SEEN2830:242",
+      "en": "Well, maybe it would be okay to return to Japan now.",
+      "pt": "Bem, talvez seria bom voltar ao Japão agora."
+    },
+    {
+      "i": 570,
+      "id": "SEEN2830:243",
+      "en": "$dIt was like he was talking about something that had happened to a stranger.",
+      "pt": "$d Era como se ele estivesse falando sobre algo que aconteceu com um estranho."
+    },
+    {
+      "i": 571,
+      "id": "SEEN2830:244",
+      "en": "$d...Do whatever you want.",
+      "pt": "$d...Faça o que quiser."
+    },
+    {
+      "i": 572,
+      "id": "SEEN2830:245",
+      "en": "$d...I'll go with you wherever.",
+      "pt": "$d...Eu vou com você para onde quer que for."
+    },
+    {
+      "i": 573,
+      "id": "SEEN2830:246",
+      "en": "$dReally?",
+      "pt": "$dSério?"
+    },
+    {
+      "i": 574,
+      "id": "SEEN2830:247",
+      "en": "$dAre peaceful days waiting ahead?",
+      "pt": "$dHaverá dias de paz à frente?"
+    },
+    {
+      "i": 575,
+      "id": "SEEN2830:248",
+      "en": "$dIf I get my hopes up, will they be betrayed?",
+      "pt": "$dSe eu ficar esperançoso demais, eles vão trair?"
+    },
+    {
+      "i": 576,
+      "id": "SEEN2830:249",
+      "en": "$dI was suspicious of everything but went through the procedures and paperwork.",
+      "pt": "$dEu desconfiava de tudo, mas seguia os procedimentos e os documentos."
+    },
+    {
+      "i": 577,
+      "id": "SEEN2830:250",
+      "en": "Many people said they were sad to see us go.",
+      "pt": "Muitas pessoas disseram que estavam tristes ao nos ver partir."
+    },
+    {
+      "i": 578,
+      "id": "SEEN2830:251",
+      "en": "$dBut I was used to parting.",
+      "pt": "$dMas eu estava acostumado a me despedir."
+    },
+    {
+      "i": 579,
+      "id": "SEEN2830:252",
+      "en": "$dI'd seen innumerable people die, and I met and parted with too many clinic employees to remember.",
+      "pt": "$dEu vi incontáveis pessoas morrerem, e conheci e me despedi de muitos funcionários da clínica para os quais não consigo me lembrar."
+    },
+    {
+      "i": 602,
+      "id": "SEEN2830:253",
+      "en": "My homeland, one that I hadn't seen in more than ten years, was just plain cold.",
+      "pt": "Minha terra natal, uma que eu não via há mais de dez anos, era simplesmente fria."
+    },
+    {
+      "i": 603,
+      "id": "SEEN2830:254",
+      "en": "$dI guess that was to be expected considering I'd come from a country just below the equator.",
+      "pt": "$dAcho que isso era de se esperar, considerando que vim de um país bem abaixo do equador."
+    },
+    {
+      "i": 604,
+      "id": "SEEN2830:255",
+      "en": "$dI must have looked ridiculous rushing out to buy a coat.",
+      "pt": "$dEu devo ter parecido ridículo saindo correndo para comprar um casaco."
+    },
+    {
+      "i": 627,
+      "id": "SEEN2830:256",
+      "en": "We lived deep in the mountains.",
+      "pt": "Viví nas profundezas das montanhas."
+    },
+    {
+      "i": 628,
+      "id": "SEEN2830:257",
+      "en": "$dIt looked like a construction site.",
+      "pt": "$dParecia um canteiro de obras."
+    },
+    {
+      "i": 629,
+      "id": "SEEN2830:258",
+      "en": "$dFor the short span of a week, we took over looking after the workers' health.",
+      "pt": "$dPor um curto período de uma semana, assumimos a responsabilidade de cuidar da saúde dos trabalhadores."
+    },
+    {
+      "i": 630,
+      "id": "SEEN2830:259",
+      "en": "$dMy father happily agreed to it.",
+      "pt": "$dMeu pai concordou alegremente com isso."
+    },
+    {
+      "i": 631,
+      "id": "SEEN2830:260",
+      "en": "$dIf it meant not thinking about moving, I didn't mind.",
+      "pt": "$dSe isso significasse não pensar em se mudar, eu não me importaria."
+    },
+    {
+      "i": 632,
+      "id": "SEEN2830:261",
+      "en": "There were quite a few workers living on-site to work on a large-scale bypass job.",
+      "pt": "Havia bastante gente trabalhando no local, realizando um grande trabalho de viaduto."
+    },
+    {
+      "i": 633,
+      "id": "SEEN2830:262",
+      "en": "$dWe were lent a prefab house and converted part of it to serve as a crude examination room.",
+      "pt": "$dNós recebemos uma casa pré-fabricada emprestada e convertemos parte dela para servir como um quarto de exame rudimentar."
+    },
+    {
+      "i": 634,
+      "id": "SEEN2830:263",
+      "en": "My discussion with my father about the future there was very one-sided.",
+      "pt": "A minha conversa com meu pai sobre o futuro daquele lugar foi muito unilateral."
+    },
+    {
+      "i": 635,
+      "id": "SEEN2830:264",
+      "en": "$dMy doubts got the better of me. ",
+      "pt": "$dMeus dúvidas prevaleceram sobre mim. "
+    },
+    {
+      "i": 636,
+      "id": "SEEN2830:265",
+      "en": "$dI would go to school and live a boring life.",
+      "pt": "$dEu iria para a escola e teria uma vida monótona."
+    },
+    {
+      "i": 637,
+      "id": "SEEN2830:266",
+      "en": "$dI would apparently need to study for something called entrance exams.",
+      "pt": "$dAparentemente, eu precisaria estudar para algo chamado exames de admissão."
+    },
+    {
+      "i": 638,
+      "id": "SEEN2830:267",
+      "en": "$dI was bad at studying and didn't know what to do.",
+      "pt": "$dEu era ruim em estudar e não sabia o que fazer."
+    },
+    {
+      "i": 639,
+      "id": "SEEN2830:268",
+      "en": "$dI was also worried about whether I would be able to make friends or not.",
+      "pt": "$dEu também estava preocupado se conseguiria fazer amigos ou não."
+    },
+    {
+      "i": 640,
+      "id": "SEEN2830:269",
+      "en": "$dI didn't know what to talk to them about.",
+      "pt": "$dEu não sabia com o que falar com eles."
+    },
+    {
+      "i": 641,
+      "id": "SEEN2830:270",
+      "en": "$dI would need to look into what youth of my age liked to do for fun.",
+      "pt": "$dEu precisaria investigar o que os jovens da minha idade gostavam de fazer para se divertir."
+    },
+    {
+      "i": 642,
+      "id": "SEEN2830:271",
+      "en": "$dBut how do you look into that?",
+      "pt": "$dMas como você vai investigar isso?"
+    },
+    {
+      "i": 643,
+      "id": "SEEN2830:272",
+      "en": "My father laughed and told me to not be frustrated and that my curiosity would get the better of me.",
+      "pt": "Meu pai riu e me disse para não ficar frustrado, que minha curiosidade acabaria por me dominar."
+    },
+    {
+      "i": 644,
+      "id": "SEEN2830:273",
+      "en": "$dI certainly couldn't stand the crowded train on the way here.",
+      "pt": "$dEu certamente não aguentava o trem lotado no caminho até aqui."
+    },
+    {
+      "i": 656,
+      "id": "SEEN2830:274",
+      "en": "Large raindrops started to beat against the window in the middle of the night.",
+      "pt": "Gotas grandes de chuva começaram a bater contra a janela no meio da noite."
+    },
+    {
+      "i": 657,
+      "id": "SEEN2830:275",
+      "en": "$dThe construction continued through three shifts and the light made it stand out.",
+      "pt": "$dA construção continuou ao longo de três turnos, e a luz fazia com que ela se destacasse."
+    },
+    {
+      "i": 658,
+      "id": "SEEN2830:276",
+      "en": "$dAs they had fallen behind schedule, they had to keep working even though it had started to rain.",
+      "pt": "$dComo tinham ficado atrasados, tiveram que continuar trabalhando mesmo quando começou a chover."
+    },
+    {
+      "i": 659,
+      "id": "SEEN2830:277",
+      "en": "$d❝I hope no one gets hurt.❞",
+      "pt": "$d❝Espero que ninguém se machuque.❞"
+    },
+    {
+      "i": 660,
+      "id": "SEEN2830:278",
+      "en": "$dMy dad whispered while standing by, watching through the window.",
+      "pt": "$dMeu pai sussurrou enquanto estava parado ao lado, observando pela janela."
+    },
+    {
+      "i": 661,
+      "id": "SEEN2830:279",
+      "en": "We heard the earth shake.",
+      "pt": "Ouvimos o terreno tremer."
+    },
+    {
+      "i": 662,
+      "id": "SEEN2830:280",
+      "en": "$dWas there some kind of accident?",
+      "pt": "$dHouve algum tipo de acidente?"
+    },
+    {
+      "i": 663,
+      "id": "SEEN2830:281",
+      "en": "$dWe heard people outside and an injured man was brought in on a wheelbarrow. It was the foreman.",
+      "pt": "$dOuvimos pessoas do lado de fora e um homem ferido foi trazido em uma carrinha de rodas. Era o encarregado."
+    },
+    {
+      "i": 664,
+      "id": "SEEN2830:282",
+      "en": "$dThree people had been blown away in a boiling accident.",
+      "pt": "$dTrês pessoas foram levadas pelo vento em um acidente violento."
+    },
+    {
+      "i": 665,
+      "id": "SEEN2830:283",
+      "en": "$dThe outside of the cut-off wall had partially collapsed.",
+      "pt": "$dO exterior da parede de contenção havia se desmoronado parcialmente."
+    },
+    {
+      "i": 666,
+      "id": "SEEN2830:284",
+      "en": "$dBecause a number of tie rods had broken, it had started heaving and the retaining wall was under great stress and was going to collapse.",
+      "pt": "$dComo várias barras de ligação haviam quebrado, o terreno começou a balançar e a parede de contenção estava sob grande tensão e prestava-se a desabar."
+    },
+    {
+      "i": 667,
+      "id": "SEEN2830:285",
+      "en": "$dThe foreman fought the pain and listened to all the reports that came flying in.",
+      "pt": "$dO capataz lutou contra a dor e ouviu todos os relatos que voavam em sua direção."
+    },
+    {
+      "i": 668,
+      "id": "SEEN2830:286",
+      "en": "$dWe applied local anesthesia to alleviate the pain and sewed him up. Then he gave instructions to his men and passed out.",
+      "pt": "$dAplicamos anestesia local para aliviar a dor e costuramos-o. Depois, ele deu instruções aos seus homens e desmaiou."
+    },
+    {
+      "i": 669,
+      "id": "SEEN2830:287",
+      "en": "When I think back on it, we made the wrong call.",
+      "pt": "Quando penso sobre isso, demos o erro de decisão."
+    },
+    {
+      "i": 670,
+      "id": "SEEN2830:288",
+      "en": "$dWe should have evacuated everyone.",
+      "pt": "$dTínhamos que evacuar todos."
+    },
+    {
+      "i": 671,
+      "id": "SEEN2830:289",
+      "en": "The ground was saturated and weakened by the heavy rain.",
+      "pt": "O solo estava saturado e enfraquecido devido à chuva intensa."
+    },
+    {
+      "i": 672,
+      "id": "SEEN2830:290",
+      "en": "$dWhat went wrong?",
+      "pt": "$dO que deu errado?"
+    },
+    {
+      "i": 673,
+      "id": "SEEN2830:291",
+      "en": "$dThe ground survey?",
+      "pt": "$dA sondagem do solo?"
+    },
+    {
+      "i": 674,
+      "id": "SEEN2830:292",
+      "en": "$dOr was there subterranean water that no one discovered?",
+      "pt": "$dOu havia água subterrânea que ninguém descobriu?"
+    },
+    {
+      "i": 675,
+      "id": "SEEN2830:293",
+      "en": "$dMy father and I were bombarded by one injured person after another.",
+      "pt": "$dMeu pai e eu fomos atingidos por um ferido após o outro."
+    },
+    {
+      "i": 676,
+      "id": "SEEN2830:294",
+      "en": "Then we heard the ground rumble again. Close this time.",
+      "pt": "Então ouvimos o chão tremer novamente. Desta vez, mais perto."
+    },
+    {
+      "i": 677,
+      "id": "SEEN2830:295",
+      "en": "$dThe ground shook under our feet.",
+      "pt": "$dO chão tremeu sob nossos pés."
+    },
+    {
+      "i": 678,
+      "id": "SEEN2830:296",
+      "en": "$dThere was a shriek that sounded like something straight out of hell.",
+      "pt": "$dHouve um grito que soava como algo diretamente do inferno."
+    },
+    {
+      "i": 679,
+      "id": "SEEN2830:297",
+      "en": "$dThe sink made a dull sound, heaved up, then fell over.",
+      "pt": "$dA pia fez um som baixo, se ergueu com força e depois caiu."
+    },
+    {
+      "i": 680,
+      "id": "SEEN2830:298",
+      "en": "$dThe ground fell out from under me and it felt like I was floating through the air.",
+      "pt": "$dO chão caiu de debaixo de mim, e parecia que eu estava flutuando no ar."
+    },
+    {
+      "i": 681,
+      "id": "SEEN2830:299",
+      "en": "$dAh, I'm falling...",
+      "pt": "$dAh, estou caindo..."
+    },
+    {
+      "i": 682,
+      "id": "SEEN2830:300",
+      "en": "$dI heard my father yell from somewhere far off.",
+      "pt": "$dOuvi meu pai gritar de algum lugar distante."
+    },
+    {
+      "i": 683,
+      "id": "SEEN2830:301",
+      "en": "$d",
+      "pt": "$d"
+    },
+    {
+      "i": 685,
+      "id": "SEEN2830:302",
+      "en": "He was repeating my name over and over...",
+      "pt": "Ele repetia meu nome sem parar..."
+    },
+    {
+      "i": 686,
+      "id": "SEEN2830:303",
+      "en": "$dI lost consciousness.",
+      "pt": "$dEu perdi a consciência."
+    },
+    {
+      "i": 713,
+      "id": "SEEN2830:304",
+      "en": "I woke up to water dripping on my face.",
+      "pt": "Acordei com água escorrendo pelo meu rosto."
+    },
+    {
+      "i": 714,
+      "id": "SEEN2830:305",
+      "en": "$dI couldn't move my body or see out of my left eye.",
+      "pt": "$dEu não conseguia mover meu corpo nem ver pela minha órbita esquerda."
+    },
+    {
+      "i": 715,
+      "id": "SEEN2830:306",
+      "en": "$dWhen I looked at my body through my right eye, I saw hemorrhaging that I knew from experience would be fatal.",
+      "pt": "$dQuando olhei para o meu corpo pelo meu olho direito, vi hemorragia que, por experiência, sabia ser fatal."
+    },
+    {
+      "i": 716,
+      "id": "SEEN2830:307",
+      "en": "$dStrangely, it didn't hurt.",
+      "pt": "$dEstranhamente, não doeu."
+    },
+    {
+      "i": 717,
+      "id": "SEEN2830:308",
+      "en": "$dBut I was assaulted by a sense that the heat was escaping my body little by little.",
+      "pt": "$dMas fui atingido por uma sensação de que o calor estava saindo do meu corpo aos poucos."
+    },
+    {
+      "i": 718,
+      "id": "SEEN2830:309",
+      "en": "$dIt was cold.",
+      "pt": "$dEstava frio."
+    },
+    {
+      "i": 719,
+      "id": "SEEN2830:310",
+      "en": "$dLike I was buried in snow.",
+      "pt": "$dComo se eu estivesse enterrado na neve."
+    },
+    {
+      "i": 720,
+      "id": "SEEN2830:311",
+      "en": "$dI was freezing from head to toe...",
+      "pt": "$dEu estava congelando da cabeça aos pés..."
+    },
+    {
+      "i": 721,
+      "id": "SEEN2830:312",
+      "en": "$dEven my still beating heart was freezing over.",
+      "pt": "$dAté o meu coração ainda batendo congelou."
+    },
+    {
+      "i": 722,
+      "id": "SEEN2830:313",
+      "en": "No one could save me now.",
+      "pt": "Agora ninguém poderia me salvar."
+    },
+    {
+      "i": 723,
+      "id": "SEEN2830:314",
+      "en": "$dThat's how it felt.",
+      "pt": "$dFoi assim que foi."
+    }
+  ]
+}

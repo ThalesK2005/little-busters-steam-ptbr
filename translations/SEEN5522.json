@@ -1,0 +1,1637 @@
+{
+  "script": "SEEN5522",
+  "entries": [
+    {
+      "i": 59,
+      "id": "SEEN5522:1",
+      "en": "`Kud@❝Can you tell me how to be cool like you, Kurugaya-san?❞",
+      "pt": "`Kud@❝Você pode me dizer como ser legal como você, Kurugaya-san?❞"
+    },
+    {
+      "i": 60,
+      "id": "SEEN5522:2",
+      "en": "As I stealthily walked up to them, I heard Kud ask Kurugaya-san.",
+      "pt": "Enquanto eu me aproximava furtivamente até eles, ouvi Kud perguntar a Kurugaya-san."
+    },
+    {
+      "i": 68,
+      "id": "SEEN5522:3",
+      "en": "`Kurugaya@❝Hah... You want to be cool?❞",
+      "pt": "`Kurugaya@❝Hah... Você quer ser legal?❞"
+    },
+    {
+      "i": 76,
+      "id": "SEEN5522:4",
+      "en": "`Kud@❝Yes, I want to be cool.❞",
+      "pt": "`Kud@❝Sim, eu quero ser legal.❞"
+    },
+    {
+      "i": 77,
+      "id": "SEEN5522:5",
+      "en": "`Kud@❝I never miss a day drinking my milk to get bigger.❞",
+      "pt": "`Kud@❝Eu nunca perco um dia bebendo meu leite para ficar maior.❞"
+    },
+    {
+      "i": 85,
+      "id": "SEEN5522:6",
+      "en": "`Kud@❝In spite of this, I get no results at all... So I at least want to have a cool personality instead.❞",
+      "pt": "`Kud@❝Apesar disso, não consigo obter nenhum resultado algum... Então, pelo menos eu quero ter uma personalidade legal em vez disso.❞"
+    },
+    {
+      "i": 93,
+      "id": "SEEN5522:7",
+      "en": "`Kurugaya@❝I see. I understand your feelings.❞",
+      "pt": "`Kurugaya@❝Entendo. Eu compreendo seus sentimentos.❞"
+    },
+    {
+      "i": 101,
+      "id": "SEEN5522:8",
+      "en": "`Kud@❝Yes, if possible I'd like to be kinda foreign.❞",
+      "pt": "`Kud@❝Sim, se possível, eu gostaria de ser meio estrangeiro.❞"
+    },
+    {
+      "i": 109,
+      "id": "SEEN5522:9",
+      "en": "`Kurugaya@❝Umu, then use ❛goddamn❜ at the beginning of a sentence and ❛touch me and you'll lose that hand❜ at the end.❞",
+      "pt": "`Kurugaya@❝Bele, então use ❛goddamn❜ no início de uma frase e ❛touch me and you'll lose that hand❜ no final.❞"
+    },
+    {
+      "i": 117,
+      "id": "SEEN5522:10",
+      "en": "`Kud@❝Understood!❞",
+      "pt": "`Kud@❝Entendido!❞"
+    },
+    {
+      "i": 118,
+      "id": "SEEN5522:11",
+      "en": "`Riki@❝Did she really understand!?❞",
+      "pt": "`Riki@❝Ela realmente entendeu!?❞"
+    },
+    {
+      "i": 125,
+      "id": "SEEN5522:12",
+      "en": "Komari-san appeared.",
+      "pt": "Komari-san apareceu."
+    },
+    {
+      "i": 133,
+      "id": "SEEN5522:13",
+      "en": "`Kurugaya@❝Okay, go greet her.❞",
+      "pt": "`Kurugaya@❝Ok, vá cumprimentá-la.❞"
+    },
+    {
+      "i": 141,
+      "id": "SEEN5522:14",
+      "en": "`Kud@❝Okay!❞",
+      "pt": "`Kud@❝Ok!❞"
+    },
+    {
+      "i": 148,
+      "id": "SEEN5522:15",
+      "en": "Kud approached Komari-san.",
+      "pt": "Kud se aproximou de Komari-san."
+    },
+    {
+      "i": 149,
+      "id": "SEEN5522:16",
+      "en": "`Riki@❝You shouldn't tell her weird things.❞",
+      "pt": "`Riki@❝Você não deveria contar coisas estranhas para ela.❞"
+    },
+    {
+      "i": 157,
+      "id": "SEEN5522:17",
+      "en": "`Kurugaya@❝Hmm, what I wanted to teach her is that how to be cool isn't something that can be taught by someone else.❞",
+      "pt": "`Kurugaya@❝Hmm, o que eu queria ensinar a ela é que saber se manter descolado não é algo que pode ser ensinado por outra pessoa.❞"
+    },
+    {
+      "i": 158,
+      "id": "SEEN5522:18",
+      "en": "`Riki@❝I'm sure you're enjoying yourself, though.❞",
+      "pt": "`Riki@❝Mas tenho certeza de que você está se divertindo, mesmo assim.❞"
+    },
+    {
+      "i": 166,
+      "id": "SEEN5522:19",
+      "en": "`Kurugaya@❝Of course I am. What about it?❞",
+      "pt": "`Kurugaya@❝Claro que sim. E daí?❞"
+    },
+    {
+      "i": 167,
+      "id": "SEEN5522:20",
+      "en": "...I don't really know if I should ask her for advice when I get in trouble. She can be really childish at times...",
+      "pt": "...Eu realmente não sei se devo pedir conselhos a ela quando eu me meter em encrenca. Às vezes ela pode ser bem infantil..."
+    },
+    {
+      "i": 175,
+      "id": "SEEN5522:21",
+      "en": "`Kurugaya@❝You're thinking, ❛What the fuck have you done to my Kud? I'm gonna fucking kick your fucking ass, man,❜ right?❞",
+      "pt": "`Kurugaya@❝Você tá pensando: ❛Que porra você fez com o meu Kud? Eu vou chutar sua bunda, cara,❜ né?❞"
+    },
+    {
+      "i": 176,
+      "id": "SEEN5522:22",
+      "en": "`Riki@❝No, I'm not... And she's not mine...❞",
+      "pt": "`Riki@❝Não, eu não sou... E ela não é minha...❞"
+    },
+    {
+      "i": 177,
+      "id": "SEEN5522:23",
+      "en": "...On a second thought, maybe she's always this extreme.",
+      "pt": "...Depois de pensar um pouco, talvez ela sempre seja assim extrema."
+    },
+    {
+      "i": 185,
+      "id": "SEEN5522:24",
+      "en": "`Kurugaya@❝You know, I'm not a sophist, sage or even a key person.❞",
+      "pt": "`Kurugaya@❝Sabe, eu não sou um sofista, sábio ou até mesmo uma pessoa-chave.❞"
+    },
+    {
+      "i": 186,
+      "id": "SEEN5522:25",
+      "en": "`Kurugaya@❝...Drifting with the tide. I just live as I am.❞",
+      "pt": "`Kurugaya@❝...Flutuando com a maré. Eu simplesmente vivo como sou.❞"
+    },
+    {
+      "i": 187,
+      "id": "SEEN5522:26",
+      "en": "`Riki@❝Hmm, not really sure what you're talking about...❞",
+      "pt": "`Riki@❝Hmm, não tenho muita certeza do que você está falando...❞"
+    },
+    {
+      "i": 195,
+      "id": "SEEN5522:27",
+      "en": "`Kurugaya@❝Hah-hah-hah. Anyway, let's see what'll happen to Komari-kun.❞",
+      "pt": "`Kurugaya@❝Hah-hah-hah. De qualquer forma, vamos ver o que vai acontecer com Komari-kun.❞"
+    },
+    {
+      "i": 203,
+      "id": "SEEN5522:28",
+      "en": "`Nishizono@❝...Kurugaya-san.❞",
+      "pt": "`Nishizono@❝...Kurugaya-san.❞"
+    },
+    {
+      "i": 212,
+      "id": "SEEN5522:29",
+      "en": "`Kurugaya@❝Hm.❞",
+      "pt": "`Kurugaya@❝Hm.❞"
+    },
+    {
+      "i": 221,
+      "id": "SEEN5522:30",
+      "en": "`Nishizono@❝In my opinion, Nottingham sounds more beautiful than goddamn.❞",
+      "pt": "`Nishizono@❝Na minha opinião, Nottingham soa mais bonito do que fodido.❞"
+    },
+    {
+      "i": 230,
+      "id": "SEEN5522:31",
+      "en": "`Kurugaya@❝Er... I can't figure out what you are imagining.❞",
+      "pt": "`Kurugaya@❝Eh... Não consigo entender no que você está imaginando.❞"
+    },
+    {
+      "i": 239,
+      "id": "SEEN5522:32",
+      "en": "`Nishizono@❝I see... Okay then.❞",
+      "pt": "`Nishizono@❝Entendi... Ok, então.❞"
+    },
+    {
+      "i": 240,
+      "id": "SEEN5522:33",
+      "en": "She returned to the shade of the tree.",
+      "pt": "Ela voltou para a sombra da árvore."
+    },
+    {
+      "i": 248,
+      "id": "SEEN5522:34",
+      "en": "`Kurugaya@❝Damn, what's with this feeling of defeat...❞",
+      "pt": "`Kurugaya@❝Caramba, qual é esse sentimento de derrota...❞"
+    },
+    {
+      "i": 249,
+      "id": "SEEN5522:35",
+      "en": "I don't think there's a winner or loser here.",
+      "pt": "Não acho que aqui haja vencedor ou perdedor."
+    },
+    {
+      "i": 305,
+      "id": "SEEN5522:36",
+      "en": "`Komari@❝All right! I'm gonna practice hard as always!❞",
+      "pt": "`Komari@❝Tudo bem! Vou praticar muito, como sempre!❞"
+    },
+    {
+      "i": 306,
+      "id": "SEEN5522:37",
+      "en": "She began practicing.",
+      "pt": "Ela começou a praticar."
+    },
+    {
+      "i": 315,
+      "id": "SEEN5522:38",
+      "en": "`Komari@❝Kuu-chan, I'll do my best.❞",
+      "pt": "`Komari@❝Kuu-chan, eu vou fazer o meu melhor.❞"
+    },
+    {
+      "i": 324,
+      "id": "SEEN5522:39",
+      "en": "`Kud@❝Goddamn, I'll also do my best, touch me and you'll lose that hand.❞",
+      "pt": "`Kud@❝Porra, eu também vou dar o meu melhor, toque em mim e você vai perder aquela mão.❞"
+    },
+    {
+      "i": 333,
+      "id": "SEEN5522:40",
+      "en": "`Komari@❝......❞",
+      "pt": "`Komari@❝......❞"
+    },
+    {
+      "i": 342,
+      "id": "SEEN5522:41",
+      "en": "`Komari@❝Then let's play catch-.❞",
+      "pt": "`Komari@❝Então vamos jogar pegação.❞"
+    },
+    {
+      "i": 351,
+      "id": "SEEN5522:42",
+      "en": "`Kud@❝Goddamn, I can't do that now, touch me and you'll lose that hand.❞",
+      "pt": "`Kud@❝Porra, eu não posso fazer isso agora, toque em mim e você vai perder aquela mão.❞"
+    },
+    {
+      "i": 359,
+      "id": "SEEN5522:43",
+      "en": "`Komari@❝Uwahhhhn!! Kuu-chan is scary!!❞",
+      "pt": "`Komari@❝Uwahhhhn!! Kuu-chan é assustador!!❞"
+    },
+    {
+      "i": 360,
+      "id": "SEEN5522:44",
+      "en": "She ran away in tears.",
+      "pt": "Ela fugiu chorando."
+    },
+    {
+      "i": 368,
+      "id": "SEEN5522:45",
+      "en": "`Kurugaya@❝Ahhh, how cute...❞",
+      "pt": "`Kurugaya@❝Ahhh, que fofo...❞"
+    },
+    {
+      "i": 369,
+      "id": "SEEN5522:46",
+      "en": "...And she's feeling moe.",
+      "pt": "...E ela está sentindo moe."
+    },
+    {
+      "i": 425,
+      "id": "SEEN5522:47",
+      "en": "`Kud@❝Goddamn! She's gone, touch me and you'll lose that hand!!❞",
+      "pt": "`Kud@❝Porra! Ela se foi, toque em mim e você vai perder aquela mão!!❞"
+    },
+    {
+      "i": 426,
+      "id": "SEEN5522:48",
+      "en": "`Riki@❝You shouldn't have told her something like that...❞",
+      "pt": "`Riki@❝Você não deveria ter contado a ela algo assim...❞"
+    },
+    {
+      "i": 427,
+      "id": "SEEN5522:49",
+      "en": "`Kud@❝Goddamn! Kurugaya-san, it didn't work, touch me and you'll lose that hand!!❞",
+      "pt": "`Kud@❝Porra! Kurugaya-san, não deu certo, toque em mim e você vai perder aquela mão!!❞"
+    },
+    {
+      "i": 435,
+      "id": "SEEN5522:50",
+      "en": "`Kurugaya@❝Dare to repeat that?❞",
+      "pt": "`Kurugaya@❝Ousar repetir isso?❞"
+    },
+    {
+      "i": 443,
+      "id": "SEEN5522:51",
+      "en": "`Kud@❝Wafuu! I just realized, aren't I picking a fight!?❞",
+      "pt": "`Kud@❝Wafuu! Acabei de perceber: não estou armando confusão, né?!❞"
+    },
+    {
+      "i": 444,
+      "id": "SEEN5522:52",
+      "en": "It's too late.",
+      "pt": "Já é tarde demais."
+    },
+    {
+      "i": 500,
+      "id": "SEEN5522:53",
+      "en": "`Rin@❝Goddamn, touch me and you'll lose that hand.❞",
+      "pt": "`Rin@❝Porra, toque em mim e você vai perder aquela mão.❞"
+    },
+    {
+      "i": 508,
+      "id": "SEEN5522:54",
+      "en": "`Komari@❝Ehhhhhhhh!?❞",
+      "pt": "`Komari@❝Ehhhhhhhh!?❞"
+    },
+    {
+      "i": 509,
+      "id": "SEEN5522:55",
+      "en": "Oh no, she's been infected...",
+      "pt": "Oh não, ela já foi infectada..."
+    },
+    {
+      "i": 544,
+      "id": "SEEN5522:56",
+      "en": "`Nishizono@❝...Kurugaya-san.❞",
+      "pt": "`Nishizono@❝...Kurugaya-san.❞"
+    },
+    {
+      "i": 552,
+      "id": "SEEN5522:57",
+      "en": "`Kurugaya@❝Hm, what?❞",
+      "pt": "`Kurugaya@❝Hm, o quê?❞"
+    },
+    {
+      "i": 553,
+      "id": "SEEN5522:58",
+      "en": "Nishizono-san was talking to Kurugaya-san again. Was she asking for some advice?",
+      "pt": "Nishizono-san estava falando novamente com Kurugaya-san. Será que ela estava pedindo algum conselho?"
+    },
+    {
+      "i": 561,
+      "id": "SEEN5522:59",
+      "en": "`Nishizono@❝Is it fun?❞",
+      "pt": "`Nishizono@❝É divertido?❞"
+    },
+    {
+      "i": 569,
+      "id": "SEEN5522:60",
+      "en": "`Kurugaya@❝...What do you mean?❞",
+      "pt": "`Kurugaya@❝...O que você quer dizer?❞"
+    },
+    {
+      "i": 577,
+      "id": "SEEN5522:61",
+      "en": "`Nishizono@❝I just think you haven't a care in the world.❞",
+      "pt": "`Nishizono@❝Eu só acho que você não se importa com nada.❞"
+    },
+    {
+      "i": 585,
+      "id": "SEEN5522:62",
+      "en": "`Kurugaya@❝Do you realize that's a really rude remark you're making?❞",
+      "pt": "`Kurugaya@❝Você percebe que é uma declaração muito rude da sua parte?❞"
+    },
+    {
+      "i": 593,
+      "id": "SEEN5522:63",
+      "en": "`Nishizono@❝Ah, is that so... I'm sorry.❞",
+      "pt": "`Nishizono@❝Ah, é mesmo assim... Desculpe.❞"
+    },
+    {
+      "i": 601,
+      "id": "SEEN5522:64",
+      "en": "`Kurugaya@❝Whatever, so what do you want?❞",
+      "pt": "`Kurugaya@❝Tanto faz, então o que você quer?❞"
+    },
+    {
+      "i": 610,
+      "id": "SEEN5522:65",
+      "en": "`Nishizono@❝You always seem to be enjoying your life.❞",
+      "pt": "`Nishizono@❝Você sempre parece estar aproveitando sua vida.❞"
+    },
+    {
+      "i": 619,
+      "id": "SEEN5522:66",
+      "en": "`Nishizono@❝...So I envy you.❞",
+      "pt": "`Nishizono@❝...Então eu invejo você.❞"
+    },
+    {
+      "i": 628,
+      "id": "SEEN5522:67",
+      "en": "`Nishizono@❝How can I be like you?❞",
+      "pt": "`Nishizono@❝Como posso ser como você?❞"
+    },
+    {
+      "i": 637,
+      "id": "SEEN5522:68",
+      "en": "`Kurugaya@❝Let me see...❞",
+      "pt": "`Kurugaya@❝Vamos ver...❞"
+    },
+    {
+      "i": 646,
+      "id": "SEEN5522:69",
+      "en": "`Kurugaya@❝I guess I'm not the right person to ask. I suggest you ask Komari-kun.❞",
+      "pt": "`Kurugaya@❝Acho que eu não sou a pessoa certa para perguntar. Sugiro que você pergunte ao Komari-kun.❞"
+    },
+    {
+      "i": 655,
+      "id": "SEEN5522:70",
+      "en": "`Nishizono@❝Kamikita-san?❞",
+      "pt": "`Nishizono@❝Kamikita-san?❞"
+    },
+    {
+      "i": 664,
+      "id": "SEEN5522:71",
+      "en": "`Kurugaya@❝Behave as she does. Good timing, here she comes.❞",
+      "pt": "`Kurugaya@❝Seja como ela age. Timing perfeito, ela está vindo agora.❞"
+    },
+    {
+      "i": 675,
+      "id": "SEEN5522:72",
+      "en": "`Kurugaya@❝Imagine that you're doing a one-man $K55comedy act$K0, and replicate all her moves.❞",
+      "pt": "`Kurugaya@❝Imagine que você está fazendo um monólogo de comédia em solo $K55, e repita todas as suas gesticulações.$K0❞"
+    },
+    {
+      "i": 683,
+      "id": "SEEN5522:73",
+      "en": "`Nishizono@❝Okay.❞",
+      "pt": "`Nishizono@❝Ok.❞"
+    },
+    {
+      "i": 684,
+      "id": "SEEN5522:74",
+      "en": "`Riki@❝How can she say okay to that!?❞",
+      "pt": "`Riki@❝Como ela pode dizer ok para isso!?❞"
+    },
+    {
+      "i": 714,
+      "id": "SEEN5522:75",
+      "en": "`Komari@❝Hun-hun-huun～...❞",
+      "pt": "`Komari@❝Hun-hun-huun...❞"
+    },
+    {
+      "i": 715,
+      "id": "SEEN5522:76",
+      "en": "She showed up humming.",
+      "pt": "Ela apareceu cantarolando."
+    },
+    {
+      "i": 723,
+      "id": "SEEN5522:77",
+      "en": "`Nishizono@❝...Hun-hun-huun...❞",
+      "pt": "`Nishizono@❝...Hun-hun-huun...❞"
+    },
+    {
+      "i": 724,
+      "id": "SEEN5522:78",
+      "en": "Nishizono-san was writing in her notebook in the shade of the tree.",
+      "pt": "Nishizono-san estava escrevendo no caderno, à sombra da árvore."
+    },
+    {
+      "i": 733,
+      "id": "SEEN5522:79",
+      "en": "`Komari@❝Eh, what's up, Mio-chan?❞",
+      "pt": "`Komari@❝Hã, o que tá acontecendo, Mio-chan?❞"
+    },
+    {
+      "i": 742,
+      "id": "SEEN5522:80",
+      "en": "`Nishizono@❝I must first do research.❞",
+      "pt": "`Nishizono@❝Primeiro, preciso fazer pesquisa.❞"
+    },
+    {
+      "i": 751,
+      "id": "SEEN5522:81",
+      "en": "`Komari@❝R, research?❞",
+      "pt": "`Komari@❝R, pesquisa?❞"
+    },
+    {
+      "i": 760,
+      "id": "SEEN5522:82",
+      "en": "`Nishizono@❝Please don't mind me.❞",
+      "pt": "`Nishizono@❝Por favor, não se importe comigo.❞"
+    },
+    {
+      "i": 769,
+      "id": "SEEN5522:83",
+      "en": "`Komari@❝Um, hmmm?❞",
+      "pt": "`Komari@❝Hã, hmm?❞"
+    },
+    {
+      "i": 799,
+      "id": "SEEN5522:84",
+      "en": "`Komari@❝All right, I'll make a big effort as always!❞",
+      "pt": "`Komari@❝Tudo bem, vou me esforçar muito como sempre!❞"
+    },
+    {
+      "i": 807,
+      "id": "SEEN5522:85",
+      "en": "`Nishizono@❝...All right, I'll make a big effort as always...❞",
+      "pt": "`Nishizono@❝...Tudo bem, vou fazer um grande esforço como sempre...❞"
+    },
+    {
+      "i": 816,
+      "id": "SEEN5522:86",
+      "en": "`Komari@❝W, what are you doing, Mio-chan?❞",
+      "pt": "`Komari@❝W, o que você está fazendo, Mio-chan?❞"
+    },
+    {
+      "i": 825,
+      "id": "SEEN5522:87",
+      "en": "`Nishizono@❝I'm just observing you to better mimic you.❞",
+      "pt": "`Nishizono@❝Eu estou apenas observando você para imitar você melhor.❞"
+    },
+    {
+      "i": 834,
+      "id": "SEEN5522:88",
+      "en": "`Komari@❝Fu, fueee?❞",
+      "pt": "`Komari@❝Fiu, foiee?❞"
+    },
+    {
+      "i": 843,
+      "id": "SEEN5522:89",
+      "en": "`Nishizono@❝...*Stare*...❞",
+      "pt": "`Nishizono@❝...Olhar...❞"
+    },
+    {
+      "i": 852,
+      "id": "SEEN5522:90",
+      "en": "`Komari@❝Uwahhhn, I can't stop minding you!!❞",
+      "pt": "`Komari@❝Uwahhhn, eu não consigo parar de prestar atenção em você!!❞"
+    },
+    {
+      "i": 861,
+      "id": "SEEN5522:91",
+      "en": "`Nishizono@❝Is it troubling you?❞",
+      "pt": "`Nishizono@❝Isso te incomoda?❞"
+    },
+    {
+      "i": 870,
+      "id": "SEEN5522:92",
+      "en": "`Komari@❝Uehhn, it's not really that, but...❞",
+      "pt": "`Komari@❝Uehhn, não é exatamente isso, mas...❞"
+    },
+    {
+      "i": 900,
+      "id": "SEEN5522:93",
+      "en": "`Komari@❝Let's play catch!❞",
+      "pt": "`Komari@❝Vamos jogar pegação!❞"
+    },
+    {
+      "i": 901,
+      "id": "SEEN5522:94",
+      "en": "She was spinning her right arm around with a ball in hand.",
+      "pt": "Ela estava girando o braço direito, segurando uma bola."
+    },
+    {
+      "i": 909,
+      "id": "SEEN5522:95",
+      "en": "`Nishizono@❝......❞",
+      "pt": "`Nishizono@❝......❞"
+    },
+    {
+      "i": 910,
+      "id": "SEEN5522:96",
+      "en": "...Slowly and fishily, Nishizono-san started waving her arms.",
+      "pt": "...Lentamente e cautelosamente, Nishizono-san começou a acenar com os braços."
+    },
+    {
+      "i": 911,
+      "id": "SEEN5522:97",
+      "en": "Looks like she's mimicking what Komari-san is doing.",
+      "pt": "Parece que ela está imitando o que Komari-san está fazendo."
+    },
+    {
+      "i": 919,
+      "id": "SEEN5522:98",
+      "en": "`Komari@❝......❞",
+      "pt": "`Komari@❝......❞"
+    },
+    {
+      "i": 927,
+      "id": "SEEN5522:99",
+      "en": "`Nishizono@❝Please don't mind me.❞",
+      "pt": "`Nishizono@❝Por favor, não se importem comigo.❞"
+    },
+    {
+      "i": 935,
+      "id": "SEEN5522:100",
+      "en": "`Komari@❝Okay...❞",
+      "pt": "`Komari@❝Tá bom...❞"
+    },
+    {
+      "i": 943,
+      "id": "SEEN5522:101",
+      "en": "`Komari@❝A, all right, here I go!❞",
+      "pt": "`Komari@❝Ah, tudo bem, então vou lá!❞"
+    },
+    {
+      "i": 951,
+      "id": "SEEN5522:102",
+      "en": "`Kud@❝Yes!❞",
+      "pt": "`Kud@❝Sim!❞"
+    },
+    {
+      "i": 959,
+      "id": "SEEN5522:103",
+      "en": "`Nishizono@❝I'll make you eat this.❞",
+      "pt": "`Nishizono@❝Eu vou fazer você comer isso.❞"
+    },
+    {
+      "i": 960,
+      "id": "SEEN5522:104",
+      "en": "Swaying around like she was practicing Tai Chi, she muttered an imitation of one of Komari-san's stock lines.",
+      "pt": "Balanceando-se como se estivesse praticando Tai Chi, ela murmurou uma imitação de uma das falas clássicas de Komari-san."
+    },
+    {
+      "i": 968,
+      "id": "SEEN5522:105",
+      "en": "`Komari@❝U, uwahhhhhn!! I'm not like that!!!❞",
+      "pt": "`Komari@❝Uuuhhhhn!! Eu não sou assim!!!❞"
+    },
+    {
+      "i": 975,
+      "id": "SEEN5522:106",
+      "en": "...She ran away in tears.",
+      "pt": "...Ela fugiu chorando."
+    },
+    {
+      "i": 983,
+      "id": "SEEN5522:107",
+      "en": "`Kud@❝Aah, Komari-san!!❞",
+      "pt": "`Kud@❝Ah, Komari-san!!❞"
+    },
+    {
+      "i": 1006,
+      "id": "SEEN5522:108",
+      "en": "`Riki@❝Kurugaya-san, you're just using them for your own amusement, aren't you?❞",
+      "pt": "`Riki@❝Kurugaya-san, você está apenas usando eles para seu próprio divertimento, não é?❞"
+    },
+    {
+      "i": 1014,
+      "id": "SEEN5522:109",
+      "en": "`Kurugaya@❝Umu.❞",
+      "pt": "`Kurugaya@❝Hm.❞"
+    },
+    {
+      "i": 1015,
+      "id": "SEEN5522:110",
+      "en": "`Riki@❝Hey, come on now...❞",
+      "pt": "`Riki@❝Ei, vamos lá agora...❞"
+    },
+    {
+      "i": 1016,
+      "id": "SEEN5522:111",
+      "en": "Nishizono-san came back to us.",
+      "pt": "Nishizono-san voltou até nós."
+    },
+    {
+      "i": 1024,
+      "id": "SEEN5522:112",
+      "en": "`Nishizono@❝It seems like I failed.❞",
+      "pt": "`Nishizono@❝Parece que eu fracassei.❞"
+    },
+    {
+      "i": 1032,
+      "id": "SEEN5522:113",
+      "en": "`Kurugaya@❝It seems that way.❞",
+      "pt": "`Kurugaya@❝Parece que sim.❞"
+    },
+    {
+      "i": 1040,
+      "id": "SEEN5522:114",
+      "en": "`Kurugaya@❝Let me see what's next... Okay, I guess young man Masato will get here sometime soon.❞",
+      "pt": "`Kurugaya@❝Vou ver o que vem a seguir... Ok, acho que o jovem Masato vai chegar aqui em breve.❞"
+    },
+    {
+      "i": 1048,
+      "id": "SEEN5522:115",
+      "en": "`Kurugaya@❝Whatever he says, you reply ❛I am Miocchi, you are a puke dog.❜❞",
+      "pt": "`Kurugaya@❝Não importa o que ele diga, você responde: ❛Eu sou Miocchi, você é um cachorro vômito.❜❞"
+    },
+    {
+      "i": 1049,
+      "id": "SEEN5522:116",
+      "en": "`Riki@❝It doesn't make any sense!!❞",
+      "pt": "`Riki@❝Isso não faz sentido nenhum!!❞"
+    },
+    {
+      "i": 1057,
+      "id": "SEEN5522:117",
+      "en": "`Nishizono@❝Understood.❞",
+      "pt": "`Nishizono@❝Entendido.❞"
+    },
+    {
+      "i": 1058,
+      "id": "SEEN5522:118",
+      "en": "`Riki@❝How the heck can you accept that suggestion!!!❞",
+      "pt": "`Riki@❝Como diabos você pode aceitar essa sugestão!!!❞"
+    },
+    {
+      "i": 1088,
+      "id": "SEEN5522:119",
+      "en": "`Masato@❝Hey manager, I want something to drink.❞",
+      "pt": "`Masato@❝Ei, gerente, eu quero algo para beber.❞"
+    },
+    {
+      "i": 1096,
+      "id": "SEEN5522:120",
+      "en": "`Nishizono@❝I am Miocchi, you are a puke dog.❞",
+      "pt": "`Nishizono@❝Eu sou Miocchi, você é um cachorro vômito.❞"
+    },
+    {
+      "i": 1104,
+      "id": "SEEN5522:121",
+      "en": "`Masato@❝......❞",
+      "pt": "`Masato@❝......❞"
+    },
+    {
+      "i": 1112,
+      "id": "SEEN5522:122",
+      "en": "`Masato@❝Er, well... Maybe I worded it wrong. Sorry, but can you bring me some barley tea?❞",
+      "pt": "`Masato@❝Hm, bem... Talvez eu tenha falado errado. Desculpe, mas você pode trazer um pouco de chá de cevada para mim?❞"
+    },
+    {
+      "i": 1120,
+      "id": "SEEN5522:123",
+      "en": "`Nishizono@❝I am Miocchi, you are a puke dog.❞",
+      "pt": "`Nishizono@❝Eu sou Miocchi, você é um cachorro vômito.❞"
+    },
+    {
+      "i": 1128,
+      "id": "SEEN5522:124",
+      "en": "`Masato@❝Uoooooo!! Why is she suddenly treating me as a puke doooooog!?❞",
+      "pt": "`Masato@❝Uuuuuuu!! Por que ela de repente está me tratando como um puke doooog!?❞"
+    },
+    {
+      "i": 1158,
+      "id": "SEEN5522:125",
+      "en": "`Kurugaya@❝Well well, this is really amusing.❞",
+      "pt": "`Kurugaya@❝Bem bem, isso é realmente divertido.❞"
+    },
+    {
+      "i": 1159,
+      "id": "SEEN5522:126",
+      "en": "`Riki@❝Er, well...❞",
+      "pt": "`Riki@❝Eh, bem...❞"
+    },
+    {
+      "i": 1167,
+      "id": "SEEN5522:127",
+      "en": "`Kurugaya@❝To begin with, you shouldn't purposely look for the answer to how to live happily.❞",
+      "pt": "`Kurugaya@❝Para começar, você não deveria intencionalmente procurar a resposta sobre como viver feliz.❞"
+    },
+    {
+      "i": 1168,
+      "id": "SEEN5522:128",
+      "en": "`Kurugaya@❝Once you decide to do that, it only makes it harder to achieve. That's what I wanted to convey to her.❞",
+      "pt": "`Kurugaya@❝Assim que você decidir fazer isso, só vai tornar mais difícil alcançar. É isso que eu queria transmitir a ela.❞"
+    },
+    {
+      "i": 1169,
+      "id": "SEEN5522:129",
+      "en": "`Riki@❝You should find a more appropriate way if you really want to tell her that...❞",
+      "pt": "`Riki@❝Você deveria encontrar uma forma mais adequada se realmente quiser contar a ela que...❞"
+    },
+    {
+      "i": 1170,
+      "id": "SEEN5522:130",
+      "en": "I resolved not to ask her for advice even if I get in trouble.",
+      "pt": "Decidi não pedir conselhos a ela, mesmo que eu me metesse em encrenca."
+    },
+    {
+      "i": 1200,
+      "id": "SEEN5522:131",
+      "en": "`Rin@❝I am Rincchi, you are a puke dog.❞",
+      "pt": "`Rin@❝Eu sou Rincchi, você é um cachorro vômito.❞"
+    },
+    {
+      "i": 1208,
+      "id": "SEEN5522:132",
+      "en": "`Komari@❝Ehhhhhh!?❞",
+      "pt": "`Komari@❝Ehhehehe!?❞"
+    },
+    {
+      "i": 1209,
+      "id": "SEEN5522:133",
+      "en": "Rin's been infected again...",
+      "pt": "Rin foi infectada novamente..."
+    },
+    {
+      "i": 1243,
+      "id": "SEEN5522:134",
+      "en": "`Haruka@❝Anego, can I have a word with you?❞",
+      "pt": "`Haruka@❝Riki, posso falar um minuto com você?❞"
+    },
+    {
+      "i": 1252,
+      "id": "SEEN5522:135",
+      "en": "`Kurugaya@❝Hm, what is it, Haruka-kun?❞",
+      "pt": "`Kurugaya@❝Hm, o que foi, Haruka-kun?❞"
+    },
+    {
+      "i": 1253,
+      "id": "SEEN5522:136",
+      "en": "`Haruka@❝Anego, you've got big breasts.❞",
+      "pt": "`Haruka@❝Tá bom, você tem seios grandes.❞"
+    },
+    {
+      "i": 1262,
+      "id": "SEEN5522:137",
+      "en": "`Kurugaya@❝Yes. Is there a problem with them being big?❞",
+      "pt": "`Kurugaya@❝Sim. Há algum problema em terem os seios grandes?❞"
+    },
+    {
+      "i": 1271,
+      "id": "SEEN5522:138",
+      "en": "`Haruka@❝Well, summer will come soon.❞",
+      "pt": "`Haruka@❝Bem, o verão vai chegar em breve.❞"
+    },
+    {
+      "i": 1272,
+      "id": "SEEN5522:139",
+      "en": "`Haruka@❝So I'm wondering how to get a nice body.❞",
+      "pt": "`Haruka@❝Então, estou me perguntando como conseguir um corpo legal.❞"
+    },
+    {
+      "i": 1280,
+      "id": "SEEN5522:140",
+      "en": "`Kud@❝What nerve you have! Why don't you try having a body like mine before worrying about something like that!!❞",
+      "pt": "`Kud@❝Que cara de nervoso você tem! Por que não tenta ter um corpo como o meu antes de se preocupar com algo assim?!❞"
+    },
+    {
+      "i": 1288,
+      "id": "SEEN5522:141",
+      "en": "`Kud@❝I am so indignant!! Sit down right there!!❞",
+      "pt": "`Kud@❝Eu tô tão indignada!! Senta aí mesmo!!❞"
+    },
+    {
+      "i": 1289,
+      "id": "SEEN5522:142",
+      "en": "...What's got her so riled up...?",
+      "pt": "...O que a deixou tão irritada...?"
+    },
+    {
+      "i": 1297,
+      "id": "SEEN5522:143",
+      "en": "`Haruka@❝Well, let's leave the boobless doggy aside.❞",
+      "pt": "`Haruka@❝Bem, vamos deixar o cachorrinho sem peito de lado.❞"
+    },
+    {
+      "i": 1305,
+      "id": "SEEN5522:144",
+      "en": "`Kud@❝Gahhn! Hitting me directly with the truth!?❞",
+      "pt": "`Kud@❝Caramba! Me atingir diretamente com a verdade?!❞"
+    },
+    {
+      "i": 1313,
+      "id": "SEEN5522:145",
+      "en": "`Kurugaya@❝Are we only talking about breasts?❞",
+      "pt": "`Kurugaya@❝Estamos só falando de seios?❞"
+    },
+    {
+      "i": 1321,
+      "id": "SEEN5522:146",
+      "en": "`Haruka@❝Yeah, well, let's start with that.❞",
+      "pt": "`Haruka@❝É, bem, vamos começar por isso.❞"
+    },
+    {
+      "i": 1329,
+      "id": "SEEN5522:147",
+      "en": "`Kurugaya@❝Let me see...❞",
+      "pt": "`Kurugaya@❝Vamos ver...❞"
+    },
+    {
+      "i": 1337,
+      "id": "SEEN5522:148",
+      "en": "`Kurugaya@❝Let somebody massage them.❞",
+      "pt": "`Kurugaya@❝Deixe alguém massajar eles.❞"
+    },
+    {
+      "i": 1345,
+      "id": "SEEN5522:149",
+      "en": "`Haruka@❝Ehhhhh――!❞",
+      "pt": "`Haruka@❝Ehhhhh――!❞"
+    },
+    {
+      "i": 1346,
+      "id": "SEEN5522:150",
+      "en": "`Haruka@❝Wh, who?❞",
+      "pt": "`Haruka@❝Quem, quem?❞"
+    },
+    {
+      "i": 1354,
+      "id": "SEEN5522:151",
+      "en": "`Kurugaya@❝Well, wouldn't it be best if it was somebody you like?❞",
+      "pt": "`Kurugaya@❝Bem, não seria melhor se fosse alguém que você goste?❞"
+    },
+    {
+      "i": 1362,
+      "id": "SEEN5522:152",
+      "en": "`Haruka@❝......❞",
+      "pt": "`Haruka@❝......❞"
+    },
+    {
+      "i": 1370,
+      "id": "SEEN5522:153",
+      "en": "`Kurugaya@❝By the way, I might be unable to hold myself back so I'll have to decline...❞",
+      "pt": "`Kurugaya@❝A propósito, talvez eu não consiga me segurar, então terei que recusar...❞"
+    },
+    {
+      "i": 1371,
+      "id": "SEEN5522:154",
+      "en": "`Riki@❝What do you mean, hold yourself back...?❞",
+      "pt": "`Riki@❝O que você quer dizer com se conter...?❞"
+    },
+    {
+      "i": 1379,
+      "id": "SEEN5522:155",
+      "en": "`Haruka@❝Hey, Riki-kun, you don't ask that sort of question!! That's a breach of manners!!❞",
+      "pt": "`Haruka@❝Ei, Riki-kun, você não faz essa pergunta!! Isso é falta de educação!!❞"
+    },
+    {
+      "i": 1380,
+      "id": "SEEN5522:156",
+      "en": "`Riki@❝You're the one who started this conversation right in front of me!!❞",
+      "pt": "`Riki@❝Foi você quem começou essa conversa bem na minha frente!!❞"
+    },
+    {
+      "i": 1388,
+      "id": "SEEN5522:157",
+      "en": "`Haruka@❝Riki-kun, you are ero! An eros!! An avatar of ero!! The general of the Ero Mountain!!❞",
+      "pt": "`Haruka@❝Riki-kun, você é ero! Um eros!! Um avatar do ero!! O general da Montanha Ero!!❞"
+    },
+    {
+      "i": 1389,
+      "id": "SEEN5522:158",
+      "en": "`Riki@❝Hold on, why do I have to be called ero that many times!!❞",
+      "pt": "`Riki@❝Espera aí, por que eu tenho que ser chamado de ero tantas vezes!!❞"
+    },
+    {
+      "i": 1390,
+      "id": "SEEN5522:159",
+      "en": "...I protested.",
+      "pt": "...Eu protestei."
+    },
+    {
+      "i": 1391,
+      "id": "SEEN5522:160",
+      "en": "Just then.",
+      "pt": "Apenas então."
+    },
+    {
+      "i": 1399,
+      "id": "SEEN5522:161",
+      "en": "`Haruka@❝Hyau!?❞",
+      "pt": "`Haruka@❝Hyau!?❞"
+    },
+    {
+      "i": 1400,
+      "id": "SEEN5522:162",
+      "en": "Somebody's hands reached out from under Haruka-san's arms, and touched her breasts.",
+      "pt": "As mãos de alguém se estenderam por baixo dos braços de Haruka-san e tocaram seus seios."
+    },
+    {
+      "i": 1408,
+      "id": "SEEN5522:163",
+      "en": "`Nishizono@❝......❞",
+      "pt": "`Nishizono@❝......❞"
+    },
+    {
+      "i": 1416,
+      "id": "SEEN5522:164",
+      "en": "`Haruka@❝......❞",
+      "pt": "`Haruka@❝......❞"
+    },
+    {
+      "i": 1424,
+      "id": "SEEN5522:165",
+      "en": "`Nishizono@❝Pardon me... Later, then.❞",
+      "pt": "`Nishizono@❝Com licença... Depois então.❞"
+    },
+    {
+      "i": 1431,
+      "id": "SEEN5522:166",
+      "en": "She left.",
+      "pt": "Ela foi embora."
+    },
+    {
+      "i": 1432,
+      "id": "SEEN5522:167",
+      "en": "`Riki@❝Wha, what did she want...❞",
+      "pt": "`Riki@❝Quê, o que ela queria...❞"
+    },
+    {
+      "i": 1440,
+      "id": "SEEN5522:168",
+      "en": "`Kurugaya@❝She must've wanted to massage her boobs.❞",
+      "pt": "`Kurugaya@❝Ela deve ter queria fazer massagem nos seios.❞"
+    },
+    {
+      "i": 1441,
+      "id": "SEEN5522:169",
+      "en": "`Riki@❝She's not like you, Kurugaya-san.❞",
+      "pt": "`Riki@❝Ela não é como você, Kurugaya-san.❞"
+    },
+    {
+      "i": 1442,
+      "id": "SEEN5522:170",
+      "en": "Perhaps that was her kindness...",
+      "pt": "Talvez aquilo tenha sido a bondade dela..."
+    },
+    {
+      "i": 1450,
+      "id": "SEEN5522:171",
+      "en": "`Kurugaya@❝Well, that's something that's already decided at birth, so there's not much you can do about it.❞",
+      "pt": "`Kurugaya@❝Bem, isso é algo que já está decidido desde o nascimento, então não há muito que você possa fazer a respeito disso.❞"
+    },
+    {
+      "i": 1451,
+      "id": "SEEN5522:172",
+      "en": "`Kurugaya@❝...Do everything you can, that may be what matters the most.❞",
+      "pt": "`Kurugaya@❝...Faça tudo o que puder; talvez isso seja o que importa mais.❞"
+    },
+    {
+      "i": 1459,
+      "id": "SEEN5522:173",
+      "en": "`Kud@❝That's true. If you want your breasts to grow, all you have to do is to make an effort and it'll work out somehow!❞",
+      "pt": "`Kud@❝Isso é verdade. Se você quiser que seus seios cresçam, só precisa se esforçar e vai dar certo de alguma forma!❞"
+    },
+    {
+      "i": 1467,
+      "id": "SEEN5522:174",
+      "en": "`Haruka@❝In your case I suppose it'll take quite some effort, Little Kud.❞",
+      "pt": "`Haruka@❝No caso seu, acho que vai exigir bastante esforço, Pequeno Kud.❞"
+    },
+    {
+      "i": 1475,
+      "id": "SEEN5522:175",
+      "en": "`Kud@❝Gahhn!?❞",
+      "pt": "`Kud@❝Gahhn!?❞"
+    },
+    {
+      "i": 1483,
+      "id": "SEEN5522:176",
+      "en": "`Kurugaya@❝What, you are plenty cute as you are, Kudryavka-kun.❞",
+      "pt": "`Kurugaya@❝O quê, você já é muito fofo assim mesmo, Kudryavka-kun.❞"
+    },
+    {
+      "i": 1484,
+      "id": "SEEN5522:177",
+      "en": "`Riki@❝...Kurugaya-san, your eyes look dangerous.❞",
+      "pt": "`Riki@❝...Kurugaya-san, seus olhos parecem perigosos.❞"
+    },
+    {
+      "i": 1485,
+      "id": "SEEN5522:178",
+      "en": "...Well, being a man, I honestly didn't really understand what they were talking about.",
+      "pt": "...Bem, sendo um homem, sinceramente eu não entendi muito bem do que eles estavam falando."
+    },
+    {
+      "i": 1515,
+      "id": "SEEN5522:179",
+      "en": "`Komari@❝Lun no lun no lun～...❞",
+      "pt": "`Komari@❝Lun no lun no lun～...❞"
+    },
+    {
+      "i": 1523,
+      "id": "SEEN5522:180",
+      "en": "`Rin@❝......❞",
+      "pt": "`Rin@❝......❞"
+    },
+    {
+      "i": 1531,
+      "id": "SEEN5522:181",
+      "en": "`Komari@❝F, fue?❞",
+      "pt": "`Komari@❝F, foi?❞"
+    },
+    {
+      "i": 1539,
+      "id": "SEEN5522:182",
+      "en": "`Komari@❝Hyahhhhh!? What are you doing!?❞",
+      "pt": "`Komari@❝Hiaaahhhh!? O que você tá fazendo!?❞"
+    },
+    {
+      "i": 1540,
+      "id": "SEEN5522:183",
+      "en": "Komari-san, who had showed up in an upbeat mood, suddenly got titillated by Rin.",
+      "pt": "Komari-san, que havia aparecido com um humor animado, de repente ficou excitada por causa de Rin."
+    },
+    {
+      "i": 1541,
+      "id": "SEEN5522:184",
+      "en": "`Riki@❝She got the wrong kind of influence again...❞",
+      "pt": "`Riki@❝Ela ficou sob a influência errada de novo...❞"
+    },
+    {
+      "i": 1575,
+      "id": "SEEN5522:185",
+      "en": "`Kurugaya@❝...You want to know what you should ask me for advice on?❞",
+      "pt": "`Kurugaya@❝...Você quer saber o que deve perguntar para eu dar conselhos sobre?❞"
+    },
+    {
+      "i": 1583,
+      "id": "SEEN5522:186",
+      "en": "`Rin@❝......❞",
+      "pt": "`Rin@❝......❞"
+    },
+    {
+      "i": 1585,
+      "id": "SEEN5522:187",
+      "en": "She nodded with her bell chiming.",
+      "pt": "Ela acenou com a cabeça, o sino tilintando."
+    },
+    {
+      "i": 1593,
+      "id": "SEEN5522:188",
+      "en": "`Kurugaya@❝That's a rather tricky question.❞",
+      "pt": "`Kurugaya@❝Essa é uma pergunta bem complicada.❞"
+    },
+    {
+      "i": 1601,
+      "id": "SEEN5522:189",
+      "en": "`Rin@❝What should I ask you?❞",
+      "pt": "`Rin@❝O que eu devo perguntar a você?❞"
+    },
+    {
+      "i": 1609,
+      "id": "SEEN5522:190",
+      "en": "`Kurugaya@❝You're basically supposed to decide it before you ask.❞",
+      "pt": "`Kurugaya@❝Basicamente, você deveria decidir isso antes de perguntar.❞"
+    },
+    {
+      "i": 1617,
+      "id": "SEEN5522:191",
+      "en": "`Kurugaya@❝No, wait, in a way it could be the right thing to do.❞",
+      "pt": "`Kurugaya@❝Não, espera, de certa forma, isso poderia ser a coisa certa a fazer.❞"
+    },
+    {
+      "i": 1625,
+      "id": "SEEN5522:192",
+      "en": "`Kurugaya@❝Interesting. Your question is a philosophical proposition.❞",
+      "pt": "`Kurugaya@❝Interessante. Sua pergunta é uma proposição filosófica.❞"
+    },
+    {
+      "i": 1633,
+      "id": "SEEN5522:193",
+      "en": "`Rin@❝......?❞",
+      "pt": "`Rin@❝......?❞"
+    },
+    {
+      "i": 1634,
+      "id": "SEEN5522:194",
+      "en": "She cocked her head questioningly.",
+      "pt": "Ela inclinou a cabeça, interrogativa."
+    },
+    {
+      "i": 1641,
+      "id": "SEEN5522:195",
+      "en": "`Riki@(Well, I suspect the reason Rin's asking Kurugaya-san is just because everybody else has done so.)",
+      "pt": "`Riki@(Bem, suspeito que o motivo pelo qual Rin está perguntando a Kurugaya-san é simplesmente porque todos os outros já fizeram isso.)"
+    },
+    {
+      "i": 1642,
+      "id": "SEEN5522:196",
+      "en": "Anyway, I'll wait and see.",
+      "pt": "De qualquer forma, vou esperar e ver."
+    },
+    {
+      "i": 1650,
+      "id": "SEEN5522:197",
+      "en": "`Kurugaya@❝Hmm... In my opinion, a lot of people are worried about their relationships with others, so it's not a bad thing to ask about.❞",
+      "pt": "`Kurugaya@❝Hmm... Na minha opinião, muitas pessoas estão preocupadas com suas relações com os outros, então não é algo ruim perguntar sobre isso.❞"
+    },
+    {
+      "i": 1658,
+      "id": "SEEN5522:198",
+      "en": "`Rin@❝Relationships?❞",
+      "pt": "`Rin@❝Relações?❞"
+    },
+    {
+      "i": 1666,
+      "id": "SEEN5522:199",
+      "en": "`Rin@❝What kind of relationships?❞",
+      "pt": "`Rin@❝Que tipo de relacionamentos?❞"
+    },
+    {
+      "i": 1674,
+      "id": "SEEN5522:200",
+      "en": "`Kurugaya@❝Like when you want to be more friendly with somebody.❞",
+      "pt": "`Kurugaya@❝Como quando você quer ser mais amigável com alguém.❞"
+    },
+    {
+      "i": 1682,
+      "id": "SEEN5522:201",
+      "en": "`Rin@❝......❞",
+      "pt": "`Rin@❝......❞"
+    },
+    {
+      "i": 1690,
+      "id": "SEEN5522:202",
+      "en": "`Rin@❝Sounds nice.❞",
+      "pt": "`Rin@❝Soa legal.❞"
+    },
+    {
+      "i": 1691,
+      "id": "SEEN5522:203",
+      "en": "She had a satisfied smile on her face.",
+      "pt": "Ela tinha um sorriso satisfeito no rosto."
+    },
+    {
+      "i": 1699,
+      "id": "SEEN5522:204",
+      "en": "`Kurugaya@❝Umu, this Onee-san is also glad to be relied on.❞",
+      "pt": "`Kurugaya@❝Humm, essa Onee-san também está feliz por ser confiável.❞"
+    },
+    {
+      "i": 1707,
+      "id": "SEEN5522:205",
+      "en": "`Rin@❝Then what should I do?❞",
+      "pt": "`Rin@❝Então, o que eu devo fazer?❞"
+    },
+    {
+      "i": 1715,
+      "id": "SEEN5522:206",
+      "en": "`Kurugaya@❝Let me see...❞",
+      "pt": "`Kurugaya@❝Vamos ver...❞"
+    },
+    {
+      "i": 1723,
+      "id": "SEEN5522:207",
+      "en": "`Kurugaya@❝To begin with, add ❛-oop❜ every time Komari-kun says ❛p.❜❞",
+      "pt": "`Kurugaya@❝Para começar, adicione ❛-oop❜ sempre que Komari-kun disser ❛p.❜❞"
+    },
+    {
+      "i": 1731,
+      "id": "SEEN5522:208",
+      "en": "`Rin@❝Got it.❞",
+      "pt": "`Rin@❝Entendi.❞"
+    },
+    {
+      "i": 1732,
+      "id": "SEEN5522:209",
+      "en": "`Riki@❝Wait a minute!! That has nothing to do with her question!!❞",
+      "pt": "`Riki@❝Espera um pouco!! Isso não tem nada a ver com a pergunta dela!!❞"
+    },
+    {
+      "i": 1740,
+      "id": "SEEN5522:210",
+      "en": "`Kurugaya@❝Umu.❞",
+      "pt": "`Kurugaya@❝Hm.❞"
+    },
+    {
+      "i": 1741,
+      "id": "SEEN5522:211",
+      "en": "`Riki@❝No more ❛umus❜ please!❞",
+      "pt": "`Riki@❝Por favor, pare de usar ❛umus❜!❞"
+    },
+    {
+      "i": 1749,
+      "id": "SEEN5522:212",
+      "en": "`Rin@❝......❞",
+      "pt": "`Rin@❝......❞"
+    },
+    {
+      "i": 1756,
+      "id": "SEEN5522:213",
+      "en": "`Riki@❝Oh god, she's already gone!!❞",
+      "pt": "`Riki@❝Meu Deus, ela já se foi!!❞"
+    },
+    {
+      "i": 1764,
+      "id": "SEEN5522:214",
+      "en": "`Kurugaya@❝Hah-hah-hah, let's take it easy and see what will happen.❞",
+      "pt": "`Kurugaya@❝Hah-hah-hah, vamos levar com calma e ver o que vai acontecer.❞"
+    },
+    {
+      "i": 1765,
+      "id": "SEEN5522:215",
+      "en": "`Riki@❝Geez...❞",
+      "pt": "`Riki@❝Caramba...❞"
+    },
+    {
+      "i": 1766,
+      "id": "SEEN5522:216",
+      "en": "`Riki@❝I don't understand why those girls follow your every suggestion without a second thought...❞",
+      "pt": "`Riki@❝Não entendo por que aquelas garotas seguem cada uma das suas sugestões sem pensar duas vezes...❞"
+    },
+    {
+      "i": 1774,
+      "id": "SEEN5522:217",
+      "en": "`Kurugaya@❝You're thinking, ❛What the fuck have you done to my Rin? I'm gonna fucking kick your fucking ass,❜ right?❞",
+      "pt": "`Kurugaya@❝Você tá pensando: ❛Que merda você fez com a minha Rin? Eu vou chutar sua bunda, porra, hein?!, né?❞"
+    },
+    {
+      "i": 1775,
+      "id": "SEEN5522:218",
+      "en": "`Riki@❝Absolutely not!! And she's not mine!!❞",
+      "pt": "`Riki@❝De jeito nenhum!! E ela não é minha!!❞"
+    },
+    {
+      "i": 1783,
+      "id": "SEEN5522:219",
+      "en": "`Kurugaya@❝From the first to the last, I don't think I've said anything wrong.❞",
+      "pt": "`Kurugaya@❝Do do primeiro ao último, acho que nunca disse nada de errado.❞"
+    },
+    {
+      "i": 1784,
+      "id": "SEEN5522:220",
+      "en": "`Kurugaya@❝Well, I admit all the advice I gave them are gags, though.❞",
+      "pt": "`Kurugaya@❝Bem, mas admito que todos os conselhos que dei para elas são piadas de merda.❞"
+    },
+    {
+      "i": 1785,
+      "id": "SEEN5522:221",
+      "en": "`Riki@❝Yeah, it's a fatal problem all right.❞",
+      "pt": "`Riki@❝É, é um problema fatal, sem dúvida.❞"
+    },
+    {
+      "i": 1793,
+      "id": "SEEN5522:222",
+      "en": "`Kurugaya@❝Well, it wouldn't be a bad way to improve your friendship, don't you think.❞",
+      "pt": "`Kurugaya@❝Bem, não seria uma maneira ruim de melhorar sua amizade, você acha?❞"
+    },
+    {
+      "i": 1794,
+      "id": "SEEN5522:223",
+      "en": "`Kurugaya@❝What I gave them are just opportunities to have conversations with other people.❞",
+      "pt": "`Kurugaya@❝O que eu dei a eles são apenas oportunidades para conversar com outras pessoas.❞"
+    },
+    {
+      "i": 1795,
+      "id": "SEEN5522:224",
+      "en": "`Riki@❝......❞",
+      "pt": "`Riki@❝......❞"
+    },
+    {
+      "i": 1796,
+      "id": "SEEN5522:225",
+      "en": "Yes, that's true.",
+      "pt": "Sim, é verdade."
+    },
+    {
+      "i": 1804,
+      "id": "SEEN5522:226",
+      "en": "`Kurugaya@❝Now then, I'm looking forward to Komari-kun's reaction.❞",
+      "pt": "`Kurugaya@❝Então, estou ansioso para a reação do Komari-kun.❞"
+    },
+    {
+      "i": 1805,
+      "id": "SEEN5522:227",
+      "en": "`Riki@❝In the end, I suspect that is the only purpose you have...❞",
+      "pt": "`Riki@❝No final, suspeito que esse é o único propósito que você tem...❞"
+    },
+    {
+      "i": 1806,
+      "id": "SEEN5522:228",
+      "en": "She sure is a very capable woman when it comes to something like this.",
+      "pt": "Ela é realmente uma mulher muito competente quando se trata de algo assim."
+    },
+    {
+      "i": 1836,
+      "id": "SEEN5522:229",
+      "en": "`Komari@❝Lan lan la-n.❞",
+      "pt": "`Komari@❝Lan lan la-n.❞"
+    },
+    {
+      "i": 1844,
+      "id": "SEEN5522:230",
+      "en": "`Komari@❝Yahoh, hoh-.❞",
+      "pt": "`Komari@❝Ah, hoh.❞"
+    },
+    {
+      "i": 1845,
+      "id": "SEEN5522:231",
+      "en": "The upbeat girl appeared again.",
+      "pt": "A garota animada apareceu novamente."
+    },
+    {
+      "i": 1853,
+      "id": "SEEN5522:232",
+      "en": "`Komari@❝...Dam di damp...❞",
+      "pt": "`Komari@❝...Dam di damp...❞"
+    },
+    {
+      "i": 1854,
+      "id": "SEEN5522:233",
+      "en": "`Rin@❝              oop.❞",
+      "pt": "`Rin@❝Ops.❞"
+    },
+    {
+      "i": 1862,
+      "id": "SEEN5522:234",
+      "en": "`Komari@❝......❞",
+      "pt": "`Komari@❝......❞"
+    },
+    {
+      "i": 1870,
+      "id": "SEEN5522:235",
+      "en": "`Komari@❝Today is another sunny day～.❞",
+      "pt": "`Komari@❝Hoje é mais um dia ensolarado~❞"
+    },
+    {
+      "i": 1900,
+      "id": "SEEN5522:236",
+      "en": "`Kud@❝Komari-san, let's play catch!❞",
+      "pt": "`Kud@❝Komari-san, vamos jogar pegação!❞"
+    },
+    {
+      "i": 1908,
+      "id": "SEEN5522:237",
+      "en": "`Komari@❝Yup!❞",
+      "pt": "`Komari@❝Sim!❞"
+    },
+    {
+      "i": 1909,
+      "id": "SEEN5522:238",
+      "en": "`Rin@❝              oop.❞",
+      "pt": "`Rin@❝Oop.❞"
+    },
+    {
+      "i": 1917,
+      "id": "SEEN5522:239",
+      "en": "`Komari@❝......❞",
+      "pt": "`Komari@❝......❞"
+    },
+    {
+      "i": 1947,
+      "id": "SEEN5522:240",
+      "en": "`Kud@❝My baseball skill hasn't improved very much unlike yours, Komari-san...❞",
+      "pt": "`Kud@❝Minha habilidade em basebol não melhorou muito, ao contrário da sua, Komari-san...❞"
+    },
+    {
+      "i": 1955,
+      "id": "SEEN5522:241",
+      "en": "`Kud@❝Are there good ways to make it better?❞",
+      "pt": "`Kud@❝Existem maneiras boas de melhorar isso?❞"
+    },
+    {
+      "i": 1963,
+      "id": "SEEN5522:242",
+      "en": "`Komari@❝Fue? Good ways... I guess it's po...❞",
+      "pt": "`Komari@❝Fue? Maneiras boas... Acho que é po...❞"
+    },
+    {
+      "i": 1964,
+      "id": "SEEN5522:243",
+      "en": "`Rin@❝                                 oop.❞",
+      "pt": "`Rin@❝oop.❞"
+    },
+    {
+      "i": 1972,
+      "id": "SEEN5522:244",
+      "en": "`Komari@❝Uwahhhhn!! Why does the ❛oop❜ give me such a horribly unpleasant feeling!!!❞",
+      "pt": "`Komari@❝Uwahhhhn!! Por que o ❛oop❜ me dá uma sensação tão horrivelmente desagradável!!!❞"
+    },
+    {
+      "i": 1979,
+      "id": "SEEN5522:245",
+      "en": "She ran away in tears.",
+      "pt": "Ela fugiu chorando."
+    },
+    {
+      "i": 1987,
+      "id": "SEEN5522:246",
+      "en": "`Kud@❝Hey, Komari-saan!!❞",
+      "pt": "`Kud@❝Ei, Komari-saan!!❞"
+    },
+    {
+      "i": 2017,
+      "id": "SEEN5522:247",
+      "en": "`Rin@❝...She's gone.❞",
+      "pt": "`Rin@❝...Ela se foi.❞"
+    },
+    {
+      "i": 2025,
+      "id": "SEEN5522:248",
+      "en": "`Kurugaya@❝Umu, I knew it.❞",
+      "pt": "`Kurugaya@❝Bem, eu sabia que ia acontecer.❞"
+    },
+    {
+      "i": 2033,
+      "id": "SEEN5522:249",
+      "en": "`Rin@❝You tricked me?❞",
+      "pt": "`Rin@❝Você me enganou?❞"
+    },
+    {
+      "i": 2041,
+      "id": "SEEN5522:250",
+      "en": "`Kurugaya@❝What you need is judgment.❞",
+      "pt": "`Kurugaya@❝O que você precisa é julgamento.❞"
+    },
+    {
+      "i": 2049,
+      "id": "SEEN5522:251",
+      "en": "`Kurugaya@❝...You failed this time. Then what's the next thing you have to do?❞",
+      "pt": "`Kurugaya@❝...Você falhou desta vez. Então, o que você precisa fazer a seguir?❞"
+    },
+    {
+      "i": 2057,
+      "id": "SEEN5522:252",
+      "en": "`Rin@❝......❞",
+      "pt": "`Rin@❝......❞"
+    },
+    {
+      "i": 2065,
+      "id": "SEEN5522:253",
+      "en": "`Kurugaya@❝You should be able to do better by yourself next time.❞",
+      "pt": "`Kurugaya@❝Da próxima vez, você deve conseguir fazer melhor por conta própria.❞"
+    },
+    {
+      "i": 2073,
+      "id": "SEEN5522:254",
+      "en": "`Rin@❝...Difficult.❞",
+      "pt": "`Rin@❝...Difícil.❞"
+    },
+    {
+      "i": 2081,
+      "id": "SEEN5522:255",
+      "en": "`Kurugaya@❝Umu, it sure is difficult.❞",
+      "pt": "`Kurugaya@❝Humm, com certeza é difícil.❞"
+    },
+    {
+      "i": 2089,
+      "id": "SEEN5522:256",
+      "en": "`Kurugaya@❝Well, that's how it is.❞",
+      "pt": "`Kurugaya@❝Bem, é assim mesmo.❞"
+    },
+    {
+      "i": 2096,
+      "id": "SEEN5522:257",
+      "en": "Laughing heartily, Kurugaya-san left.",
+      "pt": "Risadinho, Kurugaya-san saiu."
+    },
+    {
+      "i": 2104,
+      "id": "SEEN5522:258",
+      "en": "`Rin@❝...No clue what she's saying.❞",
+      "pt": "`Rin@❝...Não tenho ideia do que ela está dizendo.❞"
+    },
+    {
+      "i": 2105,
+      "id": "SEEN5522:259",
+      "en": "`Riki@❝Er, well.❞",
+      "pt": "`Riki@❝Hm, bem.❞"
+    },
+    {
+      "i": 2112,
+      "id": "SEEN5522:260",
+      "en": "Kurugaya-san certainly is a girl of mystery.",
+      "pt": "Kurugaya-san certamente é uma garota misteriosa."
+    },
+    {
+      "i": 2142,
+      "id": "SEEN5522:261",
+      "en": "`Komari@❝Yui-chan!❞",
+      "pt": "`Komari@❝Yui-chan!❞"
+    },
+    {
+      "i": 2150,
+      "id": "SEEN5522:262",
+      "en": "`Kurugaya@❝No, won't you stop calling me Yui-chan already...❞",
+      "pt": "`Kurugaya@❝Não, você não vai parar de me chamar de Yui-chan já?❞"
+    },
+    {
+      "i": 2151,
+      "id": "SEEN5522:263",
+      "en": "...This time it was Komari-san asking Kurugaya-san for advice.",
+      "pt": "...Dessa vez foi Komari-san quem pediu conselho a Kurugaya-san."
+    },
+    {
+      "i": 2159,
+      "id": "SEEN5522:264",
+      "en": "`Kurugaya@❝So what is it, Komari-max?❞",
+      "pt": "`Kurugaya@❝Então, o que é isso, Komari-max?❞"
+    },
+    {
+      "i": 2168,
+      "id": "SEEN5522:265",
+      "en": "`Komari@❝You know what... Something weird has kept going on around me lately.❞",
+      "pt": "`Komari@❝Sabe de uma coisa... Algo estranho tem me atormentado ultimamente.❞"
+    },
+    {
+      "i": 2177,
+      "id": "SEEN5522:266",
+      "en": "`Kurugaya@❝Hmm, details?❞",
+      "pt": "`Kurugaya@❝Hmm, detalhes?❞"
+    },
+    {
+      "i": 2186,
+      "id": "SEEN5522:267",
+      "en": "`Komari@❝Every time before I start practice, somebody else does or says something weird to me.❞",
+      "pt": "`Komari@❝Toda vez antes de começar a prática, alguém mais faz ou diz algo estranho para mim.❞"
+    },
+    {
+      "i": 2195,
+      "id": "SEEN5522:268",
+      "en": "`Kurugaya@❝Just your imagination.❞",
+      "pt": "`Kurugaya@❝É só sua imaginação.❞"
+    },
+    {
+      "i": 2204,
+      "id": "SEEN5522:269",
+      "en": "`Komari@❝Ehhhhh!?❞",
+      "pt": "`Komari@❝Ehhhhh!?❞"
+    },
+    {
+      "i": 2213,
+      "id": "SEEN5522:270",
+      "en": "`Kurugaya@❝Umu, that's it.❞",
+      "pt": "`Kurugaya@❝Hã, é só isso.❞"
+    },
+    {
+      "i": 2222,
+      "id": "SEEN5522:271",
+      "en": "`Komari@❝Okay... Just my imagination...❞",
+      "pt": "`Komari@❝Tá bom... É só minha imaginação...❞"
+    },
+    {
+      "i": 2223,
+      "id": "SEEN5522:272",
+      "en": "...No, Komari-san, you have to realize that the villain is right before your eyes.",
+      "pt": "...Não, Komari-san, você precisa perceber que o vilão está bem na sua frente."
+    }
+  ]
+}

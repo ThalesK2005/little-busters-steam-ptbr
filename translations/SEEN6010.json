@@ -1,0 +1,545 @@
+{
+  "script": "SEEN6010",
+  "entries": [
+    {
+      "i": 6,
+      "id": "SEEN6010:1",
+      "en": "First off...",
+      "pt": "Primeiro de tudo..."
+    },
+    {
+      "i": 17,
+      "id": "SEEN6010:2",
+      "en": "[(#297==0),]Kyousuke$d[(#298==0),]Masato$d[(#299==0),]Kengo$d[(#300==0),]Rin$d[(#301==0),]Komari$d[(#302==0),]Haruka$d[(#303==0),]Kud$d[(#304==0),]Kurugaya",
+      "pt": "[(#297==0),]Kyousuke$d[(#298==0),]Masato$d[(#299==0),]Kengo$d[(#300==0),]Rin$d[(#301==0),]Komari$d[(#302==0),]Haruka$d[(#303==0),]Kud$d[(#304==0),]Kurugaya"
+    },
+    {
+      "i": 28,
+      "id": "SEEN6010:3",
+      "en": "`Kyousuke@❝Sure.❞",
+      "pt": "`Kyousuke@❝Claro.❞"
+    },
+    {
+      "i": 39,
+      "id": "SEEN6010:4",
+      "en": "`Masato@❝Okay.❞",
+      "pt": "`Masato@❝Tá bom.❞"
+    },
+    {
+      "i": 50,
+      "id": "SEEN6010:5",
+      "en": "`Kengo@❝If you're sure.❞",
+      "pt": "`Kengo@❝Se você tiver certeza.❞"
+    },
+    {
+      "i": 61,
+      "id": "SEEN6010:6",
+      "en": "`Rin@❝Got it.❞",
+      "pt": "`Rin@❝Entendi.❞"
+    },
+    {
+      "i": 72,
+      "id": "SEEN6010:7",
+      "en": "`Komari@❝Okaay.❞",
+      "pt": "`Komari@❝Beleza.❞"
+    },
+    {
+      "i": 83,
+      "id": "SEEN6010:8",
+      "en": "`Haruka@❝Me, huh?❞",
+      "pt": "`Haruka@❝Eu, hein?❞"
+    },
+    {
+      "i": 94,
+      "id": "SEEN6010:9",
+      "en": "`Kud@❝Okay.❞",
+      "pt": "`Kud@❝Ok.❞"
+    },
+    {
+      "i": 105,
+      "id": "SEEN6010:10",
+      "en": "`Kurugaya@❝Umu.❞",
+      "pt": "`Kurugaya@❝Hã.❞"
+    },
+    {
+      "i": 114,
+      "id": "SEEN6010:11",
+      "en": "Next...",
+      "pt": "Próximo..."
+    },
+    {
+      "i": 116,
+      "id": "SEEN6010:12",
+      "en": "[(#297==0),]Kyousuke$d[(#298==0),]Masato$d[(#299==0),]Kengo$d[(#300==0),]Rin$d[(#301==0),]Komari$d[(#302==0),]Haruka$d[(#303==0),]Kud$d[(#304==0),]Kurugaya",
+      "pt": "[(#297==0),]Kyousuke$d[(#298==0),]Masato$d[(#299==0),]Kengo$d[(#300==0),]Rin$d[(#301==0),]Komari$d[(#302==0),]Haruka$d[(#303==0),]Kud$d[(#304==0),]Kurugaya"
+    },
+    {
+      "i": 127,
+      "id": "SEEN6010:13",
+      "en": "`Kyousuke@❝Sure.❞",
+      "pt": "`Kyousuke@❝Claro.❞"
+    },
+    {
+      "i": 138,
+      "id": "SEEN6010:14",
+      "en": "`Masato@❝Okay.❞",
+      "pt": "`Masato@❝Ok.❞"
+    },
+    {
+      "i": 149,
+      "id": "SEEN6010:15",
+      "en": "`Kengo@❝If you're sure.❞",
+      "pt": "`Kengo@❝Se você tiver certeza.❞"
+    },
+    {
+      "i": 160,
+      "id": "SEEN6010:16",
+      "en": "`Rin@❝Got it.❞",
+      "pt": "`Rin@❝Entendi.❞"
+    },
+    {
+      "i": 171,
+      "id": "SEEN6010:17",
+      "en": "`Komari@❝Okaay.❞",
+      "pt": "`Komari@❝Beleza.❞"
+    },
+    {
+      "i": 182,
+      "id": "SEEN6010:18",
+      "en": "`Haruka@❝Me, huh?❞",
+      "pt": "`Haruka@❝Eu, hein?❞"
+    },
+    {
+      "i": 193,
+      "id": "SEEN6010:19",
+      "en": "`Kud@❝Okay.❞",
+      "pt": "`Kud@❝Ok.❞"
+    },
+    {
+      "i": 204,
+      "id": "SEEN6010:20",
+      "en": "`Kurugaya@❝Umu.❞",
+      "pt": "`Kurugaya@❝Hm.❞"
+    },
+    {
+      "i": 213,
+      "id": "SEEN6010:21",
+      "en": "Next...",
+      "pt": "Próximo..."
+    },
+    {
+      "i": 215,
+      "id": "SEEN6010:22",
+      "en": "[(#297==0),]Kyousuke$d[(#298==0),]Masato$d[(#299==0),]Kengo$d[(#300==0),]Rin$d[(#301==0),]Komari$d[(#302==0),]Haruka$d[(#303==0),]Kud$d[(#304==0),]Kurugaya",
+      "pt": "[(#297==0),]Kyousuke$d[(#298==0),]Masato$d[(#299==0),]Kengo$d[(#300==0),]Rin$d[(#301==0),]Komari$d[(#302==0),]Haruka$d[(#303==0),]Kud$d[(#304==0),]Kurugaya"
+    },
+    {
+      "i": 226,
+      "id": "SEEN6010:23",
+      "en": "`Kyousuke@❝Sure.❞",
+      "pt": "`Kyousuke@❝Claro.❞"
+    },
+    {
+      "i": 237,
+      "id": "SEEN6010:24",
+      "en": "`Masato@❝Okay.❞",
+      "pt": "`Masato@❝Ok.❞"
+    },
+    {
+      "i": 248,
+      "id": "SEEN6010:25",
+      "en": "`Kengo@❝If you're sure.❞",
+      "pt": "`Kengo@❝Se você tiver certeza.❞"
+    },
+    {
+      "i": 259,
+      "id": "SEEN6010:26",
+      "en": "`Rin@❝Got it.❞",
+      "pt": "`Rin@❝Entendi.❞"
+    },
+    {
+      "i": 270,
+      "id": "SEEN6010:27",
+      "en": "`Komari@❝Okaay.❞",
+      "pt": "`Komari@❝Beleza.❞"
+    },
+    {
+      "i": 281,
+      "id": "SEEN6010:28",
+      "en": "`Haruka@❝Me, huh?❞",
+      "pt": "`Haruka@❝Eu, hein?❞"
+    },
+    {
+      "i": 292,
+      "id": "SEEN6010:29",
+      "en": "`Kud@❝Okay.❞",
+      "pt": "`Kud@❝Ok.❞"
+    },
+    {
+      "i": 303,
+      "id": "SEEN6010:30",
+      "en": "`Kurugaya@❝Umu.❞",
+      "pt": "`Kurugaya@❝Hm.❞"
+    },
+    {
+      "i": 312,
+      "id": "SEEN6010:31",
+      "en": "Next up is...",
+      "pt": "Próximo passo é..."
+    },
+    {
+      "i": 314,
+      "id": "SEEN6010:32",
+      "en": "[(#297==0),]Kyousuke$d[(#298==0),]Masato$d[(#299==0),]Kengo$d[(#300==0),]Rin$d[(#301==0),]Komari$d[(#302==0),]Haruka$d[(#303==0),]Kud$d[(#304==0),]Kurugaya",
+      "pt": "[(#297==0),]Kyousuke$d[(#298==0),]Masato$d[(#299==0),]Kengo$d[(#300==0),]Rin$d[(#301==0),]Komari$d[(#302==0),]Haruka$d[(#303==0),]Kud$d[(#304==0),]Kurugaya"
+    },
+    {
+      "i": 325,
+      "id": "SEEN6010:33",
+      "en": "`Kyousuke@❝Sure.❞",
+      "pt": "`Kyousuke@❝Claro.❞"
+    },
+    {
+      "i": 336,
+      "id": "SEEN6010:34",
+      "en": "`Masato@❝Okay.❞",
+      "pt": "`Masato@❝Ok.❞"
+    },
+    {
+      "i": 347,
+      "id": "SEEN6010:35",
+      "en": "`Kengo@❝If you're sure.❞",
+      "pt": "`Kengo@❝Se você tiver certeza.❞"
+    },
+    {
+      "i": 358,
+      "id": "SEEN6010:36",
+      "en": "`Rin@❝Got it.❞",
+      "pt": "`Rin@❝Entendi.❞"
+    },
+    {
+      "i": 369,
+      "id": "SEEN6010:37",
+      "en": "`Komari@❝Okaay.❞",
+      "pt": "`Komari@❝Beleza.❞"
+    },
+    {
+      "i": 380,
+      "id": "SEEN6010:38",
+      "en": "`Haruka@❝Me, huh?❞",
+      "pt": "`Haruka@❝Eu, hein?❞"
+    },
+    {
+      "i": 391,
+      "id": "SEEN6010:39",
+      "en": "`Kud@❝Okay.❞",
+      "pt": "`Kud@❝Ok.❞"
+    },
+    {
+      "i": 402,
+      "id": "SEEN6010:40",
+      "en": "`Kurugaya@❝Umu.❞",
+      "pt": "`Kurugaya@❝Hm.❞"
+    },
+    {
+      "i": 411,
+      "id": "SEEN6010:41",
+      "en": "And the last one is...",
+      "pt": "E o último é..."
+    },
+    {
+      "i": 413,
+      "id": "SEEN6010:42",
+      "en": "[(#297==0),]Kyousuke$d[(#298==0),]Masato$d[(#299==0),]Kengo$d[(#300==0),]Rin$d[(#301==0),]Komari$d[(#302==0),]Haruka$d[(#303==0),]Kud$d[(#304==0),]Kurugaya",
+      "pt": "[(#297==0),]Kyousuke$d[(#298==0),]Masato$d[(#299==0),]Kengo$d[(#300==0),]Rin$d[(#301==0),]Komari$d[(#302==0),]Haruka$d[(#303==0),]Kud$d[(#304==0),]Kurugaya"
+    },
+    {
+      "i": 424,
+      "id": "SEEN6010:43",
+      "en": "`Kyousuke@❝Sure.❞",
+      "pt": "`Kyousuke@❝Claro.❞"
+    },
+    {
+      "i": 435,
+      "id": "SEEN6010:44",
+      "en": "`Masato@❝Okay.❞",
+      "pt": "`Masato@❝Tá bom.❞"
+    },
+    {
+      "i": 446,
+      "id": "SEEN6010:45",
+      "en": "`Kengo@❝If you're sure.❞",
+      "pt": "`Kengo@❝Se você tem certeza.❞"
+    },
+    {
+      "i": 457,
+      "id": "SEEN6010:46",
+      "en": "`Rin@❝Got it.❞",
+      "pt": "`Rin@❝Entendi.❞"
+    },
+    {
+      "i": 468,
+      "id": "SEEN6010:47",
+      "en": "`Komari@❝Okaay.❞",
+      "pt": "`Komari@❝Beleza.❞"
+    },
+    {
+      "i": 479,
+      "id": "SEEN6010:48",
+      "en": "`Haruka@❝Me, huh?❞",
+      "pt": "`Haruka@❝Eu, hein?❞"
+    },
+    {
+      "i": 490,
+      "id": "SEEN6010:49",
+      "en": "`Kud@❝Okay.❞",
+      "pt": "`Kud@❝Ok.❞"
+    },
+    {
+      "i": 501,
+      "id": "SEEN6010:50",
+      "en": "`Kurugaya@❝Umu.❞",
+      "pt": "`Kurugaya@❝Hm.❞"
+    },
+    {
+      "i": 510,
+      "id": "SEEN6010:51",
+      "en": "That's all.",
+      "pt": "É só isso."
+    },
+    {
+      "i": 518,
+      "id": "SEEN6010:52",
+      "en": "`Nishizono@❝I shall read it aloud now.❞",
+      "pt": "`Nishizono@❝Agora vou ler em voz alta.❞"
+    },
+    {
+      "i": 718,
+      "id": "SEEN6010:53",
+      "en": "`Nishizono@❝...That's it.❞",
+      "pt": "`Nishizono@❝...É só isso.❞"
+    },
+    {
+      "i": 726,
+      "id": "SEEN6010:54",
+      "en": "`Nishizono@❝I will now move on to reviewing the results...❞",
+      "pt": "`Nishizono@❝Agora passarei a analisar os resultados...❞"
+    },
+    {
+      "i": 728,
+      "id": "SEEN6010:55",
+      "en": "`Nishizono@❝First of all, the number of syllables isn't correct. That should be avoided.❞",
+      "pt": "`Nishizono@❝Primeiramente, o número de sílabas está incorreto. Isso deve ser evitado.❞"
+    },
+    {
+      "i": 729,
+      "id": "SEEN6010:56",
+      "en": "`Nishizono@❝The 31-syllable rule should be followed unless there are pressing circumstances.❞",
+      "pt": "`Nishizono@❝A regra de 31 sílabas deve ser seguida, a menos que haja circunstâncias urgentes.❞"
+    },
+    {
+      "i": 732,
+      "id": "SEEN6010:57",
+      "en": "`Nishizono@❝It's already over before the starting line.❞",
+      "pt": "`Nishizono@❝Já acabou antes mesmo da linha de início.❞"
+    },
+    {
+      "i": 735,
+      "id": "SEEN6010:58",
+      "en": "`Nishizono@❝That first part is relatively stereotypical, but I like its tractability.❞",
+      "pt": "`Nishizono@❝A primeira parte é relativamente estereotipada, mas eu gosto de sua facilidade de compreensão.❞"
+    },
+    {
+      "i": 745,
+      "id": "SEEN6010:59",
+      "en": "`Nishizono@❝All I can say here is ❛No, it's not ready yet.❜❞",
+      "pt": "`Nishizono@❝Tudo o que posso dizer aqui é ❛Não, ainda não está pronto.❜❞"
+    },
+    {
+      "i": 753,
+      "id": "SEEN6010:60",
+      "en": "`Haruka@❝Well, could you please stop staring at me...?❞",
+      "pt": "`Haruka@❝Bem, você poderia, por favor, parar de me encarar...?❞"
+    },
+    {
+      "i": 763,
+      "id": "SEEN6010:61",
+      "en": "`Nishizono@❝It's too gloomy, the very first bit.❞",
+      "pt": "`Nishizono@❝O primeiro trecho está muito sombrio.❞"
+    },
+    {
+      "i": 766,
+      "id": "SEEN6010:62",
+      "en": "`Nishizono@❝Please don't make it end here.❞",
+      "pt": "`Nishizono@❝Por favor, não deixe que isso termine aqui.❞"
+    },
+    {
+      "i": 769,
+      "id": "SEEN6010:63",
+      "en": "`Nishizono@❝This part about Mesopotamia is a complete mystery to me.❞",
+      "pt": "`Nishizono@❝Essa parte sobre a Mesopotâmia é um completo mistério para mim.❞"
+    },
+    {
+      "i": 772,
+      "id": "SEEN6010:64",
+      "en": "`Nishizono@❝I suggest you find a better reason to be alive.❞",
+      "pt": "`Nishizono@❝Eu sugiro que você encontre uma razão melhor para estar vivo.❞"
+    },
+    {
+      "i": 775,
+      "id": "SEEN6010:65",
+      "en": "`Nishizono@❝Rockets cannot be launched from elbows.❞",
+      "pt": "`Nishizono@❝Rockets não podem ser lançados com os cotovelos.❞"
+    },
+    {
+      "i": 778,
+      "id": "SEEN6010:66",
+      "en": "`Nishizono@❝This piece straight-out expresses the cuteness of cats. Good one. I like it.❞",
+      "pt": "`Nishizono@❝Esta parte expressa diretamente o carinho que as gatas têm. Boa escolha. Gosto dela.❞"
+    },
+    {
+      "i": 781,
+      "id": "SEEN6010:67",
+      "en": "`Nishizono@❝This makes me vividly imagine a beautiful, moonlit night.❞",
+      "pt": "`Nishizono@❝Isso me faz imaginar vividamente uma noite linda e iluminada pela lua.❞"
+    },
+    {
+      "i": 784,
+      "id": "SEEN6010:68",
+      "en": "`Nishizono@❝No bloodshed, please.❞",
+      "pt": "`Nishizono@❝Sem derramamento de sangue, por favor.❞"
+    },
+    {
+      "i": 787,
+      "id": "SEEN6010:69",
+      "en": "`Nishizono@❝Don't give up on studying.❞",
+      "pt": "`Nishizono@❝Não desista de estudar.❞"
+    },
+    {
+      "i": 790,
+      "id": "SEEN6010:70",
+      "en": "`Nishizono@❝Yes, it does continue, there's no reason to expressly state it here.❞",
+      "pt": "`Nishizono@❝Sim, ele continua, não há motivo para declarar isso explicitamente aqui.❞"
+    },
+    {
+      "i": 800,
+      "id": "SEEN6010:71",
+      "en": "`Nishizono@❝What's that rocket for? Do you intend to blow something up?❞",
+      "pt": "`Nishizono@❝O que é aquela foguete? Você pretende explodir alguma coisa?❞"
+    },
+    {
+      "i": 808,
+      "id": "SEEN6010:72",
+      "en": "`Haruka@❝Well, could you please stop staring at me...?❞",
+      "pt": "`Haruka@❝Bem, você poderia, por favor, parar de me encarar...?❞"
+    },
+    {
+      "i": 818,
+      "id": "SEEN6010:73",
+      "en": "`Nishizono@❝All right, I completely understand how much you people love rockets.❞",
+      "pt": "`Nishizono@❝Tudo bem, eu entendo perfeitamente o quanto vocês adoram foguetes.❞"
+    },
+    {
+      "i": 821,
+      "id": "SEEN6010:74",
+      "en": "`Nishizono@❝These three lines seem unnecessarily violent...❞",
+      "pt": "`Nishizono@❝Essas três linhas parecem desnecessariamente violentas...❞"
+    },
+    {
+      "i": 824,
+      "id": "SEEN6010:75",
+      "en": "`Nishizono@❝If anything, the image I have of spring is a cheerful, lively season. But focusing on its quietness is an interesting strategy.❞",
+      "pt": "`Nishizono@❝Se for possível, a imagem que tenho da primavera é uma estação alegre e vibrante. Mas focar na sua quietude é uma estratégia interessante.❞"
+    },
+    {
+      "i": 827,
+      "id": "SEEN6010:76",
+      "en": "`Nishizono@❝It's cute, but...!?❞",
+      "pt": "`Nishizono@❝É fofo, mas...!?❞"
+    },
+    {
+      "i": 828,
+      "id": "SEEN6010:77",
+      "en": "`Nishizono@❝That's a mystery.❞",
+      "pt": "`Nishizono@❝Isso é um mistério.❞"
+    },
+    {
+      "i": 838,
+      "id": "SEEN6010:78",
+      "en": "`Nishizono@❝The meaning of Euphrates is incomprehensible here.❞",
+      "pt": "`Nishizono@❝O significado de Eufrates aqui é incompreensível.❞"
+    },
+    {
+      "i": 846,
+      "id": "SEEN6010:79",
+      "en": "`Haruka@❝Well, could you please stop staring at me...?❞",
+      "pt": "`Haruka@❝Bem, você poderia, por favor, parar de me encarar...?❞"
+    },
+    {
+      "i": 856,
+      "id": "SEEN6010:80",
+      "en": "`Nishizono@❝...In the first place, that doesn't even look like a tanka.❞",
+      "pt": "`Nishizono@❝...Primeiramente, isso nem parece um tanka.❞"
+    },
+    {
+      "i": 866,
+      "id": "SEEN6010:81",
+      "en": "`Nishizono@❝The last part is utterly devastating.❞",
+      "pt": "`Nishizono@❝A última parte é absolutamente devastadora.❞"
+    },
+    {
+      "i": 874,
+      "id": "SEEN6010:82",
+      "en": "`Haruka@❝Well, could you please stop staring at me...?❞",
+      "pt": "`Haruka@❝Bem, você poderia, por favor, parar de me encarar...?❞"
+    },
+    {
+      "i": 884,
+      "id": "SEEN6010:83",
+      "en": "`Nishizono@❝That last part sounds beautiful. And it certainly is a nice play on words.❞",
+      "pt": "`Nishizono@❝A última parte soa linda. E definitivamente é uma bela jogada de palavras.❞"
+    },
+    {
+      "i": 887,
+      "id": "SEEN6010:84",
+      "en": "`Nishizono@❝Although the last line is a bit of a wild shot... I find it very interesting how eschatological it sounds.❞",
+      "pt": "`Nishizono@❝Embora a última frase seja um pouco forçada... Acho muito interessante como ela soa escatológica.❞"
+    },
+    {
+      "i": 890,
+      "id": "SEEN6010:85",
+      "en": "`Nishizono@❝Why did you need to bring robots into this last part?❞",
+      "pt": "`Nishizono@❝Por que você precisou incluir robôs na última parte?❞"
+    },
+    {
+      "i": 893,
+      "id": "SEEN6010:86",
+      "en": "`Nishizono@❝And at the end, the cat wins.❞",
+      "pt": "`Nishizono@❝E no final, o gato vence.❞"
+    },
+    {
+      "i": 895,
+      "id": "SEEN6010:87",
+      "en": "`Nishizono@❝From my comprehensive viewpoint...❞",
+      "pt": "`Nishizono@❝Do meu ponto de vista abrangente...❞"
+    },
+    {
+      "i": 903,
+      "id": "SEEN6010:88",
+      "en": "`Nishizono@❝.........❞",
+      "pt": "`Nishizono@❝.........❞"
+    },
+    {
+      "i": 911,
+      "id": "SEEN6010:89",
+      "en": "`Nishizono@❝I figure it's in bad taste to evaluate it.❞",
+      "pt": "`Nishizono@❝Acho que é de mau gosto avaliá-lo.❞"
+    },
+    {
+      "i": 912,
+      "id": "SEEN6010:90",
+      "en": "...Taking the smart way out, huh.",
+      "pt": "...Tomando a solução inteligente, hein."
+    }
+  ]
+}

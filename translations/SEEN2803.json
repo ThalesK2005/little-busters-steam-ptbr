@@ -1,0 +1,1163 @@
+{
+  "script": "SEEN2803",
+  "entries": [
+    {
+      "i": 23,
+      "id": "SEEN2803:1",
+      "en": "My phone started vibrating in the middle of dinner.",
+      "pt": "Meu celular começou a vibrar no meio do jantar."
+    },
+    {
+      "i": 24,
+      "id": "SEEN2803:2",
+      "en": "I checked it after finishing and found a text from Tokido-san.",
+      "pt": "Eu verifiquei depois de terminar e encontrei uma mensagem de Tokido-san."
+    },
+    {
+      "i": 26,
+      "id": "SEEN2803:3",
+      "en": "[In one hour at the entrance. -T]",
+      "pt": "[Em uma hora, na entrada. -T]"
+    },
+    {
+      "i": 27,
+      "id": "SEEN2803:4",
+      "en": "It was the rendezvous time and place.",
+      "pt": "Era o horário e o local do encontro."
+    },
+    {
+      "i": 28,
+      "id": "SEEN2803:5",
+      "en": "Until I finish this incomprehensible search, I won't be able to play with Kyousuke and the rest in the evenings.",
+      "pt": "Até terminar essa busca incompreensível, não conseguirei jogar com Kyousuke e os demais à noite."
+    },
+    {
+      "i": 29,
+      "id": "SEEN2803:6",
+      "en": "I was thankful that I can still play baseball after school.",
+      "pt": "Fiquei grato por ainda poder jogar beisebol depois da escola."
+    },
+    {
+      "i": 30,
+      "id": "SEEN2803:7",
+      "en": "I didn't have the luxury of being able to choose what I did.",
+      "pt": "Eu não tinha o luxo de poder escolher o que eu fazia."
+    },
+    {
+      "i": 31,
+      "id": "SEEN2803:8",
+      "en": "`Riki@(...My life is at risk here.)",
+      "pt": "`Riki@(...Minha vida está em risco aqui.)"
+    },
+    {
+      "i": 62,
+      "id": "SEEN2803:9",
+      "en": "`Tokido@❝Hey, please pay more attention to your surroundings at night.❞",
+      "pt": "`Tokido@❝Ei, por favor, preste mais atenção ao seu entorno à noite.❞"
+    },
+    {
+      "i": 63,
+      "id": "SEEN2803:10",
+      "en": "The moment we met, I was scolded.",
+      "pt": "No momento em que nos encontramos, fui repreendido."
+    },
+    {
+      "i": 86,
+      "id": "SEEN2803:11",
+      "en": "`Riki@❝Wow, it's back to normal!❞",
+      "pt": "`Riki@❝Uau, voltou ao normal!❞"
+    },
+    {
+      "i": 94,
+      "id": "SEEN2803:12",
+      "en": "`Tokido@❝That's to be expected, right... after we stacked the tables and chair into a pyramid.❞",
+      "pt": "`Tokido@❝Isso é de se esperar, né... depois que montamos as mesas e cadeiras em uma pirâmide.❞"
+    },
+    {
+      "i": 95,
+      "id": "SEEN2803:13",
+      "en": "`Riki@❝What a pain, I wonder if we can finish it tonight...❞",
+      "pt": "`Riki@❝Que dor, eu me pergunto se conseguiremos terminar hoje à noite...❞"
+    },
+    {
+      "i": 103,
+      "id": "SEEN2803:14",
+      "en": "`Tokido@❝That depends on your performance, Riki-kun.❞",
+      "pt": "`Tokido@❝Isso depende do seu desempenho, Riki-kun.❞"
+    },
+    {
+      "i": 104,
+      "id": "SEEN2803:15",
+      "en": "`Riki@❝When it comes to using my head, I have some confidence, but...❞",
+      "pt": "`Riki@❝Quando se trata de usar a minha cabeça, tenho alguma confiança, mas...❞"
+    },
+    {
+      "i": 113,
+      "id": "SEEN2803:16",
+      "en": "`Tokido@❝Even though you suggested Family Mart back then...❞",
+      "pt": "`Tokido@❝Mesmo que você sugeriu o Family Mart naquela época...❞"
+    },
+    {
+      "i": 114,
+      "id": "SEEN2803:17",
+      "en": "`Riki@❝I just caught a strange signal from space...❞",
+      "pt": "`Riki@❝Eu acabei de captar um sinal estranho do espaço...❞"
+    },
+    {
+      "i": 122,
+      "id": "SEEN2803:18",
+      "en": "`Tokido@❝You're scaring me...❞",
+      "pt": "`Tokido@❝Você tá me assustando...❞"
+    },
+    {
+      "i": 123,
+      "id": "SEEN2803:19",
+      "en": "She put some distance between us.",
+      "pt": "Ela colocou alguma distância entre nós."
+    },
+    {
+      "i": 124,
+      "id": "SEEN2803:20",
+      "en": "`Riki@❝Don't be scared, it doesn't happen that often.❞",
+      "pt": "`Riki@❝Não tenha medo, isso não acontece com tanta frequência.❞"
+    },
+    {
+      "i": 134,
+      "id": "SEEN2803:21",
+      "en": "`Tokido@❝Even though you suggested Lawson back then...❞",
+      "pt": "`Tokido@❝Mesmo que você sugeriu Lawson naquela época...❞"
+    },
+    {
+      "i": 135,
+      "id": "SEEN2803:22",
+      "en": "`Riki@❝I just caught a strange signal from space...❞",
+      "pt": "`Riki@❝Eu acabei de captar um sinal estranho do espaço...❞"
+    },
+    {
+      "i": 143,
+      "id": "SEEN2803:23",
+      "en": "`Tokido@❝You're scaring me...❞",
+      "pt": "`Tokido@❝Você está me assustando...❞"
+    },
+    {
+      "i": 144,
+      "id": "SEEN2803:24",
+      "en": "She put some distance between us.",
+      "pt": "Ela colocou alguma distância entre nós."
+    },
+    {
+      "i": 145,
+      "id": "SEEN2803:25",
+      "en": "`Riki@❝Don't be scared, it doesn't happen that often.❞",
+      "pt": "`Riki@❝Não tenha medo, isso não acontece com tanta frequência.❞"
+    },
+    {
+      "i": 155,
+      "id": "SEEN2803:26",
+      "en": "`Tokido@❝Such a pathetic partner.❞",
+      "pt": "`Tokido@❝Que parceiro patético.❞"
+    },
+    {
+      "i": 163,
+      "id": "SEEN2803:27",
+      "en": "`Riki@❝......❞",
+      "pt": "`Riki@❝......❞"
+    },
+    {
+      "i": 164,
+      "id": "SEEN2803:28",
+      "en": "`Tokido@❝......❞",
+      "pt": "`Tokido@❝......❞"
+    },
+    {
+      "i": 165,
+      "id": "SEEN2803:29",
+      "en": "We rebuilt the pyramid wordlessly. We both looked quite pathetic.",
+      "pt": "Reconstruímos a pirâmide em silêncio. Ambos parecíamos bastante patéticos."
+    },
+    {
+      "i": 166,
+      "id": "SEEN2803:30",
+      "en": "The figure of Tokido-san doing that resembled that of a girl on cleaning duty.",
+      "pt": "A figura de Tokido-san fazendo aquilo lembrava a de uma garota em serviço de limpeza."
+    },
+    {
+      "i": 167,
+      "id": "SEEN2803:31",
+      "en": "It'd be nice if she were actually a normal girl.",
+      "pt": "Seria bom se ela realmente fosse uma garota normal."
+    },
+    {
+      "i": 168,
+      "id": "SEEN2803:32",
+      "en": "But as she is such a beauty, if she were a normal girl, I probably would never have a chance.",
+      "pt": "Mas como ela é tão bonita, se ela fosse uma garota normal, provavelmente eu nunca teria chance."
+    },
+    {
+      "i": 199,
+      "id": "SEEN2803:33",
+      "en": "When I think back on it, she was really popular in the classroom.",
+      "pt": "Quando penso nisso, ela era realmente popular na sala de aula."
+    },
+    {
+      "i": 212,
+      "id": "SEEN2803:34",
+      "en": "I was no longer sure how to feel about our relationship.",
+      "pt": "Eu já não tinha mais certeza sobre como me sentir em relação ao nosso relacionamento."
+    },
+    {
+      "i": 213,
+      "id": "SEEN2803:35",
+      "en": "...Wait, why am I thinking about such things...",
+      "pt": "...Espera, por que estou pensando nessas coisas..."
+    },
+    {
+      "i": 225,
+      "id": "SEEN2803:36",
+      "en": "We completed the pyramid.",
+      "pt": "Concluímos a pirâmide."
+    },
+    {
+      "i": 227,
+      "id": "SEEN2803:37",
+      "en": "*Clunk*.",
+      "pt": "*Clunk*."
+    },
+    {
+      "i": 228,
+      "id": "SEEN2803:38",
+      "en": "The underground passage opened.",
+      "pt": "O corredor subterrâneo se abriu."
+    },
+    {
+      "i": 240,
+      "id": "SEEN2803:39",
+      "en": "She headed into the darkness as a matter of fact.",
+      "pt": "Na verdade, ela seguiu para a escuridão."
+    },
+    {
+      "i": 241,
+      "id": "SEEN2803:40",
+      "en": "`Tokido@❝Stop.❞",
+      "pt": "`Tokido@❝Pare.❞"
+    },
+    {
+      "i": 242,
+      "id": "SEEN2803:41",
+      "en": "It seems she arrived at the top of a ladder.",
+      "pt": "Parece que ela chegou ao topo de uma escada."
+    },
+    {
+      "i": 243,
+      "id": "SEEN2803:42",
+      "en": "`Tokido@❝I'll go down first. Follow me, and be ready to fire.❞",
+      "pt": "`Tokido@❝Eu vou descer primeiro. Siga-me e esteja pronto para atirar.❞"
+    },
+    {
+      "i": 244,
+      "id": "SEEN2803:43",
+      "en": "`Tokido@❝Don't use the ladder. Jump down. It may seem scary in the dark, but it's only a 2.6 meter drop .❞",
+      "pt": "`Tokido@❝Não use a escada. Salte para baixo. Pode parecer assustador no escuro, mas é apenas uma queda de 2,6 metros.❞"
+    },
+    {
+      "i": 245,
+      "id": "SEEN2803:44",
+      "en": "`Tokido@❝I'll clean up the enemies you miss.❞",
+      "pt": "`Tokido@❝Eu vou limpar os inimigos que você errar.❞"
+    },
+    {
+      "i": 246,
+      "id": "SEEN2803:45",
+      "en": "`Tokido@❝But if you miss they'll have time to retaliate, so brace yourself.❞",
+      "pt": "`Tokido@❝Mas se você errar, eles terão tempo para retaliar, então prepare-se.❞"
+    },
+    {
+      "i": 247,
+      "id": "SEEN2803:46",
+      "en": "`Riki@❝...Yeah.❞",
+      "pt": "`Riki@❝...É.❞"
+    },
+    {
+      "i": 248,
+      "id": "SEEN2803:47",
+      "en": "I wonder if this battle plan will work.",
+      "pt": "Eu me pergunto se esse plano de batalha vai funcionar."
+    },
+    {
+      "i": 249,
+      "id": "SEEN2803:48",
+      "en": "`Tokido@❝Let's go.❞",
+      "pt": "`Tokido@❝Vamos lá.❞"
+    },
+    {
+      "i": 250,
+      "id": "SEEN2803:49",
+      "en": "`Tokido@❝Game... start!❞",
+      "pt": "`Tokido@❝Jogo... começa!❞"
+    },
+    {
+      "i": 251,
+      "id": "SEEN2803:50",
+      "en": "After she jumped down, I followed.",
+      "pt": "Depois que ela pulou para baixo, eu a segui."
+    },
+    {
+      "i": 290,
+      "id": "SEEN2803:51",
+      "en": "`Tokido@❝You... are good...❞",
+      "pt": "`Tokido@❝Você... é bom...❞"
+    },
+    {
+      "i": 291,
+      "id": "SEEN2803:52",
+      "en": "`Riki@❝Eh? Really...❞",
+      "pt": "`Riki@❝Hã? Sério...❞"
+    },
+    {
+      "i": 292,
+      "id": "SEEN2803:53",
+      "en": "`Tokido@❝That was perfect.❞",
+      "pt": "`Tokido@❝Isso foi perfeito.❞"
+    },
+    {
+      "i": 293,
+      "id": "SEEN2803:54",
+      "en": "`Riki@❝But I'm trembling more than ever...❞",
+      "pt": "`Riki@❝Mas estou tremendo mais do que nunca...❞"
+    },
+    {
+      "i": 301,
+      "id": "SEEN2803:55",
+      "en": "`Tokido@❝Even though you fired your gun so calmly? You are so modest, Riki-kun.❞",
+      "pt": "`Tokido@❝Mesmo que você atirou com tanta calma? Você é tão modesto, Riki-kun.❞"
+    },
+    {
+      "i": 312,
+      "id": "SEEN2803:56",
+      "en": "`Tokido@❝Surprise attack success.❞",
+      "pt": "`Tokido@❝Ataque surpresa bem-sucedido.❞"
+    },
+    {
+      "i": 313,
+      "id": "SEEN2803:57",
+      "en": "`Tokido@❝See? You can do it if you try.❞",
+      "pt": "`Tokido@❝Viu? Você consegue se virar se tentar.❞"
+    },
+    {
+      "i": 314,
+      "id": "SEEN2803:58",
+      "en": "`Riki@❝I was surprised too.❞",
+      "pt": "`Riki@❝Eu também fiquei surpreso.❞"
+    },
+    {
+      "i": 325,
+      "id": "SEEN2803:59",
+      "en": "`Tokido@❝Surprise attack success.❞",
+      "pt": "`Tokido@❝Sucesso do ataque surpresa.❞"
+    },
+    {
+      "i": 333,
+      "id": "SEEN2803:60",
+      "en": "`Tokido@❝Are you alright?❞",
+      "pt": "`Tokido@❝Você está bem?❞"
+    },
+    {
+      "i": 334,
+      "id": "SEEN2803:61",
+      "en": "`Riki@❝Probably...❞",
+      "pt": "`Riki@❝Provavelmente...❞"
+    },
+    {
+      "i": 354,
+      "id": "SEEN2803:62",
+      "en": "`Tokido@❝Well then, this is where the problem starts...❞",
+      "pt": "`Tokido@❝Bem, então é aí que o problema começa...❞"
+    },
+    {
+      "i": 362,
+      "id": "SEEN2803:63",
+      "en": "She looked around.",
+      "pt": "Ela olhou ao redor."
+    },
+    {
+      "i": 369,
+      "id": "SEEN2803:64",
+      "en": "Befitting its name, the underground room was fortified with concrete.",
+      "pt": "Conforme o nome indicava, o cômodo subterrâneo estava fortificado com concreto."
+    },
+    {
+      "i": 370,
+      "id": "SEEN2803:65",
+      "en": "She walked up to the only door in the room.",
+      "pt": "Ela caminhou até a única porta da sala."
+    },
+    {
+      "i": 371,
+      "id": "SEEN2803:66",
+      "en": "It seems that she's going to try opening it.",
+      "pt": "Parece que ela vai tentar abrir aquilo."
+    },
+    {
+      "i": 379,
+      "id": "SEEN2803:67",
+      "en": "`Tokido@❝On the other side, there's a complicated underground maze.❞",
+      "pt": "`Tokido@❝Do outro lado, há um labirinto subterrâneo complicado.❞"
+    },
+    {
+      "i": 380,
+      "id": "SEEN2803:68",
+      "en": "There it is. Another one of those keywords that messes up my normal daily life.",
+      "pt": "Aí está. Mais um daqueles termos-chave que estraga minha vida cotidiana normal."
+    },
+    {
+      "i": 381,
+      "id": "SEEN2803:69",
+      "en": "It seems a hidden treasure is lying in the depths of this sprawling underground maze under our school.",
+      "pt": "Parece que um tesouro escondido está oculto nas profundezas desse vasto labirinto subterrâneo sob nossa escola."
+    },
+    {
+      "i": 382,
+      "id": "SEEN2803:70",
+      "en": "`Riki@❝What are we going to do...?❞",
+      "pt": "`Riki@❝O que vamos fazer...?❞"
+    },
+    {
+      "i": 390,
+      "id": "SEEN2803:71",
+      "en": "`Tokido@❝We're going in, of course.❞",
+      "pt": "`Tokido@❝Claro que vamos entrar.❞"
+    },
+    {
+      "i": 391,
+      "id": "SEEN2803:72",
+      "en": "`Riki@❝But, an underground maze... we won't be able to finish tonight, right...?❞",
+      "pt": "`Riki@❝Mas um labirinto subterrâneo... não vamos conseguir terminar hoje à noite, né...?❞"
+    },
+    {
+      "i": 399,
+      "id": "SEEN2803:73",
+      "en": "`Tokido@❝That's right. We need food and water, so let's continue tomorrow.❞",
+      "pt": "`Tokido@❝Isso mesmo. Precisamos de comida e água, então vamos continuar amanhã.❞"
+    },
+    {
+      "i": 400,
+      "id": "SEEN2803:74",
+      "en": "`Riki@❝Continue...❞",
+      "pt": "`Riki@❝Continuar...❞"
+    },
+    {
+      "i": 401,
+      "id": "SEEN2803:75",
+      "en": "`Riki@❝Hey...❞",
+      "pt": "`Riki@❝Ei...❞"
+    },
+    {
+      "i": 402,
+      "id": "SEEN2803:76",
+      "en": "I voiced my worries.",
+      "pt": "Eu expressei minhas preocupações."
+    },
+    {
+      "i": 403,
+      "id": "SEEN2803:77",
+      "en": "`Riki@❝If we leave things like this, won't we be ruthlessly attacked by the Darkness Executives... for example in the dorms tonight...?❞",
+      "pt": "`Riki@❝Se deixarmos as coisas assim, não seremos atacados impiedosamente pelos Executivos da Escuridão... por exemplo, nos dormitórios hoje à noite...?❞"
+    },
+    {
+      "i": 411,
+      "id": "SEEN2803:78",
+      "en": "`Tokido@❝Right. The next time you wake up, you may already be a prisoner.❞",
+      "pt": "`Tokido@❝Certo. Na próxima vez que você acordar, pode já estar prisioneiro.❞"
+    },
+    {
+      "i": 412,
+      "id": "SEEN2803:79",
+      "en": "`Riki@❝Then we must finish this today...❞",
+      "pt": "`Riki@❝Então temos que terminar isso hoje...❞"
+    },
+    {
+      "i": 420,
+      "id": "SEEN2803:80",
+      "en": "`Tokido@❝It's alright if you sleep during the day. In your case, nobody would find it unusual, right?❞",
+      "pt": "`Tokido@❝Tudo bem se você dormir durante o dia. No seu caso, ninguém acharia isso estranho, né?❞"
+    },
+    {
+      "i": 421,
+      "id": "SEEN2803:81",
+      "en": "She knows about my illness.",
+      "pt": "Ela sabe sobre minha doença."
+    },
+    {
+      "i": 422,
+      "id": "SEEN2803:82",
+      "en": "That's right. I'll be ignored if I sleep during class.",
+      "pt": "Isso mesmo. Se eu dormir durante as aulas, vou ser ignorado."
+    },
+    {
+      "i": 423,
+      "id": "SEEN2803:83",
+      "en": "`Riki@❝But... how about you?❞",
+      "pt": "`Riki@❝Mas... e você?❞"
+    },
+    {
+      "i": 424,
+      "id": "SEEN2803:84",
+      "en": "`Tokido@❝I can be half asleep, half awake, and maintain a waking sleep state.❞",
+      "pt": "`Tokido@❝Posso estar meio adormecido, meio acordado, e manter um estado de sono acordado.❞"
+    },
+    {
+      "i": 425,
+      "id": "SEEN2803:85",
+      "en": "`Riki@❝Wow...❞",
+      "pt": "`Riki@❝Uau...❞"
+    },
+    {
+      "i": 433,
+      "id": "SEEN2803:86",
+      "en": "`Tokido@❝Not at all normal, right?❞",
+      "pt": "`Tokido@❝Não é nada normal, né?❞"
+    },
+    {
+      "i": 434,
+      "id": "SEEN2803:87",
+      "en": "She gave a small, self-tormenting laugh after seeing my perplexed look.",
+      "pt": "Ela deu um pequeno riso auto-punitivo ao ver meu olhar perplexo."
+    },
+    {
+      "i": 435,
+      "id": "SEEN2803:88",
+      "en": "`Riki@❝I think that's cool, you're like a soldier.❞",
+      "pt": "`Riki@❝Acho que isso é legal, você é tipo um soldado.❞"
+    },
+    {
+      "i": 443,
+      "id": "SEEN2803:89",
+      "en": "`Tokido@❝I worked as a soldier too. A mercenary, though.❞",
+      "pt": "`Tokido@❝Eu também trabalhei como soldado. Mas era um mercenário.❞"
+    },
+    {
+      "i": 444,
+      "id": "SEEN2803:90",
+      "en": "`Riki@❝...❞",
+      "pt": "`Riki@❝...❞"
+    },
+    {
+      "i": 445,
+      "id": "SEEN2803:91",
+      "en": "My words were stuck in my throat.",
+      "pt": "As minhas palavras ficaram presas na garganta."
+    },
+    {
+      "i": 446,
+      "id": "SEEN2803:92",
+      "en": "When I really think about it, maybe ❛cool❜ was a poor choice of words...",
+      "pt": "Quando eu realmente penso nisso, talvez \"❛legal❜\" tenha sido uma escolha pouco adequada de palavras..."
+    },
+    {
+      "i": 447,
+      "id": "SEEN2803:93",
+      "en": "Perhaps to her sleep was nothing more than a 'long break'.",
+      "pt": "Talvez para ela, o sono não fosse nada mais do que um \"longo intervalo\"."
+    },
+    {
+      "i": 448,
+      "id": "SEEN2803:94",
+      "en": "`Riki@❝Sorry...❞",
+      "pt": "`Riki@❝Desculpe...❞"
+    },
+    {
+      "i": 456,
+      "id": "SEEN2803:95",
+      "en": "`Tokido@❝That's fine. Don't worry about me.❞",
+      "pt": "`Tokido@❝Tudo bem. Não se preocupe comigo.❞"
+    },
+    {
+      "i": 464,
+      "id": "SEEN2803:96",
+      "en": "`Tokido@❝Then, let's stop here and return to the dorm. Even if you can't sleep, you'll feel more comfortable in your room, right?❞",
+      "pt": "`Tokido@❝Então, vamos parar por aqui e voltar para o dormitório. Mesmo que você não consiga dormir, vai se sentir mais confortável no seu quarto, né?❞"
+    },
+    {
+      "i": 490,
+      "id": "SEEN2803:97",
+      "en": "Right before we were to go our separate ways, I wanted to ask.",
+      "pt": "Antes mesmo de termos nos separado, eu queria perguntar."
+    },
+    {
+      "i": 491,
+      "id": "SEEN2803:98",
+      "en": "`Riki@❝Hey... are your really all right with me?❞",
+      "pt": "`Riki@❝Ei... você realmente está bem comigo?❞"
+    },
+    {
+      "i": 499,
+      "id": "SEEN2803:99",
+      "en": "`Tokido@❝Mn? What are you talking about?❞",
+      "pt": "`Tokido@❝Hã? Do que você tá falando?❞"
+    },
+    {
+      "i": 500,
+      "id": "SEEN2803:100",
+      "en": "`Riki@❝Being your partner.❞",
+      "pt": "`Riki@❝Ser seu parceiro.❞"
+    },
+    {
+      "i": 501,
+      "id": "SEEN2803:101",
+      "en": "`Riki@❝When I think about it, the enemy already knows who you are, so there's no point in me being your partner.❞",
+      "pt": "`Riki@❝Quando penso nisso, o inimigo já sabe quem você é, então não faz sentido eu ser seu parceiro.❞"
+    },
+    {
+      "i": 509,
+      "id": "SEEN2803:102",
+      "en": "`Tokido@❝Now that you mention it, that's right.❞",
+      "pt": "`Tokido@❝Agora que você mencionou isso, é verdade.❞"
+    },
+    {
+      "i": 510,
+      "id": "SEEN2803:103",
+      "en": "`Riki@❝There are people who'd be better at it... like Kengo and Masato... should I introduce them to you?❞",
+      "pt": "`Riki@❝Há pessoas que seriam melhores nisso... como Kengo e Masato... devo apresentá-los a você?❞"
+    },
+    {
+      "i": 518,
+      "id": "SEEN2803:104",
+      "en": "`Tokido@❝Wouldn't that be a problem for you? Weren't you threatened not to speak to anyone?❞",
+      "pt": "`Tokido@❝Isaria não seria um problema para você? Você não estava ameaçado de não falar com ninguém?❞"
+    },
+    {
+      "i": 519,
+      "id": "SEEN2803:105",
+      "en": "That's right...",
+      "pt": "Isso mesmo..."
+    },
+    {
+      "i": 520,
+      "id": "SEEN2803:106",
+      "en": "`Riki@❝But, you could just have them come along with you...❞",
+      "pt": "`Riki@❝Mas, você poderia simplesmente deixar que eles venham junto com você...❞"
+    },
+    {
+      "i": 528,
+      "id": "SEEN2803:107",
+      "en": "`Tokido@❝You, don't you want to protect this girl Rin?❞",
+      "pt": "`Tokido@❝Você, você não quer proteger essa garota Rin?❞"
+    },
+    {
+      "i": 529,
+      "id": "SEEN2803:108",
+      "en": "Eh, why did she bring Rin up?",
+      "pt": "Hã, por que ela trouxe a Rin à tona?"
+    },
+    {
+      "i": 530,
+      "id": "SEEN2803:109",
+      "en": "`Tokido@❝It's true that they will leave her alone if you don't do anything.❞",
+      "pt": "`Tokido@❝É verdade que eles deixarão ela em paz se você não fizer nada.❞"
+    },
+    {
+      "i": 531,
+      "id": "SEEN2803:110",
+      "en": "`Tokido@❝But, you move forward too, you know? That's another way to protect her. Do you understand?❞",
+      "pt": "`Tokido@❝Mas você também avança, sabia? Essa é outra forma de protegê-la. Você entende?❞"
+    },
+    {
+      "i": 532,
+      "id": "SEEN2803:111",
+      "en": "`Riki@❝Well... I don't really get it...❞",
+      "pt": "`Riki@❝Bem... Eu não entendo muito bem...❞"
+    },
+    {
+      "i": 533,
+      "id": "SEEN2803:112",
+      "en": "`Tokido@❝In other words, I'm saying you could use your strength to thoroughly destroy the enemy.❞",
+      "pt": "`Tokido@❝Em outras palavras, estou dizendo que você poderia usar sua força para destruir completamente o inimigo.❞"
+    },
+    {
+      "i": 534,
+      "id": "SEEN2803:113",
+      "en": "Then it finally dawned to me.",
+      "pt": "Então, finalmente, entendi."
+    },
+    {
+      "i": 535,
+      "id": "SEEN2803:114",
+      "en": "`Tokido@❝You earned the right to move forward. Are you throwing it away?❞",
+      "pt": "`Tokido@❝Você conquistou o direito de seguir em frente. Está jogando fora?❞"
+    },
+    {
+      "i": 536,
+      "id": "SEEN2803:115",
+      "en": "Throw it away$dDon't throw it away",
+      "pt": "Jogar fora$dNão jogue fora"
+    },
+    {
+      "i": 538,
+      "id": "SEEN2803:116",
+      "en": "`Riki@❝I'll throw it away.❞",
+      "pt": "`Riki@❝Vou jogar fora.❞"
+    },
+    {
+      "i": 546,
+      "id": "SEEN2803:117",
+      "en": "`Tokido@❝That's right.❞",
+      "pt": "`Tokido@❝Isso mesmo.❞"
+    },
+    {
+      "i": 554,
+      "id": "SEEN2803:118",
+      "en": "`Tokido@❝Eh, you're throwing it away!?❞",
+      "pt": "`Tokido@❝Ah, você tá jogando fora?!❞"
+    },
+    {
+      "i": 555,
+      "id": "SEEN2803:119",
+      "en": "`Riki@❝Yeah.❞",
+      "pt": "`Riki@❝Sim.❞"
+    },
+    {
+      "i": 556,
+      "id": "SEEN2803:120",
+      "en": "I hate saying this, but I can't accompany her anymore.",
+      "pt": "Odeio dizer isso, mas não posso mais acompanhá-la."
+    },
+    {
+      "i": 557,
+      "id": "SEEN2803:121",
+      "en": "`Riki@❝I'll introduce you to Kengo or Masato.❞",
+      "pt": "`Riki@❝Vou apresentar você a Kengo ou Masato.❞"
+    },
+    {
+      "i": 558,
+      "id": "SEEN2803:122",
+      "en": "`Riki@❝Kyousuke's fine too.❞",
+      "pt": "`Riki@❝Kyousuke também está bem.❞"
+    },
+    {
+      "i": 559,
+      "id": "SEEN2803:123",
+      "en": "`Riki@❝Who do you want?❞",
+      "pt": "`Riki@❝Quem você quer?❞"
+    },
+    {
+      "i": 567,
+      "id": "SEEN2803:124",
+      "en": "`Tokido@❝...I don't need them.❞",
+      "pt": "`Tokido@❝...Eu não preciso deles.❞"
+    },
+    {
+      "i": 568,
+      "id": "SEEN2803:125",
+      "en": "`Riki@❝Eh?❞",
+      "pt": "`Riki@❝Hã?❞"
+    },
+    {
+      "i": 576,
+      "id": "SEEN2803:126",
+      "en": "`Tokido@❝That's fine. I don't need anyone.❞",
+      "pt": "`Tokido@❝Tudo bem. Eu não preciso de ninguém.❞"
+    },
+    {
+      "i": 577,
+      "id": "SEEN2803:127",
+      "en": "`Riki@❝Are you all right?❞",
+      "pt": "`Riki@❝Você está bem?❞"
+    },
+    {
+      "i": 585,
+      "id": "SEEN2803:128",
+      "en": "`Tokido@❝You worrying about me. It's the wooooorst feeling.❞",
+      "pt": "`Tokido@❝Você está preocupado comigo. É a coisa mais horrível de todas.❞"
+    },
+    {
+      "i": 586,
+      "id": "SEEN2803:129",
+      "en": "`Tokido@❝Aaaaah, damn it!❞",
+      "pt": "`Tokido@❝Aaaah, droga!❞"
+    },
+    {
+      "i": 594,
+      "id": "SEEN2803:130",
+      "en": "`Tokido@❝We won't meet again. Farewell, Riki-kun.❞",
+      "pt": "`Tokido@❝Não nos veremos mais. Adeus, Riki-kun.❞"
+    },
+    {
+      "i": 601,
+      "id": "SEEN2803:131",
+      "en": "That said, she turned back in the direction we came from.",
+      "pt": "No entanto, ela se virou na direção por onde viemos."
+    },
+    {
+      "i": 602,
+      "id": "SEEN2803:132",
+      "en": "It felt awkward to go with her, so I waited a while before returning to the dorm.",
+      "pt": "Foi desconfortável ir com ela, então esperei um pouco antes de voltar para o dormitório."
+    },
+    {
+      "i": 633,
+      "id": "SEEN2803:133",
+      "en": "`Masato@❝Where were you? Everyone was looking for you, you know?❞",
+      "pt": "`Masato@❝Onde você estava? Todos estavam procurando por você, sabe?❞"
+    },
+    {
+      "i": 634,
+      "id": "SEEN2803:134",
+      "en": "`Riki@❝Sorry... I had some business at school.❞",
+      "pt": "`Riki@❝Desculpe... Eu tive alguns assuntos na escola.❞"
+    },
+    {
+      "i": 642,
+      "id": "SEEN2803:135",
+      "en": "`Masato@❝What, again?❞",
+      "pt": "`Masato@❝O quê, de novo?❞"
+    },
+    {
+      "i": 643,
+      "id": "SEEN2803:136",
+      "en": "`Riki@❝I got caught in something troublesome, but it's alright now. I'm fine.❞",
+      "pt": "`Riki@❝Eu fui pego em alguma situação problemática, mas agora já está tudo bem. Estou bem.❞"
+    },
+    {
+      "i": 651,
+      "id": "SEEN2803:137",
+      "en": "`Masato@❝What? Wasn't that the time to use these muscles!?❞",
+      "pt": "`Masato@❝O quê? Não era a hora de usar esses músculos?!❞"
+    },
+    {
+      "i": 652,
+      "id": "SEEN2803:138",
+      "en": "`Riki@❝No way.❞",
+      "pt": "`Riki@❝De jeito nenhum.❞"
+    },
+    {
+      "i": 660,
+      "id": "SEEN2803:139",
+      "en": "`Masato@❝What, it wasn't...❞",
+      "pt": "`Masato@❝O quê, não foi...❞"
+    },
+    {
+      "i": 661,
+      "id": "SEEN2803:140",
+      "en": "`Masato@❝Well, I won't poke into it...❞",
+      "pt": "`Masato@❝Bem, eu não vou me meter nisso...❞"
+    },
+    {
+      "i": 662,
+      "id": "SEEN2803:141",
+      "en": "`Riki@❝You're a good kid, Masato. Come on, let's turn in for the night.❞",
+      "pt": "`Riki@❝Você é um bom garoto, Masato. Vamos lá, vamos dormir para esta noite.❞"
+    },
+    {
+      "i": 670,
+      "id": "SEEN2803:142",
+      "en": "`Masato@❝Okay, whatever.❞",
+      "pt": "`Masato@❝Tá bom, não importa.❞"
+    },
+    {
+      "i": 688,
+      "id": "SEEN2803:143",
+      "en": "After I got in bed, I thought about it.",
+      "pt": "Depois de me deitar na cama, pensei sobre isso."
+    },
+    {
+      "i": 689,
+      "id": "SEEN2803:144",
+      "en": "I wasn't wrong. Anyone in my position would've backed down.",
+      "pt": "Eu não estava errado. Qualquer pessoa na minha situação teria recuado."
+    },
+    {
+      "i": 690,
+      "id": "SEEN2803:145",
+      "en": "Rin isn't going to be in danger anymore...",
+      "pt": "Rin não estará mais em perigo..."
+    },
+    {
+      "i": 691,
+      "id": "SEEN2803:146",
+      "en": "That was the right choice...",
+      "pt": "Foi a escolha certa..."
+    },
+    {
+      "i": 692,
+      "id": "SEEN2803:147",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 693,
+      "id": "SEEN2803:148",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 698,
+      "id": "SEEN2803:149",
+      "en": "If there's someone at fault, it would be me for sneaking into the school building two days ago.",
+      "pt": "Se houver alguém culpado, será eu por ter entrado sorrateiramente no prédio da escola dois dias atrás."
+    },
+    {
+      "i": 699,
+      "id": "SEEN2803:150",
+      "en": "Since it's come to this, I'm going to muster my courage and move forward.",
+      "pt": "Já que chegamos a esse ponto, vou reunir coragem e seguir em frente."
+    },
+    {
+      "i": 700,
+      "id": "SEEN2803:151",
+      "en": "This would be my first mission without Kyousuke.",
+      "pt": "Esta seria a minha primeira missão sem Kyousuke."
+    },
+    {
+      "i": 701,
+      "id": "SEEN2803:152",
+      "en": "I wanted to become that gallant figure.",
+      "pt": "Eu queria me tornar aquela figura galante."
+    },
+    {
+      "i": 702,
+      "id": "SEEN2803:153",
+      "en": "`Riki@❝I got it...❞",
+      "pt": "`Riki@❝Entendi...❞"
+    },
+    {
+      "i": 710,
+      "id": "SEEN2803:154",
+      "en": "`Tokido@❝Right. Then be good and return to your dorm and sleep.❞",
+      "pt": "`Tokido@❝Certo. Então seja bom, volte para o seu dormitório e durma.❞"
+    },
+    {
+      "i": 718,
+      "id": "SEEN2803:155",
+      "en": "`Tokido@❝Is what I'd like to say, but try to stay awake until morning.❞",
+      "pt": "`Tokido@❝É o que eu gostaria de dizer, mas tente ficar acordado até de manhã.❞"
+    },
+    {
+      "i": 719,
+      "id": "SEEN2803:156",
+      "en": "`Riki@❝Yeah, I'll try...❞",
+      "pt": "`Riki@❝Sim, vou tentar...❞"
+    },
+    {
+      "i": 750,
+      "id": "SEEN2803:157",
+      "en": "`Masato@❝Where were you? Everyone was looking for you, you know?❞",
+      "pt": "`Masato@❝Você estava onde? Todo mundo estava procurando por você, sabe?❞"
+    },
+    {
+      "i": 751,
+      "id": "SEEN2803:158",
+      "en": "`Riki@❝Sorry... I had some business at school.❞",
+      "pt": "`Riki@❝Desculpa... Eu tive alguns assuntos na escola.❞"
+    },
+    {
+      "i": 759,
+      "id": "SEEN2803:159",
+      "en": "...Oops, I said where I really was.",
+      "pt": "...Ops, eu disse onde eu estava de verdade."
+    },
+    {
+      "i": 760,
+      "id": "SEEN2803:160",
+      "en": "If I'm not careful, Masato and everyone may get caught up in this.",
+      "pt": "Se eu não tiver cuidado, o Masato e todos podem se envolver nisso."
+    },
+    {
+      "i": 761,
+      "id": "SEEN2803:161",
+      "en": "`Masato@❝What, again?❞",
+      "pt": "`Masato@❝O quê, de novo?❞"
+    },
+    {
+      "i": 762,
+      "id": "SEEN2803:162",
+      "en": "`Riki@❝I was helping someone who missed school for a while with studying.❞",
+      "pt": "`Riki@❝Eu estava ajudando alguém que faltou à escola por um tempo com estudos.❞"
+    },
+    {
+      "i": 770,
+      "id": "SEEN2803:163",
+      "en": "`Masato@❝Hey, ain't it enough helping me?❞",
+      "pt": "`Masato@❝Ei, não é suficiente ter me ajudado?❞"
+    },
+    {
+      "i": 771,
+      "id": "SEEN2803:164",
+      "en": "`Riki@❝Well, I felt sorry for the kid since he has no friends... Besides, all you ever do is copy my notes. I'm not actually teaching you.❞",
+      "pt": "`Riki@❝Bem, fiquei com pena daquele garoto, já que ele não tem amigos... Além disso, você só faz de tudo copiando as minhas anotações. Na verdade, eu não estou te ensinando.❞"
+    },
+    {
+      "i": 779,
+      "id": "SEEN2803:165",
+      "en": "`Masato@❝Huh... you are unexpectedly good at taking care of others.❞",
+      "pt": "`Masato@❝Hã... você é inesperadamente bom em cuidar dos outros.❞"
+    },
+    {
+      "i": 780,
+      "id": "SEEN2803:166",
+      "en": "I somehow fooled him.",
+      "pt": "De alguma forma, consegui enganá-lo."
+    },
+    {
+      "i": 781,
+      "id": "SEEN2803:167",
+      "en": "`Riki@❝I'll be out late for a while.❞",
+      "pt": "`Riki@❝Vou ficar fora por um tempo.❞"
+    },
+    {
+      "i": 789,
+      "id": "SEEN2803:168",
+      "en": "`Masato@❝I'll feel lonely...❞",
+      "pt": "`Masato@❝Eu vou me sentir sozinho...❞"
+    },
+    {
+      "i": 790,
+      "id": "SEEN2803:169",
+      "en": "`Riki@❝And...❞",
+      "pt": "`Riki@❝E...❞"
+    },
+    {
+      "i": 791,
+      "id": "SEEN2803:170",
+      "en": "`Riki@❝Can I keep the light on till morning?❞",
+      "pt": "`Riki@❝Posso deixar a luz acesa até de manhã?❞"
+    },
+    {
+      "i": 799,
+      "id": "SEEN2803:171",
+      "en": "`Masato@❝Why?❞",
+      "pt": "`Masato@❝Por quê?❞"
+    },
+    {
+      "i": 800,
+      "id": "SEEN2803:172",
+      "en": "`Riki@❝Because I'm helping that kid, I don't have time for my own studies, so I'm thinking of pulling an all-nighter...❞",
+      "pt": "`Riki@❝Porque estou ajudando aquela criança, não tenho tempo para meus próprios estudos, então estou pensando em passar a noite inteira acordado...❞"
+    },
+    {
+      "i": 808,
+      "id": "SEEN2803:173",
+      "en": "`Masato@❝Just how selfless can you be? That's abnormal.❞",
+      "pt": "`Masato@❝Você é tão altruísta assim? Isso é anormal.❞"
+    },
+    {
+      "i": 809,
+      "id": "SEEN2803:174",
+      "en": "`Riki@❝Well, it's normal for me.❞",
+      "pt": "`Riki@❝Bem, para mim isso é normal.❞"
+    },
+    {
+      "i": 817,
+      "id": "SEEN2803:175",
+      "en": "`Masato@❝You might donate so much blood you'd die. I'm worried.❞",
+      "pt": "`Masato@❝Você poderia doar tanto sangue que morreria. Estou preocupado.❞"
+    },
+    {
+      "i": 818,
+      "id": "SEEN2803:176",
+      "en": "`Riki@❝It's fine, I know when to stop.❞",
+      "pt": "`Riki@❝Tudo bem, eu sei quando parar.❞"
+    },
+    {
+      "i": 819,
+      "id": "SEEN2803:177",
+      "en": "`Masato@❝That's alright then.❞",
+      "pt": "`Masato@❝Tá bom então.❞"
+    },
+    {
+      "i": 826,
+      "id": "SEEN2803:178",
+      "en": "After Masato fell asleep, I go to my desk and started studying.",
+      "pt": "Depois que Masato adormeceu, eu vou até minha mesa e começo a estudar."
+    },
+    {
+      "i": 827,
+      "id": "SEEN2803:179",
+      "en": "I'm going to sleep during class, so I should study now.",
+      "pt": "Vou dormir durante a aula, então devo estudar agora."
+    },
+    {
+      "i": 828,
+      "id": "SEEN2803:180",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 829,
+      "id": "SEEN2803:181",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 830,
+      "id": "SEEN2803:182",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 853,
+      "id": "SEEN2803:183",
+      "en": "I had studied more than enough.",
+      "pt": "Eu havia estudado mais do que o suficiente."
+    },
+    {
+      "i": 854,
+      "id": "SEEN2803:184",
+      "en": "But the night was still young.",
+      "pt": "Mas a noite ainda era jovem."
+    },
+    {
+      "i": 855,
+      "id": "SEEN2803:185",
+      "en": "It was only 3 o'clock.",
+      "pt": "Só eram 3 horas."
+    },
+    {
+      "i": 856,
+      "id": "SEEN2803:186",
+      "en": "I had nothing to do.",
+      "pt": "Eu não tinha nada para fazer."
+    },
+    {
+      "i": 857,
+      "id": "SEEN2803:187",
+      "en": "Why was the middle of the night so boring?",
+      "pt": "Por que o meio da noite era tão entediante?"
+    },
+    {
+      "i": 858,
+      "id": "SEEN2803:188",
+      "en": "I wanted to sleep...",
+      "pt": "Eu queria dormir..."
+    },
+    {
+      "i": 859,
+      "id": "SEEN2803:189",
+      "en": "Maybe I should sleep...",
+      "pt": "Talvez eu devesse dormir..."
+    },
+    {
+      "i": 860,
+      "id": "SEEN2803:190",
+      "en": "No no, I couldn't sleep!",
+      "pt": "Não, não, eu não consegui dormir!"
+    },
+    {
+      "i": 861,
+      "id": "SEEN2803:191",
+      "en": "It was pitch black outside. When I thought that someone might have been standing there, I shivered.",
+      "pt": "Lá fora estava completamente escuro. Quando pensei que talvez alguém estivesse parado ali, tremi."
+    },
+    {
+      "i": 862,
+      "id": "SEEN2803:192",
+      "en": "All the sleepiness went away.",
+      "pt": "Toda a sonolência desapareceu."
+    },
+    {
+      "i": 863,
+      "id": "SEEN2803:193",
+      "en": "I decided to study for the day after tomorrow too...",
+      "pt": "Decidi estudar também para depois do dia seguinte..."
+    }
+  ]
+}

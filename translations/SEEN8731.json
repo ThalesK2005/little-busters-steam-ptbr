@@ -1,0 +1,503 @@
+{
+  "script": "SEEN8731",
+  "entries": [
+    {
+      "i": 138,
+      "id": "SEEN8731:1",
+      "en": "Seeking a strong opponent, I wander around the campus.",
+      "pt": "Procurando um adversário forte, ando sem rumo pelo campus."
+    },
+    {
+      "i": 141,
+      "id": "SEEN8731:2",
+      "en": "Looking around for a strong opponent, I wander aimlessly.",
+      "pt": "Olhando ao redor em busca de um adversário forte, vagueio sem rumo."
+    },
+    {
+      "i": 143,
+      "id": "SEEN8731:3",
+      "en": "Unthrilled about it, I reluctantly search for Kengo.",
+      "pt": "Sem entusiasmo com isso, relutantemente procuro pelo Kengo."
+    },
+    {
+      "i": 1196,
+      "id": "SEEN8731:4",
+      "en": "Rin《Rank $v(#6451+1)》appeared.",
+      "pt": "Rin《Rank $v(#6451+1)》apareceu."
+    },
+    {
+      "i": 1199,
+      "id": "SEEN8731:5",
+      "en": "Komari《Rank $v(#6452+1)》appeared.",
+      "pt": "Komari《Rank $v(#6452+1)》apareceu."
+    },
+    {
+      "i": 1202,
+      "id": "SEEN8731:6",
+      "en": "Kurugaya《Rank $v(#6453+1)》appeared.",
+      "pt": "Kurugaya《Rank $v(#6453+1)》apareceu."
+    },
+    {
+      "i": 1205,
+      "id": "SEEN8731:7",
+      "en": "Kud《Rank $v(#6454+1)》appeared.",
+      "pt": "Kud《Rank $v(#6454+1)》apareceu."
+    },
+    {
+      "i": 1208,
+      "id": "SEEN8731:8",
+      "en": "Haruka《Rank $v(#6455+1)》appeared.",
+      "pt": "Haruka《Rank $v(#6455+1)》apareceu."
+    },
+    {
+      "i": 1211,
+      "id": "SEEN8731:9",
+      "en": "Mio《Rank $v(#6456+1)》appeared.",
+      "pt": "Mio《Rank $v(#6456+1)》apareceu."
+    },
+    {
+      "i": 1214,
+      "id": "SEEN8731:10",
+      "en": "Riki《Rank $v(#6457+1)》appeared.",
+      "pt": "Riki《Rank $v(#6457+1)》apareceu."
+    },
+    {
+      "i": 1217,
+      "id": "SEEN8731:11",
+      "en": "Masato《Rank $v(#6458+1)》appeared.",
+      "pt": "Masato《Rank $v(#6458+1)》apareceu."
+    },
+    {
+      "i": 1220,
+      "id": "SEEN8731:12",
+      "en": "Kengo《Rank $v(#6459+1)》appeared.",
+      "pt": "Kengo《Rank $v(#6459+1)》apareceu."
+    },
+    {
+      "i": 1223,
+      "id": "SEEN8731:13",
+      "en": "Kyousuke《Rank $v(#6460+1)》appeared.",
+      "pt": "Kyousuke《Rank $v(#6460+1)》apareceu."
+    },
+    {
+      "i": 1226,
+      "id": "SEEN8731:14",
+      "en": "Mask the Saito《Rank $v(#6461+1)》appeared.",
+      "pt": "Mask the Saito《Rank $v(#6461+1)》apareceu."
+    },
+    {
+      "i": 1229,
+      "id": "SEEN8731:15",
+      "en": "Sasami《Rank $v(#6462+1)》appeared.",
+      "pt": "Sasami《Rank $v(#6462+1)》apareceu."
+    },
+    {
+      "i": 1232,
+      "id": "SEEN8731:16",
+      "en": "Club Member《Rank $v(#6463+1)》appeared.",
+      "pt": "Membro do Clube《Rank $v(#6463+1)》apareceu."
+    },
+    {
+      "i": 1235,
+      "id": "SEEN8731:17",
+      "en": "Unknown Lifeform《Rank $v(#6464+1)》appeared.",
+      "pt": "Forma Viva Desconhecida《Rank $v(#6464+1)》apareceu."
+    },
+    {
+      "i": 1238,
+      "id": "SEEN8731:18",
+      "en": "Other 4《Rank $v(#6465+1)》appeared.",
+      "pt": "Outros 4《Rank $v(#6465+1)》apareceram."
+    },
+    {
+      "i": 1243,
+      "id": "SEEN8731:19",
+      "en": "Battle Start$dSkip Battle",
+      "pt": "Início da Batalha$dPular Batalha"
+    },
+    {
+      "i": 1397,
+      "id": "SEEN8731:20",
+      "en": "`Kyousuke@❝Different weapons have different attack types. You should use the most effective weapon whenever possible.❞ ",
+      "pt": "`Kyousuke@❝Armas diferentes têm tipos de ataque diferentes. Você deve usar a arma mais eficaz sempre que possível.❞ "
+    },
+    {
+      "i": 1408,
+      "id": "SEEN8731:21",
+      "en": "`Kyousuke@❝Are you using your weapons regularly? Every weapon has a limited number of attacks. You can raise the limit by using a particular weapon for a while.❞",
+      "pt": "`Kyousuke@❝Você usa suas armas regularmente? Cada arma tem um número limitado de ataques. Você pode aumentar esse limite usando uma determinada arma por algum tempo.❞"
+    },
+    {
+      "i": 1419,
+      "id": "SEEN8731:22",
+      "en": "`Kyousuke@❝No matter how weak someone is, they can turn into a tough opponent once they get their hands on a weapon. Don't let your guard down.❞",
+      "pt": "`Kyousuke@❝Não importa o quão fraco alguém seja, ele pode se tornar um adversário difícil assim que pegar uma arma nas mãos. Não baixe a guarda.❞"
+    },
+    {
+      "i": 1430,
+      "id": "SEEN8731:23",
+      "en": "`Kyousuke@❝Items may have different effects like increasing your skills, or restoring your HP; they're all activated at different times. Some items may decrease your skills, so watch out.❞",
+      "pt": "`Kyousuke@❝Os itens podem ter efeitos diferentes, como aumentar suas habilidades ou restaurar sua vida máxima; todos eles são ativados em momentos distintos. Alguns itens podem diminuir suas habilidades, então cuidado.❞"
+    },
+    {
+      "i": 1441,
+      "id": "SEEN8731:24",
+      "en": "`Kyousuke@❝Weapons have different types. If you master one, it will affect others of the same type. By using many weapons of the same type, you'll become better with them.❞",
+      "pt": "`Kyousuke@❝As armas têm tipos diferentes. Se você dominar uma delas, ela afetará as outras do mesmo tipo. Ao usar várias armas do mesmo tipo, você se tornará melhor nelas.❞"
+    },
+    {
+      "i": 1452,
+      "id": "SEEN8731:25",
+      "en": "`Kyousuke@❝When your opponent misses or you successfully stop their attack, you get a chance to counter-attack. It's the best feeling when you manage to land a critical hit from that.❞",
+      "pt": "`Kyousuke@❝Quando o seu adversário erra ou você consegue parar com sucesso o ataque dele, você tem uma chance de contra-atacar. É a sensação mais boa quando consegue fazer um golpe crítico com isso.❞"
+    },
+    {
+      "i": 1463,
+      "id": "SEEN8731:26",
+      "en": "`Kyousuke@❝The damage is calculated based on the weapon's attack, and the physical strength of the user.❞",
+      "pt": "`Kyousuke@❝O dano é calculado com base no ataque da arma e na força física do usuário.❞"
+    },
+    {
+      "i": 1474,
+      "id": "SEEN8731:27",
+      "en": "`Kyousuke@❝The number of attacks for every weapon can grow substantially, so it's effective to use a weapon with hidden potential.❞",
+      "pt": "`Kyousuke@❝O número de ataques para cada arma pode aumentar consideravelmente, então é eficaz usar uma arma com potencial oculto.❞"
+    },
+    {
+      "i": 1482,
+      "id": "SEEN8731:28",
+      "en": "Kyousuke left me with these words.",
+      "pt": "Kyousuke me deixou com estas palavras."
+    },
+    {
+      "i": 1489,
+      "id": "SEEN8731:29",
+      "en": "Rin leaves.",
+      "pt": "Rin sai."
+    },
+    {
+      "i": 1492,
+      "id": "SEEN8731:30",
+      "en": "Komari leaves.",
+      "pt": "Komari vai embora."
+    },
+    {
+      "i": 1495,
+      "id": "SEEN8731:31",
+      "en": "Kurugaya leaves.",
+      "pt": "Kurugaya sai."
+    },
+    {
+      "i": 1498,
+      "id": "SEEN8731:32",
+      "en": "Kud leaves.",
+      "pt": "Kud deixa."
+    },
+    {
+      "i": 1501,
+      "id": "SEEN8731:33",
+      "en": "Haruka leaves.",
+      "pt": "Haruka vai embora."
+    },
+    {
+      "i": 1504,
+      "id": "SEEN8731:34",
+      "en": "Mio leaves.",
+      "pt": "Mio vai embora."
+    },
+    {
+      "i": 1507,
+      "id": "SEEN8731:35",
+      "en": "Riki leaves.",
+      "pt": "Riki sai."
+    },
+    {
+      "i": 1510,
+      "id": "SEEN8731:36",
+      "en": "Masato leaves.",
+      "pt": "Masato sai."
+    },
+    {
+      "i": 1513,
+      "id": "SEEN8731:37",
+      "en": "Kengo leaves.",
+      "pt": "Kengo sai."
+    },
+    {
+      "i": 1516,
+      "id": "SEEN8731:38",
+      "en": "Kyousuke leaves.",
+      "pt": "Kyousuke sai."
+    },
+    {
+      "i": 1519,
+      "id": "SEEN8731:39",
+      "en": "Mask the Saito leaves.",
+      "pt": "Mascar o Saito sai."
+    },
+    {
+      "i": 1522,
+      "id": "SEEN8731:40",
+      "en": "Sasami leaves.",
+      "pt": "Sasami sai."
+    },
+    {
+      "i": 1525,
+      "id": "SEEN8731:41",
+      "en": "Club Member leaves.",
+      "pt": "Membro do clube sai."
+    },
+    {
+      "i": 1528,
+      "id": "SEEN8731:42",
+      "en": "Unknown Lifeform leaves.",
+      "pt": "Forma Viva Desconhecida deixa."
+    },
+    {
+      "i": 1531,
+      "id": "SEEN8731:43",
+      "en": "Other 4 leaves.",
+      "pt": "Outros 4 saem."
+    },
+    {
+      "i": 1537,
+      "id": "SEEN8731:44",
+      "en": "Rin leaves.",
+      "pt": "Rin sai."
+    },
+    {
+      "i": 1540,
+      "id": "SEEN8731:45",
+      "en": "Komari leaves.",
+      "pt": "Komari sai."
+    },
+    {
+      "i": 1543,
+      "id": "SEEN8731:46",
+      "en": "Kurugaya leaves.",
+      "pt": "Kurugaya sai."
+    },
+    {
+      "i": 1546,
+      "id": "SEEN8731:47",
+      "en": "Kud leaves.",
+      "pt": "Kud sai."
+    },
+    {
+      "i": 1549,
+      "id": "SEEN8731:48",
+      "en": "Haruka leaves.",
+      "pt": "Haruka sai."
+    },
+    {
+      "i": 1552,
+      "id": "SEEN8731:49",
+      "en": "Mio leaves.",
+      "pt": "Mio vai embora."
+    },
+    {
+      "i": 1555,
+      "id": "SEEN8731:50",
+      "en": "Riki leaves.",
+      "pt": "Riki sai."
+    },
+    {
+      "i": 1558,
+      "id": "SEEN8731:51",
+      "en": "Masato leaves.",
+      "pt": "Masato sai."
+    },
+    {
+      "i": 1561,
+      "id": "SEEN8731:52",
+      "en": "Kengo leaves.",
+      "pt": "Kengo sai."
+    },
+    {
+      "i": 1564,
+      "id": "SEEN8731:53",
+      "en": "Kyousuke leaves.",
+      "pt": "Kyousuke sai."
+    },
+    {
+      "i": 1567,
+      "id": "SEEN8731:54",
+      "en": "Mask the Saito leaves.",
+      "pt": "Mascar o Saito sai."
+    },
+    {
+      "i": 1570,
+      "id": "SEEN8731:55",
+      "en": "Sasami leaves.",
+      "pt": "Sasami deixa."
+    },
+    {
+      "i": 1573,
+      "id": "SEEN8731:56",
+      "en": "Club Member leaves.",
+      "pt": "Membro do clube sai."
+    },
+    {
+      "i": 1576,
+      "id": "SEEN8731:57",
+      "en": "Unknown Lifeform leaves.",
+      "pt": "Forma Viva Desconhecida deixa."
+    },
+    {
+      "i": 1579,
+      "id": "SEEN8731:58",
+      "en": "Other 4 leaves.",
+      "pt": "Outros 4 saem."
+    },
+    {
+      "i": 1585,
+      "id": "SEEN8731:59",
+      "en": "Rin leaves.",
+      "pt": "Rin sai."
+    },
+    {
+      "i": 1588,
+      "id": "SEEN8731:60",
+      "en": "Komari leaves.",
+      "pt": "Komari sai."
+    },
+    {
+      "i": 1591,
+      "id": "SEEN8731:61",
+      "en": "Kurugaya leaves.",
+      "pt": "Kurugaya sai."
+    },
+    {
+      "i": 1594,
+      "id": "SEEN8731:62",
+      "en": "Kud leaves.",
+      "pt": "Kud sai."
+    },
+    {
+      "i": 1597,
+      "id": "SEEN8731:63",
+      "en": "Haruka leaves.",
+      "pt": "Haruka sai."
+    },
+    {
+      "i": 1600,
+      "id": "SEEN8731:64",
+      "en": "Mio leaves.",
+      "pt": "Mio vai embora."
+    },
+    {
+      "i": 1603,
+      "id": "SEEN8731:65",
+      "en": "Riki leaves.",
+      "pt": "Riki sai."
+    },
+    {
+      "i": 1606,
+      "id": "SEEN8731:66",
+      "en": "Masato leaves.",
+      "pt": "Masato sai."
+    },
+    {
+      "i": 1609,
+      "id": "SEEN8731:67",
+      "en": "Kengo leaves.",
+      "pt": "Kengo sai."
+    },
+    {
+      "i": 1612,
+      "id": "SEEN8731:68",
+      "en": "Kyousuke leaves.",
+      "pt": "Kyousuke sai."
+    },
+    {
+      "i": 1615,
+      "id": "SEEN8731:69",
+      "en": "Mask the Saito leaves.",
+      "pt": "Mascar o Saito sai."
+    },
+    {
+      "i": 1618,
+      "id": "SEEN8731:70",
+      "en": "Sasami leaves.",
+      "pt": "Sasami sai."
+    },
+    {
+      "i": 1621,
+      "id": "SEEN8731:71",
+      "en": "Club Member leaves.",
+      "pt": "Membro do clube sai."
+    },
+    {
+      "i": 1624,
+      "id": "SEEN8731:72",
+      "en": "Unknown Lifeform leaves.",
+      "pt": "Forma Viva Desconhecida deixa."
+    },
+    {
+      "i": 1627,
+      "id": "SEEN8731:73",
+      "en": "Other 4 leaves.",
+      "pt": "Outros 4 saem."
+    },
+    {
+      "i": 1680,
+      "id": "SEEN8731:74",
+      "en": "Bururururu... Bururururu...",
+      "pt": "Bururururu... Bururururu..."
+    },
+    {
+      "i": 1807,
+      "id": "SEEN8731:75",
+      "en": "A battle is about to begin between $(3,1)《Rank $v(#6451[#6136[#6153]]+1)》and $(4,1)《Rank $v(#6451[#6139[#6153]]+1)》$(5,1).",
+      "pt": "Uma batalha está prestes a começar entre $(3,1)《Classificação $v(#6451[#6136[#6153]]+1)》e $(4,1)《Classificação $v(#6451[#6139[#6153]]+1)》$(5,1)."
+    },
+    {
+      "i": 1823,
+      "id": "SEEN8731:76",
+      "en": "Go watch$dJust listen to the results",
+      "pt": "Vá assistir$dApenas ouça os resultados"
+    },
+    {
+      "i": 1825,
+      "id": "SEEN8731:77",
+      "en": "This matchup interests me. I'll check it out. ",
+      "pt": "Essa combinação me interessa. Vou dar uma olhada. "
+    },
+    {
+      "i": 2023,
+      "id": "SEEN8731:78",
+      "en": "It's enough to hear the results of this matchup. ",
+      "pt": "É suficiente ouvir os resultados deste confronto. "
+    },
+    {
+      "i": 2196,
+      "id": "SEEN8731:79",
+      "en": "I still have some time to kill, what should I do...?",
+      "pt": "Ainda tenho um pouco de tempo livre, o que devo fazer...?"
+    },
+    {
+      "i": 2197,
+      "id": "SEEN8731:80",
+      "en": "Wander around some more$dGo back",
+      "pt": "Andar um pouco mais por aí$dVolte"
+    },
+    {
+      "i": 2229,
+      "id": "SEEN8731:81",
+      "en": "Phew... I guess I'll head back to class.",
+      "pt": "Ufa... Acho que vou voltar para a aula."
+    },
+    {
+      "i": 2232,
+      "id": "SEEN8731:82",
+      "en": "Phew... I guess this is enough wandering about.",
+      "pt": "Phew... Acho que já basta de andar por aí."
+    },
+    {
+      "i": 2235,
+      "id": "SEEN8731:83",
+      "en": "Phew... I'll head back to my room.",
+      "pt": "Phew... Vou voltar para o meu quarto."
+    }
+  ]
+}

@@ -1,0 +1,3731 @@
+{
+  "script": "SEEN8733",
+  "entries": [
+    {
+      "i": 24,
+      "id": "SEEN8733:1",
+      "en": "`Rin@❝Komari-chan, let's fight!❞",
+      "pt": "`Rin@❝Komari-chan, vamos lutar!❞"
+    },
+    {
+      "i": 40,
+      "id": "SEEN8733:2",
+      "en": "`Rin@❝Kurugaya, let's fight!❞",
+      "pt": "`Rin@❝Kurugaya, vamos lutar!❞"
+    },
+    {
+      "i": 61,
+      "id": "SEEN8733:3",
+      "en": "`Rin@❝Riki, let's fight!❞",
+      "pt": "`Rin@❝Riki, vamos lutar!❞"
+    },
+    {
+      "i": 73,
+      "id": "SEEN8733:4",
+      "en": "`Rin@❝Riki, let's fight, but go easy on me!❞",
+      "pt": "`Rin@❝Riki, vamos lutar, mas não seja brusco comigo!❞"
+    },
+    {
+      "i": 87,
+      "id": "SEEN8733:5",
+      "en": "`Rin@❝Hey you! The idiot over there, let's fight!❞",
+      "pt": "`Rin@❝Ei, você! O idiota ali, vamos lutar!❞"
+    },
+    {
+      "i": 99,
+      "id": "SEEN8733:6",
+      "en": "`Rin@❝Hey you! The idiot over there, I'm gonna show you what's what!❞",
+      "pt": "`Rin@❝Ei, você! O idiota ali, vou mostrar pra você o que é isso!❞"
+    },
+    {
+      "i": 113,
+      "id": "SEEN8733:7",
+      "en": "`Rin@❝Hey you! The idiot over there, let's fight!❞",
+      "pt": "`Rin@❝Ei, você! O idiota ali, vamos lutar!❞"
+    },
+    {
+      "i": 125,
+      "id": "SEEN8733:8",
+      "en": "`Rin@❝Hey you! The idiot over there, I'm gonna show you what's what!❞",
+      "pt": "`Rin@❝Ei, você! O idiota ali, vou mostrar pra você o que é isso!❞"
+    },
+    {
+      "i": 139,
+      "id": "SEEN8733:9",
+      "en": "`Rin@❝Kyousuke, let's fight!❞",
+      "pt": "`Rin@❝Kyousuke, vamos lutar!❞"
+    },
+    {
+      "i": 151,
+      "id": "SEEN8733:10",
+      "en": "`Rin@❝Idiot Aniki, let's fight!❞",
+      "pt": "`Rin@❝Idiota Aniki, vamos lutar!❞"
+    },
+    {
+      "i": 163,
+      "id": "SEEN8733:11",
+      "en": "`Rin@❝Today, I'm gonna take you down for sure...❞",
+      "pt": "`Rin@❝Hoje, eu vou te derrotar com certeza...❞"
+    },
+    {
+      "i": 177,
+      "id": "SEEN8733:12",
+      "en": "`Rin@❝Hey, you in the mask! Let's fight! Whoa! That's scary! Anyways, let's go! But... that's scary!❞",
+      "pt": "`Rin@❝Ei, você de máscara! Vamos lutar! Uau! Isso é assustador! De qualquer forma, vamos lá! Mas... isso é assustador!❞"
+    },
+    {
+      "i": 190,
+      "id": "SEEN8733:13",
+      "en": "`Rin@❝Hey, you over there, let's fight!❞",
+      "pt": "`Rin@❝Ei, você ali, vamos lutar!❞"
+    },
+    {
+      "i": 206,
+      "id": "SEEN8733:14",
+      "en": "`Komari@❝Let's have a friendly match～.❞",
+      "pt": "`Komari@❝Vamos fazer um combate amigável~❞"
+    },
+    {
+      "i": 218,
+      "id": "SEEN8733:15",
+      "en": "`Komari@❝Let's fight, but don't make it hurt～.❞",
+      "pt": "`Komari@❝Vamos lutar, mas não deixe isso doer~❞"
+    },
+    {
+      "i": 234,
+      "id": "SEEN8733:16",
+      "en": "`Komari@❝We～h, there's no way～ I can win!❞",
+      "pt": "`Komari@❝Ué, de jeito nenhum eu consigo vencer!❞"
+    },
+    {
+      "i": 246,
+      "id": "SEEN8733:17",
+      "en": "`Komari@❝No sneaky stuff!❞",
+      "pt": "`Komari@❝Sem truques!❞"
+    },
+    {
+      "i": 260,
+      "id": "SEEN8733:18",
+      "en": "`Komari@❝If it's against Kuu-chan, I think we can have a good match.❞",
+      "pt": "`Komari@❝Se for contra Kuu-chan, acho que podemos ter um bom combate.❞"
+    },
+    {
+      "i": 275,
+      "id": "SEEN8733:19",
+      "en": "`Komari@❝Don't do anything weird, OK?❞",
+      "pt": "`Komari@❝Não faça nada estranho, tá?❞"
+    },
+    {
+      "i": 287,
+      "id": "SEEN8733:20",
+      "en": "`Komari@❝No sneaky stuff!❞",
+      "pt": "`Komari@❝Nada de coisas esquisitas!❞"
+    },
+    {
+      "i": 301,
+      "id": "SEEN8733:21",
+      "en": "`Komari@❝You're so cool, Mio-chan～!❞",
+      "pt": "`Komari@❝Você é tão legal, Mio-chan~!❞"
+    },
+    {
+      "i": 316,
+      "id": "SEEN8733:22",
+      "en": "`Komari@❝Let's have a friendly match～.❞",
+      "pt": "`Komari@❝Vamos ter um combate amigável~.❞"
+    },
+    {
+      "i": 328,
+      "id": "SEEN8733:23",
+      "en": "`Komari@❝Let's fight, but don't make it hurt～.❞",
+      "pt": "`Komari@❝Vamos lutar, mas não deixe que machuque ninguém~.❞"
+    },
+    {
+      "i": 342,
+      "id": "SEEN8733:24",
+      "en": "`Komari@❝We～h, there's no way～ I can win!❞",
+      "pt": "`Komari@❝Poxa, de jeito nenhum~ eu não consigo vencer!❞"
+    },
+    {
+      "i": 357,
+      "id": "SEEN8733:25",
+      "en": "`Komari@❝We～h, there's no way～ I can win!❞",
+      "pt": "`Komari@❝Uau, não tem jeito! Eu não consigo vencer!❞"
+    },
+    {
+      "i": 373,
+      "id": "SEEN8733:26",
+      "en": "`Komari@❝We～h, there's no way～ I can win!❞",
+      "pt": "`Komari@❝Uau, não tem jeito... eu não posso vencer!❞"
+    },
+    {
+      "i": 385,
+      "id": "SEEN8733:27",
+      "en": "`Komari@❝No sneaky stuff!❞",
+      "pt": "`Komari@❝Sem truques!❞"
+    },
+    {
+      "i": 399,
+      "id": "SEEN8733:28",
+      "en": "`Komari@❝I don't really understand, but no you can't!❞",
+      "pt": "`Komari@❝Eu não entendo muito bem, mas não, você não pode!❞"
+    },
+    {
+      "i": 413,
+      "id": "SEEN8733:29",
+      "en": "`Komari@❝I'm gonna do my best～.❞",
+      "pt": "`Komari@❝Vou fazer o meu melhor~.❞"
+    },
+    {
+      "i": 425,
+      "id": "SEEN8733:30",
+      "en": "`Komari@❝Yup! I'm gonna give it my best!❞",
+      "pt": "`Komari@❝Sim! Vou dar o meu melhor!❞"
+    },
+    {
+      "i": 437,
+      "id": "SEEN8733:31",
+      "en": "`Komari@❝O～kay! I'm gonna do it!❞",
+      "pt": "`Komari@❝Ok! Eu vou fazer isso!❞"
+    },
+    {
+      "i": 449,
+      "id": "SEEN8733:32",
+      "en": "`Komari@❝Mmm, I guess it can't be helped...❞",
+      "pt": "`Komari@❝Hmm, acho que não tem como evitar...❞"
+    },
+    {
+      "i": 461,
+      "id": "SEEN8733:33",
+      "en": "`Komari@❝I wish I could go on a picnic today～.❞",
+      "pt": "`Komari@❝Eu queria poder ir para um piquenique hoje...❞"
+    },
+    {
+      "i": 473,
+      "id": "SEEN8733:34",
+      "en": "`Komari@❝Mr. Sun is smiling again today!❞",
+      "pt": "`Komari@❝Hoje o Sr. Sun está sorrindo de novo!❞"
+    },
+    {
+      "i": 485,
+      "id": "SEEN8733:35",
+      "en": "`Komari@❝It's a wonderful day for a stroll!❞",
+      "pt": "`Komari@❝É um dia maravilhoso para passear!❞"
+    },
+    {
+      "i": 497,
+      "id": "SEEN8733:36",
+      "en": "`Komari@❝Lanlanla～n♪❞",
+      "pt": "`Komari@❝Lanlanla～n♪❞"
+    },
+    {
+      "i": 509,
+      "id": "SEEN8733:37",
+      "en": "`Komari@❝Funfunfu～n♪ Yahoho～♪❞",
+      "pt": "`Komari@❝Fufufu～n♪ Yahoho～♪❞"
+    },
+    {
+      "i": 521,
+      "id": "SEEN8733:38",
+      "en": "`Komari@❝I thought you could become stronger if you only were in love～.❞",
+      "pt": "`Komari@❝Eu achei que você poderia ficar mais forte se só estivesse apaixonado~.❞"
+    },
+    {
+      "i": 533,
+      "id": "SEEN8733:39",
+      "en": "`Komari@❝Make it as sweet as it can be please!❞",
+      "pt": "`Komari@❝Por favor, faça isso doce ao máximo!❞"
+    },
+    {
+      "i": 545,
+      "id": "SEEN8733:40",
+      "en": "`Komari@❝Come on and play fair!❞",
+      "pt": "`Komari@❝Vamos jogar de forma justa!❞"
+    },
+    {
+      "i": 561,
+      "id": "SEEN8733:41",
+      "en": "`Kurugaya@❝Onee-san will teach you lots of things.❞",
+      "pt": "`Kurugaya@❝Onee-san vai te ensinar muitas coisas.❞"
+    },
+    {
+      "i": 573,
+      "id": "SEEN8733:42",
+      "en": "`Kurugaya@❝You need to have a little more composure.❞",
+      "pt": "`Kurugaya@❝Você precisa ter um pouco mais de compostura.❞"
+    },
+    {
+      "i": 585,
+      "id": "SEEN8733:43",
+      "en": "`Kurugaya@❝You ready to be done?❞",
+      "pt": "`Kurugaya@❝Você pronto para acabar?❞"
+    },
+    {
+      "i": 599,
+      "id": "SEEN8733:44",
+      "en": "`Kurugaya@❝You ready to be done?❞",
+      "pt": "`Kurugaya@❝Você pronto para acabar?❞"
+    },
+    {
+      "i": 611,
+      "id": "SEEN8733:45",
+      "en": "`Kurugaya@❝There is no other option. Let's do this.❞",
+      "pt": "`Kurugaya@❝Não há outra opção. Vamos fazer isso.❞"
+    },
+    {
+      "i": 623,
+      "id": "SEEN8733:46",
+      "en": "`Kurugaya@❝Mwahahahaha! Scared?❞",
+      "pt": "`Kurugaya@❝Mwahahahaha! Temeroso?❞"
+    },
+    {
+      "i": 639,
+      "id": "SEEN8733:47",
+      "en": "`Kurugaya@❝You ready to be done?❞",
+      "pt": "`Kurugaya@❝Você pronto para acabar?❞"
+    },
+    {
+      "i": 651,
+      "id": "SEEN8733:48",
+      "en": "`Kurugaya@❝There is no other option. Let's do this.❞",
+      "pt": "`Kurugaya@❝Não há outra opção. Vamos fazer isso.❞"
+    },
+    {
+      "i": 663,
+      "id": "SEEN8733:49",
+      "en": "`Kurugaya@❝Mwahahahaha! Scared?❞",
+      "pt": "`Kurugaya@❝Mwahahahaha! Têm medo?❞"
+    },
+    {
+      "i": 677,
+      "id": "SEEN8733:50",
+      "en": "`Kurugaya@❝It's punishment time.❞",
+      "pt": "`Kurugaya@❝É hora do castigo.❞"
+    },
+    {
+      "i": 689,
+      "id": "SEEN8733:51",
+      "en": "`Kurugaya@❝I sentence you to the ultimate punishment.❞",
+      "pt": "`Kurugaya@❝Eu condeno você à punição definitiva.❞"
+    },
+    {
+      "i": 703,
+      "id": "SEEN8733:52",
+      "en": "`Kurugaya@❝Hmph, a difficult opponent.❞",
+      "pt": "`Kurugaya@❝Hmph, um adversário difícil.❞"
+    },
+    {
+      "i": 715,
+      "id": "SEEN8733:53",
+      "en": "`Kurugaya@❝We were both dragged into something weird... But since the chance presented itself, let's go.❞",
+      "pt": "`Kurugaya@❝Nós dois fomos arrastados para algo estranho... Mas já que a oportunidade surgiu, vamos lá.❞"
+    },
+    {
+      "i": 729,
+      "id": "SEEN8733:54",
+      "en": "`Kurugaya@❝Onee-san will teach you the basics.❞",
+      "pt": "`Kurugaya@❝Onee-san vai te ensinar o básico.❞"
+    },
+    {
+      "i": 741,
+      "id": "SEEN8733:55",
+      "en": "`Kurugaya@❝If you kneel before me and neigh like a horse, I will forgive you.❞",
+      "pt": "`Kurugaya@❝Se você se ajoelhar diante de mim e relinchar como um cavalo, eu te perdoarei.❞"
+    },
+    {
+      "i": 755,
+      "id": "SEEN8733:56",
+      "en": "`Kurugaya@❝Hmmm, it'd be nice to beat you up good.❞",
+      "pt": "`Kurugaya@❝Hmm, seria bom te dar uma boa surra.❞"
+    },
+    {
+      "i": 767,
+      "id": "SEEN8733:57",
+      "en": "`Kurugaya@❝It doesn't look like it'll be a fair match.❞",
+      "pt": "`Kurugaya@❝Não parece que vai ser um confronto justo.❞"
+    },
+    {
+      "i": 779,
+      "id": "SEEN8733:58",
+      "en": "`Kurugaya@❝I sentence you to the ultimate punishment.❞",
+      "pt": "`Kurugaya@❝Eu condeno você ao castigo supremo.❞"
+    },
+    {
+      "i": 793,
+      "id": "SEEN8733:59",
+      "en": "`Kurugaya@❝This might be a good fight.❞",
+      "pt": "`Kurugaya@❝Isso pode ser uma boa briga.❞"
+    },
+    {
+      "i": 805,
+      "id": "SEEN8733:60",
+      "en": "`Kurugaya@❝As always, you seem to be enjoying yourself.❞",
+      "pt": "`Kurugaya@❝Como sempre, parece que você está se divertindo.❞"
+    },
+    {
+      "i": 818,
+      "id": "SEEN8733:61",
+      "en": "`Kurugaya@❝Where's the fun if my opponent is wounded.❞",
+      "pt": "`Kurugaya@❝Onde está a diversão se meu adversário está ferido?❞"
+    },
+    {
+      "i": 833,
+      "id": "SEEN8733:62",
+      "en": "`Kurugaya@❝This might be a good fight.❞",
+      "pt": "`Kurugaya@❝Isso pode ser um bom combate.❞"
+    },
+    {
+      "i": 845,
+      "id": "SEEN8733:63",
+      "en": "`Kurugaya@❝I've been looking forward to this fight.❞",
+      "pt": "`Kurugaya@❝Eu estou ansioso por esta luta.❞"
+    },
+    {
+      "i": 857,
+      "id": "SEEN8733:64",
+      "en": "`Kurugaya@❝A customer, huh? Has the entertainment been prepared?❞",
+      "pt": "`Kurugaya@❝Um cliente, hein? Ainda está tudo preparado para o entretenimento?❞"
+    },
+    {
+      "i": 869,
+      "id": "SEEN8733:65",
+      "en": "`Kurugaya@❝This looks like fun...❞",
+      "pt": "`Kurugaya@❝Isso parece divertido...❞"
+    },
+    {
+      "i": 882,
+      "id": "SEEN8733:66",
+      "en": "`Kurugaya@❝Uh-huh. Let's get it on.❞",
+      "pt": "`Kurugaya@❝Humm. Vamos começar.❞"
+    },
+    {
+      "i": 894,
+      "id": "SEEN8733:67",
+      "en": "`Kurugaya@❝Doesn't look like you're getting into it...❞",
+      "pt": "`Kurugaya@❝Não parece que você tá se envolvendo nisso...❞"
+    },
+    {
+      "i": 906,
+      "id": "SEEN8733:68",
+      "en": "`Kurugaya@❝You're next, fool.❞",
+      "pt": "`Kurugaya@❝Você é o próximo, idiota.❞"
+    },
+    {
+      "i": 918,
+      "id": "SEEN8733:69",
+      "en": "`Kurugaya@❝You're getting a one way ticket to hell.❞",
+      "pt": "`Kurugaya@❝Você está recebendo um bilhete só de ida para o inferno.❞"
+    },
+    {
+      "i": 930,
+      "id": "SEEN8733:70",
+      "en": "`Kurugaya@❝Isn't it nice, you get to breathe your last in my arms.❞",
+      "pt": "`Kurugaya@❝Não é bom que você possa respirar seu último suspiro nos meus braços?❞"
+    },
+    {
+      "i": 942,
+      "id": "SEEN8733:71",
+      "en": "`Kurugaya@❝You'll be at my mercy.❞",
+      "pt": "`Kurugaya@❝Você ficará à minha mercê.❞"
+    },
+    {
+      "i": 958,
+      "id": "SEEN8733:72",
+      "en": "`Kud@❝Rin-san, haro- desu! Please play with Strelka.❞",
+      "pt": "`Kud@❝Rin-san, haro- desu! Por favor, brinque com Strelka.❞"
+    },
+    {
+      "i": 970,
+      "id": "SEEN8733:73",
+      "en": "`Kud@❝Rin-san, haro- desu! Please play with Belka.❞",
+      "pt": "`Kud@❝Rin-san, haro- desu! Por favor, brinque com a Belka.❞"
+    },
+    {
+      "i": 984,
+      "id": "SEEN8733:74",
+      "en": "`Kud@❝I'm sorry! I have two dogs at home waiting for this candy!❞",
+      "pt": "`Kud@❝Desculpe! Eu tenho dois cachorros em casa esperando por esse doce!❞"
+    },
+    {
+      "i": 999,
+      "id": "SEEN8733:75",
+      "en": "`Kud@❝Kurugaya-san, haro- desu... Uh... Please share your... oh... never mind.❞",
+      "pt": "`Kud@❝Kurugaya-san, haro- desu... Hã... Por favor, compartilhe seu... Ah... Deixa pra lá.❞"
+    },
+    {
+      "i": 1011,
+      "id": "SEEN8733:76",
+      "en": "`Kud@❝Kurugaya-san, haro- desu... Um... Can you give your... um, never mind.❞",
+      "pt": "`Kud@❝Kurugaya-san, haro- desu... Hm... Você pode dar o seu... hm, esqueça.❞"
+    },
+    {
+      "i": 1023,
+      "id": "SEEN8733:77",
+      "en": "`Kud@❝Kurugaya-san, haro- desu... uh... eh... So big!❞",
+      "pt": "`Kud@❝Kurugaya-san, haro- desu... hã... ehe... Tão grande!❞"
+    },
+    {
+      "i": 1037,
+      "id": "SEEN8733:78",
+      "en": "`Kud@❝Wafuu! Every once in a while, I want to fight back! Here we go!❞",
+      "pt": "`Kud@❝Wafuu! De vez em quando, eu quero revidar! Vamos lá!❞"
+    },
+    {
+      "i": 1049,
+      "id": "SEEN8733:79",
+      "en": "`Kud@❝For all the long-accumulated r... rongs? Wright... wr... F... Forget it! Prepare yourself!❞",
+      "pt": "`Kud@❝Por toda a r... ronga que se acumulou ao longo do tempo? Wright... wr... F... Esqueça isso! Prepara-te!❞"
+    },
+    {
+      "i": 1061,
+      "id": "SEEN8733:80",
+      "en": "`Kud@❝Saigusa-san, haro- desu. Are you mad that I secretly ate your muffin?❞",
+      "pt": "`Kud@❝Saigusa-san, haro- desu. Você está brava porque eu comi seu muffin secretamente?❞"
+    },
+    {
+      "i": 1075,
+      "id": "SEEN8733:81",
+      "en": "`Kud@❝I'm sorry! Please lend me that book!❞",
+      "pt": "`Kud@❝Desculpe! Por favor, empreste-me esse livro!❞"
+    },
+    {
+      "i": 1090,
+      "id": "SEEN8733:82",
+      "en": "`Kud@❝I'm sorry! I have two hungry dogs at home...❞",
+      "pt": "`Kud@❝Desculpe! Eu tenho dois cães famintos em casa...❞"
+    },
+    {
+      "i": 1105,
+      "id": "SEEN8733:83",
+      "en": "`Kud@❝Now, I will show you all of Takumi's skills!❞",
+      "pt": "`Kud@❝Agora, vou mostrar a vocês todas as habilidades do Takumi!❞"
+    },
+    {
+      "i": 1120,
+      "id": "SEEN8733:84",
+      "en": "`Kud@❝Time to put an end to this!❞",
+      "pt": "`Kud@❝É hora de acabar com isso!❞"
+    },
+    {
+      "i": 1132,
+      "id": "SEEN8733:85",
+      "en": "`Kud@❝Go go go! Tally ho!!!❞",
+      "pt": "`Kud@❝Vamos, vamos, vamos! Tally ho!!!❞"
+    },
+    {
+      "i": 1146,
+      "id": "SEEN8733:86",
+      "en": "`Kud@❝I'm sorry! I have two dogs waiting for me at home...❞",
+      "pt": "`Kud@❝Desculpe! Eu tenho dois cachorros me esperando em casa...❞"
+    },
+    {
+      "i": 1161,
+      "id": "SEEN8733:87",
+      "en": "`Kud@❝Wah! That's the legendary...❞",
+      "pt": "`Kud@❝Uau! Essa é a lendária...❞"
+    },
+    {
+      "i": 1175,
+      "id": "SEEN8733:88",
+      "en": "`Kud@❝Faito! O! Desu!❞",
+      "pt": "`Kud@❝Faito! Oh! É verdade!❞"
+    },
+    {
+      "i": 1187,
+      "id": "SEEN8733:89",
+      "en": "`Kud@❝Wafuu! Faito! For fuutsure...!❞",
+      "pt": "`Kud@❝Wafuu! Faito! Para sempre...!❞"
+    },
+    {
+      "i": 1199,
+      "id": "SEEN8733:90",
+      "en": "`Kud@❝Maito izu raito! Charge! Charge!!!❞",
+      "pt": "`Kud@❝Maito izu raito! Ataque! Ataque!!!❞"
+    },
+    {
+      "i": 1215,
+      "id": "SEEN8733:91",
+      "en": "`Haruka@❝Hey girl! Let's fight!❞",
+      "pt": "`Haruka@❝Ei, garota! Vamos lutar!❞"
+    },
+    {
+      "i": 1227,
+      "id": "SEEN8733:92",
+      "en": "`Haruka@❝Haruchin GALACTICA PSYCHIC REVOLUUUUUTION!! (Galactic Psychic Revolution.)❞",
+      "pt": "`Haruka@❝HARUCHIN REVOLUÇÃO PSÍQUICA GALÁCTICA!! (Revolução Psíquica Galáctica.)❞"
+    },
+    {
+      "i": 1241,
+      "id": "SEEN8733:93",
+      "en": "`Haruka@❝Hey girl! Let's fight!❞",
+      "pt": "`Haruka@❝Ei, garota! Vamos lutar!❞"
+    },
+    {
+      "i": 1253,
+      "id": "SEEN8733:94",
+      "en": "`Haruka@❝Even if you gang up with Komarin, I ain't scared!❞",
+      "pt": "`Haruka@❝Mesmo que vocês se juntem com a Komarin, eu não tenho medo!❞"
+    },
+    {
+      "i": 1265,
+      "id": "SEEN8733:95",
+      "en": "`Haruka@❝Ahahaha! The stars are smiling on me!❞",
+      "pt": "`Haruka@❝Ahaaha! As estrelas estão sorrindo para mim!❞"
+    },
+    {
+      "i": 1279,
+      "id": "SEEN8733:96",
+      "en": "`Haruka@❝It's time for the younger generation to take over!?❞",
+      "pt": "`Haruka@❝É hora da geração mais nova assumir o controle?!❞"
+    },
+    {
+      "i": 1291,
+      "id": "SEEN8733:97",
+      "en": "`Haruka@❝I came to borrow Anego's boobs!❞",
+      "pt": "`Haruka@❝Eu vim pedir emprestado os peitos da Anego!❞"
+    },
+    {
+      "i": 1305,
+      "id": "SEEN8733:98",
+      "en": "`Haruka@❝Hey girl! Let's fight!❞",
+      "pt": "`Haruka@❝Ei, garota! Vamos lutar!❞"
+    },
+    {
+      "i": 1317,
+      "id": "SEEN8733:99",
+      "en": "`Haruka@❝Just like always, I'll brush you off.❞",
+      "pt": "`Haruka@❝Como sempre, vou ignorar você.❞"
+    },
+    {
+      "i": 1329,
+      "id": "SEEN8733:100",
+      "en": "`Haruka@❝I will spread the saying ❛To take a candy from Little Kud❜ all over the world.❞",
+      "pt": "`Haruka@❝Vou espalhar o ditado ❛Pegar um doce de Little Kud❜ pelo mundo inteiro.❞"
+    },
+    {
+      "i": 1345,
+      "id": "SEEN8733:101",
+      "en": "`Haruka@❝Hey girl! Let's fight!❞",
+      "pt": "`Haruka@❝Ei, garota! Vamos lutar!❞"
+    },
+    {
+      "i": 1357,
+      "id": "SEEN8733:102",
+      "en": "`Haruka@❝Today's showdown will finally decide the fate between Mio-chin and myself...❞",
+      "pt": "`Haruka@❝O confronto de hoje finalmente decidirá o destino entre Mio-chin e eu...❞"
+    },
+    {
+      "i": 1369,
+      "id": "SEEN8733:103",
+      "en": "`Haruka@❝You, serious but airheaded character! I won't lose today!❞",
+      "pt": "`Haruka@❝Você, personagem sério mas maluco! Eu não vou perder hoje!❞"
+    },
+    {
+      "i": 1383,
+      "id": "SEEN8733:104",
+      "en": "`Haruka@❝Hey boy! Let's fight!❞",
+      "pt": "`Haruka@❝Ei, cara! Vamos lutar!❞"
+    },
+    {
+      "i": 1395,
+      "id": "SEEN8733:105",
+      "en": "`Haruka@❝Haruchin FINAL RAINBOW TORNAAAAADO!! (Marble.)❞",
+      "pt": "`Haruka@❝Haruchin FINAL RAINBOW TORNAAAAADO!! (Marble.)❞"
+    },
+    {
+      "i": 1409,
+      "id": "SEEN8733:106",
+      "en": "`Haruka@❝Hey guy! Let's fight!❞",
+      "pt": "`Haruka@❝Ei, cara! Vamos lutar!❞"
+    },
+    {
+      "i": 1421,
+      "id": "SEEN8733:107",
+      "en": "`Haruka@❝Haruchin COSMIC FIRE BEAAAAAAAAAAAM!! (Rubber band.)❞",
+      "pt": "`Haruka@❝Haruchin FOGO CÓSMICO BAAAAM!! (Faixa de borracha.)❞"
+    },
+    {
+      "i": 1435,
+      "id": "SEEN8733:108",
+      "en": "`Haruka@❝Hey guy! Let's fight!❞",
+      "pt": "`Haruka@❝Vem, cara! Vamos lutar!❞"
+    },
+    {
+      "i": 1447,
+      "id": "SEEN8733:109",
+      "en": "`Haruka@❝Haruchin DESTROYER HURRICANE SPECIAL!! (Spinning top.)❞",
+      "pt": "`Haruka@❝Haruchin Destruidor Hurricane Especial!! (Roda giratória.)❞"
+    },
+    {
+      "i": 1461,
+      "id": "SEEN8733:110",
+      "en": "`Haruka@❝Hey guy! Let's fight!❞",
+      "pt": "`Haruka@❝Vem, cara! Vamos lutar!❞"
+    },
+    {
+      "i": 1473,
+      "id": "SEEN8733:111",
+      "en": "`Haruka@❝Haruchin MIRACLE VIOLENCE CRUUUUUUUSH!! (Flick on the forehead.)❞",
+      "pt": "`Haruka@❝Haruchin MILAGRE DA VIOLÊNCIA CRUUUUUUUSH!! (Gire no fronto.)❞"
+    },
+    {
+      "i": 1487,
+      "id": "SEEN8733:112",
+      "en": "`Haruka@❝Whoa... That is one cool mask...❞",
+      "pt": "`Haruka@❝Uau... Que máscara legal...❞"
+    },
+    {
+      "i": 1501,
+      "id": "SEEN8733:113",
+      "en": "`Haruka@❝Yahaha! Let's fight!❞",
+      "pt": "`Haruka@❝Haha! Vamos lutar!❞"
+    },
+    {
+      "i": 1513,
+      "id": "SEEN8733:114",
+      "en": "`Haruka@❝It's time for the Haruchin Festival!❞",
+      "pt": "`Haruka@❝É hora do Festival Haruchin!❞"
+    },
+    {
+      "i": 1525,
+      "id": "SEEN8733:115",
+      "en": "`Haruka@❝Don't blame me if I make you cry.❞",
+      "pt": "`Haruka@❝Não me culpe se eu te fizer chorar.❞"
+    },
+    {
+      "i": 1537,
+      "id": "SEEN8733:116",
+      "en": "`Haruka@❝No enemy can compete with the Saigusa quality.❞",
+      "pt": "`Haruka@❝Nenhum inimigo pode competir com a qualidade do Saigusa.❞"
+    },
+    {
+      "i": 1549,
+      "id": "SEEN8733:117",
+      "en": "`Haruka@❝Haruchin's infiltration order was actually a government plot! An epic action film to blow you away! ❛Haruchin of Silence,❜ coming this fall!!❞",
+      "pt": "`Haruka@❝A ordem de infiltração do Haruchin era na verdade um plano do governo! Um filme de ação épico que vai te deixar sem palavras! ❛Haruchin da Silêncio,❜ chegando neste outono!!❞"
+    },
+    {
+      "i": 1561,
+      "id": "SEEN8733:118",
+      "en": "`Haruka@❝Onwards! Minions of Haruchin!! ...Even though I don't really have any!❞",
+      "pt": "`Haruka@❝Avançando! Minions do Haruchin!! ...Mesmo que eu realmente não tenha nenhum!❞"
+    },
+    {
+      "i": 1573,
+      "id": "SEEN8733:119",
+      "en": "`Haruka@❝It's because people like you exist that we must fight!! ...is something I've always wanted to say.❞",
+      "pt": "`Haruka@❝É porque pessoas como você existem que precisamos lutar!!... é algo que sempre quis dizer.❞"
+    },
+    {
+      "i": 1585,
+      "id": "SEEN8733:120",
+      "en": "`Haruka@❝Haruchin GIGANTIC DRILL SMASHEEEEER!! (Pencil.)❞",
+      "pt": "`Haruka@❝Haruchin ECLISSE DE TREMOR GIGANTESA!! (Lápis.)❞"
+    },
+    {
+      "i": 1597,
+      "id": "SEEN8733:121",
+      "en": "`Haruka@❝Haruchin HYPER LIGHTNING LASEEEEER!! (Eraser.)❞",
+      "pt": "`Haruka@❝Haruchin HYPER RAIO LÁSEREEEE!! (Borrador.)❞"
+    },
+    {
+      "i": 1624,
+      "id": "SEEN8733:122",
+      "en": "`Nishizono@❝Rin-san, my apologies.❞",
+      "pt": "`Nishizono@❝Rin-san, peço desculpas.❞"
+    },
+    {
+      "i": 1647,
+      "id": "SEEN8733:123",
+      "en": "`Nishizono@❝A cat... I'm jealous.❞",
+      "pt": "`Nishizono@❝Um gato... Eu fico com inveja.❞"
+    },
+    {
+      "i": 1669,
+      "id": "SEEN8733:124",
+      "en": "`Nishizono@❝When you're touching a cat's paws, don't you lose track of time?❞",
+      "pt": "`Nishizono@❝Quando você toca as patas de um gato, você não perde o controle do tempo, não é?❞"
+    },
+    {
+      "i": 1693,
+      "id": "SEEN8733:125",
+      "en": "`Nishizono@❝Kamikita-san, my apologies.❞",
+      "pt": "`Nishizono@❝Kamikita-san, peço desculpas.❞"
+    },
+    {
+      "i": 1715,
+      "id": "SEEN8733:126",
+      "en": "`Nishizono@❝My apologies, excuse me.❞",
+      "pt": "`Nishizono@❝Desculpe, com licença.❞"
+    },
+    {
+      "i": 1737,
+      "id": "SEEN8733:127",
+      "en": "`Nishizono@❝If you only eat candy, you'll get fat.❞",
+      "pt": "`Nishizono@❝Se você só comer bombons, vai ficar gordo.❞"
+    },
+    {
+      "i": 1761,
+      "id": "SEEN8733:128",
+      "en": "`Nishizono@❝Kurugaya-san, I apologize... is something I won't be saying.❞",
+      "pt": "`Nishizono@❝Kurugaya-san, peço desculpas... é algo que eu não vou dizer.❞"
+    },
+    {
+      "i": 1783,
+      "id": "SEEN8733:129",
+      "en": "`Nishizono@❝Now that I really see them up close again, they're big... Uh, you're big... uh... I mean tall.❞",
+      "pt": "`Nishizono@❝Agora que realmente os vejo de perto de novo, eles são grandes... Hm, você é grande... hm... quero dizer, alto.❞"
+    },
+    {
+      "i": 1805,
+      "id": "SEEN8733:130",
+      "en": "`Nishizono@❝Having fun?❞",
+      "pt": "`Nishizono@❝Se divertindo?❞"
+    },
+    {
+      "i": 1827,
+      "id": "SEEN8733:131",
+      "en": "`Nishizono@❝I would like to not practice, but...❞",
+      "pt": "`Nishizono@❝Eu gostaria de não praticar, mas...❞"
+    },
+    {
+      "i": 1849,
+      "id": "SEEN8733:132",
+      "en": "`Nishizono@❝You don't seem like you're on the verge of dying.❞",
+      "pt": "`Nishizono@❝Você não parece estar à beira da morte.❞"
+    },
+    {
+      "i": 1873,
+      "id": "SEEN8733:133",
+      "en": "`Nishizono@❝Noumi-san, I apologize.❞",
+      "pt": "`Nishizono@❝Noumi-san, sinto muito.❞"
+    },
+    {
+      "i": 1895,
+      "id": "SEEN8733:134",
+      "en": "`Nishizono@❝For today, we're enemies.❞",
+      "pt": "`Nishizono@❝Hoje, somos inimigos.❞"
+    },
+    {
+      "i": 1917,
+      "id": "SEEN8733:135",
+      "en": "`Nishizono@❝Don't go too hard on me...❞",
+      "pt": "`Nishizono@❝Não seja tão severo comigo...❞"
+    },
+    {
+      "i": 1939,
+      "id": "SEEN8733:136",
+      "en": "`Nishizono@❝I'm more of a cat person than a dog person.❞",
+      "pt": "`Nishizono@❝Eu sou mais fã de gatos do que de cães.❞"
+    },
+    {
+      "i": 1963,
+      "id": "SEEN8733:137",
+      "en": "`Nishizono@❝Saigusa-san, I apologize... is something I won't be saying.❞",
+      "pt": "`Nishizono@❝Saigusa-san, eu peço desculpas... é algo que não vou dizer.❞"
+    },
+    {
+      "i": 1985,
+      "id": "SEEN8733:138",
+      "en": "`Nishizono@❝Well then... shall we get to it?❞",
+      "pt": "`Nishizono@❝Bem então... vamos começar?❞"
+    },
+    {
+      "i": 2007,
+      "id": "SEEN8733:139",
+      "en": "`Nishizono@❝I figured I'd need not hold back, so here I am.❞",
+      "pt": "`Nishizono@❝Achei que precisaria não me segurar, então aqui estou.❞"
+    },
+    {
+      "i": 2029,
+      "id": "SEEN8733:140",
+      "en": "`Nishizono@❝I don't understand what you mean by... your... stuff...❞",
+      "pt": "`Nishizono@❝Não entendo o que você quer dizer com... sua... coisa...❞"
+    },
+    {
+      "i": 2051,
+      "id": "SEEN8733:141",
+      "en": "`Nishizono@❝When I'm looking at you, I... No, never mind.❞",
+      "pt": "`Nishizono@❝Quando eu olho para você, eu... Não, deixa pra lá.❞"
+    },
+    {
+      "i": 2075,
+      "id": "SEEN8733:142",
+      "en": "`Nishizono@❝Naoe-san, I apologize.❞",
+      "pt": "`Nishizono@❝Naoe-san, peço desculpas.❞"
+    },
+    {
+      "i": 2097,
+      "id": "SEEN8733:143",
+      "en": "`Nishizono@❝I may be incompetent, but I leave myself in your care... No, that's not it...❞",
+      "pt": "`Nishizono@❝Posso ser incompetente, mas eu me coloco sob sua responsabilidade... Não, não é isso...❞"
+    },
+    {
+      "i": 2119,
+      "id": "SEEN8733:144",
+      "en": "`Nishizono@❝If you don't pay attention, you're going to get in trouble.❞",
+      "pt": "`Nishizono@❝Se você não prestar atenção, vai ter problemas.❞"
+    },
+    {
+      "i": 2143,
+      "id": "SEEN8733:145",
+      "en": "`Nishizono@❝Inohara-san, I apologize... is something I won't be saying.❞",
+      "pt": "`Nishizono@❝Inohara-san, peço desculpas... é algo que eu não vou dizer.❞"
+    },
+    {
+      "i": 2165,
+      "id": "SEEN8733:146",
+      "en": "`Nishizono@❝Honestly... I'm a little nervous.❞",
+      "pt": "`Nishizono@❝Sinceramente... estou um pouco nervoso.❞"
+    },
+    {
+      "i": 2187,
+      "id": "SEEN8733:147",
+      "en": "`Nishizono@❝Having fun?❞",
+      "pt": "`Nishizono@❝Tá se divertindo?❞"
+    },
+    {
+      "i": 2209,
+      "id": "SEEN8733:148",
+      "en": "`Nishizono@❝Even though you only eat cutlets and ignore the vegetables... That body... That's unfair.❞",
+      "pt": "`Nishizono@❝Mesmo que você só coma bifes e ignore as verduras... Aquele corpo... Isso é injusto.❞"
+    },
+    {
+      "i": 2233,
+      "id": "SEEN8733:149",
+      "en": "`Nishizono@❝Miyazawa-san, I apologize... is something I won't be saying.❞",
+      "pt": "`Nishizono@❝Miyazawa-san, me desculpe... é algo que não vou dizer.❞"
+    },
+    {
+      "i": 2256,
+      "id": "SEEN8733:150",
+      "en": "`Nishizono@❝Let's fight! ...is what I want to say when I see that outfit.❞",
+      "pt": "`Nishizono@❝Vamos lutar!... É o que eu quero dizer quando vejo aquele traje.❞"
+    },
+    {
+      "i": 2279,
+      "id": "SEEN8733:151",
+      "en": "`Nishizono@❝Having fun?❞",
+      "pt": "`Nishizono@❝Estou me divertindo?❞"
+    },
+    {
+      "i": 2301,
+      "id": "SEEN8733:152",
+      "en": "`Nishizono@❝If your hair always stands up, it'll be unruly in the future.❞",
+      "pt": "`Nishizono@❝Se o seu cabelo sempre fica em pé, no futuro vai ficar desarrumado.❞"
+    },
+    {
+      "i": 2326,
+      "id": "SEEN8733:153",
+      "en": "`Nishizono@❝Kyousuke-san, I apologize... is something I won't be saying.❞",
+      "pt": "`Nishizono@❝Kyousuke-san, peço desculpas... é algo que não vou dizer.❞"
+    },
+    {
+      "i": 2350,
+      "id": "SEEN8733:154",
+      "en": "`Nishizono@❝This is what you suggested. I can't say I'm unhappy with it.❞",
+      "pt": "`Nishizono@❝É isso que você sugeriu. Não posso dizer que não estou satisfeita com isso.❞"
+    },
+    {
+      "i": 2373,
+      "id": "SEEN8733:155",
+      "en": "`Nishizono@❝Having fun?❞",
+      "pt": "`Nishizono@❝Está se divertindo?❞"
+    },
+    {
+      "i": 2395,
+      "id": "SEEN8733:156",
+      "en": "`Nishizono@❝You don't seem like you're on the verge of dying.❞",
+      "pt": "`Nishizono@❝Você não parece estar à beira da morte.❞"
+    },
+    {
+      "i": 2419,
+      "id": "SEEN8733:157",
+      "en": "`Nishizono@❝I don't know you, but shall we go on?❞",
+      "pt": "`Nishizono@❝Eu não te conheço, mas vamos continuar?❞"
+    },
+    {
+      "i": 2446,
+      "id": "SEEN8733:158",
+      "en": "`Nishizono@❝I don't want to be last place.❞",
+      "pt": "`Nishizono@❝Eu não quero ser o último lugar.❞"
+    },
+    {
+      "i": 2471,
+      "id": "SEEN8733:159",
+      "en": "`Nishizono@❝There are times when a girl's just gotta do something, right?❞",
+      "pt": "`Nishizono@❝Há momentos em que uma garota simplesmente precisa fazer alguma coisa, não é?❞"
+    },
+    {
+      "i": 2493,
+      "id": "SEEN8733:160",
+      "en": "`Nishizono@❝Today, it's my turn to mount the assault. ❛Mount❜ and ❛assault❜... that has a pleasant ring.❞",
+      "pt": "`Nishizono@❝Hoje é a minha vez de dar o ataque. ❛Montar❜ e ❛ataque❜... isso soa agradável.❞"
+    },
+    {
+      "i": 2512,
+      "id": "SEEN8733:161",
+      "en": "`Masato@❝Sorry about this, Rin. It's go time.❞",
+      "pt": "`Masato@❝Desculpa por isso, Rin. É hora de partir.❞"
+    },
+    {
+      "i": 2524,
+      "id": "SEEN8733:162",
+      "en": "`Masato@❝I can probably keep 10% of my Muscle in reserve...❞",
+      "pt": "`Masato@❝Provavelmente consigo manter 10% do meu músculo reservado...❞"
+    },
+    {
+      "i": 2536,
+      "id": "SEEN8733:163",
+      "en": "`Masato@❝Rin, I want you to savor my strength.❞",
+      "pt": "`Masato@❝Rin, quero que você aprecie a minha força.❞"
+    },
+    {
+      "i": 2550,
+      "id": "SEEN8733:164",
+      "en": "`Masato@❝Sorry about this, Komari. Let's do this.❞",
+      "pt": "`Masato@❝Desculpa por isso, Komari. Vamos lá.❞"
+    },
+    {
+      "i": 2562,
+      "id": "SEEN8733:165",
+      "en": "`Masato@❝I can probably keep 50% of my Muscle in reserve...❞",
+      "pt": "`Masato@❝Provavelmente consigo manter 50% dos meus músculos reservados...❞"
+    },
+    {
+      "i": 2574,
+      "id": "SEEN8733:166",
+      "en": "`Masato@❝Having to go up against me... I really pity you.❞",
+      "pt": "`Masato@❝Ter que enfrentar a mim... Eu realmente sinto pena de você.❞"
+    },
+    {
+      "i": 2588,
+      "id": "SEEN8733:167",
+      "en": "`Masato@❝Sorry about this, Kurugaya. Fight time.❞",
+      "pt": "`Masato@❝Desculpa por isso, Kurugaya. Hora da luta.❞"
+    },
+    {
+      "i": 2600,
+      "id": "SEEN8733:168",
+      "en": "`Masato@❝I can probably keep 0% of my Muscle in reserve...❞",
+      "pt": "`Masato@❝Provavelmente consigo manter 0% do meu músculo reservado...❞"
+    },
+    {
+      "i": 2612,
+      "id": "SEEN8733:169",
+      "en": "`Masato@❝I'll sink you clear to Brazil!❞",
+      "pt": "`Masato@❝Eu vou afundar você até o fundo do Brasil!❞"
+    },
+    {
+      "i": 2624,
+      "id": "SEEN8733:170",
+      "en": "`Masato@❝Having to go up against me... I really pity you.❞",
+      "pt": "`Masato@❝Tendo que enfrentar-me... Eu realmente sinto pena de você.❞"
+    },
+    {
+      "i": 2638,
+      "id": "SEEN8733:171",
+      "en": "`Masato@❝Sorry about this, Little Kud. Let's do this.❞",
+      "pt": "`Masato@❝Desculpa por isso, Little Kud. Vamos lá.❞"
+    },
+    {
+      "i": 2650,
+      "id": "SEEN8733:172",
+      "en": "`Masato@❝I can probably keep 40% of my Muscle in reserve...❞",
+      "pt": "`Masato@❝Provavelmente consigo manter 40% dos meus músculos reservados...❞"
+    },
+    {
+      "i": 2662,
+      "id": "SEEN8733:173",
+      "en": "`Masato@❝Having to go up against me... I really pity you.❞",
+      "pt": "`Masato@❝Tendo que enfrentar eu... Eu realmente sinto pena de você.❞"
+    },
+    {
+      "i": 2676,
+      "id": "SEEN8733:174",
+      "en": "`Masato@❝Sorry about this, Saigusa. Let's fight.❞",
+      "pt": "`Masato@❝Desculpe por isso, Saigusa. Vamos lutar.❞"
+    },
+    {
+      "i": 2688,
+      "id": "SEEN8733:175",
+      "en": "`Masato@❝I can probably keep 30% of my Muscle in reserve...❞",
+      "pt": "`Masato@❝Provavelmente consigo manter 30% dos meus músculos reservados...❞"
+    },
+    {
+      "i": 2700,
+      "id": "SEEN8733:176",
+      "en": "`Masato@❝Having to go up against me... I really pity you.❞",
+      "pt": "`Masato@❝Tendo que enfrentar eu... Eu realmente sinto pena de você.❞"
+    },
+    {
+      "i": 2714,
+      "id": "SEEN8733:177",
+      "en": "`Masato@❝Let's go, Nishizono!❞",
+      "pt": "`Masato@❝Vamos lá, Nishizono!❞"
+    },
+    {
+      "i": 2726,
+      "id": "SEEN8733:178",
+      "en": "`Masato@❝I can probably keep 60% of my Muscle in reserve...❞",
+      "pt": "`Masato@❝Provavelmente consigo manter 60% dos meus músculos reservados...❞"
+    },
+    {
+      "i": 2738,
+      "id": "SEEN8733:179",
+      "en": "`Masato@❝Having to go up against me... I really pity you.❞",
+      "pt": "`Masato@❝Ter que enfrentar eu... Eu realmente sinto pena de você.❞"
+    },
+    {
+      "i": 2751,
+      "id": "SEEN8733:180",
+      "en": "`Masato@❝Use whatever you want, I don't care.❞",
+      "pt": "`Masato@❝Use o que quiser, não me importo.❞"
+    },
+    {
+      "i": 2766,
+      "id": "SEEN8733:181",
+      "en": "`Masato@❝It's go time, Riki!❞",
+      "pt": "`Masato@❝É hora de jogar, Riki!❞"
+    },
+    {
+      "i": 2778,
+      "id": "SEEN8733:182",
+      "en": "`Masato@❝Sorry, Riki. I'm only going to sympathize with you this time.❞",
+      "pt": "`Masato@❝Desculpa, Riki. Dessa vez só vou simpatizar com você.❞"
+    },
+    {
+      "i": 2792,
+      "id": "SEEN8733:183",
+      "en": "`Masato@❝It's go time, Kengo!❞",
+      "pt": "`Masato@❝É hora de ir, Kengo!❞"
+    },
+    {
+      "i": 2804,
+      "id": "SEEN8733:184",
+      "en": "`Masato@❝I've come all this way, Kengo.❞",
+      "pt": "`Masato@❝Eu vim até aqui, Kengo.❞"
+    },
+    {
+      "i": 2816,
+      "id": "SEEN8733:185",
+      "en": "`Masato@❝Well now... Meeting at a time like this... Kengo, it must be fate.❞",
+      "pt": "`Masato@❝Bem agora... Encontrar-se num momento como este... Kengo, deve ser destino.❞"
+    },
+    {
+      "i": 2828,
+      "id": "SEEN8733:186",
+      "en": "`Masato@❝Haha! I can't stop THE RUSH!!!!❞",
+      "pt": "`Masato@❝Haha! Não consigo parar O IMPULSO!!!!❞"
+    },
+    {
+      "i": 2842,
+      "id": "SEEN8733:187",
+      "en": "`Masato@❝Let's go, Kyousuke!❞",
+      "pt": "`Masato@❝Vamos, Kyousuke!❞"
+    },
+    {
+      "i": 2854,
+      "id": "SEEN8733:188",
+      "en": "`Masato@❝Sorry, Kyousuke. I'm only going to sympathize with you this time.❞",
+      "pt": "`Masato@❝Desculpe, Kyousuke. Dessa vez só vou simpatizar com você.❞"
+    },
+    {
+      "i": 2866,
+      "id": "SEEN8733:189",
+      "en": "`Masato@❝I found you, mask bastard. Know my strength!❞",
+      "pt": "`Masato@❝Eu te encontrei, seu idiota de máscara. Conhece minha força!❞"
+    },
+    {
+      "i": 2877,
+      "id": "SEEN8733:190",
+      "en": "`Masato@❝Sorry, but I ain't gonna play in a place like this.❞",
+      "pt": "`Masato@❝Desculpe, mas eu não vou jogar em um lugar desses.❞"
+    },
+    {
+      "i": 2921,
+      "id": "SEEN8733:191",
+      "en": "`Kengo@❝Let's fight, Rin.❞",
+      "pt": "`Kengo@❝Vamos lutar, Rin.❞"
+    },
+    {
+      "i": 2961,
+      "id": "SEEN8733:192",
+      "en": "`Kengo@❝Sorry, Rin.❞",
+      "pt": "`Kengo@❝Desculpe, Rin.❞"
+    },
+    {
+      "i": 3001,
+      "id": "SEEN8733:193",
+      "en": "`Kengo@❝You'll have to let me pass, Rin.❞",
+      "pt": "`Kengo@❝Você vai ter que deixar eu passar, Rin.❞"
+    },
+    {
+      "i": 3041,
+      "id": "SEEN8733:194",
+      "en": "`Kengo@❝I never thought I'd have to fight against you, of all people.❞",
+      "pt": "`Kengo@❝Eu nunca pensei que teria que lutar contra você, de todas as pessoas.❞"
+    },
+    {
+      "i": 3083,
+      "id": "SEEN8733:195",
+      "en": "`Kengo@❝Let's fight, Kamikita.❞",
+      "pt": "`Kengo@❝Vamos lutar, Kamikita.❞"
+    },
+    {
+      "i": 3123,
+      "id": "SEEN8733:196",
+      "en": "`Kengo@❝Sorry, but will you be my opponent?❞",
+      "pt": "`Kengo@❝Desculpe, mas você vai ser meu adversário?❞"
+    },
+    {
+      "i": 3163,
+      "id": "SEEN8733:197",
+      "en": "`Kengo@❝Didn't you know? It's forbidden to bring sweets to school.❞",
+      "pt": "`Kengo@❝Você não sabia? É proibido levar doces para a escola.❞"
+    },
+    {
+      "i": 3203,
+      "id": "SEEN8733:198",
+      "en": "`Kengo@❝It feels like I'm bullying weaklings, but it can't be helped.❞",
+      "pt": "`Kengo@❝É como se eu estivesse intimidando fracos, mas não há muito que se possa fazer.❞"
+    },
+    {
+      "i": 3245,
+      "id": "SEEN8733:199",
+      "en": "`Kengo@❝Let's fight, Kurugaya.❞",
+      "pt": "`Kengo@❝Vamos lutar, Kurugaya.❞"
+    },
+    {
+      "i": 3258,
+      "id": "SEEN8733:200",
+      "en": "`Kengo@❝Little Busters PUUNCH!❞",
+      "pt": "`Kengo@❝Little Busters PUXOU!❞"
+    },
+    {
+      "i": 3272,
+      "id": "SEEN8733:201",
+      "en": "`Kengo@❝Little Busters KIIICK!❞",
+      "pt": "`Kengo@❝Little Busters PUMBA!❞"
+    },
+    {
+      "i": 3315,
+      "id": "SEEN8733:202",
+      "en": "`Kengo@❝Let's fight, Noumi.❞",
+      "pt": "`Kengo@❝Vamos lutar, Noumi.❞"
+    },
+    {
+      "i": 3355,
+      "id": "SEEN8733:203",
+      "en": "`Kengo@❝My bad, Noumi.❞",
+      "pt": "`Kengo@❝Desculpa, Noumi.❞"
+    },
+    {
+      "i": 3395,
+      "id": "SEEN8733:204",
+      "en": "`Kengo@❝Sorry, Noumi.❞",
+      "pt": "`Kengo@❝Desculpe, Noumi.❞"
+    },
+    {
+      "i": 3435,
+      "id": "SEEN8733:205",
+      "en": "`Kengo@❝I'm very sorry, Noumi.❞",
+      "pt": "`Kengo@❝Sinto muito, Noumi.❞"
+    },
+    {
+      "i": 3475,
+      "id": "SEEN8733:206",
+      "en": "`Kengo@❝Don't cause trouble, Noumi.❞",
+      "pt": "`Kengo@❝Não cause problemas, Noumi.❞"
+    },
+    {
+      "i": 3515,
+      "id": "SEEN8733:207",
+      "en": "`Kengo@❝It feels like I'm bullying weaklings, but it can't be helped.❞",
+      "pt": "`Kengo@❝Parece que estou intimidando fracos, mas não há como evitar.❞"
+    },
+    {
+      "i": 3557,
+      "id": "SEEN8733:208",
+      "en": "`Kengo@❝Let's fight, Saigusa.❞",
+      "pt": "`Kengo@❝Vamos lutar, Saigusa.❞"
+    },
+    {
+      "i": 3597,
+      "id": "SEEN8733:209",
+      "en": "`Kengo@❝Sorry, Saigusa.❞",
+      "pt": "`Kengo@❝Desculpe, Saigusa.❞"
+    },
+    {
+      "i": 3637,
+      "id": "SEEN8733:210",
+      "en": "`Kengo@❝You've gone too far with your pranks, Saigusa.❞",
+      "pt": "`Kengo@❝Você já foi longe demais com suas travessuras, Saigusa.❞"
+    },
+    {
+      "i": 3650,
+      "id": "SEEN8733:211",
+      "en": "`Kengo@❝Let's play, Saigusa.❞",
+      "pt": "`Kengo@❝Vamos jogar, Saigusa.❞"
+    },
+    {
+      "i": 3693,
+      "id": "SEEN8733:212",
+      "en": "`Kengo@❝Let's fight, Nishizono.❞",
+      "pt": "`Kengo@❝Vamos lutar, Nishizono.❞"
+    },
+    {
+      "i": 3733,
+      "id": "SEEN8733:213",
+      "en": "`Kengo@❝Sorry, Nishizono.❞",
+      "pt": "`Kengo@❝Desculpe, Nishizono.❞"
+    },
+    {
+      "i": 3746,
+      "id": "SEEN8733:214",
+      "en": "`Kengo@❝Remarkably, it appears to shape out to be a good fight.❞",
+      "pt": "`Kengo@❝Notavelmente, parece que vai ser uma boa luta.❞"
+    },
+    {
+      "i": 3788,
+      "id": "SEEN8733:215",
+      "en": "`Kengo@❝Whatever the weapon, I will be victorious.❞",
+      "pt": "`Kengo@❝Seja qual for a arma, eu sairei vitorioso.❞"
+    },
+    {
+      "i": 3831,
+      "id": "SEEN8733:216",
+      "en": "`Kengo@❝Let's fight, Riki.❞",
+      "pt": "`Kengo@❝Vamos lutar, Riki.❞"
+    },
+    {
+      "i": 3871,
+      "id": "SEEN8733:217",
+      "en": "`Kengo@❝Sorry... I'll have to show you the difference in our strength.❞",
+      "pt": "`Kengo@❝Desculpe... vou ter que mostrar a diferença da nossa força para você.❞"
+    },
+    {
+      "i": 3911,
+      "id": "SEEN8733:218",
+      "en": "`Kengo@❝Have you gotten a little stronger?❞",
+      "pt": "`Kengo@❝Você ficou um pouco mais forte?❞"
+    },
+    {
+      "i": 3951,
+      "id": "SEEN8733:219",
+      "en": "`Kengo@❝Every once in a while, it's good to have this kind of opponent.❞",
+      "pt": "`Kengo@❝De vez em quando, é bom ter esse tipo de adversário.❞"
+    },
+    {
+      "i": 3964,
+      "id": "SEEN8733:220",
+      "en": "`Kengo@❝Haaa ha ha ha! Let's fight, Riki!❞",
+      "pt": "`Kengo@❝Haaa ha ha ha! Vamos lutar, Riki!❞"
+    },
+    {
+      "i": 4007,
+      "id": "SEEN8733:221",
+      "en": "`Kengo@❝Let's go, Masato.❞",
+      "pt": "`Kengo@❝Vamos, Masato.❞"
+    },
+    {
+      "i": 4047,
+      "id": "SEEN8733:222",
+      "en": "`Kengo@❝Well... shall we finish this, Masato?❞",
+      "pt": "`Kengo@❝Bem... vamos terminar isso, Masato?❞"
+    },
+    {
+      "i": 4087,
+      "id": "SEEN8733:223",
+      "en": "`Kengo@❝Nothing is eternal. Let's go, Masato.❞",
+      "pt": "`Kengo@❝Nada é eterno. Vamos lá, Masato.❞"
+    },
+    {
+      "i": 4127,
+      "id": "SEEN8733:224",
+      "en": "`Kengo@❝Hey, you Muscle over there, you're in the way! Move.❞",
+      "pt": "`Kengo@❝Ei, você musculoso ali, tá te prendendo o caminho! Mexa-se.❞"
+    },
+    {
+      "i": 4140,
+      "id": "SEEN8733:225",
+      "en": "`Kengo@❝Haaa ha ha ha! Let's fight, Masato!❞",
+      "pt": "`Kengo@❝Haaa ha ha ha! Vamos lutar, Masato!❞"
+    },
+    {
+      "i": 4183,
+      "id": "SEEN8733:226",
+      "en": "`Kengo@❝Let's fight, Kyousuke!❞",
+      "pt": "`Kengo@❝Vamos lutar, Kyousuke!❞"
+    },
+    {
+      "i": 4223,
+      "id": "SEEN8733:227",
+      "en": "`Kengo@❝Without defeating you, I can't move up, can I?❞",
+      "pt": "`Kengo@❝Sem derrotar você, não posso avançar, certo?❞"
+    },
+    {
+      "i": 4263,
+      "id": "SEEN8733:228",
+      "en": "`Kengo@❝I've been waiting for this.❞",
+      "pt": "`Kengo@❝Eu estava esperando por isso.❞"
+    },
+    {
+      "i": 4303,
+      "id": "SEEN8733:229",
+      "en": "`Kengo@❝I will be victorious.❞",
+      "pt": "`Kengo@❝Eu sairei vitorioso.❞"
+    },
+    {
+      "i": 4344,
+      "id": "SEEN8733:230",
+      "en": "`Kengo@❝I'd be the same even if I had my right arm tied behind my back.❞",
+      "pt": "`Kengo@❝Eu seria o mesmo mesmo que tivesse meu braço direito amarrado atrás das costas.❞"
+    },
+    {
+      "i": 4358,
+      "id": "SEEN8733:231",
+      "en": "`Kengo@❝Haaa ha ha ha! Let's fight, Kyousuke!❞",
+      "pt": "`Kengo@❝Haaa ha ha ha! Vamos lutar, Kyousuke!❞"
+    },
+    {
+      "i": 4399,
+      "id": "SEEN8733:232",
+      "en": "`Kengo@❝I won't tolerate any more violence.❞",
+      "pt": "`Kengo@❝Eu não tolerarei mais violência.❞"
+    },
+    {
+      "i": 4430,
+      "id": "SEEN8733:233",
+      "en": "`Kengo@❝I request a battle.❞",
+      "pt": "`Kengo@❝Eu peço uma batalha.❞"
+    },
+    {
+      "i": 4446,
+      "id": "SEEN8733:234",
+      "en": "`Kengo@❝Little Busters, assemble here!❞",
+      "pt": "`Kengo@❝Little Busters, reúnam-se aqui!❞"
+    },
+    {
+      "i": 4460,
+      "id": "SEEN8733:235",
+      "en": "`Kengo@❝The cat on my back is screaming... MEOOOOOOOOW!!!!!❞",
+      "pt": "`Kengo@❝O gato nas minhas costas está gritando... MEOOOOOOOOOOW!!!!!❞"
+    },
+    {
+      "i": 4477,
+      "id": "SEEN8733:236",
+      "en": "`Kyousuke@❝Rin, let's fight.❞",
+      "pt": "`Kyousuke@❝Rin, vamos lutar.❞"
+    },
+    {
+      "i": 4489,
+      "id": "SEEN8733:237",
+      "en": "`Kyousuke@❝Is this also fate...?❞",
+      "pt": "`Kyousuke@❝Is isso também destino...?❞"
+    },
+    {
+      "i": 4501,
+      "id": "SEEN8733:238",
+      "en": "`Kyousuke@❝This isn't a sibling tiff... this is the real thing?❞",
+      "pt": "`Kyousuke@❝Isso não é uma briga de irmãos... isso é sério mesmo?❞"
+    },
+    {
+      "i": 4513,
+      "id": "SEEN8733:239",
+      "en": "`Kyousuke@❝I'll make you proud of your strong big brother.❞",
+      "pt": "`Kyousuke@❝Eu vou deixar você orgulhosa do seu irmão mais forte e grandioso.❞"
+    },
+    {
+      "i": 4525,
+      "id": "SEEN8733:240",
+      "en": "`Kyousuke@❝Hey, Princess, you can't pass.❞",
+      "pt": "`Kyousuke@❝Ei, Princesa, você não pode passar.❞"
+    },
+    {
+      "i": 4539,
+      "id": "SEEN8733:241",
+      "en": "`Kyousuke@❝Hey, Komari, let's fight.❞",
+      "pt": "`Kyousuke@❝Ei, Komari, vamos lutar.❞"
+    },
+    {
+      "i": 4551,
+      "id": "SEEN8733:242",
+      "en": "`Kyousuke@❝Pick a good weapon and put up a good fight.❞",
+      "pt": "`Kyousuke@❝Escolha uma boa arma e lute com força.❞"
+    },
+    {
+      "i": 4563,
+      "id": "SEEN8733:243",
+      "en": "`Kyousuke@❝Haha, you're running out of time!❞",
+      "pt": "`Kyousuke@❝Haha, você está ficando sem tempo!❞"
+    },
+    {
+      "i": 4575,
+      "id": "SEEN8733:244",
+      "en": "`Kyousuke@❝Sorry, but I won't let you pass unscathed.❞",
+      "pt": "`Kyousuke@❝Desculpe, mas eu não vou deixar você passar ileso.❞"
+    },
+    {
+      "i": 4587,
+      "id": "SEEN8733:245",
+      "en": "`Kyousuke@❝Quite the unlucky one...❞",
+      "pt": "`Kyousuke@❝Que azarado mesmo...❞"
+    },
+    {
+      "i": 4601,
+      "id": "SEEN8733:246",
+      "en": "`Kyousuke@❝Kurugaya, let's fight!❞",
+      "pt": "`Kyousuke@❝Kurugaya, vamos lutar!❞"
+    },
+    {
+      "i": 4613,
+      "id": "SEEN8733:247",
+      "en": "`Kyousuke@❝We're going to put that potential of yours to the test.❞",
+      "pt": "`Kyousuke@❝Vamos colocar esse potencial seu à prova.❞"
+    },
+    {
+      "i": 4625,
+      "id": "SEEN8733:248",
+      "en": "`Kyousuke@❝Let's see how we'll fare.❞",
+      "pt": "`Kyousuke@❝Vamos ver como vamos dar conta.❞"
+    },
+    {
+      "i": 4637,
+      "id": "SEEN8733:249",
+      "en": "`Kyousuke@❝I don't have time to be dealing with girls.❞",
+      "pt": "`Kyousuke@❝Não tenho tempo para lidar com garotas.❞"
+    },
+    {
+      "i": 4649,
+      "id": "SEEN8733:250",
+      "en": "`Kyousuke@❝To tell the truth, I'm pretty scared...❞",
+      "pt": "`Kyousuke@❝Para falar a verdade, estou meio com medo...❞"
+    },
+    {
+      "i": 4663,
+      "id": "SEEN8733:251",
+      "en": "`Kyousuke@❝Noumi, let's fight.❞",
+      "pt": "`Kyousuke@❝Noumi, vamos lutar.❞"
+    },
+    {
+      "i": 4675,
+      "id": "SEEN8733:252",
+      "en": "`Kyousuke@❝I'll put your popularity to rest right here and now!❞",
+      "pt": "`Kyousuke@❝Vou apagar sua popularidade aqui e agora mesmo!❞"
+    },
+    {
+      "i": 4687,
+      "id": "SEEN8733:253",
+      "en": "`Kyousuke@❝I'll send you to the underworld... Fuaaaaahahaha!❞",
+      "pt": "`Kyousuke@❝Eu vou te mandar para o submundo... Fuaaaaahahaha!❞"
+    },
+    {
+      "i": 4699,
+      "id": "SEEN8733:254",
+      "en": "`Kyousuke@❝I don't have time for unexpected delays like you...❞",
+      "pt": "`Kyousuke@❝Não tenho tempo para atrasos inesperados como você...❞"
+    },
+    {
+      "i": 4711,
+      "id": "SEEN8733:255",
+      "en": "`Kyousuke@❝Quite the unlucky one...❞",
+      "pt": "`Kyousuke@❝Que azarado mesmo...❞"
+    },
+    {
+      "i": 4725,
+      "id": "SEEN8733:256",
+      "en": "`Kyousuke@❝Saigusa, let's fight.❞",
+      "pt": "`Kyousuke@❝Saigusa, vamos lutar.❞"
+    },
+    {
+      "i": 4737,
+      "id": "SEEN8733:257",
+      "en": "`Kyousuke@❝I'll show you the same respect as any other playmate.❞",
+      "pt": "`Kyousuke@❝Eu vou te tratar com o mesmo respeito que qualquer outro colega de jogo.❞"
+    },
+    {
+      "i": 4749,
+      "id": "SEEN8733:258",
+      "en": "`Kyousuke@❝I'll send you to the underworld... Fuaaaaahahaha!❞",
+      "pt": "`Kyousuke@❝Vou mandar você para o submundo... Fuaaaaahahaha!❞"
+    },
+    {
+      "i": 4761,
+      "id": "SEEN8733:259",
+      "en": "`Kyousuke@❝I don't have time for unexpected delays like you...❞",
+      "pt": "`Kyousuke@❝Eu não tenho tempo para atrasos inesperados como você...❞"
+    },
+    {
+      "i": 4775,
+      "id": "SEEN8733:260",
+      "en": "`Kyousuke@❝Nishizono, let's fight.❞",
+      "pt": "`Kyousuke@❝Nishizono, vamos lutar.❞"
+    },
+    {
+      "i": 4788,
+      "id": "SEEN8733:261",
+      "en": "`Kyousuke@❝Whatever kinda cyber-weapons you got, I'll take you on.❞",
+      "pt": "`Kyousuke@❝Seja qual for o tipo de armas cibernéticas que você tenha, eu vou enfrentá-lo.❞"
+    },
+    {
+      "i": 4802,
+      "id": "SEEN8733:262",
+      "en": "`Kyousuke@❝I'll blow you and your parasol away.❞",
+      "pt": "`Kyousuke@❝Vou explodir você e seu guarda-sol.❞"
+    },
+    {
+      "i": 4816,
+      "id": "SEEN8733:263",
+      "en": "`Kyousuke@❝I'll blow only your parasol away.❞",
+      "pt": "`Kyousuke@❝Vou soprar só o seu guarda-sol para longe.❞"
+    },
+    {
+      "i": 4830,
+      "id": "SEEN8733:264",
+      "en": "`Kyousuke@❝I'll blow away everything but your parasol!❞",
+      "pt": "`Kyousuke@❝Vou explodir tudo menos o seu guarda-sol!❞"
+    },
+    {
+      "i": 4844,
+      "id": "SEEN8733:265",
+      "en": "`Kyousuke@❝You'll have to say goodbye to your parasol.❞",
+      "pt": "`Kyousuke@❝Você terá que se despedir do seu guarda-sol.❞"
+    },
+    {
+      "i": 4858,
+      "id": "SEEN8733:266",
+      "en": "`Kyousuke@❝I don't have time to play around with any parasol-using little girls!❞",
+      "pt": "`Kyousuke@❝Não tenho tempo para brincar com meninas que usam guarda-chuvas!❞"
+    },
+    {
+      "i": 4873,
+      "id": "SEEN8733:267",
+      "en": "`Kyousuke@❝Riki, let's fight!❞",
+      "pt": "`Kyousuke@❝Riki, vamos lutar!❞"
+    },
+    {
+      "i": 4885,
+      "id": "SEEN8733:268",
+      "en": "`Kyousuke@❝It won't hurt a bit, don't worry.❞",
+      "pt": "`Kyousuke@❝Não vai doer nem um pouco, não se preocupe.❞"
+    },
+    {
+      "i": 4897,
+      "id": "SEEN8733:269",
+      "en": "`Kyousuke@❝Don't worry. Trust me.❞",
+      "pt": "`Kyousuke@❝Não se preocupe. Confie em mim.❞"
+    },
+    {
+      "i": 4909,
+      "id": "SEEN8733:270",
+      "en": "`Kyousuke@❝Don't be that scared. It'll all be over soon.❞",
+      "pt": "`Kyousuke@❝Não tenha tanto medo. Tudo vai acabar logo.❞"
+    },
+    {
+      "i": 4921,
+      "id": "SEEN8733:271",
+      "en": "`Kyousuke@❝Just give me a moment of your time. That'd be ok, right?❞",
+      "pt": "`Kyousuke@❝Dá-me só um momento do seu tempo. Isso ficaria bem, né?❞"
+    },
+    {
+      "i": 4935,
+      "id": "SEEN8733:272",
+      "en": "`Kyousuke@❝Masato, let's fight.❞",
+      "pt": "`Kyousuke@❝Masato, vamos lutar.❞"
+    },
+    {
+      "i": 4947,
+      "id": "SEEN8733:273",
+      "en": "`Kyousuke@❝Hey, you Muscle over there, you're going down.❞",
+      "pt": "`Kyousuke@❝Ei, você, Muscle ali, você vai cair.❞"
+    },
+    {
+      "i": 4959,
+      "id": "SEEN8733:274",
+      "en": "`Kyousuke@❝Hey, Muscle! Let's fight.❞",
+      "pt": "`Kyousuke@❝Ei, Muscle! Vamos lutar.❞"
+    },
+    {
+      "i": 4971,
+      "id": "SEEN8733:275",
+      "en": "`Kyousuke@❝Hey, you Muscle! You ain't gonna pass.❞",
+      "pt": "`Kyousuke@❝Ei, você Muscle! Você não vai passar.❞"
+    },
+    {
+      "i": 4983,
+      "id": "SEEN8733:276",
+      "en": "`Kyousuke@❝Hey, you Muscle! Yah, I'm talkin' to you!❞",
+      "pt": "`Kyousuke@❝Ei, você Musculoso! Ah, eu tô falando com você!❞"
+    },
+    {
+      "i": 4995,
+      "id": "SEEN8733:277",
+      "en": "`Kyousuke@❝Hey, Muscles! Stop right there.❞",
+      "pt": "`Kyousuke@❝Ei, Muscle! Pare aí mesmo.❞"
+    },
+    {
+      "i": 5007,
+      "id": "SEEN8733:278",
+      "en": "`Kyousuke@❝Muscle this, muscle that, shut the hell up!❞",
+      "pt": "`Kyousuke@❝Este músculo aí, aquele músculo, cala a boca, porra!❞"
+    },
+    {
+      "i": 5021,
+      "id": "SEEN8733:279",
+      "en": "`Kyousuke@❝Kengo, let's fight.❞",
+      "pt": "`Kyousuke@❝Kengo, vamos lutar.❞"
+    },
+    {
+      "i": 5033,
+      "id": "SEEN8733:280",
+      "en": "`Kyousuke@❝Hey, you can't run anymore.❞",
+      "pt": "`Kyousuke@❝Ei, você não pode mais correr.❞"
+    },
+    {
+      "i": 5045,
+      "id": "SEEN8733:281",
+      "en": "`Kyousuke@❝Wanna leave it to me?❞",
+      "pt": "`Kyousuke@❝Quer deixar isso pra mim?❞"
+    },
+    {
+      "i": 5058,
+      "id": "SEEN8733:282",
+      "en": "`Kyousuke@❝You're hurt, but I won't take it easy on you.❞",
+      "pt": "`Kyousuke@❝Você está machucado, mas eu não vou ser gentil com você.❞"
+    },
+    {
+      "i": 5071,
+      "id": "SEEN8733:283",
+      "en": "`Kyousuke@❝Hey, you Superman! Let's fight!❞",
+      "pt": "`Kyousuke@❝Ei, você Super-Homem! Vamos lutar!❞"
+    },
+    {
+      "i": 5083,
+      "id": "SEEN8733:284",
+      "en": "`Kyousuke@❝Hey, you Superman, hold it!❞",
+      "pt": "`Kyousuke@❝Ei, você Super-Homem, segura isso!❞"
+    },
+    {
+      "i": 5094,
+      "id": "SEEN8733:285",
+      "en": "`Kyousuke@❝Sorry.❞",
+      "pt": "`Kyousuke@❝Desculpe.❞"
+    },
+    {
+      "i": 5110,
+      "id": "SEEN8733:286",
+      "en": "`Mask the Saito@❝Harya hore umau.❞",
+      "pt": "`Mask the Saito@❝Vamos lá, umau.❞"
+    },
+    {
+      "i": 5122,
+      "id": "SEEN8733:287",
+      "en": "`Mask the Saito@❝I'll throw you in the pot, one by one, umau.❞",
+      "pt": "`Mask the Saito@❝Vou jogar vocês no caldeirão, um por um, umau.❞"
+    },
+    {
+      "i": 5134,
+      "id": "SEEN8733:288",
+      "en": "`Mask the Saito@❝You're up next, umau.❞",
+      "pt": "`Mask the Saito@❝Agora é a sua vez, umau.❞"
+    },
+    {
+      "i": 5146,
+      "id": "SEEN8733:289",
+      "en": "`Mask the Saito@❝Get lost, umau.❞",
+      "pt": "`Mask the Saito@❝Vá se foder, umau.❞"
+    },
+    {
+      "i": 5162,
+      "id": "SEEN8733:290",
+      "en": "`Rin@❝So I'm fighting Komari-chan now... What irony...❞",
+      "pt": "`Rin@❝Então agora estou lutando contra Komari-chan... Que ironia...❞"
+    },
+    {
+      "i": 5177,
+      "id": "SEEN8733:291",
+      "en": "`Rin@❝It's kinda freaky...❞",
+      "pt": "`Rin@❝Is meio esquisito...❞"
+    },
+    {
+      "i": 5191,
+      "id": "SEEN8733:292",
+      "en": "`Rin@❝Fighting with Riki... I guess it can't be helped... Let's do it.❞",
+      "pt": "`Rin@❝Lutando com o Riki... Acho que não há como evitar... Vamos lá.❞"
+    },
+    {
+      "i": 5205,
+      "id": "SEEN8733:293",
+      "en": "`Rin@❝You idiot... You brought this on yourself.❞",
+      "pt": "`Rin@❝Seu idiota... Você trouxe isso sozinho.❞"
+    },
+    {
+      "i": 5216,
+      "id": "SEEN8733:294",
+      "en": "`Rin@❝I'll send you to the underworld...❞",
+      "pt": "`Rin@❝Eu vou te mandar para o submundo...❞"
+    },
+    {
+      "i": 5227,
+      "id": "SEEN8733:295",
+      "en": "`Rin@❝I'll erase every trace of you...❞",
+      "pt": "`Rin@❝Vou apagar cada vestígio de você...❞"
+    },
+    {
+      "i": 5238,
+      "id": "SEEN8733:296",
+      "en": "`Rin@❝I'll turn you into space dust...❞",
+      "pt": "`Rin@❝Vou transformar você em poeira espacial...❞"
+    },
+    {
+      "i": 5249,
+      "id": "SEEN8733:297",
+      "en": "`Rin@❝Kukku... I'll make you regret this...❞",
+      "pt": "`Rin@❝Kukku... Eu vou fazer você se arrepender disso...❞"
+    },
+    {
+      "i": 5260,
+      "id": "SEEN8733:298",
+      "en": "`Rin@❝For you, there will be no tomorrow...❞",
+      "pt": "`Rin@❝Para você, não haverá amanhã...❞"
+    },
+    {
+      "i": 5271,
+      "id": "SEEN8733:299",
+      "en": "`Rin@❝Oh my, looks like someone doesn't know his place...❞",
+      "pt": "`Rin@❝Ah, meu Deus, parece que alguém não sabe onde está...❞"
+    },
+    {
+      "i": 5282,
+      "id": "SEEN8733:300",
+      "en": "`Rin@❝Just like a moth flying into the flame...❞",
+      "pt": "`Rin@❝Assim como uma mariposa voando para dentro da chama...❞"
+    },
+    {
+      "i": 5293,
+      "id": "SEEN8733:301",
+      "en": "`Rin@❝Welcome to the gallows.❞",
+      "pt": "`Rin@❝Bem-vindo ao patíbulo.❞"
+    },
+    {
+      "i": 5304,
+      "id": "SEEN8733:302",
+      "en": "`Rin@❝Go! To! HELL!!!❞",
+      "pt": "`Rin@❝Vai! Para! O INFERNO!!!❞"
+    },
+    {
+      "i": 5315,
+      "id": "SEEN8733:303",
+      "en": "`Rin@❝That's interesting...❞",
+      "pt": "`Rin@❝Isso é interessante...❞"
+    },
+    {
+      "i": 5330,
+      "id": "SEEN8733:304",
+      "en": "`Rin@❝You idiot... You brought this on yourself.❞",
+      "pt": "`Rin@❝Seu idiota... Você trouxe isso sozinho.❞"
+    },
+    {
+      "i": 5341,
+      "id": "SEEN8733:305",
+      "en": "`Rin@❝I'll send you to the underworld...❞",
+      "pt": "`Rin@❝Eu vou te mandar para o submundo...❞"
+    },
+    {
+      "i": 5352,
+      "id": "SEEN8733:306",
+      "en": "`Rin@❝I'll erase every trace of you...❞",
+      "pt": "`Rin@❝Vou apagar cada vestígio de você...❞"
+    },
+    {
+      "i": 5363,
+      "id": "SEEN8733:307",
+      "en": "`Rin@❝I'll turn you into space dust...❞",
+      "pt": "`Rin@❝Vou transformar você em poeira espacial...❞"
+    },
+    {
+      "i": 5374,
+      "id": "SEEN8733:308",
+      "en": "`Rin@❝Kukku... I'll make you regret this...❞",
+      "pt": "`Rin@❝Kukku... Eu vou fazer você se arrepender disso...❞"
+    },
+    {
+      "i": 5385,
+      "id": "SEEN8733:309",
+      "en": "`Rin@❝For you, there will be no tomorrow...❞",
+      "pt": "`Rin@❝Para você, não haverá amanhã...❞"
+    },
+    {
+      "i": 5396,
+      "id": "SEEN8733:310",
+      "en": "`Rin@❝Oh my, looks like someone doesn't know his place...❞",
+      "pt": "`Rin@❝Nossa, parece que alguém não sabe onde cabe...❞"
+    },
+    {
+      "i": 5407,
+      "id": "SEEN8733:311",
+      "en": "`Rin@❝Just like a moth flying into the flame...❞",
+      "pt": "`Rin@❝Assim como uma mariposa voando para dentro da chama...❞"
+    },
+    {
+      "i": 5418,
+      "id": "SEEN8733:312",
+      "en": "`Rin@❝Welcome to the gallows.❞",
+      "pt": "`Rin@❝Bem-vindo ao patibulo.❞"
+    },
+    {
+      "i": 5429,
+      "id": "SEEN8733:313",
+      "en": "`Rin@❝Go! To! HELL!!!❞",
+      "pt": "`Rin@❝Vai! Para! O INFERNO!!!❞"
+    },
+    {
+      "i": 5440,
+      "id": "SEEN8733:314",
+      "en": "`Rin@❝That's interesting...❞",
+      "pt": "`Rin@❝Isso é interessante...❞"
+    },
+    {
+      "i": 5455,
+      "id": "SEEN8733:315",
+      "en": "`Rin@❝You idiot... You brought this on yourself.❞",
+      "pt": "`Rin@❝Seu idiota... Você trouxe isso sobre si mesmo.❞"
+    },
+    {
+      "i": 5466,
+      "id": "SEEN8733:316",
+      "en": "`Rin@❝I'll send you to the underworld...❞",
+      "pt": "`Rin@❝Eu vou te enviar para o submundo...❞"
+    },
+    {
+      "i": 5477,
+      "id": "SEEN8733:317",
+      "en": "`Rin@❝I'll erase every trace of you...❞",
+      "pt": "`Rin@❝Vou apagar cada vestígio de você...❞"
+    },
+    {
+      "i": 5488,
+      "id": "SEEN8733:318",
+      "en": "`Rin@❝I'll turn you into space dust...❞",
+      "pt": "`Rin@❝Vou transformar você em poeira espacial...❞"
+    },
+    {
+      "i": 5499,
+      "id": "SEEN8733:319",
+      "en": "`Rin@❝Kukku... I'll make you regret this...❞",
+      "pt": "`Rin@❝Kukku... Eu vou fazer você se arrepender disso...❞"
+    },
+    {
+      "i": 5510,
+      "id": "SEEN8733:320",
+      "en": "`Rin@❝For you, there will be no tomorrow...❞",
+      "pt": "`Rin@❝Para você, não haverá amanhã...❞"
+    },
+    {
+      "i": 5521,
+      "id": "SEEN8733:321",
+      "en": "`Rin@❝Oh my, looks like someone doesn't know his place...❞",
+      "pt": "`Rin@❝Ah, meu Deus, parece que alguém não sabe onde está...❞"
+    },
+    {
+      "i": 5532,
+      "id": "SEEN8733:322",
+      "en": "`Rin@❝Just like a moth flying into the flame...❞",
+      "pt": "`Rin@❝Assim como uma mariposa voando para dentro da chama...❞"
+    },
+    {
+      "i": 5543,
+      "id": "SEEN8733:323",
+      "en": "`Rin@❝Welcome to the gallows.❞",
+      "pt": "`Rin@❝Boas-vindas ao patíbulo.❞"
+    },
+    {
+      "i": 5554,
+      "id": "SEEN8733:324",
+      "en": "`Rin@❝Go! To! HELL!!!❞",
+      "pt": "`Rin@❝Vai! Para! O INFERNO!!!❞"
+    },
+    {
+      "i": 5565,
+      "id": "SEEN8733:325",
+      "en": "`Rin@❝That's interesting...❞",
+      "pt": "`Rin@❝Isso é interessante...❞"
+    },
+    {
+      "i": 5578,
+      "id": "SEEN8733:326",
+      "en": "`Rin@❝Freaky, that guy's freaky! But I have to do this... but that's freaky!!❞",
+      "pt": "`Rin@❝Estranho, aquele cara é estranho! Mas eu tenho que fazer isso... mas isso é estranho demais!!❞"
+    },
+    {
+      "i": 5590,
+      "id": "SEEN8733:327",
+      "en": "`Rin@❝Very well.❞",
+      "pt": "`Rin@❝Muito bem.❞"
+    },
+    {
+      "i": 5601,
+      "id": "SEEN8733:328",
+      "en": "`Rin@❝I'll be your opponent.❞",
+      "pt": "`Rin@❝Eu serei seu adversário.❞"
+    },
+    {
+      "i": 5616,
+      "id": "SEEN8733:329",
+      "en": "`Komari@❝After this, let's go have some donuts～.❞",
+      "pt": "`Komari@❝Depois disso, vamos comer uns donuts~❞"
+    },
+    {
+      "i": 5629,
+      "id": "SEEN8733:330",
+      "en": "`Komari@❝After this, let's go have some chocolate～.❞",
+      "pt": "`Komari@❝Depois disso, vamos comer um pouco de chocolate!❞"
+    },
+    {
+      "i": 5640,
+      "id": "SEEN8733:331",
+      "en": "`Komari@❝They say it's faster to whistle to one's dog. I can't whistle though...❞",
+      "pt": "`Komari@❝Dizem que assobiar para o próprio cachorro é mais rápido. Mas eu não consigo assobiar...❞"
+    },
+    {
+      "i": 5654,
+      "id": "SEEN8733:332",
+      "en": "`Komari@❝I don't really understand...❞",
+      "pt": "`Komari@❝Eu não entendo muito bem...❞"
+    },
+    {
+      "i": 5668,
+      "id": "SEEN8733:333",
+      "en": "`Komari@❝Howaa, scary!❞",
+      "pt": "`Komari@❝Ah, que assustador!❞"
+    },
+    {
+      "i": 5679,
+      "id": "SEEN8733:334",
+      "en": "`Komari@❝Uee～! Something's coming!❞",
+      "pt": "`Komari@❝Uee~! Alguma coisa está vindo!❞"
+    },
+    {
+      "i": 5691,
+      "id": "SEEN8733:335",
+      "en": "`Komari@❝Fuee, wha... what should I do?❞",
+      "pt": "`Komari@❝Fuee, o quê... o que devo fazer?❞"
+    },
+    {
+      "i": 5702,
+      "id": "SEEN8733:336",
+      "en": "`Komari@❝Howaa!! Y... you wanna fight?❞",
+      "pt": "`Komari@❝Obaa!! E... você quer lutar?❞"
+    },
+    {
+      "i": 5713,
+      "id": "SEEN8733:337",
+      "en": "`Komari@❝Ok... I'll do what I can...❞",
+      "pt": "`Komari@❝Tá bom... Vou fazer o que puder...❞"
+    },
+    {
+      "i": 5724,
+      "id": "SEEN8733:338",
+      "en": "`Komari@❝Be gentle please～!❞",
+      "pt": "`Komari@❝Por favor, seja gentil~!❞"
+    },
+    {
+      "i": 5735,
+      "id": "SEEN8733:339",
+      "en": "`Komari@❝Instead of that, how about having tea?❞",
+      "pt": "`Komari@❝Em vez disso, que tal tomar chá?❞"
+    },
+    {
+      "i": 5746,
+      "id": "SEEN8733:340",
+      "en": "`Komari@❝I wanna eat a waffle...❞",
+      "pt": "`Komari@❝Eu quero comer um waffle...❞"
+    },
+    {
+      "i": 5757,
+      "id": "SEEN8733:341",
+      "en": "`Komari@❝Taiyaki is also tasty, right?❞",
+      "pt": "`Komari@❝Taiyaki também é delicioso, não é?❞"
+    },
+    {
+      "i": 5768,
+      "id": "SEEN8733:342",
+      "en": "`Komari@❝Wasanbon candy is the best, isn't it?❞",
+      "pt": "`Komari@❝O doce Wasanbon é o melhor, não é?❞"
+    },
+    {
+      "i": 5779,
+      "id": "SEEN8733:343",
+      "en": "`Komari@❝Lun no lun no luuu～n♪❞",
+      "pt": "`Komari@❝Lun no lun no luuu～n♪❞"
+    },
+    {
+      "i": 5790,
+      "id": "SEEN8733:344",
+      "en": "`Komari@❝Haaa... I wanna be a cat～.❞",
+      "pt": "`Komari@❝Haaa... Eu quero ser um gato~.❞"
+    },
+    {
+      "i": 5801,
+      "id": "SEEN8733:345",
+      "en": "`Komari@❝Make it as mild as it can be please...❞",
+      "pt": "`Komari@❝Por favor, faça isso o mais suave possível...❞"
+    },
+    {
+      "i": 5816,
+      "id": "SEEN8733:346",
+      "en": "`Kurugaya@❝Umu, you can jump to Onee-san's bosom.❞",
+      "pt": "`Kurugaya@❝Umu, você pode saltar direto para o colo de Onee-san.❞"
+    },
+    {
+      "i": 5827,
+      "id": "SEEN8733:347",
+      "en": "`Kurugaya@❝Umu. Afterward, you will suffer the punishment of ❛parading around in moe clothing.❜❞",
+      "pt": "`Kurugaya@❝Umu. Depois disso, você sofrerá o castigo de ❛andar por aí vestido com roupas moe.❞❞"
+    },
+    {
+      "i": 5840,
+      "id": "SEEN8733:348",
+      "en": "`Kurugaya@❝Umu, you can jump to Onee-san's bosom.❞",
+      "pt": "`Kurugaya@❝Umu, você pode saltar para o peito de Onee-san.❞"
+    },
+    {
+      "i": 5851,
+      "id": "SEEN8733:349",
+      "en": "`Kurugaya@❝I know no mercy.❞",
+      "pt": "`Kurugaya@❝Eu não tenho piedade.❞"
+    },
+    {
+      "i": 5862,
+      "id": "SEEN8733:350",
+      "en": "`Kurugaya@❝A teary face is also quite moe.❞",
+      "pt": "`Kurugaya@❝Um rosto cheio de lágrimas também é bem moe.❞"
+    },
+    {
+      "i": 5875,
+      "id": "SEEN8733:351",
+      "en": "`Kurugaya@❝Umu, you can jump to Onee-san's bosom.❞",
+      "pt": "`Kurugaya@❝Umu, você pode pular para o peito de Onee-san.❞"
+    },
+    {
+      "i": 5886,
+      "id": "SEEN8733:352",
+      "en": "`Kurugaya@❝Umu. Afterward, you will suffer the punishment of ❛parading around in moe clothing.❜❞",
+      "pt": "`Kurugaya@❝Umu. Depois disso, você sofrerá o castigo de ❛andar por aí vestido com roupas moe.❜❞"
+    },
+    {
+      "i": 5899,
+      "id": "SEEN8733:353",
+      "en": "`Kurugaya@❝I'll punish you by beating you at your own game.❞",
+      "pt": "`Kurugaya@❝Vou punir você batendo em seu próprio jogo.❞"
+    },
+    {
+      "i": 5910,
+      "id": "SEEN8733:354",
+      "en": "`Kurugaya@❝I'll punish you by turning you into Onee-san's marionette.❞",
+      "pt": "`Kurugaya@❝Vou punir você transformando você em marionete de Onee-san.❞"
+    },
+    {
+      "i": 5921,
+      "id": "SEEN8733:355",
+      "en": "`Kurugaya@❝Umu. Afterward, you will suffer the punishment of ❛parading around in moe clothing.❜❞",
+      "pt": "`Kurugaya@❝Umu. Depois disso, você sofrerá o castigo de ❛andar por aí vestido com roupas moe.❜❞"
+    },
+    {
+      "i": 5934,
+      "id": "SEEN8733:356",
+      "en": "`Kurugaya@❝Umu, you can jump to Onee-san's bosom.❞",
+      "pt": "`Kurugaya@❝Umu, você pode saltar para o peito de Onee-san.❞"
+    },
+    {
+      "i": 5945,
+      "id": "SEEN8733:357",
+      "en": "`Kurugaya@❝Are you really an ❛S❜?❞",
+      "pt": "`Kurugaya@❝Você realmente é um ❛S❜?❞"
+    },
+    {
+      "i": 5956,
+      "id": "SEEN8733:358",
+      "en": "`Kurugaya@❝What... I thought you'd be more into it.❞",
+      "pt": "`Kurugaya@❝Quê... Eu achei que você ia gostar mais disso.❞"
+    },
+    {
+      "i": 5969,
+      "id": "SEEN8733:359",
+      "en": "`Kurugaya@❝Young man, is it ok to take you down?❞",
+      "pt": "`Kurugaya@❝Jovem, é permitido te derrubar?❞"
+    },
+    {
+      "i": 5980,
+      "id": "SEEN8733:360",
+      "en": "`Kurugaya@❝Onee-san will hand out your punishment.❞",
+      "pt": "`Kurugaya@❝Onee-san vai distribuir a sua punição.❞"
+    },
+    {
+      "i": 5991,
+      "id": "SEEN8733:361",
+      "en": "`Kurugaya@❝Umu, you can jump to Onee-san's bosom.❞",
+      "pt": "`Kurugaya@❝Umu, você pode pular para o colo de Onee-san.❞"
+    },
+    {
+      "i": 6004,
+      "id": "SEEN8733:362",
+      "en": "`Kurugaya@❝I'll make it a pleasurable punishment.❞",
+      "pt": "`Kurugaya@❝Vou fazer disso um castigo prazeroso.❞"
+    },
+    {
+      "i": 6015,
+      "id": "SEEN8733:363",
+      "en": "`Kurugaya@❝I don't really care, but it isn't elegant at all to overuse your muscles. You'll just become a Russian wrestler.❞",
+      "pt": "`Kurugaya@❝Eu não me importo muito, mas usar os músculos demais não é nada elegante. Você vai se tornar só um lutador russo.❞"
+    },
+    {
+      "i": 6026,
+      "id": "SEEN8733:364",
+      "en": "`Kurugaya@❝It's unfortunate, but I'm in a bad mood. You'll surely end up crying and begging for mercy.❞",
+      "pt": "`Kurugaya@❝Infelizmente, estou de mau humor. Você certamente acabará chorando e implorando por misericórdia.❞"
+    },
+    {
+      "i": 6039,
+      "id": "SEEN8733:365",
+      "en": "`Kurugaya@❝This will be interesting. Hit me with everything you got.❞",
+      "pt": "`Kurugaya@❝Isso vai ser interessante. Mostre-me tudo o que você tem.❞"
+    },
+    {
+      "i": 6050,
+      "id": "SEEN8733:366",
+      "en": "`Kurugaya@❝Well, give it a shot.❞",
+      "pt": "`Kurugaya@❝Bem, tenta mesmo assim.❞"
+    },
+    {
+      "i": 6061,
+      "id": "SEEN8733:367",
+      "en": "`Kurugaya@❝Perfect. You will now face your punishment.❞",
+      "pt": "`Kurugaya@❝Perfeito. Agora você enfrentará sua punição.❞"
+    },
+    {
+      "i": 6073,
+      "id": "SEEN8733:368",
+      "en": "`Kurugaya@❝Don't you think there's something off about the way you look now?❞",
+      "pt": "`Kurugaya@❝Você não acha que tem algo estranho no jeito que você está agora?❞"
+    },
+    {
+      "i": 6087,
+      "id": "SEEN8733:369",
+      "en": "`Kurugaya@❝This will be interesting. Hit me with everything you got.❞",
+      "pt": "`Kurugaya@❝Isso vai ser interessante. Me ataque com tudo o que você tem.❞"
+    },
+    {
+      "i": 6098,
+      "id": "SEEN8733:370",
+      "en": "`Kurugaya@❝Well, give it a shot.❞",
+      "pt": "`Kurugaya@❝Bem, tente.❞"
+    },
+    {
+      "i": 6109,
+      "id": "SEEN8733:371",
+      "en": "`Kurugaya@❝Perfect. You will now face your punishment.❞",
+      "pt": "`Kurugaya@❝Perfeito. Agora você enfrentará sua punição.❞"
+    },
+    {
+      "i": 6120,
+      "id": "SEEN8733:372",
+      "en": "`Kurugaya@❝You're too lenient, Mr. Kyousuke. It would have been nice to have an interesting fight...❞",
+      "pt": "`Kurugaya@❝Você é muito indulgente, Sr. Kyousuke. Teria sido bom ter tido uma luta interessante...❞"
+    },
+    {
+      "i": 6131,
+      "id": "SEEN8733:373",
+      "en": "`Kurugaya@❝Here comes a new challenger.❞",
+      "pt": "`Kurugaya@❝Agora chega um novo desafiante.❞"
+    },
+    {
+      "i": 6144,
+      "id": "SEEN8733:374",
+      "en": "`Kurugaya@❝Well, I won't say anything.❞",
+      "pt": "`Kurugaya@❝Bem, eu não vou dizer nada.❞"
+    },
+    {
+      "i": 6155,
+      "id": "SEEN8733:375",
+      "en": "`Kurugaya@❝Is that mask cursed? Are you confused?❞",
+      "pt": "`Kurugaya@❝Aquele máscara está amaldiçoado? Você está confuso?❞"
+    },
+    {
+      "i": 6167,
+      "id": "SEEN8733:376",
+      "en": "`Kurugaya@❝Hah, very well... Let's do it.❞",
+      "pt": "`Kurugaya@❝Hah, muito bem... Vamos lá.❞"
+    },
+    {
+      "i": 6178,
+      "id": "SEEN8733:377",
+      "en": "`Kurugaya@❝I can't be bothered. Make it short.❞",
+      "pt": "`Kurugaya@❝Não tenho vontade de fazer isso. Fale por menos.❞"
+    },
+    {
+      "i": 6189,
+      "id": "SEEN8733:378",
+      "en": "`Kurugaya@❝Pressuring me into a fight... You don't know the fate that awaits you.❞",
+      "pt": "`Kurugaya@❝Pressionando-me para lutar... Você não sabe qual destino te aguarda.❞"
+    },
+    {
+      "i": 6200,
+      "id": "SEEN8733:379",
+      "en": "`Kurugaya@❝Looking to get ❛done❜? In various meanings...❞",
+      "pt": "`Kurugaya@❝Querendo resolver ❛terminar❜? Em vários sentidos...❞"
+    },
+    {
+      "i": 6211,
+      "id": "SEEN8733:380",
+      "en": "`Kurugaya@❝I will make you look like a joke.❞",
+      "pt": "`Kurugaya@❝Eu vou fazer você parecer uma piada.❞"
+    },
+    {
+      "i": 6222,
+      "id": "SEEN8733:381",
+      "en": "`Kurugaya@❝You're ten years too young to be challenging me.❞",
+      "pt": "`Kurugaya@❝Você é dez anos muito jovem demais para me desafiar.❞"
+    },
+    {
+      "i": 6237,
+      "id": "SEEN8733:382",
+      "en": "`Kud@❝Rin-san, haro- desu! The latest line of Mon Petit is out... Wanna go see?❞",
+      "pt": "`Kud@❝Rin-san, haro- desu! A nova linha da Mon Petit já saiu... Quer ir ver?❞"
+    },
+    {
+      "i": 6248,
+      "id": "SEEN8733:383",
+      "en": "`Kud@❝Rin-san, haro- desu! ...Ah, and that striped cat over there!❞",
+      "pt": "`Kud@❝Rin-san, haro- desu! ...Ah, e aquela gata listrada ali!❞"
+    },
+    {
+      "i": 6259,
+      "id": "SEEN8733:384",
+      "en": "`Kud@❝Rin-san, haro- desu! ...Ah, and that calico cat over there!❞",
+      "pt": "`Kud@❝Rin-san, haro- desu! ...Ah, e aquela gata de cores mistas ali!❞"
+    },
+    {
+      "i": 6272,
+      "id": "SEEN8733:385",
+      "en": "`Kud@❝Komari-san, haro- desu! How about some crackers?❞",
+      "pt": "`Kud@❝Komari-san, haro- desu! Que tal alguns biscoitos?❞"
+    },
+    {
+      "i": 6283,
+      "id": "SEEN8733:386",
+      "en": "`Kud@❝Komari-san, haro- desu! How about some cookies?❞",
+      "pt": "`Kud@❝Komari-san, haro- desu! Que tal alguns biscoitos?❞"
+    },
+    {
+      "i": 6294,
+      "id": "SEEN8733:387",
+      "en": "`Kud@❝Komari-san, haro- desu! How about some dark rye flour cakes?❞",
+      "pt": "`Kud@❝Komari-san, haro- desu! Que tal alguns bolos de farinha de cevada escura?❞"
+    },
+    {
+      "i": 6307,
+      "id": "SEEN8733:388",
+      "en": "`Kud@❝Uhhh... ummm... I'll give it back, so could I have one... It, it's no good...?❞",
+      "pt": "`Kud@❝Uhhh... hmm... Eu vou devolver, então posso ter uma... Isso, isso não está bom...?❞"
+    },
+    {
+      "i": 6318,
+      "id": "SEEN8733:389",
+      "en": "`Kud@❝An encounter! An encounter! Ruffian! It's one on one!?❞",
+      "pt": "`Kud@❝Um encontro! Um encontro! Vilão! É um confronto cara a cara?!❞"
+    },
+    {
+      "i": 6332,
+      "id": "SEEN8733:390",
+      "en": "`Kud@❝Wa, wafuu! Wh... what!?❞",
+      "pt": "`Kud@❝Ah, Wafuu! Qu... o quê!?❞"
+    },
+    {
+      "i": 6343,
+      "id": "SEEN8733:391",
+      "en": "`Kud@❝Saigusa-san, you again!?❞",
+      "pt": "`Kud@❝Saigusa-san, você de novo!?❞"
+    },
+    {
+      "i": 6357,
+      "id": "SEEN8733:392",
+      "en": "`Kud@❝Nishizono-san, haro- desu... Would you care for some green tea?❞",
+      "pt": "`Kud@❝Nishizono-san, haro- desu... Você gostaria de um chá verde?❞"
+    },
+    {
+      "i": 6368,
+      "id": "SEEN8733:393",
+      "en": "`Kud@❝Nishizono-san, haro- desu... G... go easy on me with that book corner!❞",
+      "pt": "`Kud@❝Nishizono-san, haro- desu... G... não seja brusca com aquele canto de livros!❞"
+    },
+    {
+      "i": 6380,
+      "id": "SEEN8733:394",
+      "en": "`Kud@❝Nishizono-san, haro- desu... B... be careful with that parasol!❞",
+      "pt": "`Kud@❝Nishizono-san, haro- desu... B... cuidado com a sombrinha!❞"
+    },
+    {
+      "i": 6394,
+      "id": "SEEN8733:395",
+      "en": "`Kud@❝Whoever my opponent may be! ...C, could you take it easy on me?❞",
+      "pt": "`Kud@❝Quem quer que seja meu adversário! ...C, você poderia ser mais gentil comigo?❞"
+    },
+    {
+      "i": 6408,
+      "id": "SEEN8733:396",
+      "en": "`Kud@❝Whoever... um... Are you hungry?❞",
+      "pt": "`Kud@❝Quem quer que seja... hm... Você está com fome?❞"
+    },
+    {
+      "i": 6419,
+      "id": "SEEN8733:397",
+      "en": "`Kud@❝I'll give you an onigiri, so I'll just be on my way... uu... No good?❞",
+      "pt": "`Kud@❝Vou te dar um onigiri, então só vou indo... uu... Não vai dar certo?❞"
+    },
+    {
+      "i": 6432,
+      "id": "SEEN8733:398",
+      "en": "`Kud@❝Whoever my opponent may be! I shall reveal my secret sword technique right before your eyes! Wafuu!❞",
+      "pt": "`Kud@❝Quem quer que seja o meu adversário! Vou revelar minha técnica de espada secreta bem diante dos seus olhos! Wafuu!❞"
+    },
+    {
+      "i": 6446,
+      "id": "SEEN8733:399",
+      "en": "`Kud@❝Whoever my opponent... I-I fell... P-please go easy on me.❞",
+      "pt": "`Kud@❝Quem quer que seja meu oponente... Eu... caí... P-por favor, seja gentil comigo.❞"
+    },
+    {
+      "i": 6460,
+      "id": "SEEN8733:400",
+      "en": "`Kud@❝Where have we met before?❞",
+      "pt": "`Kud@❝Nós já nos encontramos antes em onde?❞"
+    },
+    {
+      "i": 6471,
+      "id": "SEEN8733:401",
+      "en": "`Kud@❝Hau... Quite shamanic and spiritual...❞",
+      "pt": "`Kud@❝Hau... Bastante xamânico e espiritual...❞"
+    },
+    {
+      "i": 6483,
+      "id": "SEEN8733:402",
+      "en": "`Kud@❝GA～N! Me!?❞",
+      "pt": "`Kud@❝GA~N! Eu?!❞"
+    },
+    {
+      "i": 6494,
+      "id": "SEEN8733:403",
+      "en": "`Kud@❝I'll do my best!❞",
+      "pt": "`Kud@❝Eu vou fazer o meu melhor!❞"
+    },
+    {
+      "i": 6505,
+      "id": "SEEN8733:404",
+      "en": "`Kud@❝Necessity knows no law... is that it!?❞",
+      "pt": "`Kud@❝A necessidade não conhece leis... é isso mesmo!?❞"
+    },
+    {
+      "i": 6516,
+      "id": "SEEN8733:405",
+      "en": "`Kud@❝Your sword will never cut me... I hope.❞",
+      "pt": "`Kud@❝Sua espada nunca vai me cortar... Espero.❞"
+    },
+    {
+      "i": 6527,
+      "id": "SEEN8733:406",
+      "en": "`Kud@❝Your sword will never cut me... I think.❞",
+      "pt": "`Kud@❝A espada nunca vai cortar eu... Acho eu.❞"
+    },
+    {
+      "i": 6542,
+      "id": "SEEN8733:407",
+      "en": "`Haruka@❝Fufun, for a stray cat, you're pretty impudent!❞",
+      "pt": "`Haruka@❝Fufun, pra um gato errante, você é bem descarado!❞"
+    },
+    {
+      "i": 6553,
+      "id": "SEEN8733:408",
+      "en": "`Haruka@❝You thieving cat!!! Even though you didn't really steal anything!!!❞",
+      "pt": "`Haruka@❝Gato ladino!!! Mesmo que você não roubou nada de verdade!!!❞"
+    },
+    {
+      "i": 6564,
+      "id": "SEEN8733:409",
+      "en": "`Haruka@❝I'll need 90%.❞",
+      "pt": "`Haruka@❝Vou precisar de 90%.❞"
+    },
+    {
+      "i": 6577,
+      "id": "SEEN8733:410",
+      "en": "`Haruka@❝Fufun, for Komarin, you're pretty impudent!❞",
+      "pt": "`Haruka@❝Fufun, para com a Komarin, você é bem impudente!❞"
+    },
+    {
+      "i": 6588,
+      "id": "SEEN8733:411",
+      "en": "`Haruka@❝Well, well... I'll take it easy on you so you won't have to be too ashamed.❞",
+      "pt": "`Haruka@❝Bem, bem... Vou ser gentil com você para que você não precise se envergonhar tanto.❞"
+    },
+    {
+      "i": 6599,
+      "id": "SEEN8733:412",
+      "en": "`Haruka@❝80% oughta be enough.❞",
+      "pt": "`Haruka@❝80% já deveria ser suficiente.❞"
+    },
+    {
+      "i": 6612,
+      "id": "SEEN8733:413",
+      "en": "`Haruka@❝That's impossible! Even Frasier agrees!❞",
+      "pt": "`Haruka@❝Isso é impossível! Até o Frasier concorda!❞"
+    },
+    {
+      "i": 6623,
+      "id": "SEEN8733:414",
+      "en": "`Haruka@❝Uu... feels like Haruchin's in a bit of a pinch.❞",
+      "pt": "`Haruka@❝Uu... parece que a Haruchin tá meio sem grana.❞"
+    },
+    {
+      "i": 6636,
+      "id": "SEEN8733:415",
+      "en": "`Haruka@❝What, did'ya come to wafuwafu me?❞",
+      "pt": "`Haruka@❝O quê, você veio me dar um fora?❞"
+    },
+    {
+      "i": 6647,
+      "id": "SEEN8733:416",
+      "en": "`Haruka@❝I'll teach you the meaning of ❛Bad dog no biscuit!❜❞",
+      "pt": "`Haruka@❝Eu vou te ensinar o significado de ❛Cachorro ruim, sem biscoito!❜❞"
+    },
+    {
+      "i": 6658,
+      "id": "SEEN8733:417",
+      "en": "`Haruka@❝80% oughta be enough.❞",
+      "pt": "`Haruka@❝80% já deveria ser suficiente.❞"
+    },
+    {
+      "i": 6671,
+      "id": "SEEN8733:418",
+      "en": "`Haruka@❝Mukii! I do NOT want to lose to Mio-chin!❞",
+      "pt": "`Haruka@❝Mukii! Eu NÃO quero perder para Mio-chin!❞"
+    },
+    {
+      "i": 6682,
+      "id": "SEEN8733:419",
+      "en": "`Haruka@❝Finally, here comes the diligent airhead!!❞",
+      "pt": "`Haruka@❝Finalmente, aqui chega o moleque dedicado e preguiçoso!!❞"
+    },
+    {
+      "i": 6694,
+      "id": "SEEN8733:420",
+      "en": "`Haruka@❝Uu... feels like Haruchin's in a bit of a pinch.❞",
+      "pt": "`Haruka@❝Uhu... parece que Haruchin tá meio sem grana.❞"
+    },
+    {
+      "i": 6708,
+      "id": "SEEN8733:421",
+      "en": "`Haruka@❝What! You childish boy!❞",
+      "pt": "`Haruka@❝O quê! Você, menino infantil!❞"
+    },
+    {
+      "i": 6722,
+      "id": "SEEN8733:422",
+      "en": "`Haruka@❝What! You guys are also marking Haruchin?❞",
+      "pt": "`Haruka@❝O quê! Vocês também estão marcando o Haruchin?❞"
+    },
+    {
+      "i": 6736,
+      "id": "SEEN8733:423",
+      "en": "`Haruka@❝What! You guys are also marking Haruchin?❞",
+      "pt": "`Haruka@❝O quê! Vocês também estão marcando o Haruchin?❞"
+    },
+    {
+      "i": 6750,
+      "id": "SEEN8733:424",
+      "en": "`Haruka@❝What! You guys are also marking Haruchin?❞",
+      "pt": "`Haruka@❝O quê! Vocês também estão marcando o Haruchin?❞"
+    },
+    {
+      "i": 6761,
+      "id": "SEEN8733:425",
+      "en": "`Haruka@❝Uu... feels like Haruchin's in a bit of a pinch.❞",
+      "pt": "`Haruka@❝Uu... parece que Haruchin tá meio sem grana.❞"
+    },
+    {
+      "i": 6774,
+      "id": "SEEN8733:426",
+      "en": "`Haruka@❝Hyaa! Something's coming!!❞",
+      "pt": "`Haruka@❝Hyaa! Alguma coisa tá vindo!!❞"
+    },
+    {
+      "i": 6785,
+      "id": "SEEN8733:427",
+      "en": "`Haruka@❝Haruchin is NOT tasty!❞",
+      "pt": "`Haruka@❝Haruchin NÃO é gostoso!❞"
+    },
+    {
+      "i": 6797,
+      "id": "SEEN8733:428",
+      "en": "`Haruka@❝Fuffuffu... I'll make you regret this.❞",
+      "pt": "`Haruka@❝Fuffuffu... Eu vou fazer você se arrepender disso.❞"
+    },
+    {
+      "i": 6808,
+      "id": "SEEN8733:429",
+      "en": "`Haruka@❝What!! Satan's Thunderclap to Haruchin!?❞",
+      "pt": "`Haruka@❝O quê!! O trovão do diabo vai atingir o Haruchin?!❞"
+    },
+    {
+      "i": 6819,
+      "id": "SEEN8733:430",
+      "en": "`Haruka@❝What will you do!? What will you do, Haruchin??? To be continued!!!❞",
+      "pt": "`Haruka@❝O que você vai fazer!? O que você vai fazer, Haruchin??? Continuação!!!❞"
+    },
+    {
+      "i": 6831,
+      "id": "SEEN8733:431",
+      "en": "`Haruka@$S016❝So I was thinking, ❛Does ❞cellophone❝ stand for a ❝cello❞ that's also a ❝phone,❞ or a ❝cell❛o❜phone,❞ that is, the cell of a phone...?❜ But then I realized it: a cell IS a phone!!! So when I further considered that, it suddenly dawned on me that you actually write it as ❛celloPHANE❜ and this was an entirely useless line of reasoning. And the Haruchin who realized this has no enemies her equal!❞",
+      "pt": "`Haruka@$S016❝Então eu estava pensando: ❛Does ❞cellophone❝ significa um ❝cello❞ que também é um ❝phone,❞ ou um ❝cell❛o❜phone,❞ ou seja, a célula de um telefone...? Mas então percebi: uma célula É um telefone!!! Então, ao refletir mais sobre isso, de repente me ocorreu que na verdade escrevem ❛celloPHANE❜ e essa foi uma linha de raciocínio completamente inútil. E a Haruchin que percebeu isso não tem inimigos que sejam seus iguais!❞"
+    },
+    {
+      "i": 6843,
+      "id": "SEEN8733:432",
+      "en": "`Haruka@❝Dance!! Dancing every night!! That also really has no meaning!!❞",
+      "pt": "`Haruka@❝Dançar!! Dançando todas as noites!! Isso também realmente não tem sentido nenhum!!❞"
+    },
+    {
+      "i": 6854,
+      "id": "SEEN8733:433",
+      "en": "`Haruka@❝It's battle time! Everyone come on down!❞",
+      "pt": "`Haruka@❝É hora do combate! Vamos todos descer!❞"
+    },
+    {
+      "i": 6865,
+      "id": "SEEN8733:434",
+      "en": "`Haruka@❝And the anger of Haruchin! WILL BLOW YOU AWAY!❞",
+      "pt": "`Haruka@❝E a raiva da Haruchin! VAI TE EXPLODIR!❞"
+    },
+    {
+      "i": 6890,
+      "id": "SEEN8733:435",
+      "en": "`Nishizono@❝...Using cats is unfair.❞",
+      "pt": "`Nishizono@❝...Usar gatos é injusto.❞"
+    },
+    {
+      "i": 6912,
+      "id": "SEEN8733:436",
+      "en": "`Nishizono@❝Rin-san... I won't be defeated.❞",
+      "pt": "`Nishizono@❝Rin-san... Eu não serei derrotado.❞"
+    },
+    {
+      "i": 6934,
+      "id": "SEEN8733:437",
+      "en": "`Nishizono@❝Please be gentle.❞",
+      "pt": "`Nishizono@❝Por favor, seja gentil.❞"
+    },
+    {
+      "i": 6957,
+      "id": "SEEN8733:438",
+      "en": "`Nishizono@❝...Let's do our best.❞",
+      "pt": "`Nishizono@❝...Vamos fazer o nosso melhor.❞"
+    },
+    {
+      "i": 6978,
+      "id": "SEEN8733:439",
+      "en": "`Nishizono@❝So it's come down to a fight between Kamikita-san and me...❞",
+      "pt": "`Nishizono@❝Então, restou apenas uma luta entre Kamikita-san e eu...❞"
+    },
+    {
+      "i": 6999,
+      "id": "SEEN8733:440",
+      "en": "`Nishizono@❝Please be gentle.❞",
+      "pt": "`Nishizono@❝Por favor, seja gentil.❞"
+    },
+    {
+      "i": 7020,
+      "id": "SEEN8733:441",
+      "en": "`Nishizono@❝There's a limit to being an airhead.❞",
+      "pt": "`Nishizono@❝Há um limite em ser um idiota.❞"
+    },
+    {
+      "i": 7043,
+      "id": "SEEN8733:442",
+      "en": "`Nishizono@❝...Maybe I should've taken more of an interest in fencing...❞",
+      "pt": "`Nishizono@❝...Talvez eu devesse ter demonstrado mais interesse em esgrima...❞"
+    },
+    {
+      "i": 7064,
+      "id": "SEEN8733:443",
+      "en": "`Nishizono@❝...Your eyes are scary.❞",
+      "pt": "`Nishizono@❝...Seus olhos são assustadores.❞"
+    },
+    {
+      "i": 7085,
+      "id": "SEEN8733:444",
+      "en": "`Nishizono@❝Kurugaya-san... I won't be defeated.❞",
+      "pt": "`Nishizono@❝Kurugaya-san... Eu não serei derrotado.❞"
+    },
+    {
+      "i": 7106,
+      "id": "SEEN8733:445",
+      "en": "`Nishizono@❝...Isn't it dangerous sometimes?❞",
+      "pt": "`Nishizono@❝...Às vezes não é perigoso?❞"
+    },
+    {
+      "i": 7129,
+      "id": "SEEN8733:446",
+      "en": "`Nishizono@❝...So we have to battle, after all?❞",
+      "pt": "`Nishizono@❝...Então, no fim das contas, temos que lutar?❞"
+    },
+    {
+      "i": 7150,
+      "id": "SEEN8733:447",
+      "en": "`Nishizono@❝It's come down to a fight between Noumi-san and me...❞",
+      "pt": "`Nishizono@❝Acabou se tornando uma luta entre Noumi-san e eu...❞"
+    },
+    {
+      "i": 7171,
+      "id": "SEEN8733:448",
+      "en": "`Nishizono@❝Please be gentle.❞",
+      "pt": "`Nishizono@❝Por favor, seja gentil.❞"
+    },
+    {
+      "i": 7192,
+      "id": "SEEN8733:449",
+      "en": "`Nishizono@❝...Do I have to... hold back?❞",
+      "pt": "`Nishizono@❝...Eu preciso... me conter?❞"
+    },
+    {
+      "i": 7215,
+      "id": "SEEN8733:450",
+      "en": "`Nishizono@❝Saigusa-san... If you so insist.❞",
+      "pt": "`Nishizono@❝Saigusa-san... Se você insiste tanto assim.❞"
+    },
+    {
+      "i": 7236,
+      "id": "SEEN8733:451",
+      "en": "`Nishizono@❝Saigusa-san... I won't be defeated.❞",
+      "pt": "`Nishizono@❝Saigusa-san... Eu não serei derrotada.❞"
+    },
+    {
+      "i": 7257,
+      "id": "SEEN8733:452",
+      "en": "`Nishizono@❝Please be gentle.❞",
+      "pt": "`Nishizono@❝Por favor, seja gentil.❞"
+    },
+    {
+      "i": 7278,
+      "id": "SEEN8733:453",
+      "en": "`Nishizono@❝I don't care?❞",
+      "pt": "`Nishizono@❝Não me importo?❞"
+    },
+    {
+      "i": 7299,
+      "id": "SEEN8733:454",
+      "en": "`Nishizono@❝If it's you, it seems like this could be settled with a gag.❞",
+      "pt": "`Nishizono@❝Se for você, parece que isso poderia ser resolvido com uma piada.❞"
+    },
+    {
+      "i": 7320,
+      "id": "SEEN8733:455",
+      "en": "`Nishizono@❝It's finally time to put an end to this? ...It makes me excited just saying that.❞",
+      "pt": "`Nishizono@❝Finalmente chegou a hora de acabar com isso?... Só de pensar nisso já me deixa animado.❞"
+    },
+    {
+      "i": 7341,
+      "id": "SEEN8733:456",
+      "en": "`Nishizono@❝...Don't be doing useless stuff.❞",
+      "pt": "`Nishizono@❝...Não faça coisas inúteis.❞"
+    },
+    {
+      "i": 7366,
+      "id": "SEEN8733:457",
+      "en": "`Nishizono@❝Naoe-san... You're doing this too?❞",
+      "pt": "`Nishizono@❝Naoe-san... Você também está fazendo isso?❞"
+    },
+    {
+      "i": 7387,
+      "id": "SEEN8733:458",
+      "en": "`Nishizono@❝I've been looking forward to this, just a little.❞",
+      "pt": "`Nishizono@❝Eu já estou ansioso por isso, só um pouco.❞"
+    },
+    {
+      "i": 7408,
+      "id": "SEEN8733:459",
+      "en": "`Nishizono@❝If I win, I have a favor to ask... Don't worry, it's nothing hard...❞",
+      "pt": "`Nishizono@❝Se eu ganhar, tenho um pedido a fazer... Não se preocupe, não é nada difícil...❞"
+    },
+    {
+      "i": 7431,
+      "id": "SEEN8733:460",
+      "en": "`Nishizono@❝I cannot bring myself to accept Inohara-san's Muscle Doctrine.❞",
+      "pt": "`Nishizono@❝Não consigo me convencer a aceitar a Doutrina Muscular de Inohara-san.❞"
+    },
+    {
+      "i": 7452,
+      "id": "SEEN8733:461",
+      "en": "`Nishizono@❝...Are we seriously doing this?❞",
+      "pt": "`Nishizono@❝...Estamos mesmo fazendo isso?❞"
+    },
+    {
+      "i": 7473,
+      "id": "SEEN8733:462",
+      "en": "`Nishizono@❝If I win, I have a favor to ask... Don't worry, it's nothing hard...❞",
+      "pt": "`Nishizono@❝Se eu ganhar, tenho um pedido para fazer... Não se preocupe, não é nada difícil...❞"
+    },
+    {
+      "i": 7494,
+      "id": "SEEN8733:463",
+      "en": "`Nishizono@❝You look desperate. Aren't you embarrassed?❞",
+      "pt": "`Nishizono@❝Você parece desesperado. Não está envergonhado?❞"
+    },
+    {
+      "i": 7515,
+      "id": "SEEN8733:464",
+      "en": "`Nishizono@❝Are you an idiot?❞",
+      "pt": "`Nishizono@❝Você é idiota?❞"
+    },
+    {
+      "i": 7538,
+      "id": "SEEN8733:465",
+      "en": "`Nishizono@❝...Are we seriously doing this?❞",
+      "pt": "`Nishizono@❝...Estamos mesmo fazendo isso?❞"
+    },
+    {
+      "i": 7559,
+      "id": "SEEN8733:466",
+      "en": "`Nishizono@❝If I win, I have a favor to ask... Don't worry, it's nothing hard...❞",
+      "pt": "`Nishizono@❝Se eu ganhar, tenho um pedido para fazer... Não se preocupe, não é nada difícil...❞"
+    },
+    {
+      "i": 7580,
+      "id": "SEEN8733:467",
+      "en": "`Nishizono@❝You look desperate. Aren't you embarrassed?❞",
+      "pt": "`Nishizono@❝Você parece desesperado. Não está envergonhado?❞"
+    },
+    {
+      "i": 7603,
+      "id": "SEEN8733:468",
+      "en": "`Nishizono@❝...Haa...❞",
+      "pt": "`Nishizono@❝...Haa...❞"
+    },
+    {
+      "i": 7624,
+      "id": "SEEN8733:469",
+      "en": "`Nishizono@❝Guess you can't help it. I'll keep you company for a little while.❞",
+      "pt": "`Nishizono@❝Acho que não dá para evitar. Vou ficar com você por um tempo.❞"
+    },
+    {
+      "i": 7645,
+      "id": "SEEN8733:470",
+      "en": "`Nishizono@❝If I win, I have a favor to ask... Don't worry, it's nothing hard...❞",
+      "pt": "`Nishizono@❝Se eu ganhar, tenho um pedido para fazer... Não se preocupe, não é nada difícil...❞"
+    },
+    {
+      "i": 7666,
+      "id": "SEEN8733:471",
+      "en": "`Nishizono@❝You look desperate. Aren't you embarrassed?❞",
+      "pt": "`Nishizono@❝Você parece desesperado. Não está envergonhado?❞"
+    },
+    {
+      "i": 7687,
+      "id": "SEEN8733:472",
+      "en": "`Nishizono@❝The pretty boy... is the perpetrator... That just might work.❞",
+      "pt": "`Nishizono@❝O bonito garoto... é o perpetrador... Isso talvez funcione.❞"
+    },
+    {
+      "i": 7708,
+      "id": "SEEN8733:473",
+      "en": "`Nishizono@❝Under the mask there is... a pretty boy...❞",
+      "pt": "`Nishizono@❝Sob a máscara há... um bonito rapaz...❞"
+    },
+    {
+      "i": 7730,
+      "id": "SEEN8733:474",
+      "en": "`Nishizono@❝The last part airs soon... I'll finish this off quickly.❞",
+      "pt": "`Nishizono@❝A última parte vai ao ar em breve... Vou terminar isso rapidinho.❞"
+    },
+    {
+      "i": 7751,
+      "id": "SEEN8733:475",
+      "en": "`Nishizono@❝Let's do what has to be done.❞",
+      "pt": "`Nishizono@❝Vamos fazer o que precisa ser feito.❞"
+    },
+    {
+      "i": 7772,
+      "id": "SEEN8733:476",
+      "en": "`Nishizono@❝I submit to the challenge... ❛Submit,❜ that has quite a nice ring to it.❞",
+      "pt": "`Nishizono@❝Eu me submeto ao desafio... ❛Submete-se,❜ isso soa bem.❞"
+    },
+    {
+      "i": 7793,
+      "id": "SEEN8733:477",
+      "en": "`Nishizono@❝...I'll blow you away?❞",
+      "pt": "`Nishizono@❝...Eu vou te levar ao espaço?❞"
+    },
+    {
+      "i": 7814,
+      "id": "SEEN8733:478",
+      "en": "`Nishizono@❝I won't lose. I'll wager my grandfather's name on it.❞",
+      "pt": "`Nishizono@❝Eu não vou perder. Vou apostar o nome do meu avô nisso.❞"
+    },
+    {
+      "i": 7832,
+      "id": "SEEN8733:479",
+      "en": "`Masato@❝What's the problem, Rin, looking for a fight?❞",
+      "pt": "`Masato@❝Qual é o problema, Rin, querendo brigar?❞"
+    },
+    {
+      "i": 7846,
+      "id": "SEEN8733:480",
+      "en": "`Masato@❝Out of all people, it had to be you...❞",
+      "pt": "`Masato@❝De todas as pessoas, tinha que ser você...❞"
+    },
+    {
+      "i": 7857,
+      "id": "SEEN8733:481",
+      "en": "`Masato@❝I didn't want to fight you...❞",
+      "pt": "`Masato@❝Eu não queria brigar com você...❞"
+    },
+    {
+      "i": 7868,
+      "id": "SEEN8733:482",
+      "en": "`Masato@❝Goodness, why did you have to get in my way, Riki.❞",
+      "pt": "`Masato@❝Caramba, por que você teve que ficar no meu caminho, Riki?❞"
+    },
+    {
+      "i": 7879,
+      "id": "SEEN8733:483",
+      "en": "`Masato@❝Riki... do you really want to do this?❞",
+      "pt": "`Masato@❝Riki... você realmente quer fazer isso?❞"
+    },
+    {
+      "i": 7892,
+      "id": "SEEN8733:484",
+      "en": "`Masato@❝Stupid head, stupid head, if you think you can win, just try it! Huf huf huf!❞",
+      "pt": "`Masato@❝Cabeça idiota, cabeça idiota, se você acha que pode vencer, simplesmente tente! Huf huf huf!❞"
+    },
+    {
+      "i": 7903,
+      "id": "SEEN8733:485",
+      "en": "`Masato@❝What's the problem? You wanna have another go?❞",
+      "pt": "`Masato@❝Qual é o problema? Você quer tentar de novo?❞"
+    },
+    {
+      "i": 7914,
+      "id": "SEEN8733:486",
+      "en": "`Masato@❝I'll make you regret that you were born in my lifetime.❞",
+      "pt": "`Masato@❝Eu vou fazer você se arrepender de ter nascido na minha época.❞"
+    },
+    {
+      "i": 7925,
+      "id": "SEEN8733:487",
+      "en": "`Masato@❝Very well. Come on. Let's go.❞",
+      "pt": "`Masato@❝Tudo bem. Vamos lá. Andem.❞"
+    },
+    {
+      "i": 7938,
+      "id": "SEEN8733:488",
+      "en": "`Masato@❝Out of all people, it had to be you...❞",
+      "pt": "`Masato@❝De todas as pessoas, tinha que ser você...❞"
+    },
+    {
+      "i": 7949,
+      "id": "SEEN8733:489",
+      "en": "`Masato@❝There's too many of you... That's creepy...❞",
+      "pt": "`Masato@❝Vocês são demais... Isso é esquisito...❞"
+    },
+    {
+      "i": 7960,
+      "id": "SEEN8733:490",
+      "en": "`Masato@❝So you've come... knowing my strength?❞",
+      "pt": "`Masato@❝Então você veio... sabendo da minha força?❞"
+    },
+    {
+      "i": 7972,
+      "id": "SEEN8733:491",
+      "en": "`Masato@❝Don't say any more. My muscle understands.❞",
+      "pt": "`Masato@❝Não diga mais nada. Meu músculo entende.❞"
+    },
+    {
+      "i": 7983,
+      "id": "SEEN8733:492",
+      "en": "`Masato@❝Did the Muscle Combo Set help you out?❞",
+      "pt": "`Masato@❝O conjunto muscular te ajudou?❞"
+    },
+    {
+      "i": 7994,
+      "id": "SEEN8733:493",
+      "en": "`Masato@❝You wanna go on a Muscle Course with me?❞",
+      "pt": "`Masato@❝Quer fazer um Curso de Músculos comigo?❞"
+    },
+    {
+      "i": 8005,
+      "id": "SEEN8733:494",
+      "en": "`Masato@❝I'll invite you to Muscleland Paradise.❞",
+      "pt": "`Masato@❝Vou convidar você para o Muscleland Paradise.❞"
+    },
+    {
+      "i": 8016,
+      "id": "SEEN8733:495",
+      "en": "`Masato@❝Welcome to the Muscle Bar! Can I have your order?❞",
+      "pt": "`Masato@❝Bem-vindo ao Muscle Bar! Posso saber o seu pedido?❞"
+    },
+    {
+      "i": 8027,
+      "id": "SEEN8733:496",
+      "en": "`Masato@❝Are you sure? For times like these, my muscles are always warmed up and ready to go.❞",
+      "pt": "`Masato@❝Tem certeza? Em momentos como esses, meus músculos sempre estão aquecidos e prontos para agir.❞"
+    },
+    {
+      "i": 8038,
+      "id": "SEEN8733:497",
+      "en": "`Masato@❝Hoo... Quite the Muscle Gourmet, aren't you...❞",
+      "pt": "`Masato@❝Hoo... Você é um verdadeiro especialista em músculos, não é...❞"
+    },
+    {
+      "i": 8049,
+      "id": "SEEN8733:498",
+      "en": "`Masato@❝All right, let's go. A Muscle Wave is coming. It's the biggest of the season, and you gotta ride the wave!!❞",
+      "pt": "`Masato@❝Tudo bem, vamos lá. Uma Onda Muscular está chegando. É a maior da temporada, e você precisa aproveitar essa onda!!❞"
+    },
+    {
+      "i": 8060,
+      "id": "SEEN8733:499",
+      "en": "`Masato@❝You're saying that with that muscle? That's pathetic!❞",
+      "pt": "`Masato@❝Você está dizendo isso com esse músculo? Isso é patético!❞"
+    },
+    {
+      "i": 8071,
+      "id": "SEEN8733:500",
+      "en": "`Masato@❝Is it time to begin the Muscle Festival? OK with me!❞",
+      "pt": "`Masato@❝Já é hora de começar o Festival dos Músculos? Tudo bem comigo!❞"
+    },
+    {
+      "i": 8082,
+      "id": "SEEN8733:501",
+      "en": "`Masato@❝Just by looking at our muscles, the match is already decided, are you sure you want to do it?❞",
+      "pt": "`Masato@❝Só olhando para os nossos músculos, o jogo já está decidido, você tem certeza de que quer fazer isso?❞"
+    },
+    {
+      "i": 8093,
+      "id": "SEEN8733:502",
+      "en": "`Masato@❝No matter how much we go at it, you'll never win...❞",
+      "pt": "`Masato@❝Não importa o quanto insistamos, você nunca vai vencer...❞"
+    },
+    {
+      "i": 8104,
+      "id": "SEEN8733:503",
+      "en": "`Masato@❝You, of all people... It seems that you need a traumatic experience before you understand.❞",
+      "pt": "`Masato@❝Você, de todos os seres... Parece que você precisa de uma experiência traumática antes de conseguir entender.❞"
+    },
+    {
+      "i": 8115,
+      "id": "SEEN8733:504",
+      "en": "`Masato@❝Didn't I say it'd be impossible, oh you muscleless one!❞",
+      "pt": "`Masato@❝Eu não disse que seria impossível, ah, você sem músculos!❞"
+    },
+    {
+      "i": 8126,
+      "id": "SEEN8733:505",
+      "en": "`Masato@❝It's all about muscles these days.❞",
+      "pt": "`Masato@❝Hoje em dia é tudo sobre músculos.❞"
+    },
+    {
+      "i": 8137,
+      "id": "SEEN8733:506",
+      "en": "`Masato@❝There is no girl who won't fall for my Muscle Talk. Hands down.❞",
+      "pt": "`Masato@❝Não há garota que não caia no meu discurso sobre músculos. Sem dúvida.❞"
+    },
+    {
+      "i": 8148,
+      "id": "SEEN8733:507",
+      "en": "`Masato@❝What is that wedged in between your skin and bones? That ain't Muscle...❞",
+      "pt": "`Masato@❝O que está preso entre sua pele e seus ossos? Isso não é músculo...❞"
+    },
+    {
+      "i": 8159,
+      "id": "SEEN8733:508",
+      "en": "`Masato@❝Don't you see? You're already trapped in my Muscle Dimension.❞",
+      "pt": "`Masato@❝Você não vê? Você já está preso na Minha Dimensão de Músculos.❞"
+    },
+    {
+      "i": 8170,
+      "id": "SEEN8733:509",
+      "en": "`Masato@❝The tree with muscle. That's me.❞",
+      "pt": "`Masato@❝A árvore com músculo. Eu sou isso.❞"
+    },
+    {
+      "i": 8181,
+      "id": "SEEN8733:510",
+      "en": "`Masato@❝Is it possible that you... don't understand Muscle!?❞",
+      "pt": "`Masato@❝É possível que você... não entenda o \"Muscle\"!?❞"
+    },
+    {
+      "i": 8192,
+      "id": "SEEN8733:511",
+      "en": "`Masato@❝You keep saying muscle like it's nothing, you got any idea what it means to me? Next time, think before you say muscle aloud, fool!❞",
+      "pt": "`Masato@❝Você continua falando de músculo como se não fosse nada, você tem ideia do que isso significa para mim? Da próxima vez, pense antes de dizer músculo em voz alta, idiota!❞"
+    },
+    {
+      "i": 8203,
+      "id": "SEEN8733:512",
+      "en": "`Masato@❝Hah, even Newton discovered the power of muscle.❞",
+      "pt": "`Masato@❝Haha, até Newton descobriu o poder do músculo.❞"
+    },
+    {
+      "i": 8214,
+      "id": "SEEN8733:513",
+      "en": "`Masato@❝The soba kneaded with these hands can certainly be called ❛Muscle Soba.❜ But what does that really mean?❞",
+      "pt": "`Masato@❝A soba amassada com essas mãos certamente pode ser chamada de ❛Soba Muscular.❜ Mas o que isso realmente significa?❞"
+    },
+    {
+      "i": 8225,
+      "id": "SEEN8733:514",
+      "en": "`Masato@❝The pizza tossed with these hands can certainly be called ❛Muscle Pizza.❜ But what does that really mean?❞",
+      "pt": "`Masato@❝A pizza temperada com essas mãos certamente pode ser chamada de ❛Pizza Muscular.❜ Mas o que isso realmente significa?❞"
+    },
+    {
+      "i": 8236,
+      "id": "SEEN8733:515",
+      "en": "`Masato@❝Haha! What a story. Even my Muscle is laughing!❞",
+      "pt": "`Masato@❝Haha! Que história! Até o meu Musculinho está rindo!❞"
+    },
+    {
+      "i": 8280,
+      "id": "SEEN8733:516",
+      "en": "`Kengo@❝Don't stand in my way... Rin.❞",
+      "pt": "`Kengo@❝Não fique no meu caminho... Rin.❞"
+    },
+    {
+      "i": 8319,
+      "id": "SEEN8733:517",
+      "en": "`Kengo@❝Rin... So the day has come when I'm to fight you...❞",
+      "pt": "`Kengo@❝Rin... Então chegou o dia em que vou lutar contra você...❞"
+    },
+    {
+      "i": 8358,
+      "id": "SEEN8733:518",
+      "en": "`Kengo@❝Sorry, but I will give no quarter.❞",
+      "pt": "`Kengo@❝Desculpe, mas eu não vou dar trégua.❞"
+    },
+    {
+      "i": 8397,
+      "id": "SEEN8733:519",
+      "en": "`Kengo@❝As you are now, what can you do?❞",
+      "pt": "`Kengo@❝Como você está agora, o que pode fazer?❞"
+    },
+    {
+      "i": 8438,
+      "id": "SEEN8733:520",
+      "en": "`Kengo@❝Don't stand in my way... Kamikita.❞",
+      "pt": "`Kengo@❝Não fique no meu caminho... Kamikita.❞"
+    },
+    {
+      "i": 8477,
+      "id": "SEEN8733:521",
+      "en": "`Kengo@❝Hmm... I'm not sweet like your candy.❞",
+      "pt": "`Kengo@❝Hmm... Eu não sou doce como o seu doce.❞"
+    },
+    {
+      "i": 8518,
+      "id": "SEEN8733:522",
+      "en": "`Kengo@❝Don't stand in my way... Kurugaya.❞",
+      "pt": "`Kengo@❝Não fique no meu caminho... Kurugaya.❞"
+    },
+    {
+      "i": 8557,
+      "id": "SEEN8733:523",
+      "en": "`Kengo@❝Hmph... This won't be as easy as the mathematical equations you like to solve.❞",
+      "pt": "`Kengo@❝Hmph... Isso não será tão fácil quanto as equações matemáticas que você gosta de resolver.❞"
+    },
+    {
+      "i": 8569,
+      "id": "SEEN8733:524",
+      "en": "`Kengo@❝LITTLE BUSTERS SHIE――――LD!❞",
+      "pt": "`Kengo@❝SHIE DO LITTLE BUSTERS――――LD!❞"
+    },
+    {
+      "i": 8611,
+      "id": "SEEN8733:525",
+      "en": "`Kengo@❝Don't stand in my way... Noumi.❞",
+      "pt": "`Kengo@❝Não fique no meu caminho... Noumi.❞"
+    },
+    {
+      "i": 8650,
+      "id": "SEEN8733:526",
+      "en": "`Kengo@❝Hmm... I'm not obedient like your dogs there.❞",
+      "pt": "`Kengo@❝Hmm... Eu não sou obediente como os seus cães ali.❞"
+    },
+    {
+      "i": 8691,
+      "id": "SEEN8733:527",
+      "en": "`Kengo@❝Don't stand in my way... Saigusa.❞",
+      "pt": "`Kengo@❝Não fique no meu caminho... Saigusa.❞"
+    },
+    {
+      "i": 8730,
+      "id": "SEEN8733:528",
+      "en": "`Kengo@❝Hmph... I'm not doing this for fun, unlike you and your little pranks.❞",
+      "pt": "`Kengo@❝Hmph... Eu não estou fazendo isso por diversão, ao contrário de você e suas pequenas travessuras.❞"
+    },
+    {
+      "i": 8771,
+      "id": "SEEN8733:529",
+      "en": "`Kengo@❝Don't stand in my way... Nishizono.❞",
+      "pt": "`Kengo@❝Não fique no meu caminho... Nishizono.❞"
+    },
+    {
+      "i": 8810,
+      "id": "SEEN8733:530",
+      "en": "`Kengo@❝Hmph... This isn't going to get wrapped up all nice and neat like those mystery novels you read.❞",
+      "pt": "`Kengo@❝Hmph... Isso não vai se resolver de forma tranquila e elegante como aqueles romances policiais que você leu.❞"
+    },
+    {
+      "i": 8851,
+      "id": "SEEN8733:531",
+      "en": "`Kengo@❝Riki... So the day has come when I'm to fight you...❞",
+      "pt": "`Kengo@❝Riki... Então chegou o dia em que vou lutar contra você...❞"
+    },
+    {
+      "i": 8890,
+      "id": "SEEN8733:532",
+      "en": "`Kengo@❝Sorry, but I will give no quarter.❞",
+      "pt": "`Kengo@❝Desculpe, mas eu não darei trégua.❞"
+    },
+    {
+      "i": 8929,
+      "id": "SEEN8733:533",
+      "en": "`Kengo@❝As you are now, what can you do?❞",
+      "pt": "`Kengo@❝Como você está agora, o que pode fazer?❞"
+    },
+    {
+      "i": 8970,
+      "id": "SEEN8733:534",
+      "en": "`Kengo@❝This is what I've been hoping for.❞",
+      "pt": "`Kengo@❝É isso que eu vinha esperando.❞"
+    },
+    {
+      "i": 9009,
+      "id": "SEEN8733:535",
+      "en": "`Kengo@❝I'll turn the tables on you.❞",
+      "pt": "`Kengo@❝Eu vou virar o jogo contra você.❞"
+    },
+    {
+      "i": 9048,
+      "id": "SEEN8733:536",
+      "en": "`Kengo@❝If you want to grovel unsightfully, be my guest.❞",
+      "pt": "`Kengo@❝Se você quer se ajoelhar de maneira feia e desagradável, faça o que quiser.❞"
+    },
+    {
+      "i": 9087,
+      "id": "SEEN8733:537",
+      "en": "`Kengo@❝Very well.❞",
+      "pt": "`Kengo@❝Muito bem.❞"
+    },
+    {
+      "i": 9130,
+      "id": "SEEN8733:538",
+      "en": "`Kengo@❝The day has come when I'm to fight you...❞",
+      "pt": "`Kengo@❝Chegou o dia em que terei de lutar contra você...❞"
+    },
+    {
+      "i": 9170,
+      "id": "SEEN8733:539",
+      "en": "`Kengo@❝OK, let's get started.❞",
+      "pt": "`Kengo@❝Tá, vamos começar.❞"
+    },
+    {
+      "i": 9181,
+      "id": "SEEN8733:540",
+      "en": "`Kengo@❝You want this jumper that badly?❞",
+      "pt": "`Kengo@❝Você quer esse moletom desesperadamente?❞"
+    },
+    {
+      "i": 9223,
+      "id": "SEEN8733:541",
+      "en": "`Kengo@❝Very well. I take your challenge.❞",
+      "pt": "`Kengo@❝Muito bem. Aceito seu desafio.❞"
+    },
+    {
+      "i": 9264,
+      "id": "SEEN8733:542",
+      "en": "`Kengo@❝Hm... This man has an unbroken string of victories.❞",
+      "pt": "`Kengo@❝Hm... Este homem tem uma sequência ininterrupta de vitórias.❞"
+    },
+    {
+      "i": 9302,
+      "id": "SEEN8733:543",
+      "en": "`Kengo@❝Very well. I take your challenge.❞",
+      "pt": "`Kengo@❝Muito bem. Aceito seu desafio.❞"
+    },
+    {
+      "i": 9317,
+      "id": "SEEN8733:544",
+      "en": "`Kyousuke@❝Whoa... You're serious about this.❞",
+      "pt": "`Kyousuke@❝Uau... Você está falando sério com isso.❞"
+    },
+    {
+      "i": 9328,
+      "id": "SEEN8733:545",
+      "en": "`Kyousuke@❝That's a good expression.❞",
+      "pt": "`Kyousuke@❝Essa é uma boa expressão.❞"
+    },
+    {
+      "i": 9339,
+      "id": "SEEN8733:546",
+      "en": "`Kyousuke@❝You OK with fighting your Onii-chan?❞",
+      "pt": "`Kyousuke@❝Você está bem para lutar contra o Onii-chan?❞"
+    },
+    {
+      "i": 9350,
+      "id": "SEEN8733:547",
+      "en": "`Kyousuke@❝Are you sure? Even though I know you through and through?❞",
+      "pt": "`Kyousuke@❝Tem certeza? Mesmo que eu conheço você de coração?❞"
+    },
+    {
+      "i": 9361,
+      "id": "SEEN8733:548",
+      "en": "`Kyousuke@❝You will call me Onii-tan.❞",
+      "pt": "`Kyousuke@❝Você vai me chamar de Onii-tan.❞"
+    },
+    {
+      "i": 9372,
+      "id": "SEEN8733:549",
+      "en": "`Kyousuke@❝What a foolish little sister you are...❞",
+      "pt": "`Kyousuke@❝Que irmã tão tola você é...❞"
+    },
+    {
+      "i": 9383,
+      "id": "SEEN8733:550",
+      "en": "`Kyousuke@❝Goodness, you sure are a handful.❞",
+      "pt": "`Kyousuke@❝Caramba, você é mesmo um pesadelo.❞"
+    },
+    {
+      "i": 9396,
+      "id": "SEEN8733:551",
+      "en": "`Kyousuke@❝Choose your opponent.❞",
+      "pt": "`Kyousuke@❝Escolha seu adversário.❞"
+    },
+    {
+      "i": 9407,
+      "id": "SEEN8733:552",
+      "en": "`Kyousuke@❝Thank you for your selection.❞",
+      "pt": "`Kyousuke@❝Obrigado pela sua escolha.❞"
+    },
+    {
+      "i": 9418,
+      "id": "SEEN8733:553",
+      "en": "`Kyousuke@❝Since I'm here, there's no going back. You got that?❞",
+      "pt": "`Kyousuke@❝Já que estou aqui, não tem mais volta. Entendeu?❞"
+    },
+    {
+      "i": 9429,
+      "id": "SEEN8733:554",
+      "en": "`Kyousuke@❝You're going to hell.❞",
+      "pt": "`Kyousuke@❝Você vai para o inferno.❞"
+    },
+    {
+      "i": 9442,
+      "id": "SEEN8733:555",
+      "en": "`Kyousuke@❝Came, did you, Kurugaya...❞",
+      "pt": "`Kyousuke@❝Chegou, não foi, Kurugaya...❞"
+    },
+    {
+      "i": 9453,
+      "id": "SEEN8733:556",
+      "en": "`Kyousuke@❝Ok... Fufu... Haaaahahaha!!❞",
+      "pt": "`Kyousuke@❝Ok... Fufu... Haaaahahaha!!❞"
+    },
+    {
+      "i": 9464,
+      "id": "SEEN8733:557",
+      "en": "`Kyousuke@❝You're going to hell...❞",
+      "pt": "`Kyousuke@❝Você vai para o inferno...❞"
+    },
+    {
+      "i": 9475,
+      "id": "SEEN8733:558",
+      "en": "`Kyousuke@❝Any regrets...?❞",
+      "pt": "`Kyousuke@❝Algum arrependimento...?❞"
+    },
+    {
+      "i": 9488,
+      "id": "SEEN8733:559",
+      "en": "`Kyousuke@❝I didn't expect you to come...❞",
+      "pt": "`Kyousuke@❝Eu não esperava que você viesse...❞"
+    },
+    {
+      "i": 9499,
+      "id": "SEEN8733:560",
+      "en": "`Kyousuke@❝It doesn't look like you're messing around...❞",
+      "pt": "`Kyousuke@❝Não parece que você está brincando...❞"
+    },
+    {
+      "i": 9510,
+      "id": "SEEN8733:561",
+      "en": "`Kyousuke@❝Don't hold back. Show me what you've got.❞",
+      "pt": "`Kyousuke@❝Não tenha medo. Mostre-me o que você tem.❞"
+    },
+    {
+      "i": 9521,
+      "id": "SEEN8733:562",
+      "en": "`Kyousuke@❝This seems like it'll be a waste of time.❞",
+      "pt": "`Kyousuke@❝Parece que isso vai ser uma perda de tempo.❞"
+    },
+    {
+      "i": 9534,
+      "id": "SEEN8733:563",
+      "en": "`Kyousuke@❝I didn't expect you to come...❞",
+      "pt": "`Kyousuke@❝Eu não esperava que você viesse...❞"
+    },
+    {
+      "i": 9545,
+      "id": "SEEN8733:564",
+      "en": "`Kyousuke@❝It doesn't look like you're messing around...❞",
+      "pt": "`Kyousuke@❝Não parece que você está brincando...❞"
+    },
+    {
+      "i": 9556,
+      "id": "SEEN8733:565",
+      "en": "`Kyousuke@❝Don't hold back. Show me what you've got.❞",
+      "pt": "`Kyousuke@❝Não tenha medo. Mostre-me o que você tem.❞"
+    },
+    {
+      "i": 9567,
+      "id": "SEEN8733:566",
+      "en": "`Kyousuke@❝This seems like it'll be a waste of time.❞",
+      "pt": "`Kyousuke@❝Isso parece que será uma perda de tempo.❞"
+    },
+    {
+      "i": 9581,
+      "id": "SEEN8733:567",
+      "en": "`Kyousuke@❝You Science Club nerds seem like a lot of trouble...❞",
+      "pt": "`Kyousuke@❝Os nerd do Clube de Ciência parecem ser um grande incômodo...❞"
+    },
+    {
+      "i": 9594,
+      "id": "SEEN8733:568",
+      "en": "`Kyousuke@❝You think I'll be your guinea pig...❞",
+      "pt": "`Kyousuke@❝Você acha que eu vou ser sua cobaia...❞"
+    },
+    {
+      "i": 9607,
+      "id": "SEEN8733:569",
+      "en": "`Kyousuke@❝You wanna turn this into a test site...?❞",
+      "pt": "`Kyousuke@❝Você quer transformar isso em um laboratório de testes...?❞"
+    },
+    {
+      "i": 9621,
+      "id": "SEEN8733:570",
+      "en": "`Kyousuke@❝Did you get a little better?❞",
+      "pt": "`Kyousuke@❝Você ficou um pouco melhor?❞"
+    },
+    {
+      "i": 9632,
+      "id": "SEEN8733:571",
+      "en": "`Kyousuke@❝I like the face you're making.❞",
+      "pt": "`Kyousuke@❝Gosto da cara que você está fazendo.❞"
+    },
+    {
+      "i": 9643,
+      "id": "SEEN8733:572",
+      "en": "`Kyousuke@❝That's quite the nice posture you have.❞",
+      "pt": "`Kyousuke@❝Você tem uma postura bem agradável.❞"
+    },
+    {
+      "i": 9654,
+      "id": "SEEN8733:573",
+      "en": "`Kyousuke@❝It's still too early for you.❞",
+      "pt": "`Kyousuke@❝Ainda é muito cedo para você.❞"
+    },
+    {
+      "i": 9665,
+      "id": "SEEN8733:574",
+      "en": "`Kyousuke@❝You came here on your own... You've grown up.❞",
+      "pt": "`Kyousuke@❝Você veio aqui por conta própria... Você cresceu.❞"
+    },
+    {
+      "i": 9676,
+      "id": "SEEN8733:575",
+      "en": "`Kyousuke@❝Hurry up and let's do this!❞",
+      "pt": "`Kyousuke@❝Anda logo, vamos fazer isso!❞"
+    },
+    {
+      "i": 9689,
+      "id": "SEEN8733:576",
+      "en": "`Kyousuke@❝Shall I show you that these muscles of mine aren't just for show?❞",
+      "pt": "`Kyousuke@❝Devo mostrar a você que esses músculos meus não são só para mostrar?❞"
+    },
+    {
+      "i": 9700,
+      "id": "SEEN8733:577",
+      "en": "`Kyousuke@❝Soft words melt hard hearts, ya know...❞",
+      "pt": "`Kyousuke@❝Palavras suaves derretem corações duros, sabia...❞"
+    },
+    {
+      "i": 9711,
+      "id": "SEEN8733:578",
+      "en": "`Kyousuke@❝You can't win with strength alone. That's what this battle is about.❞",
+      "pt": "`Kyousuke@❝Você não pode vencer apenas com força. É sobre isso que essa batalha se trata.❞"
+    },
+    {
+      "i": 9722,
+      "id": "SEEN8733:579",
+      "en": "`Kyousuke@❝The musclehead came out to greet me, huh?❞",
+      "pt": "`Kyousuke@❝O musculoso saiu para me cumprimentar, hein?❞"
+    },
+    {
+      "i": 9733,
+      "id": "SEEN8733:580",
+      "en": "`Kyousuke@❝Came, did you, Muscles?❞",
+      "pt": "`Kyousuke@❝Chegou, né, Muscles?❞"
+    },
+    {
+      "i": 9744,
+      "id": "SEEN8733:581",
+      "en": "`Kyousuke@❝Hoho... If it isn't Muscles.❞",
+      "pt": "`Kyousuke@❝Hoho... Se não for o Muscles.❞"
+    },
+    {
+      "i": 9755,
+      "id": "SEEN8733:582",
+      "en": "`Kyousuke@❝Is your little brother, Muscles Jr., doing OK?❞",
+      "pt": "`Kyousuke@❝Seu irmão mais novo, Muscles Jr., está bem?❞"
+    },
+    {
+      "i": 9768,
+      "id": "SEEN8733:583",
+      "en": "`Kyousuke@❝Whoa... You're serious about this.❞",
+      "pt": "`Kyousuke@❝Uau... Você está falando sério sobre isso.❞"
+    },
+    {
+      "i": 9779,
+      "id": "SEEN8733:584",
+      "en": "`Kyousuke@❝Looks like there's no getting around this.❞",
+      "pt": "`Kyousuke@❝Parece que não dá para fugir disso.❞"
+    },
+    {
+      "i": 9790,
+      "id": "SEEN8733:585",
+      "en": "`Kyousuke@❝Came, did you, the strongest of the strong...❞",
+      "pt": "`Kyousuke@❝Chegou, não foi, o mais forte dos fortes...❞"
+    },
+    {
+      "i": 9801,
+      "id": "SEEN8733:586",
+      "en": "`Kyousuke@❝The strongest one came out to greet me?❞",
+      "pt": "`Kyousuke@❝O mais forte veio me cumprimentar?❞"
+    },
+    {
+      "i": 9812,
+      "id": "SEEN8733:587",
+      "en": "`Kyousuke@❝You can't win with strength alone. That's what this battle is about.❞",
+      "pt": "`Kyousuke@❝Você não pode vencer apenas com força. É sobre isso que essa batalha é.❞"
+    },
+    {
+      "i": 9824,
+      "id": "SEEN8733:588",
+      "en": "`Kyousuke@❝Think you can use your injury as an excuse?❞",
+      "pt": "`Kyousuke@❝Acha que pode usar sua lesão como desculpa?❞"
+    },
+    {
+      "i": 9837,
+      "id": "SEEN8733:589",
+      "en": "`Kyousuke@❝Getting so hyped about a fight... What's got you so worked up?❞",
+      "pt": "`Kyousuke@❝Tão animado com uma luta... O que te deixou tão agitado?❞"
+    },
+    {
+      "i": 9850,
+      "id": "SEEN8733:590",
+      "en": "`Kyousuke@❝Alright, I'll be your opponent.❞",
+      "pt": "`Kyousuke@❝Tá bom, eu serei o seu adversário.❞"
+    },
+    {
+      "i": 9861,
+      "id": "SEEN8733:591",
+      "en": "`Kyousuke@❝Alright, let's begin.❞",
+      "pt": "`Kyousuke@❝Tudo bem, vamos começar.❞"
+    },
+    {
+      "i": 9872,
+      "id": "SEEN8733:592",
+      "en": "`Kyousuke@❝Hmmm... I never thought to see you here...❞",
+      "pt": "`Kyousuke@❝Hmmm... Eu nunca pensei em te ver aqui...❞"
+    },
+    {
+      "i": 9887,
+      "id": "SEEN8733:593",
+      "en": "`Mask the Saito@❝Hmmm... That's interesting, umau～.❞",
+      "pt": "`Mask the Saito@❝Hmmm... Isso é interessante, umau~.❞"
+    },
+    {
+      "i": 9898,
+      "id": "SEEN8733:594",
+      "en": "`Mask the Saito@❝Fu... You chose your own fate, umau.❞",
+      "pt": "`Mask the Saito@❝Fu... Você escolheu seu próprio destino, umau.❞"
+    },
+    {
+      "i": 9909,
+      "id": "SEEN8733:595",
+      "en": "`Mask the Saito@❝Just like a moth flying into the flame, umau.❞",
+      "pt": "`Mask the Saito@❝Assim como uma mariposa voando para dentro da chama, umau.❞"
+    },
+    {
+      "i": 9920,
+      "id": "SEEN8733:596",
+      "en": "`Mask the Saito@❝What is it? Friendship? Or maybe umau?❞",
+      "pt": "`Mask the Saito@❝O que é isso? Amizade? Ou talvez umau?❞"
+    },
+    {
+      "i": 9947,
+      "id": "SEEN8733:597",
+      "en": "`Nishizono@❝Science Club Corps!❞",
+      "pt": "`Nishizono@❝Corpo do Clube de Ciência!❞"
+    },
+    {
+      "i": 9948,
+      "id": "SEEN8733:598",
+      "en": "`Club Member@❝Yes sir!❞",
+      "pt": "`Club Member@❝Sim, senhor!❞"
+    },
+    {
+      "i": 9949,
+      "id": "SEEN8733:599",
+      "en": "`Suzuki@❝Measure the SIP level!❞",
+      "pt": "`Suzuki@❝Meça o nível de SIP!❞"
+    },
+    {
+      "i": 9950,
+      "id": "SEEN8733:600",
+      "en": "`Club Member@❝Yes sir!❞",
+      "pt": "`Club Member@❝Sim senhor!❞"
+    },
+    {
+      "i": 9951,
+      "id": "SEEN8733:601",
+      "en": "`Suzuki@❝Report!❞",
+      "pt": "`Suzuki@❝Relatório!❞"
+    },
+    {
+      "i": 9969,
+      "id": "SEEN8733:602",
+      "en": "`Club Member@❝No good!❞",
+      "pt": "`Club Member@❝Não dá!❞"
+    },
+    {
+      "i": 9970,
+      "id": "SEEN8733:603",
+      "en": "`Suzuki@❝Is that so... So it's totally no good...❞",
+      "pt": "`Suzuki@❝É mesmo... Então está completamente ruim...❞"
+    },
+    {
+      "i": 9971,
+      "id": "SEEN8733:604",
+      "en": "`Suzuki@❝Don't let down your guard, Nishizono-kun!❞",
+      "pt": "`Suzuki@❝Não baixe a guarda, Nishizono-kun!❞"
+    },
+    {
+      "i": 9972,
+      "id": "SEEN8733:605",
+      "en": "`Club Member@❝Don't get careless, Nishizono-san!❞",
+      "pt": "`Club Member@❝Não se descuide, Nishizono-san!❞"
+    },
+    {
+      "i": 9975,
+      "id": "SEEN8733:606",
+      "en": "`Club Member@❝This is bad, dood.❞",
+      "pt": "`Club Member@❝Isso é ruim, dood.❞"
+    },
+    {
+      "i": 9976,
+      "id": "SEEN8733:607",
+      "en": "`Suzuki@❝Is that so... The values are that low...❞",
+      "pt": "`Suzuki@❝É mesmo... Os valores são tão baixos...❞"
+    },
+    {
+      "i": 9977,
+      "id": "SEEN8733:608",
+      "en": "`Suzuki@❝Nishizono-kun! Go at your own discretion!❞",
+      "pt": "`Suzuki@❝Nishizono-kun! Vá por sua própria iniciativa!❞"
+    },
+    {
+      "i": 9978,
+      "id": "SEEN8733:609",
+      "en": "`Club Member@❝Nishizono-san! Go at your own discretion!❞",
+      "pt": "`Club Member@❝Nishizono-san! Aja à vontade!❞"
+    },
+    {
+      "i": 9981,
+      "id": "SEEN8733:610",
+      "en": "`Club Member@❝Normal...❞",
+      "pt": "`Club Member@❝Normal...❞"
+    },
+    {
+      "i": 9982,
+      "id": "SEEN8733:611",
+      "en": "`Suzuki@❝I guess so, it's a pretty average level.❞",
+      "pt": "`Suzuki@❝Acho que sim, é um nível bem mediano.❞"
+    },
+    {
+      "i": 9983,
+      "id": "SEEN8733:612",
+      "en": "`Suzuki@❝Take it easy, Nishizono-kun!❞",
+      "pt": "`Suzuki@❝Relaxa, Nishizono-kun!❞"
+    },
+    {
+      "i": 9984,
+      "id": "SEEN8733:613",
+      "en": "`Club Member@❝Take it easy, Nishizono-san!❞",
+      "pt": "`Club Member@❝Relaxa, Nishizono-san!❞"
+    },
+    {
+      "i": 9987,
+      "id": "SEEN8733:614",
+      "en": "`Club Member@❝It's promising.❞",
+      "pt": "`Club Member@❝Is promissor.❞"
+    },
+    {
+      "i": 9988,
+      "id": "SEEN8733:615",
+      "en": "`Suzuki@❝Woh... that's good quality.❞",
+      "pt": "`Suzuki@❝Uau... essa é qualidade boa.❞"
+    },
+    {
+      "i": 9989,
+      "id": "SEEN8733:616",
+      "en": "`Suzuki@❝Without holding back, leave no regrets, Nishizono-kun!❞",
+      "pt": "`Suzuki@❝Sem medo, sem arrependimentos, Nishizono-kun!❞"
+    },
+    {
+      "i": 9990,
+      "id": "SEEN8733:617",
+      "en": "`Club Member@❝Show us your full power, Nishizono-san!❞",
+      "pt": "`Club Member@❝Mostre-nos toda a sua força, Nishizono-san!❞"
+    },
+    {
+      "i": 9993,
+      "id": "SEEN8733:618",
+      "en": "`Club Member@❝This is bad, it's totally off the charts!❞",
+      "pt": "`Club Member@❝Isso é péssimo, está completamente fora dos limites!❞"
+    },
+    {
+      "i": 9994,
+      "id": "SEEN8733:619",
+      "en": "`Suzuki@❝Wow... that's the largest reaction ever, ain't it?❞",
+      "pt": "`Suzuki@❝Uau... essa é a reação maior de todas, né?❞"
+    },
+    {
+      "i": 9995,
+      "id": "SEEN8733:620",
+      "en": "`Suzuki@❝Make it a good show, Nishizono-kun!❞",
+      "pt": "`Suzuki@❝Faça um bom espetáculo, Nishizono-kun!❞"
+    },
+    {
+      "i": 9996,
+      "id": "SEEN8733:621",
+      "en": "`Club Member@❝Make it a good show, Nishizono-san!❞",
+      "pt": "`Club Member@❝Faça um bom espetáculo, Nishizono-san!❞"
+    }
+  ]
+}

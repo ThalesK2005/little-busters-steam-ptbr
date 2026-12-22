@@ -1,0 +1,99 @@
+{
+  "characters": {
+    "Riki Naoe": {
+      "gender": "masculino",
+      "voice": "Protagonista e narrador ('I'). Garoto gentil, sensato e observador, costuma servir de voz da razão (tsukkomi) para as loucuras dos amigos. Fala de forma natural, calorosa e espontânea."
+    },
+    "Rin Natsume": {
+      "gender": "feminino",
+      "voice": "Amiga de infância de Riki e irmã mais nova de Kyousuke. Tímida com estranhos, direta, um pouco moleca e impulsiva com amigos íntimos; adora gatos."
+    },
+    "Kyousuke Natsume": {
+      "gender": "masculino",
+      "voice": "Líder carismático dos Little Busters e irmão mais velho de Rin. Teatral, empolgado, inspirador e cheio de ideias malucas."
+    },
+    "Masato Inohara": {
+      "gender": "masculino",
+      "voice": "Colega de quarto de Riki. Obcecado por músculos, barulhento, bobão, leal e extremamente enérgico; fala de forma bem informal e exagerada."
+    },
+    "Kengo Miyazawa": {
+      "gender": "masculino",
+      "voice": "Praticante de kendo sério, orgulhoso e estoico, mas muito leal aos amigos. Fala de maneira firme e contida."
+    },
+    "Komari Kamikita": {
+      "gender": "feminino",
+      "voice": "Garota doce, alegre, sonhadora, um pouco avoada e apaixonada por doces e contos de fadas; fala com delicadeza e entusiasmo."
+    },
+    "Haruka Saigusa": {
+      "gender": "feminino",
+      "voice": "Garota hiperativa, travessa, bem-humorada e barulhenta que adora pregar peças e causar confusão."
+    },
+    "Kudryavka Noumi": {
+      "gender": "feminino",
+      "voice": "Apelidada de Kud. Garota meiga, educada e animada, apaixonada pelo espaço; usa a expressão fofa 'Wafu!' e fala com leve formalidade."
+    },
+    "Kud": {
+      "gender": "feminino",
+      "voice": "Kudryavka Noumi. Meiga, educada e animada; usa 'Wafu!'."
+    },
+    "Yuiko Kurugaya": {
+      "gender": "feminino",
+      "voice": "Chamada de 'Aneki'. Confiante, madura, provocadora, misteriosa e um pouco sarcástica; fala com calma superior e charme."
+    },
+    "Kurugaya": {
+      "gender": "feminino",
+      "voice": "Yuiko Kurugaya ('Aneki'). Confiante, madura e provocadora."
+    },
+    "Mio Nishizono": {
+      "gender": "feminino",
+      "voice": "Quieta, culta, educada, introspectiva e um pouco excêntrica; sempre anda com um guarda-sol e ama livros e poesia."
+    },
+    "Nishizono": {
+      "gender": "feminino",
+      "voice": "Mio Nishizono. Quieta, culta, educada e introspectiva."
+    },
+    "Kanata Futaki": {
+      "gender": "feminino",
+      "voice": "Presidente do comitê de disciplina e irmã gêmea de Haruka. Severa, fria, rígida com regras e exigente."
+    },
+    "Futaki": {
+      "gender": "feminino",
+      "voice": "Kanata Futaki. Presidente do comitê de disciplina, severa e rígida."
+    },
+    "Sasami Sasasegawa": {
+      "gender": "feminino",
+      "voice": "Capitã do clube de softball e rival de Rin. Orgulhosa, mandona, temperamental, mas com um lado tsundere."
+    },
+    "Saya Tokido": {
+      "gender": "feminino",
+      "voice": "Garota misteriosa, confiante, excêntrica e cheia de segredos; mistura pose de espiã/heroína de ação com trapalhadas."
+    },
+    "Tokido": {
+      "gender": "feminino",
+      "voice": "Saya Tokido. Misteriosa, confiante e excêntrica."
+    },
+    "Midori": {
+      "gender": "feminino",
+      "voice": "Alegre, provocadora, animada e espirituosa."
+    },
+    "Kojirou": {
+      "gender": "masculino",
+      "voice": "Idoso sábio e descontraído."
+    }
+  },
+  "terms": {
+    "Little Busters": "Little Busters",
+    "Little Busters!": "Little Busters!",
+    "Wafu!": "Wafu!",
+    "Wafuu!": "Wafuu!",
+    "Aneki": "Aneki",
+    "Lennon": "Lennon",
+    "Dorj": "Dorj",
+    "Strelka": "Strelka",
+    "Belka": "Belka",
+    "Public Morals Committee": "Comitê de Disciplina",
+    "Disciplinary Committee": "Comitê de Disciplina",
+    "Dorm Head": "Chefe do Dormitório",
+    "Refrain": "Refrain"
+  }
+}

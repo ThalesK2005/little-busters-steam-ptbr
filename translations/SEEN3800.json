@@ -1,0 +1,971 @@
+{
+  "script": "SEEN3800",
+  "entries": [
+    {
+      "i": 16,
+      "id": "SEEN3800:1",
+      "en": "...Did you know?",
+      "pt": "...Você sabia?"
+    },
+    {
+      "i": 17,
+      "id": "SEEN3800:2",
+      "en": "A lot of people forget it, but having your wish granted does not always mean happiness.",
+      "pt": "Muitas pessoas esquecem disso, mas ter seu desejo realizado nem sempre significa felicidade."
+    },
+    {
+      "i": 18,
+      "id": "SEEN3800:3",
+      "en": "Sometimes it's better to just keep on wishing.",
+      "pt": "Às vezes é melhor continuar desejando."
+    },
+    {
+      "i": 19,
+      "id": "SEEN3800:4",
+      "en": "That desire, that wish, that dream...",
+      "pt": "Aquele desejo, aquele anelo, aquele sonho..."
+    },
+    {
+      "i": 31,
+      "id": "SEEN3800:5",
+      "en": "Nobody thinks that it will hurt them.",
+      "pt": "Ninguém acha que isso vai machucar eles."
+    },
+    {
+      "i": 32,
+      "id": "SEEN3800:6",
+      "en": "That the hand holding theirs will some day let go.",
+      "pt": "Que a mão que segura o que eles têm um dia soltará."
+    },
+    {
+      "i": 33,
+      "id": "SEEN3800:7",
+      "en": "That the words they've exchanged will some day be forgotten.",
+      "pt": "Que as palavras que trocaram um dia serão esquecidas."
+    },
+    {
+      "i": 34,
+      "id": "SEEN3800:8",
+      "en": "...That the things they longed for and obtained will be lost.",
+      "pt": "...Que as coisas pelas quais eles ansiavam e conseguiram ser perdidas."
+    },
+    {
+      "i": 35,
+      "id": "SEEN3800:9",
+      "en": "Ah, I was happier when I was dreaming.",
+      "pt": "Ah, eu era mais feliz quando sonhava."
+    },
+    {
+      "i": 36,
+      "id": "SEEN3800:10",
+      "en": "A day may come when they think that.",
+      "pt": "Pode chegar um dia em que eles pensarão isso."
+    },
+    {
+      "i": 37,
+      "id": "SEEN3800:11",
+      "en": "If a dream becomes reality, it's no longer a dream.",
+      "pt": "Se um sonho se torna realidade, ele já não é mais um sonho."
+    },
+    {
+      "i": 38,
+      "id": "SEEN3800:12",
+      "en": "It's just...",
+      "pt": "É só que..."
+    },
+    {
+      "i": 39,
+      "id": "SEEN3800:13",
+      "en": "reality.",
+      "pt": "realidade."
+    },
+    {
+      "i": 40,
+      "id": "SEEN3800:14",
+      "en": "It's only natural, but it's torture to the heart.",
+      "pt": "É natural, mas é uma tortura para o coração."
+    },
+    {
+      "i": 41,
+      "id": "SEEN3800:15",
+      "en": "They think it'd have been better to keep on dreaming.",
+      "pt": "Eles acham que teria sido melhor continuar sonhando."
+    },
+    {
+      "i": 42,
+      "id": "SEEN3800:16",
+      "en": "At some point ❛I❜ thought that.",
+      "pt": "Em algum momento, ❛I❜ pensou isso."
+    },
+    {
+      "i": 43,
+      "id": "SEEN3800:17",
+      "en": "I don't remember when it started.",
+      "pt": "Eu não me lembro de quando começou."
+    },
+    {
+      "i": 44,
+      "id": "SEEN3800:18",
+      "en": "If you asked when their memories began,",
+      "pt": "Se você perguntasse quando as memórias deles começaram,"
+    },
+    {
+      "i": 45,
+      "id": "SEEN3800:19",
+      "en": "there's no one who could answer you.",
+      "pt": "Não há ninguém que possa responder a você."
+    },
+    {
+      "i": 46,
+      "id": "SEEN3800:20",
+      "en": "There's nothing beyond.",
+      "pt": "Não há nada além disso."
+    },
+    {
+      "i": 47,
+      "id": "SEEN3800:21",
+      "en": "There's nothing before.",
+      "pt": "Não há nada antes."
+    },
+    {
+      "i": 48,
+      "id": "SEEN3800:22",
+      "en": "That's why...",
+      "pt": "É por isso..."
+    },
+    {
+      "i": 72,
+      "id": "SEEN3800:23",
+      "en": "...the dream started when I walk through the door and took that first step.",
+      "pt": "...o sonho começou quando eu passei pela porta e dei aquele primeiro passo."
+    },
+    {
+      "i": 73,
+      "id": "SEEN3800:24",
+      "en": "It passed by outside the window.",
+      "pt": "Ele passou do lado de fora da janela."
+    },
+    {
+      "i": 74,
+      "id": "SEEN3800:25",
+      "en": "I just stared at the asphalt outside the window.",
+      "pt": "Eu apenas olhei fixamente para o asfalto do lado de fora da janela."
+    },
+    {
+      "i": 75,
+      "id": "SEEN3800:26",
+      "en": "Disconnected from the tumult inside the car, I just stared outside from the front seat.",
+      "pt": "Desconectado do tumulto dentro do carro, eu apenas olhava para fora, do banco da frente."
+    },
+    {
+      "i": 76,
+      "id": "SEEN3800:27",
+      "en": "That was a point of disconnect.",
+      "pt": "Foi um ponto de desconexão."
+    },
+    {
+      "i": 77,
+      "id": "SEEN3800:28",
+      "en": "It was the last ❛outside❜ that I, who lost everything, would experience.",
+      "pt": "Foi o último \"fora\" que eu, que perdi tudo, teria a experiência."
+    },
+    {
+      "i": 78,
+      "id": "SEEN3800:29",
+      "en": "I remember a story called ❛The King's Last Days.❜",
+      "pt": "Lembro de uma história chamada ❛Os Últimos Dias do Rei.❜"
+    },
+    {
+      "i": 79,
+      "id": "SEEN3800:30",
+      "en": "It's the story of a jester who was killed in place of the king after he partied for 7 days and nights.",
+      "pt": "É a história de um bufão que foi morto no lugar do rei depois que ele festejou por sete dias e noites."
+    },
+    {
+      "i": 80,
+      "id": "SEEN3800:31",
+      "en": "It's a tragedy for the jester, but a comedy for everyone else.",
+      "pt": "É uma tragédia para o bobo da corte, mas uma comédia para todos os demais."
+    },
+    {
+      "i": 81,
+      "id": "SEEN3800:32",
+      "en": "`Kanata@❝I'm absolutely terrible at karaoke...❞",
+      "pt": "`Kanata@❝Eu sou absolutamente péssimo em karaokê...❞"
+    },
+    {
+      "i": 82,
+      "id": "SEEN3800:33",
+      "en": "I whisper.",
+      "pt": "Eu sussurro."
+    },
+    {
+      "i": 83,
+      "id": "SEEN3800:34",
+      "en": "As I do, there is the usual sound.",
+      "pt": "Enquanto faço isso, há o som habitual."
+    },
+    {
+      "i": 84,
+      "id": "SEEN3800:35",
+      "en": "A loud sound.",
+      "pt": "Um som alto."
+    },
+    {
+      "i": 85,
+      "id": "SEEN3800:36",
+      "en": "Very loud...",
+      "pt": "Muito alto..."
+    },
+    {
+      "i": 97,
+      "id": "SEEN3800:37",
+      "en": "...I wake up to the sound.",
+      "pt": "...Acordo com o som."
+    },
+    {
+      "i": 98,
+      "id": "SEEN3800:38",
+      "en": "I turn off my alarm.",
+      "pt": "Desligo o meu despertador."
+    },
+    {
+      "i": 99,
+      "id": "SEEN3800:39",
+      "en": "Light spills in from between the curtains.",
+      "pt": "A luz entra por entre as cortinas."
+    },
+    {
+      "i": 100,
+      "id": "SEEN3800:40",
+      "en": "I slowly wake myself up.",
+      "pt": "Eu acordo lentamente."
+    },
+    {
+      "i": 101,
+      "id": "SEEN3800:41",
+      "en": "My head feels heavy.",
+      "pt": "Minha cabeça parece pesada."
+    },
+    {
+      "i": 102,
+      "id": "SEEN3800:42",
+      "en": "Is it because my hair is wet from the rain?",
+      "pt": "É porque meu cabelo está molhado da chuva?"
+    },
+    {
+      "i": 103,
+      "id": "SEEN3800:43",
+      "en": "`Kanata@❝...It's not wet?❞",
+      "pt": "`Kanata@❝...Não está molhado?❞"
+    },
+    {
+      "i": 104,
+      "id": "SEEN3800:44",
+      "en": "I touch my hair with my hands and find it dry.",
+      "pt": "Eu toco meu cabelo com as mãos e percebo que está seco."
+    },
+    {
+      "i": 105,
+      "id": "SEEN3800:45",
+      "en": "Every morning when I wake up, I'm scared I may have gone somewhere.",
+      "pt": "Todas as manhãs, quando acordo, tenho medo de ter ido para algum lugar."
+    },
+    {
+      "i": 106,
+      "id": "SEEN3800:46",
+      "en": "I move my hands and stare at them.",
+      "pt": "Eu movo as mãos e olho para elas."
+    },
+    {
+      "i": 107,
+      "id": "SEEN3800:47",
+      "en": "My vision blurs.",
+      "pt": "A visão se embaça."
+    },
+    {
+      "i": 108,
+      "id": "SEEN3800:48",
+      "en": "`Kanata@❝......❞",
+      "pt": "`Kanata@❝......❞"
+    },
+    {
+      "i": 109,
+      "id": "SEEN3800:49",
+      "en": "I suppress the urge to let out a scream.",
+      "pt": "Eu reprimo o impulso de soltar um grito."
+    },
+    {
+      "i": 110,
+      "id": "SEEN3800:50",
+      "en": "Over and over and over again.",
+      "pt": "De novo e de novo, de novo e de novo."
+    },
+    {
+      "i": 111,
+      "id": "SEEN3800:51",
+      "en": "I imagine the stone that I've always carried since long ago.",
+      "pt": "Eu imagino a pedra que sempre carreguei desde muito tempo atrás."
+    },
+    {
+      "i": 112,
+      "id": "SEEN3800:52",
+      "en": "That heavy pointy stone.",
+      "pt": "Aquela pedra pesada e pontuda."
+    },
+    {
+      "i": 113,
+      "id": "SEEN3800:53",
+      "en": "That stone covered in blood and dirt.",
+      "pt": "Aquela pedra coberta de sangue e sujeira."
+    },
+    {
+      "i": 114,
+      "id": "SEEN3800:54",
+      "en": "I would bring it down on myself.",
+      "pt": "Eu o derrubaria em cima de mim mesmo."
+    },
+    {
+      "i": 115,
+      "id": "SEEN3800:55",
+      "en": "The me I brought it down on always had a very young appearance.",
+      "pt": "O eu que levei aquilo para baixo sempre tinha uma aparência muito jovem."
+    },
+    {
+      "i": 116,
+      "id": "SEEN3800:56",
+      "en": "She would look up at me like she had faith in something.",
+      "pt": "Ela olharia para mim como se tivesse fé em algo."
+    },
+    {
+      "i": 117,
+      "id": "SEEN3800:57",
+      "en": "*Bam*.",
+      "pt": "*Bam*."
+    },
+    {
+      "i": 118,
+      "id": "SEEN3800:58",
+      "en": "So I would bring the stone down and slam it into her head.",
+      "pt": "Então eu derrubaria a pedra e a bateria na cabeça dela."
+    },
+    {
+      "i": 119,
+      "id": "SEEN3800:59",
+      "en": "*Crack*.",
+      "pt": "*Estilhaçou-se*."
+    },
+    {
+      "i": 120,
+      "id": "SEEN3800:60",
+      "en": "The sound was audible.",
+      "pt": "O som era audível."
+    },
+    {
+      "i": 121,
+      "id": "SEEN3800:61",
+      "en": "The young me couldn't resist and would collapse.",
+      "pt": "Na minha juventude, eu não conseguia resistir e caía no chão."
+    },
+    {
+      "i": 122,
+      "id": "SEEN3800:62",
+      "en": "Even so, I brought down the stone.",
+      "pt": "Mesmo assim, eu baixei a pedra."
+    },
+    {
+      "i": 123,
+      "id": "SEEN3800:63",
+      "en": "*Crack*, *crack*.",
+      "pt": "*Crack*, *crack*."
+    },
+    {
+      "i": 124,
+      "id": "SEEN3800:64",
+      "en": "That unpleasant sound again.",
+      "pt": "Aquele som desagradável de novo."
+    },
+    {
+      "i": 125,
+      "id": "SEEN3800:65",
+      "en": "Over and over and over again.",
+      "pt": "De novo e de novo, de novo e de novo."
+    },
+    {
+      "i": 126,
+      "id": "SEEN3800:66",
+      "en": "My heart.",
+      "pt": "Meu coração."
+    },
+    {
+      "i": 127,
+      "id": "SEEN3800:67",
+      "en": "My emotions.",
+      "pt": "As minhas emoções."
+    },
+    {
+      "i": 128,
+      "id": "SEEN3800:68",
+      "en": "My soul.",
+      "pt": "Minha alma."
+    },
+    {
+      "i": 129,
+      "id": "SEEN3800:69",
+      "en": "I'd beat them, beat them until they broke, beat them into nothing.",
+      "pt": "Eu os derrubaria, os derrubaria até quebrassem, os derrubaria até não serem nada."
+    },
+    {
+      "i": 130,
+      "id": "SEEN3800:70",
+      "en": "Was there meaning in repeating that?",
+      "pt": "Tinha algum sentido repetir aquilo?"
+    },
+    {
+      "i": 131,
+      "id": "SEEN3800:71",
+      "en": "Is there some meaning in desperately preserving the ❛now❜?",
+      "pt": "Há algum sentido em preservar desesperadamente o ❛agora❜?"
+    },
+    {
+      "i": 132,
+      "id": "SEEN3800:72",
+      "en": "I cry silently, alone.",
+      "pt": "Eu choro em silêncio, sozinho."
+    },
+    {
+      "i": 133,
+      "id": "SEEN3800:73",
+      "en": "`Kanata@❝......❞",
+      "pt": "`Kanata@❝......❞"
+    },
+    {
+      "i": 134,
+      "id": "SEEN3800:74",
+      "en": "I get out of bed.",
+      "pt": "Eu saio da cama."
+    },
+    {
+      "i": 135,
+      "id": "SEEN3800:75",
+      "en": "And sit on the bed next to mine.",
+      "pt": "E senta na cama ao meu lado."
+    },
+    {
+      "i": 136,
+      "id": "SEEN3800:76",
+      "en": "Quietly, so as not to wake the girl sleeping there.",
+      "pt": "Silenciosamente, para não acordar a garota que estava dormindo ali."
+    },
+    {
+      "i": 137,
+      "id": "SEEN3800:77",
+      "en": "The day has begun...",
+      "pt": "O dia começou..."
+    },
+    {
+      "i": 160,
+      "id": "SEEN3800:78",
+      "en": "Except on rainy days, I always wake up before Kudryavka.",
+      "pt": "Exceto nos dias de chuva, eu sempre acordo antes da Kudryavka."
+    },
+    {
+      "i": 161,
+      "id": "SEEN3800:79",
+      "en": "I have gotten in the habit of waking up before the sun comes up.",
+      "pt": "Eu já me acostumei a acordar antes do sol nascer."
+    },
+    {
+      "i": 162,
+      "id": "SEEN3800:80",
+      "en": "Her beautiful flax colored hair undulates on top of the sheets.",
+      "pt": "Seu belo cabelo de cor linho se agita sobre as colchas."
+    },
+    {
+      "i": 163,
+      "id": "SEEN3800:81",
+      "en": "`Kanata@❝Are you having another bad dream, Kudryavka...?❞",
+      "pt": "`Kanata@❝Estás tendo outro pesadelo ruim, Kudryavka...?❞"
+    },
+    {
+      "i": 164,
+      "id": "SEEN3800:82",
+      "en": "Obviously the sleeping girl doesn't answer.",
+      "pt": "Obviamente, a garota dormindo não responde."
+    },
+    {
+      "i": 165,
+      "id": "SEEN3800:83",
+      "en": "But the streaks on her cheeks from the tears make me sad.",
+      "pt": "Mas as rastros nos seus bochechos causadas pelas lágrimas me deixam triste."
+    },
+    {
+      "i": 166,
+      "id": "SEEN3800:84",
+      "en": "`Kanata@❝How many times will this go on?❞",
+      "pt": "`Kanata@❝Quantas vezes isso vai continuar?❞"
+    },
+    {
+      "i": 167,
+      "id": "SEEN3800:85",
+      "en": "I can't do anything.",
+      "pt": "Eu não posso fazer nada."
+    },
+    {
+      "i": 168,
+      "id": "SEEN3800:86",
+      "en": "`Kanata@❝Spinning only regrets. There's something to that, isn't there?❞",
+      "pt": "`Kanata@❝Só giro arrependimentos. Há algo nisso, não é?❞"
+    },
+    {
+      "i": 169,
+      "id": "SEEN3800:87",
+      "en": "The one who will save her... who is it?",
+      "pt": "Aquele que vai salvá-la... quem é ele?"
+    },
+    {
+      "i": 170,
+      "id": "SEEN3800:88",
+      "en": "I, at the very least, know that it isn't me.",
+      "pt": "Eu, pelo menos, sei que não sou eu."
+    },
+    {
+      "i": 171,
+      "id": "SEEN3800:89",
+      "en": "That makes me very sad.",
+      "pt": "Isso me deixa muito triste."
+    },
+    {
+      "i": 172,
+      "id": "SEEN3800:90",
+      "en": "I gently stroke her cheek.",
+      "pt": "Eu acaricio suavemente sua bochecha."
+    },
+    {
+      "i": 173,
+      "id": "SEEN3800:91",
+      "en": "`Kud@❝...Nn...... nn...... wafu......❞",
+      "pt": "`Kud@❝...nn...... nn...... wafu......❞"
+    },
+    {
+      "i": 174,
+      "id": "SEEN3800:92",
+      "en": "She clings to a pillow and curls up.",
+      "pt": "Ela se agarra a um travesseiro e se enrola."
+    },
+    {
+      "i": 175,
+      "id": "SEEN3800:93",
+      "en": "I think she does this when she's having a scary dream.",
+      "pt": "Acho que ela faz isso quando tem um sonho assustador."
+    },
+    {
+      "i": 176,
+      "id": "SEEN3800:94",
+      "en": "Clinging to her pillow like it would protect her.",
+      "pt": "Apegando-se ao travesseiro como se ele pudesse protegê-la."
+    },
+    {
+      "i": 177,
+      "id": "SEEN3800:95",
+      "en": "❛Substitute Behavior.❜",
+      "pt": "❛Comportamento Substituto.❜"
+    },
+    {
+      "i": 178,
+      "id": "SEEN3800:96",
+      "en": "Those words float into my head.",
+      "pt": "Aquelas palavras flutuam em minha cabeça."
+    },
+    {
+      "i": 179,
+      "id": "SEEN3800:97",
+      "en": "`Kanata@❝...That's the same as me.❞",
+      "pt": "`Kanata@❝...Isso é igual a mim.❞"
+    },
+    {
+      "i": 180,
+      "id": "SEEN3800:98",
+      "en": "I can't make her smile.",
+      "pt": "Eu não consigo fazê-la sorrir."
+    },
+    {
+      "i": 181,
+      "id": "SEEN3800:99",
+      "en": "`Kanata@❝Nobody can replace somebody else, huh...❞",
+      "pt": "`Kanata@❝Ninguém pode substituir outra pessoa, né...❞"
+    },
+    {
+      "i": 182,
+      "id": "SEEN3800:100",
+      "en": "`Kanata@❝Hey, Kudryavka.❞",
+      "pt": "`Kanata@❝Ei, Kudryavka.❞"
+    },
+    {
+      "i": 183,
+      "id": "SEEN3800:101",
+      "en": "`Kanata@❝If I said I was going to be kind to you in place of that person...❞",
+      "pt": "`Kanata@❝Se eu dissesse que ia ser gentil com você no lugar daquela pessoa...❞"
+    },
+    {
+      "i": 184,
+      "id": "SEEN3800:102",
+      "en": "`Kanata@❝Would you get mad?❞",
+      "pt": "`Kanata@❝Você ficaria brava?❞"
+    },
+    {
+      "i": 185,
+      "id": "SEEN3800:103",
+      "en": "`Kanata@❝I'm such a hypocrite.❞",
+      "pt": "`Kanata@❝Eu sou tão hipócrita.❞"
+    },
+    {
+      "i": 186,
+      "id": "SEEN3800:104",
+      "en": "`Kanata@❝If I said I was putting on appearances because I only care about myself,❞",
+      "pt": "`Kanata@❝Se eu dissesse que estava fingindo, porque só me importo comigo mesmo,❞"
+    },
+    {
+      "i": 187,
+      "id": "SEEN3800:105",
+      "en": "`Kanata@❝Would you get mad...?❞",
+      "pt": "`Kanata@❝Você ficaria brava...?❞"
+    },
+    {
+      "i": 188,
+      "id": "SEEN3800:106",
+      "en": "I shook my head.",
+      "pt": "Balancei a cabeça."
+    },
+    {
+      "i": 189,
+      "id": "SEEN3800:107",
+      "en": "`Kanata@❝There's no way.❞",
+      "pt": "`Kanata@❝De jeito nenhum.❞"
+    },
+    {
+      "i": 190,
+      "id": "SEEN3800:108",
+      "en": "I can imagine it.",
+      "pt": "Eu consigo imaginar isso."
+    },
+    {
+      "i": 191,
+      "id": "SEEN3800:109",
+      "en": "❛You're a liar, Kanata-san.❜",
+      "pt": "❛Você é mentiroso, Kanata-san.❜"
+    },
+    {
+      "i": 192,
+      "id": "SEEN3800:110",
+      "en": "You'd probably say that and grin.",
+      "pt": "Você provavelmente diria isso e sorriria."
+    },
+    {
+      "i": 193,
+      "id": "SEEN3800:111",
+      "en": "It's not a lie.",
+      "pt": "Não é mentira."
+    },
+    {
+      "i": 194,
+      "id": "SEEN3800:112",
+      "en": "But it's not the truth either.",
+      "pt": "Mas também não é a verdade."
+    },
+    {
+      "i": 195,
+      "id": "SEEN3800:113",
+      "en": "I say it's not a lie, but the distinction is getting vaguer by the day.",
+      "pt": "Eu digo que não é mentira, mas a distinção está ficando cada vez mais vago com o dia."
+    },
+    {
+      "i": 196,
+      "id": "SEEN3800:114",
+      "en": "`Kanata@❝...Sorry, Kudryavka.❞",
+      "pt": "`Kanata@❝...Desculpe, Kudryavka.❞"
+    },
+    {
+      "i": 197,
+      "id": "SEEN3800:115",
+      "en": "`Kanata@❝If I was God, I would make it all go away.❞",
+      "pt": "`Kanata@❝Se eu fosse Deus, eu faria tudo desaparecer.❞"
+    },
+    {
+      "i": 198,
+      "id": "SEEN3800:116",
+      "en": "`Kanata@❝I'd create a miracle... and make all your past sadness go away.❞",
+      "pt": "`Kanata@❝Eu criaria um milagre... e faria toda a sua tristeza do passado desaparecer.❞"
+    },
+    {
+      "i": 199,
+      "id": "SEEN3800:117",
+      "en": "`Kanata@❝We would be blessed with happiness from the start.❞",
+      "pt": "`Kanata@❝Nós seríamos abençoados com felicidade desde o início.❞"
+    },
+    {
+      "i": 200,
+      "id": "SEEN3800:118",
+      "en": "`Kanata@❝If only I could make you believe that.❞",
+      "pt": "`Kanata@❝Se ao menos eu pudesse fazer você acreditar nisso.❞"
+    },
+    {
+      "i": 201,
+      "id": "SEEN3800:119",
+      "en": "`Kanata@❝...But we know that no such miracles exist...❞",
+      "pt": "`Kanata@❝...Mas sabemos que não existem milagres desse tipo...❞"
+    },
+    {
+      "i": 202,
+      "id": "SEEN3800:120",
+      "en": "...That's why what was, was bound to be.",
+      "pt": "...É por isso que o que já aconteceu, inevitavelmente aconteceu."
+    },
+    {
+      "i": 203,
+      "id": "SEEN3800:121",
+      "en": "――A rule that you can't change ❛past events.❜",
+      "pt": "――Uma regra que você não pode mudar ❛eventos do passado.❞"
+    },
+    {
+      "i": 204,
+      "id": "SEEN3800:122",
+      "en": "What wasn't, must disappear into darkness.",
+      "pt": "O que não foi, deve desaparecer na escuridão."
+    },
+    {
+      "i": 205,
+      "id": "SEEN3800:123",
+      "en": "――An equation that states ❛past possibilities❜ are lost.",
+      "pt": "――Uma equação que afirma que ❛possibilidades do passado❜ se perdem."
+    },
+    {
+      "i": 206,
+      "id": "SEEN3800:124",
+      "en": "`Kanata@❝Sorry.❞",
+      "pt": "`Kanata@❝Desculpe.❞"
+    },
+    {
+      "i": 207,
+      "id": "SEEN3800:125",
+      "en": "I whisper like I'm not really talking to anyone.",
+      "pt": "Eu sussurro como se não estivesse realmente falando com ninguém."
+    },
+    {
+      "i": 208,
+      "id": "SEEN3800:126",
+      "en": "I can only play the role of a bystander.",
+      "pt": "Só posso atuar como um espectador."
+    },
+    {
+      "i": 209,
+      "id": "SEEN3800:127",
+      "en": "My hands are terribly small and powerless.",
+      "pt": "Minhas mãos são terrivelmente pequenas e impotentes."
+    },
+    {
+      "i": 210,
+      "id": "SEEN3800:128",
+      "en": "Everything I've done for her has been a mistake.",
+      "pt": "Tudo o que fiz por ela foi um erro."
+    },
+    {
+      "i": 211,
+      "id": "SEEN3800:129",
+      "en": "There was probably a better way.",
+      "pt": "Provavelmente havia uma forma melhor."
+    },
+    {
+      "i": 212,
+      "id": "SEEN3800:130",
+      "en": "I probably could have conducted myself better and done a better job.",
+      "pt": "Provavelmente eu poderia ter me comportado melhor e feito um trabalho melhor."
+    },
+    {
+      "i": 213,
+      "id": "SEEN3800:131",
+      "en": "But those are all excuses.",
+      "pt": "Mas todas essas são desculpas."
+    },
+    {
+      "i": 214,
+      "id": "SEEN3800:132",
+      "en": "Everything has ended with me being incapable.",
+      "pt": "Tudo terminou comigo sendo incapaz."
+    },
+    {
+      "i": 215,
+      "id": "SEEN3800:133",
+      "en": "Considering the result, I probably won't be forgiven for it all.",
+      "pt": "Considerando o resultado, provavelmente não serei perdoado por tudo isso."
+    },
+    {
+      "i": 216,
+      "id": "SEEN3800:134",
+      "en": "Bad things are bad things.",
+      "pt": "Coisas ruins são coisas ruins."
+    },
+    {
+      "i": 217,
+      "id": "SEEN3800:135",
+      "en": "If you do bad things, you lose your chance.",
+      "pt": "Se você fizer coisas ruins, você perde a sua chance."
+    },
+    {
+      "i": 218,
+      "id": "SEEN3800:136",
+      "en": "`Kanata@❝I've lost my chance.❞",
+      "pt": "`Kanata@❝Eu perdi minha chance.❞"
+    },
+    {
+      "i": 219,
+      "id": "SEEN3800:137",
+      "en": "That opportunity has been lost forever.",
+      "pt": "Aquela oportunidade se perdeu para sempre."
+    },
+    {
+      "i": 220,
+      "id": "SEEN3800:138",
+      "en": "There is no getting it back.",
+      "pt": "Não há como recuperá-lo."
+    },
+    {
+      "i": 221,
+      "id": "SEEN3800:139",
+      "en": "...People can't save each other.",
+      "pt": "...As pessoas não podem se salvar umas às outras."
+    },
+    {
+      "i": 222,
+      "id": "SEEN3800:140",
+      "en": "It's hard to be as I am, but I can't see beyond that.",
+      "pt": "É difícil ser quem eu sou, mas não consigo ver além disso."
+    },
+    {
+      "i": 223,
+      "id": "SEEN3800:141",
+      "en": "It's important to move forward?",
+      "pt": "É importante seguir em frente?"
+    },
+    {
+      "i": 224,
+      "id": "SEEN3800:142",
+      "en": "That's easier said than done.",
+      "pt": "Falar disso é mais fácil do que fazer."
+    },
+    {
+      "i": 225,
+      "id": "SEEN3800:143",
+      "en": "I know they say that's strength.",
+      "pt": "Eu sei que dizem que isso é força."
+    },
+    {
+      "i": 226,
+      "id": "SEEN3800:144",
+      "en": "But can I do it with these tiny hands?",
+      "pt": "Mas eu consigo fazer isso com essas mãos tão pequenas?"
+    },
+    {
+      "i": 227,
+      "id": "SEEN3800:145",
+      "en": "No.",
+      "pt": "Não."
+    },
+    {
+      "i": 228,
+      "id": "SEEN3800:146",
+      "en": "I can't.",
+      "pt": "Eu não consigo."
+    },
+    {
+      "i": 229,
+      "id": "SEEN3800:147",
+      "en": "I, a necessary cog, can't do such a thing.",
+      "pt": "Eu, uma peça necessária, não posso fazer tal coisa."
+    },
+    {
+      "i": 230,
+      "id": "SEEN3800:148",
+      "en": "I'm in a setting where only bad things happen. As long as that continues, all I can do is smile.",
+      "pt": "Estou em um cenário onde só acontecem coisas ruins. Enquanto isso continuar, tudo o que posso fazer é sorrir."
+    },
+    {
+      "i": 231,
+      "id": "SEEN3800:149",
+      "en": "But continuing to smile might be a sad thing too.",
+      "pt": "Mas continuar sorrindo também pode ser algo triste."
+    },
+    {
+      "i": 232,
+      "id": "SEEN3800:150",
+      "en": "`Kanata@❝I'm drunk on the idea of self-sacrifice...❞",
+      "pt": "`Kanata@❝Estou embriagado pela ideia de auto-sacrifício...❞"
+    },
+    {
+      "i": 233,
+      "id": "SEEN3800:151",
+      "en": "`Kanata@❝I'm the worst.❞",
+      "pt": "`Kanata@❝Eu sou o pior.❞"
+    },
+    {
+      "i": 234,
+      "id": "SEEN3800:152",
+      "en": "`Kanata@❝...the absolute... worst...❞",
+      "pt": "`Kanata@❝...o absoluto... pior...❞"
+    },
+    {
+      "i": 235,
+      "id": "SEEN3800:153",
+      "en": "I really can't make Kudryavka smile.",
+      "pt": "Eu realmente não consigo fazer Kudryavka sorrir."
+    },
+    {
+      "i": 236,
+      "id": "SEEN3800:154",
+      "en": "I can't...",
+      "pt": "Eu não consigo..."
+    },
+    {
+      "i": 237,
+      "id": "SEEN3800:155",
+      "en": "It starts again.",
+      "pt": "Isso começa de novo."
+    },
+    {
+      "i": 249,
+      "id": "SEEN3800:156",
+      "en": "I put on a mask and dance like a soulless puppet.",
+      "pt": "Coloco uma máscara e danço como um fantoche sem alma."
+    },
+    {
+      "i": 250,
+      "id": "SEEN3800:157",
+      "en": "That is the life of the ugly, hated Kanata Futaki.",
+      "pt": "Essa é a vida do feio e odiado Kanata Futaki."
+    },
+    {
+      "i": 252,
+      "id": "SEEN3800:158",
+      "en": "`Kanata@❝Sorry.❞",
+      "pt": "`Kanata@❝Desculpe.❞"
+    },
+    {
+      "i": 253,
+      "id": "SEEN3800:159",
+      "en": "`Kanata@❝...I'm truly... sorry.❞",
+      "pt": "`Kanata@❝...Eu realmente... sinto muito.❞"
+    },
+    {
+      "i": 254,
+      "id": "SEEN3800:160",
+      "en": "It's fine if no one forgives what I am doing...",
+      "pt": "Está tudo bem se ninguém perdoar o que estou fazendo..."
+    },
+    {
+      "i": 255,
+      "id": "SEEN3800:161",
+      "en": "I think my whispering like that is a cry for acceptance.",
+      "pt": "Acho que meu sussurro assim é um grito por aceitação."
+    }
+  ]
+}

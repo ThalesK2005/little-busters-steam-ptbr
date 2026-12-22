@@ -1,0 +1,1943 @@
+{
+  "script": "SEEN4102",
+  "entries": [
+    {
+      "i": 1,
+      "id": "SEEN4102:1",
+      "en": "`Riki@(I'm telling her that I want her to stay...)",
+      "pt": "`Riki@(Eu estou dizendo a ela que quero que ela fique...)"
+    },
+    {
+      "i": 9,
+      "id": "SEEN4102:2",
+      "en": "It was way too dangerous to go back to her homeland, which was currently in utter chaos.",
+      "pt": "Voltar para sua terra natal era muito perigoso demais, já que ela estava em completo caos no momento."
+    },
+    {
+      "i": 10,
+      "id": "SEEN4102:3",
+      "en": "I couldn't take the possibility that we would never be able to be with each other again.",
+      "pt": "Eu não aguentava a possibilidade de que nunca mais pudéssemos ficar juntos novamente."
+    },
+    {
+      "i": 11,
+      "id": "SEEN4102:4",
+      "en": "...I just couldn't take it.",
+      "pt": "...Eu simplesmente não aguentava."
+    },
+    {
+      "i": 20,
+      "id": "SEEN4102:5",
+      "en": "`Kud@❝I promised my mother.❞",
+      "pt": "`Kud@❝Eu prometi à minha mãe.❞"
+    },
+    {
+      "i": 21,
+      "id": "SEEN4102:6",
+      "en": "`Kud@❝When her rocket comes back safely,❞",
+      "pt": "`Kud@❝Quando o seu foguete volta em segurança,❞"
+    },
+    {
+      "i": 22,
+      "id": "SEEN4102:7",
+      "en": "`Kud@❝I'd be there to say ❛welcome home❜...❞",
+      "pt": "`Kud@❝Eu estaria lá para dizer ❛bem-vindo de volta❜...❞"
+    },
+    {
+      "i": 23,
+      "id": "SEEN4102:8",
+      "en": "`Kud@❝My mother has never asked anything of me...❞",
+      "pt": "`Kud@❝Minha mãe nunca me pediu nada...❞"
+    },
+    {
+      "i": 24,
+      "id": "SEEN4102:9",
+      "en": "`Kud@❝...but just this once, she asked me to do this for her.❞",
+      "pt": "`Kud@❝...mas só desta vez, ela me pediu para fazer isso por ela.❞"
+    },
+    {
+      "i": 25,
+      "id": "SEEN4102:10",
+      "en": "`Kud@❝I know I have to go... I know I need to be there to greet her...❞",
+      "pt": "`Kud@❝Eu sei que preciso ir... Eu sei que preciso estar lá para cumprimentá-la...❞"
+    },
+    {
+      "i": 26,
+      "id": "SEEN4102:11",
+      "en": "`Kud@❝But I can't make up my mind.❞",
+      "pt": "`Kud@❝Mas eu não consigo decidir.❞"
+    },
+    {
+      "i": 27,
+      "id": "SEEN4102:12",
+      "en": "`Kud@❝I don't know what I should do.❞",
+      "pt": "`Kud@❝Eu não sei o que devo fazer.❞"
+    },
+    {
+      "i": 28,
+      "id": "SEEN4102:13",
+      "en": "`Riki@❝...I want you to stay.❞",
+      "pt": "`Riki@❝...Eu quero que você fique.❞"
+    },
+    {
+      "i": 36,
+      "id": "SEEN4102:14",
+      "en": "`Kud@❝Eh...?❞",
+      "pt": "`Kud@❝Hã...?❞"
+    },
+    {
+      "i": 37,
+      "id": "SEEN4102:15",
+      "en": "Both her hands clenched tightly.",
+      "pt": "As suas duas mãos estavam cerradas com força."
+    },
+    {
+      "i": 45,
+      "id": "SEEN4102:16",
+      "en": "`Kud@❝...What did you just say...?❞",
+      "pt": "`Kud@❝...O que você acabou de dizer...?❞"
+    },
+    {
+      "i": 46,
+      "id": "SEEN4102:17",
+      "en": "`Riki@❝I said I want you to stay. I feel like if you go, you won't ever be back again.❞",
+      "pt": "`Riki@❝Eu disse que quero que você fique. Sinto que, se você for embora, nunca mais voltará.❞"
+    },
+    {
+      "i": 47,
+      "id": "SEEN4102:18",
+      "en": "`Riki@❝I don't want to... let that happen. I just don't.❞",
+      "pt": "`Riki@❝Eu não quero... deixar isso acontecer. Eu simplesmente não consigo.❞"
+    },
+    {
+      "i": 55,
+      "id": "SEEN4102:19",
+      "en": "`Kud@❝...Uh... uu......❞",
+      "pt": "`Kud@❝...Uh... uu......❞"
+    },
+    {
+      "i": 56,
+      "id": "SEEN4102:20",
+      "en": "Her eyes were shaking.",
+      "pt": "Seus olhos tremiam."
+    },
+    {
+      "i": 57,
+      "id": "SEEN4102:21",
+      "en": "And so were her fists.",
+      "pt": "E os punhos dela também."
+    },
+    {
+      "i": 65,
+      "id": "SEEN4102:22",
+      "en": "`Kud@❝But... I promised my mother...❞",
+      "pt": "`Kud@❝Mas... Eu prometi à minha mãe...❞"
+    },
+    {
+      "i": 66,
+      "id": "SEEN4102:23",
+      "en": "`Kud@❝You still... tell me... I don't... have to go?❞",
+      "pt": "`Kud@❝Você ainda... me conta... eu não... preciso ir?❞"
+    },
+    {
+      "i": 67,
+      "id": "SEEN4102:24",
+      "en": "`Kud@❝Uu... uu...❞",
+      "pt": "`Kud@❝Uu... uu...❞"
+    },
+    {
+      "i": 68,
+      "id": "SEEN4102:25",
+      "en": "`Riki@❝Kud...❞",
+      "pt": "`Riki@❝Kud...❞"
+    },
+    {
+      "i": 69,
+      "id": "SEEN4102:26",
+      "en": "`Kud@❝...Will she... forgive me...?❞",
+      "pt": "`Kud@❝...Será que ela... me perdoará...?❞"
+    },
+    {
+      "i": 70,
+      "id": "SEEN4102:27",
+      "en": "`Kud@❝...Will she forgive me for not waiting there for her?❞",
+      "pt": "`Kud@❝...Ela vai perdoar-me por não ter esperado por ela lá?❞"
+    },
+    {
+      "i": 71,
+      "id": "SEEN4102:28",
+      "en": "`Riki@❝I'm sure she would also stop you from going to such a dangerous place...❞",
+      "pt": "`Riki@❝Tenho certeza de que ela também impediria você de ir para um lugar tão perigoso...❞"
+    },
+    {
+      "i": 72,
+      "id": "SEEN4102:29",
+      "en": "`Kud@❝I... I wonder if you're right... I just don't know...❞",
+      "pt": "`Kud@❝Eu... Eu me pergunto se você está certo... Só não sei...❞"
+    },
+    {
+      "i": 73,
+      "id": "SEEN4102:30",
+      "en": "`Riki@❝All we can do is just wait for news on the rescue work.❞",
+      "pt": "`Riki@❝Tudo o que podemos fazer é simplesmente esperar por notícias sobre o trabalho de resgate.❞"
+    },
+    {
+      "i": 74,
+      "id": "SEEN4102:31",
+      "en": "`Kud@❝But... I'm... still...❞",
+      "pt": "`Kud@❝Mas... eu... ainda...❞"
+    },
+    {
+      "i": 75,
+      "id": "SEEN4102:32",
+      "en": "`Riki@❝Aren't you scared of going to such a dangerous place, Kud?❞",
+      "pt": "`Riki@❝Você não tem medo de ir para um lugar tão perigoso, Kud?❞"
+    },
+    {
+      "i": 76,
+      "id": "SEEN4102:33",
+      "en": "I would be scared.",
+      "pt": "Eu ficaria com medo."
+    },
+    {
+      "i": 77,
+      "id": "SEEN4102:34",
+      "en": "If I were at a disaster scene like the one they were showing on the reports―― just what would I be able to do there?",
+      "pt": "Se eu estivesse em uma cena de desastre como aquela que eles mostravam nos relatórios―― o que eu conseguiria fazer ali?"
+    },
+    {
+      "i": 78,
+      "id": "SEEN4102:35",
+      "en": "Nothing whatsoever.",
+      "pt": "Nada de jeito nenhum."
+    },
+    {
+      "i": 79,
+      "id": "SEEN4102:36",
+      "en": "I would just be standing frozen in fear and recoiling at the sea of blood.",
+      "pt": "Eu simplesmente ficaria paralisado de medo, recuando diante da maré de sangue."
+    },
+    {
+      "i": 87,
+      "id": "SEEN4102:37",
+      "en": "`Kud@❝...I am... I am scared...❞",
+      "pt": "`Kud@❝...Eu estou... Eu estou com medo...❞"
+    },
+    {
+      "i": 95,
+      "id": "SEEN4102:38",
+      "en": "`Kud@❝But for some reason, I still feel like I have to go...❞",
+      "pt": "`Kud@❝Mas, por algum motivo, ainda sinto que preciso ir...❞"
+    },
+    {
+      "i": 96,
+      "id": "SEEN4102:39",
+      "en": "`Kud@❝Even so, I want to be with you, Riki... We finally got together.❞",
+      "pt": "`Kud@❝Mesmo assim, eu quero ficar com você, Riki... Finalmente nos encontramos.❞"
+    },
+    {
+      "i": 97,
+      "id": "SEEN4102:40",
+      "en": "`Kud@❝My one-sided love was finally answered...❞",
+      "pt": "`Kud@❝Meu amor unilateral finalmente foi respondido...❞"
+    },
+    {
+      "i": 98,
+      "id": "SEEN4102:41",
+      "en": "`Kud@❝...I just can't decide w-which to pi...❞",
+      "pt": "`Kud@❝...Eu simplesmente não consigo decidir qual... para o que...❞"
+    },
+    {
+      "i": 106,
+      "id": "SEEN4102:42",
+      "en": "`Kud@❝――Hmm!?❞",
+      "pt": "`Kud@❝――Hmm!?❞"
+    },
+    {
+      "i": 107,
+      "id": "SEEN4102:43",
+      "en": "`Kud@❝Hmm! Hmmm!!❞",
+      "pt": "`Kud@❝Hmm! Hmmm!!❞"
+    },
+    {
+      "i": 114,
+      "id": "SEEN4102:44",
+      "en": "Suddenly drawn into my arms, Kud was beating my back with her hands.",
+      "pt": "De repente, puxada para os meus braços, Kud batia nas minhas costas com as mãos."
+    },
+    {
+      "i": 115,
+      "id": "SEEN4102:45",
+      "en": "`Kud@❝Hmm...! Ummm...❞",
+      "pt": "`Kud@❝Hmm...! Ummm...❞"
+    },
+    {
+      "i": 116,
+      "id": "SEEN4102:46",
+      "en": "`Riki@❝Hm.❞",
+      "pt": "`Riki@❝Hm.❞"
+    },
+    {
+      "i": 117,
+      "id": "SEEN4102:47",
+      "en": "`Kud@❝Hmm...❞",
+      "pt": "`Kud@❝Hmm...❞"
+    },
+    {
+      "i": 118,
+      "id": "SEEN4102:48",
+      "en": "I noticed my lip had gotten cut a little, after I separated myself from her.",
+      "pt": "Percebi que meu lábio havia ficado um pouco cortado depois que me separei dela."
+    },
+    {
+      "i": 119,
+      "id": "SEEN4102:49",
+      "en": "It seemed to be from having kissed her so violently.",
+      "pt": "Parecia ter vindo de tê-la beijado com tanta violência."
+    },
+    {
+      "i": 120,
+      "id": "SEEN4102:50",
+      "en": "There was a taste of iron in my mouth.",
+      "pt": "Havia um sabor de ferro na minha boca."
+    },
+    {
+      "i": 121,
+      "id": "SEEN4102:51",
+      "en": "`Riki@❝Listen, Kud.❞",
+      "pt": "`Riki@❝Ouça, Kud.❞"
+    },
+    {
+      "i": 122,
+      "id": "SEEN4102:52",
+      "en": "She had to choose between one or the other.",
+      "pt": "Ela precisava escolher entre uma coisa ou outra."
+    },
+    {
+      "i": 123,
+      "id": "SEEN4102:53",
+      "en": "Her own family, or――",
+      "pt": "A própria família dela, ou――"
+    },
+    {
+      "i": 124,
+      "id": "SEEN4102:54",
+      "en": "It was nothing short of hypocritical of me, who represented ❛the latter choice❜ myself, to tell her which to choose.",
+      "pt": "Foi nada menos que hipócrita da minha parte, eu, que por conta própria representava ❛a segunda escolha❜, dizer a ela qual escolher."
+    },
+    {
+      "i": 125,
+      "id": "SEEN4102:55",
+      "en": "But still, I had to say it.",
+      "pt": "Mas mesmo assim, eu precisava dizer isso."
+    },
+    {
+      "i": 126,
+      "id": "SEEN4102:56",
+      "en": "`Riki@❝I'm almost sure... that this is the only chance you have to make sure if your family is safe, considering how devastating the accident was.❞",
+      "pt": "`Riki@❝Estou quase certo... que esta é a única chance que você tem de garantir se sua família está segura, considerando o quão devastador foi o acidente.❞"
+    },
+    {
+      "i": 127,
+      "id": "SEEN4102:57",
+      "en": "`Riki@❝But then again, there's no guarantee that you'll be able to come back here safely once you get there.❞",
+      "pt": "`Riki@❝Mas, por outro lado, não há garantia de que você conseguirá voltar aqui em segurança assim que chegar lá.❞"
+    },
+    {
+      "i": 128,
+      "id": "SEEN4102:58",
+      "en": "`Riki@❝If it turns out I can't see you ever again, I'll regret it.❞",
+      "pt": "`Riki@❝Se descobrir que nunca mais consigo te ver, vou me arrepender disso.❞"
+    },
+    {
+      "i": 129,
+      "id": "SEEN4102:59",
+      "en": "`Riki@❝❛Why didn't I hold you back at that time?❜ I'll definitely bear that regret.❞",
+      "pt": "`Riki@❝❛Por que eu não te impedi naquela época?❜ Eu definitivamente carregarei esse arrependimento.❞"
+    },
+    {
+      "i": 130,
+      "id": "SEEN4102:60",
+      "en": "`Kud@❝But Riki...❞",
+      "pt": "`Kud@❝Mas Riki...❞"
+    },
+    {
+      "i": 131,
+      "id": "SEEN4102:61",
+      "en": "`Kud@❝I-I'm worried... No, I feel like I...❞",
+      "pt": "`Kud@❝Eu... estou preocupado... Não, sinto que eu...❞"
+    },
+    {
+      "i": 132,
+      "id": "SEEN4102:62",
+      "en": "`Kud@❝I don't know... but I still feel like I forgot something...❞",
+      "pt": "`Kud@❝Não sei... mas ainda sinto que esqueci algo...❞"
+    },
+    {
+      "i": 133,
+      "id": "SEEN4102:63",
+      "en": "`Riki@❝Kud?❞",
+      "pt": "`Riki@❝Kud?❞"
+    },
+    {
+      "i": 134,
+      "id": "SEEN4102:64",
+      "en": "`Kud@❝.........❞",
+      "pt": "`Kud@❝.........❞"
+    },
+    {
+      "i": 135,
+      "id": "SEEN4102:65",
+      "en": "After considering it for a while, she at last nodded in my arms.",
+      "pt": "Depois de pensar um pouco, ela finalmente assentiu nos meus braços."
+    },
+    {
+      "i": 136,
+      "id": "SEEN4102:66",
+      "en": "I then let go of her kindly.",
+      "pt": "Então, soltei-a gentilmente."
+    },
+    {
+      "i": 144,
+      "id": "SEEN4102:67",
+      "en": "`Kud@❝True enough, I don't think I'll be of any help even if I'm over there...❞",
+      "pt": "`Kud@❝É verdade, acho que não vou ser de grande ajuda, mesmo que esteja lá...❞"
+    },
+    {
+      "i": 152,
+      "id": "SEEN4102:68",
+      "en": "`Kud@❝...I will give the ticket back... to the embassy...❞",
+      "pt": "`Kud@❝...Eu devolvo o bilhete... para a embaixada...❞"
+    },
+    {
+      "i": 153,
+      "id": "SEEN4102:69",
+      "en": "She finally made up her mind to stay in Japan.",
+      "pt": "Ela finalmente decidiu ficar no Japão."
+    },
+    {
+      "i": 166,
+      "id": "SEEN4102:70",
+      "en": "The next morning.",
+      "pt": "Na manhã seguinte."
+    },
+    {
+      "i": 179,
+      "id": "SEEN4102:71",
+      "en": "`Kud@❝...Good morning...❞",
+      "pt": "`Kud@❝...Bom dia...❞"
+    },
+    {
+      "i": 180,
+      "id": "SEEN4102:72",
+      "en": "She greeted the classmates with a polite bow as usual.",
+      "pt": "Ela cumprimentou os colegas com um aceno educado, como de costume."
+    },
+    {
+      "i": 181,
+      "id": "SEEN4102:73",
+      "en": "Masato muttered, watching her.",
+      "pt": "Masato murmurou, observando-a."
+    },
+    {
+      "i": 189,
+      "id": "SEEN4102:74",
+      "en": "`Masato@❝...Did she decide not to go?❞",
+      "pt": "`Masato@❝...Ela decidiu não ir?❞"
+    },
+    {
+      "i": 190,
+      "id": "SEEN4102:75",
+      "en": "`Riki@❝Yeah, we discussed it and that's what she decided.❞",
+      "pt": "`Riki@❝É, nós discutimos sobre isso e foi isso que ela decidiu.❞"
+    },
+    {
+      "i": 198,
+      "id": "SEEN4102:76",
+      "en": "`Masato@❝I see.❞",
+      "pt": "`Masato@❝Entendi.❞"
+    },
+    {
+      "i": 206,
+      "id": "SEEN4102:77",
+      "en": "`Kengo@❝.........❞",
+      "pt": "`Kengo@❝.........❞"
+    },
+    {
+      "i": 214,
+      "id": "SEEN4102:78",
+      "en": "`Masato@❝You know, I don't think there would be anything we could do in such a devastated area.❞",
+      "pt": "`Masato@❝Sabe, eu não acho que haveria nada que pudéssemos fazer em uma área tão devastada.❞"
+    },
+    {
+      "i": 222,
+      "id": "SEEN4102:79",
+      "en": "`Kengo@❝...I'd say... she made the smart decision.❞",
+      "pt": "`Kengo@❝...Eu diria... que ela tomou a decisão sensata.❞"
+    },
+    {
+      "i": 223,
+      "id": "SEEN4102:80",
+      "en": "`Riki@❝Thanks, you guys.❞",
+      "pt": "`Riki@❝Obrigado, vocês.❞"
+    },
+    {
+      "i": 235,
+      "id": "SEEN4102:81",
+      "en": "The teacher came in and started homeroom.",
+      "pt": "A professora entrou e começou a aula de sala."
+    },
+    {
+      "i": 259,
+      "id": "SEEN4102:82",
+      "en": "During the lunch break, I came across Haruka-san looking down at the courtyard through a window.",
+      "pt": "Durante o intervalo do almoço, eu vi Haruka-san olhando para o pátio pela janela."
+    },
+    {
+      "i": 267,
+      "id": "SEEN4102:83",
+      "en": "`Haruka@❝Hi, Riki-kun.❞",
+      "pt": "`Haruka@❝Oi, Riki-kun.❞"
+    },
+    {
+      "i": 268,
+      "id": "SEEN4102:84",
+      "en": "`Riki@❝What are you watching?❞",
+      "pt": "`Riki@❝O que você está observando?❞"
+    },
+    {
+      "i": 269,
+      "id": "SEEN4102:85",
+      "en": "`Haruka@❝I'm watching the doggies.❞",
+      "pt": "`Haruka@❝Estou observando os cachorrinhos.❞"
+    },
+    {
+      "i": 270,
+      "id": "SEEN4102:86",
+      "en": "The doggies?",
+      "pt": "Os cãezinhos?"
+    },
+    {
+      "i": 271,
+      "id": "SEEN4102:87",
+      "en": "I followed her stare.",
+      "pt": "Eu segui o olhar dela."
+    },
+    {
+      "i": 272,
+      "id": "SEEN4102:88",
+      "en": "Kud and the two dogs were down there.",
+      "pt": "Kud e os dois cães estavam lá embaixo."
+    },
+    {
+      "i": 280,
+      "id": "SEEN4102:89",
+      "en": "`Haruka@❝...So, she decided not to go back.❞",
+      "pt": "`Haruka@❝...Então, ela decidiu não voltar.❞"
+    },
+    {
+      "i": 288,
+      "id": "SEEN4102:90",
+      "en": "`Haruka@❝Was my advice of any help to you?❞",
+      "pt": "`Haruka@❝Meu conselho te ajudou de alguma forma?❞"
+    },
+    {
+      "i": 289,
+      "id": "SEEN4102:91",
+      "en": "`Riki@❝I appreciate it, Haruka-san.❞",
+      "pt": "`Riki@❝Agradeço, Haruka-san.❞"
+    },
+    {
+      "i": 297,
+      "id": "SEEN4102:92",
+      "en": "`Haruka@❝No, no, I didn't do anything.❞",
+      "pt": "`Haruka@❝Não, não, eu não fiz nada.❞"
+    },
+    {
+      "i": 298,
+      "id": "SEEN4102:93",
+      "en": "`Haruka@❝Nothing, really.❞",
+      "pt": "`Haruka@❝Nada mesmo.❞"
+    },
+    {
+      "i": 299,
+      "id": "SEEN4102:94",
+      "en": "She waved her hand dismissively.",
+      "pt": "Ela acenou com a mão de forma desdenhosa."
+    },
+    {
+      "i": 307,
+      "id": "SEEN4102:95",
+      "en": "`Haruka@❝...Or rather, I might have been intrusive.❞",
+      "pt": "`Haruka@❝...Ou melhor, talvez eu tenha sido intrusivo.❞"
+    },
+    {
+      "i": 308,
+      "id": "SEEN4102:96",
+      "en": "Somehow she appeared 50% less cheerful than usual.",
+      "pt": "De alguma forma, ela parecia 50% menos alegre do que o normal."
+    },
+    {
+      "i": 309,
+      "id": "SEEN4102:97",
+      "en": "Before I could say anything, she opened her mouth again as if to keep me from speaking.",
+      "pt": "Antes que eu pudesse dizer alguma coisa, ela abriu a boca novamente, como se quisesse impedir que eu falasse."
+    },
+    {
+      "i": 310,
+      "id": "SEEN4102:98",
+      "en": "`Haruka@❝The doggies look happy...❞",
+      "pt": "`Haruka@❝Os cachorrinhos parecem felizes...❞"
+    },
+    {
+      "i": 311,
+      "id": "SEEN4102:99",
+      "en": "`Riki@❝They don't look any different from usual to me.❞",
+      "pt": "`Riki@❝Para mim, eles não parecem diferentes do normal.❞"
+    },
+    {
+      "i": 319,
+      "id": "SEEN4102:100",
+      "en": "`Haruka@❝All right.❞",
+      "pt": "`Haruka@❝Tudo bem.❞"
+    },
+    {
+      "i": 320,
+      "id": "SEEN4102:101",
+      "en": "`Haruka@❝I'm gonna go join them. They seem to be having fun.❞",
+      "pt": "`Haruka@❝Vou ir juntar-me a eles. Parece que estão se divertindo.❞"
+    },
+    {
+      "i": 328,
+      "id": "SEEN4102:102",
+      "en": "`Haruka@❝Bye!❞",
+      "pt": "`Haruka@❝Tchau!❞"
+    },
+    {
+      "i": 336,
+      "id": "SEEN4102:103",
+      "en": "`Riki@❝Wait, Haruka-san!❞",
+      "pt": "`Riki@❝Espera, Haruka-san!❞"
+    },
+    {
+      "i": 343,
+      "id": "SEEN4102:104",
+      "en": "...She was gone.",
+      "pt": "...Ela já tinha ido embora."
+    },
+    {
+      "i": 353,
+      "id": "SEEN4102:105",
+      "en": "During the lunch break, I came across Futaki-san looking down at the courtyard through a window.",
+      "pt": "Durante o intervalo do almoço, eu passei por Futaki-san olhando para o pátio pela janela."
+    },
+    {
+      "i": 354,
+      "id": "SEEN4102:106",
+      "en": "`Riki@❝What are you watching?❞",
+      "pt": "`Riki@❝Tá assistindo o quê?❞"
+    },
+    {
+      "i": 362,
+      "id": "SEEN4102:107",
+      "en": "`Futaki@❝...Nothing.❞",
+      "pt": "`Futaki@❝...Nada.❞"
+    },
+    {
+      "i": 363,
+      "id": "SEEN4102:108",
+      "en": "I followed her stare.",
+      "pt": "Eu segui o olhar dela."
+    },
+    {
+      "i": 364,
+      "id": "SEEN4102:109",
+      "en": "Kud and the two dogs were down there.",
+      "pt": "Kud e os dois cães estavam lá embaixo."
+    },
+    {
+      "i": 372,
+      "id": "SEEN4102:110",
+      "en": "`Futaki@❝...So, she decided not to go back.❞",
+      "pt": "`Futaki@❝...Então, ela decidiu não voltar.❞"
+    },
+    {
+      "i": 373,
+      "id": "SEEN4102:111",
+      "en": "`Riki@❝Yes, we discussed it and she decided so.❞",
+      "pt": "`Riki@❝Sim, discutimos sobre isso e ela decidiu assim.❞"
+    },
+    {
+      "i": 374,
+      "id": "SEEN4102:112",
+      "en": "`Futaki@❝...Okay.❞",
+      "pt": "`Futaki@❝...Ok.❞"
+    },
+    {
+      "i": 375,
+      "id": "SEEN4102:113",
+      "en": "`Futaki@❝...That's also an option.❞",
+      "pt": "`Futaki@❝...Isso também é uma opção.❞"
+    },
+    {
+      "i": 376,
+      "id": "SEEN4102:114",
+      "en": "`Riki@❝What was that?❞",
+      "pt": "`Riki@❝O que foi aquilo?❞"
+    },
+    {
+      "i": 384,
+      "id": "SEEN4102:115",
+      "en": "`Futaki@❝...Nothing.❞",
+      "pt": "`Futaki@❝...Nada.❞"
+    },
+    {
+      "i": 385,
+      "id": "SEEN4102:116",
+      "en": "She brushed her hair back.",
+      "pt": "Ela afastou o cabelo para trás."
+    },
+    {
+      "i": 393,
+      "id": "SEEN4102:117",
+      "en": "`Futaki@❝Had she decided to leave here, I would have had to move out, too.❞",
+      "pt": "`Futaki@❝Se ela tivesse decidido sair daqui, eu também teria que me mudar.❞"
+    },
+    {
+      "i": 394,
+      "id": "SEEN4102:118",
+      "en": "`Futaki@❝So, I suppose I should be glad about her decision.❞",
+      "pt": "`Futaki@❝Então, acho que deveria ficar feliz com a decisão dela.❞"
+    },
+    {
+      "i": 402,
+      "id": "SEEN4102:119",
+      "en": "`Futaki@❝Well then.❞",
+      "pt": "`Futaki@❝Bem, então.❞"
+    },
+    {
+      "i": 403,
+      "id": "SEEN4102:120",
+      "en": "`Futaki@❝I think I'll go play with them down there. They seem to be having fun.❞",
+      "pt": "`Futaki@❝Acho que vou brincar com eles lá embaixo. Parece que eles estão se divertindo.❞"
+    },
+    {
+      "i": 404,
+      "id": "SEEN4102:121",
+      "en": "`Riki@❝Eh?❞",
+      "pt": "`Riki@❝Hã?❞"
+    },
+    {
+      "i": 405,
+      "id": "SEEN4102:122",
+      "en": "I was astonished by her uncharacteristic words.",
+      "pt": "Fiquei surpreso com as palavras incomuns dela."
+    },
+    {
+      "i": 413,
+      "id": "SEEN4102:123",
+      "en": "`Futaki@❝See you.❞",
+      "pt": "`Futaki@❝Até mais tarde.❞"
+    },
+    {
+      "i": 414,
+      "id": "SEEN4102:124",
+      "en": "`Riki@❝Futaki-san, wait!❞",
+      "pt": "`Riki@❝Futaki-san, espere!❞"
+    },
+    {
+      "i": 421,
+      "id": "SEEN4102:125",
+      "en": "...She was gone.",
+      "pt": "...Ela já havia ido embora."
+    },
+    {
+      "i": 425,
+      "id": "SEEN4102:126",
+      "en": "During the lunch break, I came across Nishizono-san looking down at the courtyard through a window.",
+      "pt": "Durante o intervalo do almoço, eu encontrei Nishizono-san olhando para o pátio pela janela."
+    },
+    {
+      "i": 426,
+      "id": "SEEN4102:127",
+      "en": "`Riki@❝What are you watching?❞",
+      "pt": "`Riki@❝O que você está assistindo?❞"
+    },
+    {
+      "i": 434,
+      "id": "SEEN4102:128",
+      "en": "`Nishizono@❝.........❞",
+      "pt": "`Nishizono@❝.........❞"
+    },
+    {
+      "i": 442,
+      "id": "SEEN4102:129",
+      "en": "She gestured with her eyes.",
+      "pt": "Ela fez um gesto com os olhos."
+    },
+    {
+      "i": 450,
+      "id": "SEEN4102:130",
+      "en": "I followed her stare.",
+      "pt": "Eu segui o olhar dela."
+    },
+    {
+      "i": 451,
+      "id": "SEEN4102:131",
+      "en": "Kud and the two dogs were down there.",
+      "pt": "Kud e os dois cachorros estavam lá embaixo."
+    },
+    {
+      "i": 459,
+      "id": "SEEN4102:132",
+      "en": "`Nishizono@❝So, it turned out that she decided not to go back.❞",
+      "pt": "`Nishizono@❝Então, descobriu-se que ela decidiu não voltar.❞"
+    },
+    {
+      "i": 460,
+      "id": "SEEN4102:133",
+      "en": "`Riki@❝Yes.❞",
+      "pt": "`Riki@❝Sim.❞"
+    },
+    {
+      "i": 468,
+      "id": "SEEN4102:134",
+      "en": "`Nishizono@❝I... see.❞",
+      "pt": "`Nishizono@❝Eu... entendi.❞"
+    },
+    {
+      "i": 469,
+      "id": "SEEN4102:135",
+      "en": "`Riki@❝You said she should go...❞",
+      "pt": "`Riki@❝Você disse que ela deveria ir...❞"
+    },
+    {
+      "i": 470,
+      "id": "SEEN4102:136",
+      "en": "`Nishizono@❝...You don't have to let it bother you.❞",
+      "pt": "`Nishizono@❝...Você não precisa deixar isso te incomodar.❞"
+    },
+    {
+      "i": 471,
+      "id": "SEEN4102:137",
+      "en": "`Nishizono@❝If you two thought it over and made that decision, then I suppose that's the answer.❞",
+      "pt": "`Nishizono@❝Se vocês dois refletiram sobre isso e tomaram essa decisão, então acho que essa é a resposta.❞"
+    },
+    {
+      "i": 479,
+      "id": "SEEN4102:138",
+      "en": "`Nishizono@❝You don't have to be blindfolded by the opinion of an onlooker such as me.❞",
+      "pt": "`Nishizono@❝Você não precisa ficar cego pela opinião de um espectador como eu.❞"
+    },
+    {
+      "i": 480,
+      "id": "SEEN4102:139",
+      "en": "`Riki@❝...Thanks.❞",
+      "pt": "`Riki@❝...Obrigado.❞"
+    },
+    {
+      "i": 488,
+      "id": "SEEN4102:140",
+      "en": "Hearing my appreciation, a smile rose on her face.",
+      "pt": "Ao ouvir meu agradecimento, um sorriso apareceu no rosto dela."
+    },
+    {
+      "i": 489,
+      "id": "SEEN4102:141",
+      "en": "`Nishizono@❝...Well.❞",
+      "pt": "`Nishizono@❝...Bem.❞"
+    },
+    {
+      "i": 490,
+      "id": "SEEN4102:142",
+      "en": "`Nishizono@❝Still, I think I will join them down there. They seem to be having fun.❞",
+      "pt": "`Nishizono@❝Ainda assim, acho que vou me juntar a eles lá embaixo. Parece que estão se divertindo.❞"
+    },
+    {
+      "i": 491,
+      "id": "SEEN4102:143",
+      "en": "`Riki@❝Eh?❞",
+      "pt": "`Riki@❝Hã?❞"
+    },
+    {
+      "i": 492,
+      "id": "SEEN4102:144",
+      "en": "Her words were so unexpected I was struck dumbfounded.",
+      "pt": "As suas palavras foram tão inesperadas que fiquei completamente atônito."
+    },
+    {
+      "i": 493,
+      "id": "SEEN4102:145",
+      "en": "`Nishizono@❝I'll see you later.❞",
+      "pt": "`Nishizono@❝Até mais tarde.❞"
+    },
+    {
+      "i": 500,
+      "id": "SEEN4102:146",
+      "en": "Having said that, she passed me by and walked away.",
+      "pt": "Dito de tudo isso, ela passou por mim e foi embora."
+    },
+    {
+      "i": 503,
+      "id": "SEEN4102:147",
+      "en": "During the lunch break, I came across Rin looking down at the courtyard through a window.",
+      "pt": "Durante o intervalo do almoço, eu vi Rin olhando para o pátio pela janela."
+    },
+    {
+      "i": 504,
+      "id": "SEEN4102:148",
+      "en": "`Riki@❝Rin, what are you watching?❞",
+      "pt": "`Riki@❝Rin, o que você está assistindo?❞"
+    },
+    {
+      "i": 512,
+      "id": "SEEN4102:149",
+      "en": "`Rin@❝Hm... Strelka and company.❞",
+      "pt": "`Rin@❝Hm... Strelka e a galera.❞"
+    },
+    {
+      "i": 520,
+      "id": "SEEN4102:150",
+      "en": "I followed her stare.",
+      "pt": "Eu segui o olhar dela."
+    },
+    {
+      "i": 521,
+      "id": "SEEN4102:151",
+      "en": "Kud and the two dogs were down there.",
+      "pt": "Kud e os dois cães estavam lá embaixo."
+    },
+    {
+      "i": 529,
+      "id": "SEEN4102:152",
+      "en": "`Rin@❝...She asked me for something.❞",
+      "pt": "`Rin@❝...Ela me pediu algo.❞"
+    },
+    {
+      "i": 530,
+      "id": "SEEN4102:153",
+      "en": "`Riki@❝You mean... Kud?❞",
+      "pt": "`Riki@❝Você quer dizer... Kud?❞"
+    },
+    {
+      "i": 531,
+      "id": "SEEN4102:154",
+      "en": "`Rin@❝Hm... Strelka's tummy has gotten bigger.❞",
+      "pt": "`Rin@❝Hm... A barriga da Strelka ficou maior.❞"
+    },
+    {
+      "i": 532,
+      "id": "SEEN4102:155",
+      "en": "As I tried to see it for myself, Rin added.",
+      "pt": "Enquanto eu tentava ver com meus próprios olhos, Rin acrescentou."
+    },
+    {
+      "i": 533,
+      "id": "SEEN4102:156",
+      "en": "`Rin@❝You can't see that from up here.❞",
+      "pt": "`Rin@❝Você não consegue ver isso daqui de cima.❞"
+    },
+    {
+      "i": 541,
+      "id": "SEEN4102:157",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 549,
+      "id": "SEEN4102:158",
+      "en": "`Rin@❝...I'll go down and play with Strelka too.❞",
+      "pt": "`Rin@❝...Eu vou descer e brincar com Strelka também.❞"
+    },
+    {
+      "i": 556,
+      "id": "SEEN4102:159",
+      "en": "She ran away.",
+      "pt": "Ela fugiu."
+    },
+    {
+      "i": 557,
+      "id": "SEEN4102:160",
+      "en": "I stayed there and watched them for a while.",
+      "pt": "Fiquei lá e os observei por um tempo."
+    },
+    {
+      "i": 558,
+      "id": "SEEN4102:161",
+      "en": "`Riki@(Kud looks down...)",
+      "pt": "`Riki@(Kud olha para baixo...)"
+    },
+    {
+      "i": 559,
+      "id": "SEEN4102:162",
+      "en": "`Riki@(I have to cheer her up.)",
+      "pt": "`Riki@(Tenho que animá-la.)"
+    },
+    {
+      "i": 560,
+      "id": "SEEN4102:163",
+      "en": "I decided to go down and play with them as well.",
+      "pt": "Decidi descer e brincar com eles também."
+    },
+    {
+      "i": 591,
+      "id": "SEEN4102:164",
+      "en": "`Kud@❝Good night.❞",
+      "pt": "`Kud@❝Boa noite.❞"
+    },
+    {
+      "i": 592,
+      "id": "SEEN4102:165",
+      "en": "`Riki@❝Night, Kud.❞",
+      "pt": "`Riki@❝Boa noite, Kud.❞"
+    },
+    {
+      "i": 593,
+      "id": "SEEN4102:166",
+      "en": "Having played until the sunset, I parted with Kud in front of the female dorm.",
+      "pt": "Depois de jogar até o pôr do sol, me despedi de Kud em frente ao dormitório feminino."
+    },
+    {
+      "i": 607,
+      "id": "SEEN4102:167",
+      "en": "The weekend had arrived.",
+      "pt": "O fim de semana havia chegado."
+    },
+    {
+      "i": 609,
+      "id": "SEEN4102:168",
+      "en": "`Kud@❝...Riki.❞",
+      "pt": "`Kud@❝...Riki.❞"
+    },
+    {
+      "i": 610,
+      "id": "SEEN4102:169",
+      "en": "I had decided to spend as much of my time as I could with Kud.",
+      "pt": "Eu tinha decidido passar o máximo de tempo que conseguisse com Kud."
+    },
+    {
+      "i": 611,
+      "id": "SEEN4102:170",
+      "en": "Kud was standing in front of her room with an absent expression.",
+      "pt": "Kud estava parada em frente ao seu quarto, com uma expressão distante."
+    },
+    {
+      "i": 612,
+      "id": "SEEN4102:171",
+      "en": "`Kud@❝...Come on in.❞",
+      "pt": "`Kud@❝...Entra logo.❞"
+    },
+    {
+      "i": 624,
+      "id": "SEEN4102:172",
+      "en": "Her roommate wasn't in.",
+      "pt": "A colega de quarto dela não estava lá."
+    },
+    {
+      "i": 625,
+      "id": "SEEN4102:173",
+      "en": "`Kud@❝I have to thank her for her consideration.❞",
+      "pt": "`Kud@❝Tenho que agradecer a ela pela consideração.❞"
+    },
+    {
+      "i": 626,
+      "id": "SEEN4102:174",
+      "en": "`Riki@❝...Ah.❞",
+      "pt": "`Riki@❝...Ah.❞"
+    },
+    {
+      "i": 627,
+      "id": "SEEN4102:175",
+      "en": "`Riki@❝It's been quite a while since I last visited here, hasn't it?❞",
+      "pt": "`Riki@❝Faz bastante tempo desde que estive aqui pela última vez, não é?❞"
+    },
+    {
+      "i": 628,
+      "id": "SEEN4102:176",
+      "en": "`Kud@❝Yes... It was when I had just moved in here.❞",
+      "pt": "`Kud@❝Sim... Foi quando eu tinha acabado de me mudar para cá.❞"
+    },
+    {
+      "i": 629,
+      "id": "SEEN4102:177",
+      "en": "She murmured, folding her cloak.",
+      "pt": "Ela murmurou, dobrando seu manto."
+    },
+    {
+      "i": 641,
+      "id": "SEEN4102:178",
+      "en": "We sat down on her bed, next to each other.",
+      "pt": "Sentamo-nos na cama dela, lado a lado."
+    },
+    {
+      "i": 642,
+      "id": "SEEN4102:179",
+      "en": "She leaned her head on my shoulder.",
+      "pt": "Ela apoiou a cabeça no meu ombro."
+    },
+    {
+      "i": 643,
+      "id": "SEEN4102:180",
+      "en": "`Kud@❝...Um...❞",
+      "pt": "`Kud@❝...Um...❞"
+    },
+    {
+      "i": 644,
+      "id": "SEEN4102:181",
+      "en": "`Riki@❝Hm, what is it, Kud?❞",
+      "pt": "`Riki@❝Hm, o que foi, Kud?❞"
+    },
+    {
+      "i": 645,
+      "id": "SEEN4102:182",
+      "en": "`Kud@❝...No, it's nothing...❞",
+      "pt": "`Kud@❝...Não, não é nada...❞"
+    },
+    {
+      "i": 646,
+      "id": "SEEN4102:183",
+      "en": "I silently caressed her hair with my left arm wrapped around her shoulder.",
+      "pt": "Eu acariciei silenciosamente o cabelo dela com o meu braço esquerdo, envolto ao redor do ombro dela."
+    },
+    {
+      "i": 647,
+      "id": "SEEN4102:184",
+      "en": "Her hair really was smooth, no matter how many times I did it.",
+      "pt": "Seu cabelo era realmente macio, não importava quantas vezes eu o fizesse."
+    },
+    {
+      "i": 648,
+      "id": "SEEN4102:185",
+      "en": "`Kud@❝Wafuu...❞",
+      "pt": "`Kud@❝Wafu...❞"
+    },
+    {
+      "i": 649,
+      "id": "SEEN4102:186",
+      "en": "`Riki@❝Does it feel good, Kud?❞",
+      "pt": "`Riki@❝Kud, isso dá prazer?❞"
+    },
+    {
+      "i": 650,
+      "id": "SEEN4102:187",
+      "en": "`Kud@❝Yes...❞",
+      "pt": "`Kud@❝Sim...❞"
+    },
+    {
+      "i": 651,
+      "id": "SEEN4102:188",
+      "en": "There were countless thoughts swirling around in my head.",
+      "pt": "Inúmeros pensamentos giravam na minha cabeça."
+    },
+    {
+      "i": 652,
+      "id": "SEEN4102:189",
+      "en": "Yet in the end, I did not say anything at all.",
+      "pt": "Mas no fim, eu não disse absolutamente nada."
+    },
+    {
+      "i": 664,
+      "id": "SEEN4102:190",
+      "en": "`Kud@❝...*zzZzz*...❞",
+      "pt": "`Kud@❝...*zzZzz*...❞"
+    },
+    {
+      "i": 665,
+      "id": "SEEN4102:191",
+      "en": "`Riki@❝...Kud?❞",
+      "pt": "`Riki@❝...Kud?❞"
+    },
+    {
+      "i": 666,
+      "id": "SEEN4102:192",
+      "en": "My petting her hair must have been very soothing.",
+      "pt": "Meu acariciar o cabelo dela deve ter sido muito reconfortante."
+    },
+    {
+      "i": 667,
+      "id": "SEEN4102:193",
+      "en": "It couldn't be helped.",
+      "pt": "Não havia como evitar."
+    },
+    {
+      "i": 668,
+      "id": "SEEN4102:194",
+      "en": "There had been no good news coming from Tevua.",
+      "pt": "Não havia boas notícias vindo de Tevua."
+    },
+    {
+      "i": 669,
+      "id": "SEEN4102:195",
+      "en": "Also, the Foreign Ministry was still imposing a travel ban on the country.",
+      "pt": "Além disso, o Ministério das Relações Exteriores ainda estava impondo uma proibição de viagem ao país."
+    },
+    {
+      "i": 670,
+      "id": "SEEN4102:196",
+      "en": "She must have been quite worn-out mentally.",
+      "pt": "Ela deve ter ficado bastante exausta mentalmente."
+    },
+    {
+      "i": 671,
+      "id": "SEEN4102:197",
+      "en": "`Kud@❝...I'm sorry...❞",
+      "pt": "`Kud@❝...Desculpe...❞"
+    },
+    {
+      "i": 672,
+      "id": "SEEN4102:198",
+      "en": "`Riki@❝...? Kud...?❞",
+      "pt": "`Riki@❝...? Kud...?❞"
+    },
+    {
+      "i": 673,
+      "id": "SEEN4102:199",
+      "en": "`Kud@❝...I'm sorry...❞",
+      "pt": "`Kud@❝...Sinto muito...❞"
+    },
+    {
+      "i": 674,
+      "id": "SEEN4102:200",
+      "en": "`Riki@❝Kud...❞",
+      "pt": "`Riki@❝Kud...❞"
+    },
+    {
+      "i": 675,
+      "id": "SEEN4102:201",
+      "en": "――Even though she had at last made her decision,――",
+      "pt": "――Embora ela finalmente tivesse tomado sua decisão,――"
+    },
+    {
+      "i": 676,
+      "id": "SEEN4102:202",
+      "en": "she must be full of anxiety that she would never be able to meet her family again.",
+      "pt": "ela deve estar cheia de ansiedade por não poder mais encontrar a família novamente."
+    },
+    {
+      "i": 677,
+      "id": "SEEN4102:203",
+      "en": "`Kud@❝...*Zzzz*...❞",
+      "pt": "`Kud@❝...*Zzzz*...❞"
+    },
+    {
+      "i": 678,
+      "id": "SEEN4102:204",
+      "en": "Who was it that Kud was apologizing to, I wondered?",
+      "pt": "Eu me perguntei: quem era a pessoa à qual Kud estava pedindo desculpa?"
+    },
+    {
+      "i": 679,
+      "id": "SEEN4102:205",
+      "en": "She owed me no apology.",
+      "pt": "Ela não me devia nenhuma desculpa."
+    },
+    {
+      "i": 680,
+      "id": "SEEN4102:206",
+      "en": "Inside me, there was an unreasonable anger that I could do nothing about.",
+      "pt": "Dentro de mim havia uma raiva irracional da qual eu não podia fazer nada."
+    },
+    {
+      "i": 681,
+      "id": "SEEN4102:207",
+      "en": "As I turned to look at Kud's face, I saw the tears running down her cheek.",
+      "pt": "Quando me virei para olhar o rosto de Kud, vi as lágrimas escorrendo pelo seu rosto."
+    },
+    {
+      "i": 682,
+      "id": "SEEN4102:208",
+      "en": "It made my hand clench into a tight fist.",
+      "pt": "Isso fez minha mão apertar num punho cerrado."
+    },
+    {
+      "i": 683,
+      "id": "SEEN4102:209",
+      "en": "All I could do now...",
+      "pt": "Tudo o que eu podia fazer agora..."
+    },
+    {
+      "i": 684,
+      "id": "SEEN4102:210",
+      "en": "was protect the little sleep of my beloved girl by gently stroking her sleek hair.",
+      "pt": "Eu protegia o sono tranquilo da minha amada garota, acariciando suavemente seu cabelo liso."
+    },
+    {
+      "i": 708,
+      "id": "SEEN4102:211",
+      "en": "I had made up a new routine on the next day.",
+      "pt": "Eu tinha montado uma nova rotina para o dia seguinte."
+    },
+    {
+      "i": 709,
+      "id": "SEEN4102:212",
+      "en": "It was watching the news programs with Kud on the cafeteria TV.",
+      "pt": "Foi assistir aos programas de notícias com Kud na televisão da cantina."
+    },
+    {
+      "i": 729,
+      "id": "SEEN4102:213",
+      "en": "`News Show@❝...They are demanding a further tightening of the sea blockade due to rumors of an unknown plague spreading...❞",
+      "pt": "`News Show@❝...Eles exigem um aprofundamento ainda maior do bloqueio marítimo, devido a rumores de uma praga desconhecida se espalhando...❞"
+    },
+    {
+      "i": 730,
+      "id": "SEEN4102:214",
+      "en": "In the evening news program, there wasn't any good news regarding Tevua whatsoever, nor in the morning.",
+      "pt": "No programa de notícias da noite, não havia nenhuma boa notícia sobre Tevua, nem na manhã."
+    },
+    {
+      "i": 731,
+      "id": "SEEN4102:215",
+      "en": "`News Show@❝...The UN force carried out a raid against a party of rioters that broke into the airport, and...❞",
+      "pt": "`News Show@❝...As forças da ONU realizaram um ataque contra um grupo de manifestantes que invadiram o aeroporto, e...❞"
+    },
+    {
+      "i": 732,
+      "id": "SEEN4102:216",
+      "en": "Because of that, the rescue work had all been halted.",
+      "pt": "Por causa disso, todo o trabalho de resgate havia sido interrompido."
+    },
+    {
+      "i": 744,
+      "id": "SEEN4102:217",
+      "en": "The situation wasn't getting any better.",
+      "pt": "A situação não estava melhorando."
+    },
+    {
+      "i": 763,
+      "id": "SEEN4102:218",
+      "en": "All we could do was only to keep checking out the information provided by media.",
+      "pt": "Tudo o que podíamos fazer era continuar verificando as informações divulgadas pela mídia."
+    },
+    {
+      "i": 764,
+      "id": "SEEN4102:219",
+      "en": "`News Show@❝...The local radio station announced that they will stop broadcasting soon, as they are running out of emergency power...❞",
+      "pt": "`News Show@❝...A estação de rádio local anunciou que vai parar de transmitir em breve, pois está ficando sem energia de emergência...❞"
+    },
+    {
+      "i": 776,
+      "id": "SEEN4102:220",
+      "en": "Early in the morning.",
+      "pt": "No início da manhã."
+    },
+    {
+      "i": 777,
+      "id": "SEEN4102:221",
+      "en": "I turned to a satellite-television news channel which was watchable even at this hour.",
+      "pt": "Virei para um canal de notícias por satélite, que era possível assistir mesmo nesse horário."
+    },
+    {
+      "i": 796,
+      "id": "SEEN4102:222",
+      "en": "`News Show@❝...Even though Tevua was abandoned after the collapse of the Union, and they had to go independent,❞",
+      "pt": "`News Show@❝...Mesmo que Tevua foi abandonada após o colapso da União, e eles tiveram de se tornar independentes,❞"
+    },
+    {
+      "i": 797,
+      "id": "SEEN4102:223",
+      "en": "`News Show@❝it was obviously a big mistake that they invested so heavily into their space industry...❞",
+      "pt": "`News Show@❝Obviamente, foi um grande erro terem investido tanto em sua indústria espacial...❞"
+    },
+    {
+      "i": 798,
+      "id": "SEEN4102:224",
+      "en": "`News Show@❝...and they built up a dependence structure within themselves...❞",
+      "pt": "`News Show@❝...e eles desenvolveram uma estrutura de dependência dentro de si mesmos...❞"
+    },
+    {
+      "i": 799,
+      "id": "SEEN4102:225",
+      "en": "`News Show@❝...National companies from the US, Europe and Russia bear 50% of the financial contribution to the industry.❞",
+      "pt": "`News Show@❝...Empresas nacionais dos EUA, da Europa e da Rússia respondem por 50% do apoio financeiro à indústria.❞"
+    },
+    {
+      "i": 800,
+      "id": "SEEN4102:226",
+      "en": "`News Show@❝And the rest is divided between Asian and Austronesian groups...❞",
+      "pt": "`News Show@❝E o restante está dividido entre grupos asiáticos e austronésios...❞"
+    },
+    {
+      "i": 801,
+      "id": "SEEN4102:227",
+      "en": "Written on the L-shaped caption was simply ❛Further news will be reported as soon as it is received❜...",
+      "pt": "Na legenda em forma de L estava simplesmente ❛Mais notícias serão divulgadas assim que recebidas❜..."
+    },
+    {
+      "i": 824,
+      "id": "SEEN4102:228",
+      "en": "`News Show@❝As for now, we have only received satellite pictures of a dozen fires in the area...❞",
+      "pt": "`News Show@❝Por enquanto, só recebemos imagens de satélite de uma dúzia de incêndios na área...❞"
+    },
+    {
+      "i": 832,
+      "id": "SEEN4102:229",
+      "en": "Looking down at my breakfast on the table, I couldn't believe the content streaming in from the TV was all real.",
+      "pt": "Olhando para o café da manhã na mesa, eu não conseguia acreditar que tudo o que vinha transmitindo pela TV era real."
+    },
+    {
+      "i": 862,
+      "id": "SEEN4102:230",
+      "en": "`News Show@❝...The Tevua government seems to be unable to deal with this man-made cosmic catastrophe in many ways...❞",
+      "pt": "`News Show@❝...O governo Tevua parece incapaz de lidar com essa catástrofe cósmica causada pelo homem de várias maneiras...❞"
+    },
+    {
+      "i": 863,
+      "id": "SEEN4102:231",
+      "en": "`News Show@❝...As a result, riots have broken out in several neighboring countries...❞",
+      "pt": "`News Show@❝...Como resultado, revoltas eclodiram em vários países vizinhos...❞"
+    },
+    {
+      "i": 864,
+      "id": "SEEN4102:232",
+      "en": "`News Show@❝...The UN force carried out their third air-strike...❞",
+      "pt": "`News Show@❝...As for a terceiro ataque aéreo, as forças da ONU realizaram...❞"
+    },
+    {
+      "i": 894,
+      "id": "SEEN4102:233",
+      "en": "`News Show@❝...According to reports sent via satellite by our special correspondent, who remained on scene until the last minute...❞",
+      "pt": "`News Show@❝...De acordo com relatos transmitidos por satélite pelo nosso correspondente especial, que permaneceu no local até o último minuto...❞"
+    },
+    {
+      "i": 895,
+      "id": "SEEN4102:234",
+      "en": "`News Show@❝The insurgents have begun publicly executing the aviation staff and government officials...❞",
+      "pt": "`News Show@❝Os rebeldes começaram a executar publicamente os funcionários da aviação e autoridades governamentais...❞"
+    },
+    {
+      "i": 896,
+      "id": "SEEN4102:235",
+      "en": "*Bang.*",
+      "pt": "*Bang.*"
+    },
+    {
+      "i": 897,
+      "id": "SEEN4102:236",
+      "en": "I stood up from my chair.",
+      "pt": "Eu me levantei da cadeira."
+    },
+    {
+      "i": 898,
+      "id": "SEEN4102:237",
+      "en": "What is this? What is the news anchor talking about?",
+      "pt": "O que é isso? Do que está falando o apresentador da notícia?"
+    },
+    {
+      "i": 899,
+      "id": "SEEN4102:238",
+      "en": "`News Show@❝...One moment please... yes?❞",
+      "pt": "`News Show@❝...Um momento, por favor... sim?❞"
+    },
+    {
+      "i": 900,
+      "id": "SEEN4102:239",
+      "en": "The anchor was suddenly handed a memo.",
+      "pt": "Ao apresentador, de repente, foi entregue um memorando."
+    },
+    {
+      "i": 901,
+      "id": "SEEN4102:240",
+      "en": "She tilted her head and wiped the sweat from her brow with a handkerchief.",
+      "pt": "Ela inclinou a cabeça e enxugou o suor da testa com um lenço de papel."
+    },
+    {
+      "i": 902,
+      "id": "SEEN4102:241",
+      "en": "`News Show@❝...The group that has occupied the news station is broadcasting the executions.❞",
+      "pt": "`News Show@❝...O grupo que ocupa a emissora de notícias está transmitindo as execuções.❞"
+    },
+    {
+      "i": 903,
+      "id": "SEEN4102:242",
+      "en": "`News Show@❝According to the video obtained by the station... we're going to show this?❞",
+      "pt": "`News Show@❝De acordo com o vídeo obtido pela emissora... vamos mostrar isso?❞"
+    },
+    {
+      "i": 904,
+      "id": "SEEN4102:243",
+      "en": "`News Show@❝Just the beginning? But this is...❞",
+      "pt": "`News Show@❝Só o começo? Mas isso é...❞"
+    },
+    {
+      "i": 905,
+      "id": "SEEN4102:244",
+      "en": "The studio seemed to be in chaos.",
+      "pt": "O estúdio parecia estar em caos."
+    },
+    {
+      "i": 906,
+      "id": "SEEN4102:245",
+      "en": "What we saw next on the TV screen was...",
+      "pt": "O que vimos em seguida na tela da televisão foi..."
+    },
+    {
+      "i": 920,
+      "id": "SEEN4102:246",
+      "en": "――a video of a woman wrapped in bloodstained bandages who was forced to be standing.",
+      "pt": "――um vídeo de uma mulher envolta em ataduras manchadas de sangue, que foi forçada a ficar em pé."
+    },
+    {
+      "i": 921,
+      "id": "SEEN4102:247",
+      "en": "Figures wearing blindfolds and gagged with towels.",
+      "pt": "Pessoas vestidas com olhos vendados e amordaçadas com toalhas."
+    },
+    {
+      "i": 922,
+      "id": "SEEN4102:248",
+      "en": "There was something scribbled on their exposed skin.",
+      "pt": "Havia algo rabiscado na pele exposta deles."
+    },
+    {
+      "i": 923,
+      "id": "SEEN4102:249",
+      "en": "It looked like some kind of pattern.",
+      "pt": "Parecia algum tipo de padrão."
+    },
+    {
+      "i": 924,
+      "id": "SEEN4102:250",
+      "en": "I had the feeling that I had seen that jet black hair before.",
+      "pt": "Eu tive a sensação de já ter visto aquele cabelo preto como jato antes."
+    },
+    {
+      "i": 932,
+      "id": "SEEN4102:251",
+      "en": "`Kud@❝.........!?❞",
+      "pt": "`Kud@❝.........!?❞"
+    },
+    {
+      "i": 933,
+      "id": "SEEN4102:252",
+      "en": "Kud let out an inaudible scream.",
+      "pt": "Kud soltou um grito inaudível."
+    },
+    {
+      "i": 934,
+      "id": "SEEN4102:253",
+      "en": "`News Show@❝She is the astronaut who caused this disaster. Her name is――❞",
+      "pt": "`News Show@❝Ela é a astronauta que causou este desastre. O nome dela é――❞"
+    },
+    {
+      "i": 935,
+      "id": "SEEN4102:254",
+      "en": "*Bang*, it was an awfully soft sound.",
+      "pt": "*Bang*, foi um som extremamente suave."
+    },
+    {
+      "i": 936,
+      "id": "SEEN4102:255",
+      "en": "By the time I realized that it had been the sound of a firing gun, the TV was showing somebody falling out of the window of a building.",
+      "pt": "Quando percebi que havia sido o som de uma arma disparada, a TV mostrava alguém caindo da janela de um prédio."
+    },
+    {
+      "i": 945,
+      "id": "SEEN4102:256",
+      "en": "`Kud@❝...This is it... This is... what it was.❞",
+      "pt": "`Kud@❝...É isso... É... o que foi.❞"
+    },
+    {
+      "i": 946,
+      "id": "SEEN4102:257",
+      "en": "`Kud@❝I saw this... I saw this...❞",
+      "pt": "`Kud@❝Eu vi isso... Eu vi isso...❞"
+    },
+    {
+      "i": 947,
+      "id": "SEEN4102:258",
+      "en": "All the voices in the entire cafeteria subsided, and an odd silence fell upon the whole place.",
+      "pt": "Todas as vozes na cafeteria inteira se apagaram, e um silêncio estranho tomou conta de todo o lugar."
+    },
+    {
+      "i": 955,
+      "id": "SEEN4102:259",
+      "en": "`Kud@❝...I don't wanna... see that... believe that...❞",
+      "pt": "`Kud@❝...Eu não quero... ver aquilo... acreditar nisso...❞"
+    },
+    {
+      "i": 956,
+      "id": "SEEN4102:260",
+      "en": "`Kud@❝That must be fake... That can't be real...❞",
+      "pt": "`Kud@❝Isso deve ser falso... Isso não pode ser real...❞"
+    },
+    {
+      "i": 957,
+      "id": "SEEN4102:261",
+      "en": "I supported Kud's body that had gone into a fit of trembling.",
+      "pt": "Eu apoiei o corpo de Kud, que havia entrado em convulsões de tremor."
+    },
+    {
+      "i": 958,
+      "id": "SEEN4102:262",
+      "en": "`Kud@❝Ah, ah, ahhhhhhhhh...❞",
+      "pt": "`Kud@❝Ah, ah, ahhhhhhhhh...❞"
+    },
+    {
+      "i": 965,
+      "id": "SEEN4102:263",
+      "en": "A figure falling down――",
+      "pt": "Uma figura caindo――"
+    },
+    {
+      "i": 966,
+      "id": "SEEN4102:264",
+      "en": "*Bzzt*.",
+      "pt": "*Bzzt*."
+    },
+    {
+      "i": 967,
+      "id": "SEEN4102:265",
+      "en": "The TV was suddenly powered off.",
+      "pt": "A televisão de repente foi desligada."
+    },
+    {
+      "i": 987,
+      "id": "SEEN4102:266",
+      "en": "`Riki@❝Kyo, Kyousuke.❞",
+      "pt": "`Riki@❝Kyo, Kyousuke.❞"
+    },
+    {
+      "i": 988,
+      "id": "SEEN4102:267",
+      "en": "Kyousuke stood there with a frown, the remote in his hand.",
+      "pt": "Kyousuke ficou ali com uma testa franzida, segurando o controle remoto na mão."
+    },
+    {
+      "i": 989,
+      "id": "SEEN4102:268",
+      "en": "It was just then.",
+      "pt": "Foi exatamente nesse momento."
+    },
+    {
+      "i": 996,
+      "id": "SEEN4102:269",
+      "en": "`Kud@❝Ahhhhhhhhh!❞",
+      "pt": "`Kud@❝Ahhhhhhhhh!❞"
+    },
+    {
+      "i": 997,
+      "id": "SEEN4102:270",
+      "en": "Kud's scream resounded throughout the cafeteria.",
+      "pt": "O grito de Kud ecoou por toda a cantina."
+    },
+    {
+      "i": 998,
+      "id": "SEEN4102:271",
+      "en": "`Riki@❝Kud? Kud, calm down.❞",
+      "pt": "`Riki@❝Kud? Kud, acalme-se.❞"
+    },
+    {
+      "i": 999,
+      "id": "SEEN4102:272",
+      "en": "`Kud@❝Uh, uh, ahhhhhhhhhhh!!❞",
+      "pt": "`Kud@❝Hã, hã, ahhhhhhhhhhh!!❞"
+    },
+    {
+      "i": 1000,
+      "id": "SEEN4102:273",
+      "en": "She was crouching with her head in her hands.",
+      "pt": "Ela estava agachada, com a cabeça entre as mãos."
+    },
+    {
+      "i": 1001,
+      "id": "SEEN4102:274",
+      "en": "`Kud@❝Ahh... I-I... I... I!❞",
+      "pt": "`Kud@❝Ah... I-I... I... I!❞"
+    },
+    {
+      "i": 1002,
+      "id": "SEEN4102:275",
+      "en": "`Kud@❝I... have... to...❞",
+      "pt": "`Kud@❝Eu... tenho... que...❞"
+    },
+    {
+      "i": 1003,
+      "id": "SEEN4102:276",
+      "en": "`Kyousuke@❝Noumi, pull yourself together!!❞",
+      "pt": "`Kyousuke@❝Noumi, levante-se logo!!❞"
+    },
+    {
+      "i": 1004,
+      "id": "SEEN4102:277",
+      "en": "`Riki@❝Kyousuke!❞",
+      "pt": "`Riki@❝Kyousuke!❞"
+    },
+    {
+      "i": 1005,
+      "id": "SEEN4102:278",
+      "en": "Kyousuke was bending down on the opposite side of Kud.",
+      "pt": "Kyousuke estava se agachando do lado oposto de Kud."
+    },
+    {
+      "i": 1013,
+      "id": "SEEN4102:279",
+      "en": "`Kyousuke@❝Let's take her to the nurse's office.❞",
+      "pt": "`Kyousuke@❝Vamos levar ela ao consultório da enfermeira.❞"
+    },
+    {
+      "i": 1014,
+      "id": "SEEN4102:280",
+      "en": "`Riki@❝O-okay...❞",
+      "pt": "`Riki@❝Tá, tá bom...❞"
+    },
+    {
+      "i": 1015,
+      "id": "SEEN4102:281",
+      "en": "`Kud@❝Uh... uh... uh...❞",
+      "pt": "`Kud@❝Hã... hã... hã...❞"
+    },
+    {
+      "i": 1016,
+      "id": "SEEN4102:282",
+      "en": "She must have been so jolted all she could do now was just moan.",
+      "pt": "Ela deve ter ficado tão chocada que só conseguia gemer agora."
+    },
+    {
+      "i": 1046,
+      "id": "SEEN4102:283",
+      "en": "`Kyousuke@❝I called 119. An ambulance should be here soon...❞",
+      "pt": "`Kyousuke@❝Eu liguei para o 119. Uma ambulância deve chegar em breve...❞"
+    },
+    {
+      "i": 1047,
+      "id": "SEEN4102:284",
+      "en": "`Kyousuke@❝That must have been too great a shock.❞",
+      "pt": "`Kyousuke@❝Isso deve ter sido um choque demais.❞"
+    },
+    {
+      "i": 1048,
+      "id": "SEEN4102:285",
+      "en": "`Riki@❝Then that was... that was her...❞",
+      "pt": "`Riki@❝Então aquilo foi... aquilo foi ela...❞"
+    },
+    {
+      "i": 1056,
+      "id": "SEEN4102:286",
+      "en": "`Kyousuke@❝Yeah, that was her... family.❞",
+      "pt": "`Kyousuke@❝Sim, foi ela... a família.❞"
+    },
+    {
+      "i": 1057,
+      "id": "SEEN4102:287",
+      "en": "`Riki@❝...❞",
+      "pt": "`Riki@❝...❞"
+    },
+    {
+      "i": 1058,
+      "id": "SEEN4102:288",
+      "en": "The phrase ❛no way❜ came up to my throat.",
+      "pt": "A expressão ❛de jeito❜ surgiu na minha garganta."
+    },
+    {
+      "i": 1059,
+      "id": "SEEN4102:289",
+      "en": "I, however, swallowed it back down.",
+      "pt": "No entanto, engoli de volta aquilo."
+    },
+    {
+      "i": 1067,
+      "id": "SEEN4102:290",
+      "en": "`Kyousuke@❝She must have been at her limit already.❞",
+      "pt": "`Kyousuke@❝Ela deve ter já estavam no limite.❞"
+    },
+    {
+      "i": 1068,
+      "id": "SEEN4102:291",
+      "en": "He repeated.",
+      "pt": "Ele repetiu."
+    },
+    {
+      "i": 1069,
+      "id": "SEEN4102:292",
+      "en": "`Kyousuke@❝She couldn't bear it anymore.❞",
+      "pt": "`Kyousuke@❝Ela não aguentava mais.❞"
+    },
+    {
+      "i": 1077,
+      "id": "SEEN4102:293",
+      "en": "`Kyousuke@❝...There's still time until the ambulance gets here.❞",
+      "pt": "`Kyousuke@❝...Ainda há tempo até a ambulância chegar.❞"
+    },
+    {
+      "i": 1078,
+      "id": "SEEN4102:294",
+      "en": "`Kyousuke@❝You'd better go wash your face, Riki.❞",
+      "pt": "`Kyousuke@❝É melhor você ir lavar o rosto, Riki.❞"
+    },
+    {
+      "i": 1079,
+      "id": "SEEN4102:295",
+      "en": "`Kyousuke@❝You look terrible, too.❞",
+      "pt": "`Kyousuke@❝Você também está péssimo.❞"
+    },
+    {
+      "i": 1080,
+      "id": "SEEN4102:296",
+      "en": "`Riki@❝But I have to be with her...❞",
+      "pt": "`Riki@❝Mas eu preciso ficar com ela...❞"
+    },
+    {
+      "i": 1088,
+      "id": "SEEN4102:297",
+      "en": "`Kyousuke@❝Then you need to get a grip on yourself.❞",
+      "pt": "`Kyousuke@❝Então você precisa se controlar.❞"
+    },
+    {
+      "i": 1089,
+      "id": "SEEN4102:298",
+      "en": "`Kyousuke@❝If Noumi sees your face now, she'll be even more worried.❞",
+      "pt": "`Kyousuke@❝Se a Noumi virar a cabeça agora e ver seu rosto, ela ficará ainda mais preocupada.❞"
+    },
+    {
+      "i": 1090,
+      "id": "SEEN4102:299",
+      "en": "`Kyousuke@❝Go.❞",
+      "pt": "`Kyousuke@❝Vai.❞"
+    },
+    {
+      "i": 1091,
+      "id": "SEEN4102:300",
+      "en": "He sounded so commanding that I could not argue any further.",
+      "pt": "Ele falava de forma tão autoritária que eu não consegui mais discutir."
+    },
+    {
+      "i": 1092,
+      "id": "SEEN4102:301",
+      "en": "`Riki@❝A-all right...❞",
+      "pt": "`Riki@❝A-tudo bem...❞"
+    },
+    {
+      "i": 1093,
+      "id": "SEEN4102:302",
+      "en": "I headed for the washroom.",
+      "pt": "Eu fui em direção ao banheiro."
+    },
+    {
+      "i": 1116,
+      "id": "SEEN4102:303",
+      "en": "`Riki@(Did I really make the right choice...?)",
+      "pt": "`Riki@(Eu realmente fiz a escolha certa...?)"
+    },
+    {
+      "i": 1117,
+      "id": "SEEN4102:304",
+      "en": "Should I not have held her back?",
+      "pt": "Eu não deveria ter segurado ela?"
+    },
+    {
+      "i": 1118,
+      "id": "SEEN4102:305",
+      "en": "Those kinds of questions were swirling round and round inside my head.",
+      "pt": "Esses tipos de perguntas giravam sem parar na minha cabeça."
+    },
+    {
+      "i": 1119,
+      "id": "SEEN4102:306",
+      "en": "`Riki@❝Kud...❞",
+      "pt": "`Riki@❝Kud...❞"
+    },
+    {
+      "i": 1120,
+      "id": "SEEN4102:307",
+      "en": "I have to get back to her as quickly as I can.",
+      "pt": "Eu preciso voltar até ela o mais rápido possível."
+    },
+    {
+      "i": 1121,
+      "id": "SEEN4102:308",
+      "en": "I have to wash my face as I was told.",
+      "pt": "Eu preciso lavar o rosto, como me disseram."
+    },
+    {
+      "i": 1122,
+      "id": "SEEN4102:309",
+      "en": "`Riki@❝...Oh...❞",
+      "pt": "`Riki@❝...Ah...❞"
+    },
+    {
+      "i": 1123,
+      "id": "SEEN4102:310",
+      "en": "It was just then.",
+      "pt": "Foi exatamente nesse momento."
+    },
+    {
+      "i": 1125,
+      "id": "SEEN4102:311",
+      "en": "Suddenly my feet no longer carried me.",
+      "pt": "De repente, meus pés não me sustentavam mais."
+    },
+    {
+      "i": 1126,
+      "id": "SEEN4102:312",
+      "en": "My vision was blurring.",
+      "pt": "A minha visão estava turvando."
+    },
+    {
+      "i": 1127,
+      "id": "SEEN4102:313",
+      "en": "`Riki@❝Not... now...❞",
+      "pt": "`Riki@❝Não... agora...❞"
+    },
+    {
+      "i": 1128,
+      "id": "SEEN4102:314",
+      "en": "My sleeping disorder began rapidly dyeing over my consciousness with the color of black.",
+      "pt": "Meu transtorno do sono começou rapidamente a tingir minha consciência com a cor preta."
+    },
+    {
+      "i": 1129,
+      "id": "SEEN4102:315",
+      "en": "All sounds around me were fading out.",
+      "pt": "Todos os sons ao meu redor estavam desaparecendo."
+    },
+    {
+      "i": 1130,
+      "id": "SEEN4102:316",
+      "en": "When I was about to fall unconscious, I heard Kyousuke speak to me.",
+      "pt": "Quando estava prestes a desmaiar, ouvi Kyousuke falando comigo."
+    },
+    {
+      "i": 1142,
+      "id": "SEEN4102:317",
+      "en": "`Kyousuke@❝...You don't have to be worried about Noumi.❞",
+      "pt": "`Kyousuke@❝...Você não precisa se preocupar com Noumi.❞"
+    },
+    {
+      "i": 1143,
+      "id": "SEEN4102:318",
+      "en": "`Kyousuke@❝There's gonna be nothing to be worried about... if you wish so.❞",
+      "pt": "`Kyousuke@❝Não vai haver nada com o que se preocupar... se você quiser.❞"
+    },
+    {
+      "i": 1144,
+      "id": "SEEN4102:319",
+      "en": "...Okay.",
+      "pt": "...Ok."
+    },
+    {
+      "i": 1145,
+      "id": "SEEN4102:320",
+      "en": "You got it, Kyousuke.",
+      "pt": "Entendi, Kyousuke."
+    },
+    {
+      "i": 1146,
+      "id": "SEEN4102:321",
+      "en": "But... what do you mean by my wishing so...?",
+      "pt": "Mas... o que você quer dizer com \"se desejar assim\"...?"
+    },
+    {
+      "i": 1147,
+      "id": "SEEN4102:322",
+      "en": "That question of mine was sinking into the mud of sleepiness along with myself.",
+      "pt": "A minha pergunta afundava no lamaçal do sono junto comigo."
+    },
+    {
+      "i": 1148,
+      "id": "SEEN4102:323",
+      "en": "Eventually the darkness enveloped me completely, and my senses cut off.",
+      "pt": "Por fim, a escuridão me envolveu completamente, e meus sentidos foram cortados."
+    }
+  ]
+}

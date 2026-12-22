@@ -1,0 +1,17 @@
+{
+  "script": "SEEN8110",
+  "entries": [
+    {
+      "i": 46,
+      "id": "SEEN8110:1",
+      "en": "[!(#357==0),]Opportunity play$d[!(#6201==0),]Steal$d[!(#6202==0),]Double steal$d[!(#6203==0),]Steal home$d[!(#6204==0),]Hit and run$d[!(#6205==0),]Drag bunt$d[!(#6206==0),]Sacrifice bunt$d[!(#6207==0),]Squeeze bunt",
+      "pt": "[!(#357==0),]Jogar por oportunidade$d[!(#6201==0),]Roubar$d[!(#6202==0),]Roubo duplo$d[!(#6203==0),]Roubar em casa$d[!(#6204==0),]Fugir e esquivar$d[!(#6205==0),]Arrastar bunt$d[!(#6206==0),]Sacrifique bunt$d[!(#6207==0),]Squeeze bunt"
+    },
+    {
+      "i": 49,
+      "id": "SEEN8110:2",
+      "en": "[!(#357==0),]Leave it to the player$d[!(#6201==0),]Steal$d[!(#6202==0),]Double steal$d[!(#6203==0),]Steal home$d[!(#6204==0),]Hit and run$d[!(#6205==0),]Drag bunt$d[!(#6206==0),]Sacrifice bunt$d[!(#6207==0),]Squeeze bunt",
+      "pt": "[!(#357==0),]Deixe isso para o jogador$d[!(#6201==0),]Roubar$d[!(#6202==0),]Roubo duplo$d[!(#6203==0),]Roubar em casa$d[!(#6204==0),]Fugir e esquivar$d[!(#6205==0),]Arrastar bunt$d[!(#6206==0),]Sacrifício de bunt$d[!(#6207==0),]Bunt de aperto"
+    }
+  ]
+}

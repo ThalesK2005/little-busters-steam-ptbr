@@ -1,0 +1,911 @@
+{
+  "script": "SEEN2811",
+  "entries": [
+    {
+      "i": 7,
+      "id": "SEEN2811:1",
+      "en": "The heroine must first be hostile toward the protagonist.",
+      "pt": "A heroína deve primeiro ser hostil em relação ao protagonista."
+    },
+    {
+      "i": 8,
+      "id": "SEEN2811:2",
+      "en": "This is a common theme. It's not just this series.",
+      "pt": "Esse é um tema comum. Não é só essa série."
+    },
+    {
+      "i": 9,
+      "id": "SEEN2811:3",
+      "en": "It's a common pattern.",
+      "pt": "É um padrão comum."
+    },
+    {
+      "i": 10,
+      "id": "SEEN2811:4",
+      "en": "However, the heroine is a spy, so her disposition is extreme.",
+      "pt": "No entanto, a heroína é uma espiã, então sua disposição é extrema."
+    },
+    {
+      "i": 11,
+      "id": "SEEN2811:5",
+      "en": "If my identity were to be revealed, I'd kill him. That's all.",
+      "pt": "Se minha identidade fosse revelada, eu o mataria. É só isso."
+    },
+    {
+      "i": 25,
+      "id": "SEEN2811:6",
+      "en": "`Saya@❝You're going to die.❞",
+      "pt": "`Saya@❝Você vai morrer.❞"
+    },
+    {
+      "i": 33,
+      "id": "SEEN2811:7",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 34,
+      "id": "SEEN2811:8",
+      "en": "`Riki@❝What did you say?❞",
+      "pt": "`Riki@❝O que você disse?❞"
+    },
+    {
+      "i": 35,
+      "id": "SEEN2811:9",
+      "en": "He asked me to repeat myself. Well, it sounded crazy, so it was not unexpected.",
+      "pt": "Ele me pediu para repetir. Bem, parecia louco, então não foi inesperado."
+    },
+    {
+      "i": 36,
+      "id": "SEEN2811:10",
+      "en": "`Saya@❝You're going to die. How unfortunate.❞",
+      "pt": "`Saya@❝Você vai morrer. Que pena.❞"
+    },
+    {
+      "i": 44,
+      "id": "SEEN2811:11",
+      "en": "`Riki@❝...!?❞",
+      "pt": "`Riki@❝...!?❞"
+    },
+    {
+      "i": 52,
+      "id": "SEEN2811:12",
+      "en": "`Riki@❝I'm going to die... But why?❞",
+      "pt": "`Riki@❝Eu vou morrer... Mas por quê?❞"
+    },
+    {
+      "i": 53,
+      "id": "SEEN2811:13",
+      "en": "`Tokido@❝Indeed. That's the price you pay for wandering around the school at night.❞",
+      "pt": "`Tokido@❝De fato. Esse é o preço que você paga por andar pela escola à noite.❞"
+    },
+    {
+      "i": 61,
+      "id": "SEEN2811:14",
+      "en": "`Riki@❝Tokido-san...❞",
+      "pt": "`Riki@❝Tokido-san...❞"
+    },
+    {
+      "i": 62,
+      "id": "SEEN2811:15",
+      "en": "`Riki@❝I think there's been a misunderstanding.❞",
+      "pt": "`Riki@❝Acho que houve um mal-entendido.❞"
+    },
+    {
+      "i": 63,
+      "id": "SEEN2811:16",
+      "en": "`Saya@❝I'm trying to act like a normal student.❞",
+      "pt": "`Saya@❝Estou tentando agir como um estudante normal.❞"
+    },
+    {
+      "i": 64,
+      "id": "SEEN2811:17",
+      "en": "`Tokido@❝This is an anomaly. I have to go back to my friends.❞",
+      "pt": "`Tokido@❝Isso é uma anomalia. Eu preciso voltar para os meus amigos.❞"
+    },
+    {
+      "i": 72,
+      "id": "SEEN2811:18",
+      "en": "`Riki@❝By killing me?❞",
+      "pt": "`Riki@❝Matando-me?❞"
+    },
+    {
+      "i": 73,
+      "id": "SEEN2811:19",
+      "en": "`Saya@❝Exactly.❞",
+      "pt": "`Saya@❝Exatamente.❞"
+    },
+    {
+      "i": 86,
+      "id": "SEEN2811:20",
+      "en": "I imitated the manga by trying to kill him.",
+      "pt": "Eu imitei o mangá tentando matá-lo."
+    },
+    {
+      "i": 87,
+      "id": "SEEN2811:21",
+      "en": "I used every method I could think of.",
+      "pt": "Eu usei todos os métodos que consegui pensar."
+    },
+    {
+      "i": 88,
+      "id": "SEEN2811:22",
+      "en": "But he didn't die, after all.",
+      "pt": "Mas ele não morreu, afinal."
+    },
+    {
+      "i": 89,
+      "id": "SEEN2811:23",
+      "en": "Even though I had been careful to set up difficult to avoid traps.",
+      "pt": "Mesmo que eu tenha tomado o cuidado de criar armadilhas difíceis de evitar."
+    },
+    {
+      "i": 90,
+      "id": "SEEN2811:24",
+      "en": "Regardless of whether or not that was just a coincidence...",
+      "pt": "Independentemente de ter sido apenas uma coincidência ou não..."
+    },
+    {
+      "i": 91,
+      "id": "SEEN2811:25",
+      "en": "For now, he had managed to extend his life.",
+      "pt": "Por enquanto, ele conseguira prolongar sua vida."
+    },
+    {
+      "i": 106,
+      "id": "SEEN2811:26",
+      "en": "`Tokido@❝Riki-kun. You're an interesting one.❞",
+      "pt": "`Tokido@❝Riki-kun. Você é bem interessante.❞"
+    },
+    {
+      "i": 107,
+      "id": "SEEN2811:27",
+      "en": "I said to him as he returned to his room.",
+      "pt": "Eu disse a ele enquanto ele voltava para o seu quarto."
+    },
+    {
+      "i": 115,
+      "id": "SEEN2811:28",
+      "en": "`Riki@❝..!?❞",
+      "pt": "`Riki@❝..!?❞"
+    },
+    {
+      "i": 116,
+      "id": "SEEN2811:29",
+      "en": "He tried to escape.",
+      "pt": "Ele tentou fugir."
+    },
+    {
+      "i": 117,
+      "id": "SEEN2811:30",
+      "en": "`Tokido@❝Don't worry. I won't try to kill you anymore.❞",
+      "pt": "`Tokido@❝Não se preocupe. Eu não vou tentar te matar de novo.❞"
+    },
+    {
+      "i": 132,
+      "id": "SEEN2811:31",
+      "en": "That night, we agreed to join hands.",
+      "pt": "Naquela noite, concordamos em unir as mãos."
+    },
+    {
+      "i": 145,
+      "id": "SEEN2811:32",
+      "en": "Even when walking outside, Riki-kun awkwardly held on to his gun, terrified of everything.",
+      "pt": "Mesmo quando estava andando fora, Riki-kun segurava desajeitadamente sua arma, aterrorizado por tudo."
+    },
+    {
+      "i": 146,
+      "id": "SEEN2811:33",
+      "en": "He didn't know anything, so that was to be expected.",
+      "pt": "Ele não sabia de nada, então isso era previsível."
+    },
+    {
+      "i": 159,
+      "id": "SEEN2811:34",
+      "en": "`Tokido@❝Riki-kun. You're an interesting one.❞",
+      "pt": "`Tokido@❝Riki-kun. Você é bem interessante.❞"
+    },
+    {
+      "i": 167,
+      "id": "SEEN2811:35",
+      "en": "`Riki@❝..!?❞",
+      "pt": "`Riki@❝..!?❞"
+    },
+    {
+      "i": 168,
+      "id": "SEEN2811:36",
+      "en": "`Tokido@❝Don't worry. I won't try to kill you anymore.❞",
+      "pt": "`Tokido@❝Não se preocupe. Eu não vou tentar te matar de novo.❞"
+    },
+    {
+      "i": 169,
+      "id": "SEEN2811:37",
+      "en": "We agreed to join hands.",
+      "pt": "Acordamos de unir as mãos."
+    },
+    {
+      "i": 196,
+      "id": "SEEN2811:38",
+      "en": "We crept into the school building at night.",
+      "pt": "Entramos silenciosamente no prédio da escola durante a noite."
+    },
+    {
+      "i": 197,
+      "id": "SEEN2811:39",
+      "en": "`Saya@❝Northeast.❞",
+      "pt": "`Saya@❝Nordeste.❞"
+    },
+    {
+      "i": 198,
+      "id": "SEEN2811:40",
+      "en": "We stopped in front of the targeted room.",
+      "pt": "Paramos em frente à sala alvo."
+    },
+    {
+      "i": 199,
+      "id": "SEEN2811:41",
+      "en": "I took a peek through the glass.",
+      "pt": "Eu espiou pela vidraça."
+    },
+    {
+      "i": 200,
+      "id": "SEEN2811:42",
+      "en": "`Saya@❝No one's here.❞",
+      "pt": "`Saya@❝Ninguém está aqui.❞"
+    },
+    {
+      "i": 208,
+      "id": "SEEN2811:43",
+      "en": "`Riki@❝Is the ❛door❜ really here?❞",
+      "pt": "`Riki@❝A porta ❛realmente❜ está aqui?❞"
+    },
+    {
+      "i": 209,
+      "id": "SEEN2811:44",
+      "en": "`Tokido@❝If they had surrounded it with guards, they'd just be giving away the location.❞",
+      "pt": "`Tokido@❝Se eles tivessem cercado o local com guardas, só estariam revelando a localização.❞"
+    },
+    {
+      "i": 210,
+      "id": "SEEN2811:45",
+      "en": "`Saya@❝You stay here and fight them off.❞",
+      "pt": "`Saya@❝Fique aqui e impeça-os de chegar.❞"
+    },
+    {
+      "i": 211,
+      "id": "SEEN2811:46",
+      "en": "`Saya@❝Can you do it?❞",
+      "pt": "`Saya@❝Você consegue fazer isso?❞"
+    },
+    {
+      "i": 221,
+      "id": "SEEN2811:47",
+      "en": "`Riki@❝.........❞",
+      "pt": "`Riki@❝.........❞"
+    },
+    {
+      "i": 222,
+      "id": "SEEN2811:48",
+      "en": "`Saya@❝Seems you can't. You're just as weak as you look.❞",
+      "pt": "`Saya@❝Parece que você não consegue. Você é tão fraco quanto parece.❞"
+    },
+    {
+      "i": 230,
+      "id": "SEEN2811:49",
+      "en": "`Riki@❝I can do it, no, I will do it...❞",
+      "pt": "`Riki@❝Eu consigo fazer isso, não, eu vou fazer isso...❞"
+    },
+    {
+      "i": 242,
+      "id": "SEEN2811:50",
+      "en": "Satisfied, I snuck into the room where the ❛door❜ was supposed to be on my own.",
+      "pt": "Satisfeito, eu me esgueirei para o cômodo onde a ❛porta❜ deveria estar, sozinho."
+    },
+    {
+      "i": 254,
+      "id": "SEEN2811:51",
+      "en": "Well then... what was I to do.",
+      "pt": "Bem então... o que eu poderia fazer?"
+    },
+    {
+      "i": 255,
+      "id": "SEEN2811:52",
+      "en": "Of course, this time I would investigate the floor first.",
+      "pt": "Claro, desta vez eu investigaria o chão primeiro."
+    },
+    {
+      "i": 258,
+      "id": "SEEN2811:53",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 259,
+      "id": "SEEN2811:54",
+      "en": "This time too, his face tightened like he was going to collapse from anemia.",
+      "pt": "Desta vez também, seu rosto se contraiu, como se estivesse prestes a desmaiar de anemia."
+    },
+    {
+      "i": 260,
+      "id": "SEEN2811:55",
+      "en": "It looked really pitiful.",
+      "pt": "Parecia realmente patético."
+    },
+    {
+      "i": 261,
+      "id": "SEEN2811:56",
+      "en": "`Saya@❝Seems you can't. You're just as weak as you look.❞",
+      "pt": "`Saya@❝Parece que você não consegue. Você é tão fraco quanto parece.❞"
+    },
+    {
+      "i": 269,
+      "id": "SEEN2811:57",
+      "en": "`Riki@❝I can do it, no, I will do it...❞",
+      "pt": "`Riki@❝Eu consigo fazer isso, não, eu vou fazer...❞"
+    },
+    {
+      "i": 270,
+      "id": "SEEN2811:58",
+      "en": "Haha, he got mad, he got mad.",
+      "pt": "Haha, ele ficou irritado, ele ficou irritado."
+    },
+    {
+      "i": 271,
+      "id": "SEEN2811:59",
+      "en": "He should be fine.",
+      "pt": "Ele deve ficar bem."
+    },
+    {
+      "i": 283,
+      "id": "SEEN2811:60",
+      "en": "Satisfied, I snuck into the room where the ❛door❜ was supposed to be on my own.",
+      "pt": "Satisfeito, eu me esgueirei para o cômodo onde a ❛porta❜ deveria estar, sozinho."
+    },
+    {
+      "i": 295,
+      "id": "SEEN2811:61",
+      "en": "Well then... what was I to do.",
+      "pt": "Bem então... o que eu poderia fazer?"
+    },
+    {
+      "i": 304,
+      "id": "SEEN2811:62",
+      "en": "`Riki@❝.........❞",
+      "pt": "`Riki@❝.........❞"
+    },
+    {
+      "i": 305,
+      "id": "SEEN2811:63",
+      "en": "`Saya@❝Seems you can't. You're just as weak as you look.❞",
+      "pt": "`Saya@❝Parece que você não consegue. Você é tão fraco quanto parece.❞"
+    },
+    {
+      "i": 313,
+      "id": "SEEN2811:64",
+      "en": "`Riki@❝I can do it, no, I will do it...❞",
+      "pt": "`Riki@❝Eu consigo fazer isso, não, eu vou fazer isso...❞"
+    },
+    {
+      "i": 325,
+      "id": "SEEN2811:65",
+      "en": "I left Riki-kun behind, and snuck into the room where the ❛door❜ was supposed to be on my own.",
+      "pt": "Eu deixei o Riki-kun para trás e me esgueirei para a sala onde a ❛porta❜ deveria estar sozinho."
+    },
+    {
+      "i": 337,
+      "id": "SEEN2811:66",
+      "en": "I lifted up the blackboard in the back with both of my hands.",
+      "pt": "Levantei o quadro preto no fundo com as duas mãos."
+    },
+    {
+      "i": 338,
+      "id": "SEEN2811:67",
+      "en": "It opened with a screeching sound.",
+      "pt": "Abriu-se com um barulho estridente."
+    },
+    {
+      "i": 339,
+      "id": "SEEN2811:68",
+      "en": "`Saya@❝This seems alright...❞",
+      "pt": "`Saya@❝Isso parece bom...❞"
+    },
+    {
+      "i": 342,
+      "id": "SEEN2811:69",
+      "en": "Move the tables$dInvestigate the floor",
+      "pt": "Mova as mesas$dInvestigue o chão"
+    },
+    {
+      "i": 345,
+      "id": "SEEN2811:70",
+      "en": "The door won't open if I don't move the tables.",
+      "pt": "A porta não vai abrir se eu não mover as mesas."
+    },
+    {
+      "i": 349,
+      "id": "SEEN2811:71",
+      "en": "It's fine. This should work.",
+      "pt": "Está tudo bem. Isso deve funcionar."
+    },
+    {
+      "i": 350,
+      "id": "SEEN2811:72",
+      "en": "First, I moved the tables and chairs into a pyramid shape.",
+      "pt": "Primeiro, eu movi as mesas e cadeiras em forma de pirâmide."
+    },
+    {
+      "i": 351,
+      "id": "SEEN2811:73",
+      "en": "That should be correct.",
+      "pt": "Isso deve estar correto."
+    },
+    {
+      "i": 354,
+      "id": "SEEN2811:74",
+      "en": "With confidence, I had put the tables face-to-face, stacking them up.",
+      "pt": "Com confiança, eu tinha colocado as mesas frente a frente, empilhando-as."
+    },
+    {
+      "i": 356,
+      "id": "SEEN2811:75",
+      "en": "*Zushu*!",
+      "pt": "*Zushu*!"
+    },
+    {
+      "i": 365,
+      "id": "SEEN2811:76",
+      "en": "`Saya@(Huh?)",
+      "pt": "`Saya@(Hã?)"
+    },
+    {
+      "i": 366,
+      "id": "SEEN2811:77",
+      "en": "I crumpled to the floor where I stood.",
+      "pt": "Eu desabei no chão onde estava parado."
+    },
+    {
+      "i": 368,
+      "id": "SEEN2811:78",
+      "en": "`Saya@(Game... over... huh...)",
+      "pt": "`Saya@(Jogo... acabou... heh...)"
+    },
+    {
+      "i": 370,
+      "id": "SEEN2811:79",
+      "en": "`Saya@(Am I an idiot...)",
+      "pt": "`Saya@(Sou eu um idiota...)"
+    },
+    {
+      "i": 401,
+      "id": "SEEN2811:80",
+      "en": "I sprawled out on the floor, investigating the tiles.",
+      "pt": "Eu me espalhei no chão, examinando as ladrilhos."
+    },
+    {
+      "i": 402,
+      "id": "SEEN2811:81",
+      "en": "The tiles on which the legs of the tables and chairs rested were uneven.",
+      "pt": "Os ladrilhos sobre os quais repousavam as pernas das mesas e cadeiras eram irregulares."
+    },
+    {
+      "i": 403,
+      "id": "SEEN2811:82",
+      "en": "However, the floor tiles weren't sinking deeper toward the center.",
+      "pt": "No entanto, os azulejos do chão não estavam afundando mais profundamente em direção ao centro."
+    },
+    {
+      "i": 404,
+      "id": "SEEN2811:83",
+      "en": "In fact they were perfectly level.",
+      "pt": "Na verdade, eles estavam perfeitamente nivelados."
+    },
+    {
+      "i": 405,
+      "id": "SEEN2811:84",
+      "en": "The puzzle to unlock the door had changed.",
+      "pt": "O enigma para destrancar a porta havia mudado."
+    },
+    {
+      "i": 406,
+      "id": "SEEN2811:85",
+      "en": "And obviously, the ancient manuscripts I had were of no use.",
+      "pt": "E, obviamente, os manuscritos antigos que eu tinha não eram de nenhuma utilidade."
+    },
+    {
+      "i": 407,
+      "id": "SEEN2811:86",
+      "en": "`Saya@(He changed even this...)",
+      "pt": "`Saya@(Até isso ele mudou...)"
+    },
+    {
+      "i": 408,
+      "id": "SEEN2811:87",
+      "en": "I considered other possibilities.",
+      "pt": "Eu considerei outras possibilidades."
+    },
+    {
+      "i": 409,
+      "id": "SEEN2811:88",
+      "en": "`Saya@(How do you make the door appear?)",
+      "pt": "`Saya@(Como você faz a porta aparecer?)"
+    },
+    {
+      "i": 410,
+      "id": "SEEN2811:89",
+      "en": "`Saya@(Should I try blasting a hole through the blackboard...?)",
+      "pt": "`Saya@(Você deveria tentar explodir um buraco no quadro-negro...?)"
+    },
+    {
+      "i": 411,
+      "id": "SEEN2811:90",
+      "en": "`Saya@(If I do that, I won't be able to return...)",
+      "pt": "`Saya@(Se eu fizer isso, não vou conseguir voltar...)"
+    },
+    {
+      "i": 412,
+      "id": "SEEN2811:91",
+      "en": "`Saya@(Maybe I can finish this in one day...)",
+      "pt": "`Saya@(Talvez eu consiga terminar isso em um dia...)"
+    },
+    {
+      "i": 413,
+      "id": "SEEN2811:92",
+      "en": "`Saya@(Maybe not... I can't reach the deepest floor in one day...)",
+      "pt": "`Saya@(Talvez não... Não consigo chegar ao andar mais baixo em um dia...)"
+    },
+    {
+      "i": 414,
+      "id": "SEEN2811:93",
+      "en": "Thinking about it, how was Riki-kun doing?",
+      "pt": "Pensando nisso, como estava o Riki-kun?"
+    },
+    {
+      "i": 415,
+      "id": "SEEN2811:94",
+      "en": "I did not hear any gunshots from the hallway.",
+      "pt": "Não ouvi nenhum tiro no corredor."
+    },
+    {
+      "i": 416,
+      "id": "SEEN2811:95",
+      "en": "Did something happen?!",
+      "pt": "Alguma coisa aconteceu?!"
+    },
+    {
+      "i": 417,
+      "id": "SEEN2811:96",
+      "en": "I jumped out into the hallway.",
+      "pt": "Eu pulei para o corredor."
+    },
+    {
+      "i": 436,
+      "id": "SEEN2811:97",
+      "en": "`Riki@❝Woah... What's the hurry?❞",
+      "pt": "`Riki@❝Uau... Qual é a pressa?❞"
+    },
+    {
+      "i": 437,
+      "id": "SEEN2811:98",
+      "en": "`Saya@❝Um... It's nothing...❞",
+      "pt": "`Saya@❝Um... Não é nada...❞"
+    },
+    {
+      "i": 438,
+      "id": "SEEN2811:99",
+      "en": "Riki-kun would be no match for those tough guys.",
+      "pt": "Riki-kun não seria páreo para aqueles caras durões."
+    },
+    {
+      "i": 439,
+      "id": "SEEN2811:100",
+      "en": "They weren't going to attack him because they would just destroy him, huh...",
+      "pt": "Eles não tinham a intenção de atacá-lo porque só iriam destruí-lo, né..."
+    },
+    {
+      "i": 440,
+      "id": "SEEN2811:101",
+      "en": "This was my game through and through...",
+      "pt": "Este foi o meu jogo de ponta a ponta..."
+    },
+    {
+      "i": 441,
+      "id": "SEEN2811:102",
+      "en": "`Saya@❝It's alright. Sorry for surprising you.❞",
+      "pt": "`Saya@❝Tudo bem. Desculpe por te surpreender.❞"
+    },
+    {
+      "i": 453,
+      "id": "SEEN2811:103",
+      "en": "I returned to the room.",
+      "pt": "Voltei para o quarto."
+    },
+    {
+      "i": 465,
+      "id": "SEEN2811:104",
+      "en": "I thought calmly.",
+      "pt": "Pensei calmamente."
+    },
+    {
+      "i": 466,
+      "id": "SEEN2811:105",
+      "en": "The pyramid wasn't the answer.",
+      "pt": "A pirâmide não era a resposta."
+    },
+    {
+      "i": 467,
+      "id": "SEEN2811:106",
+      "en": "Based on the bent of the floor, what would be the correct way to solve this?",
+      "pt": "Com base na inclinação do chão, qual seria a forma correta de resolver isso?"
+    },
+    {
+      "i": 468,
+      "id": "SEEN2811:107",
+      "en": "Move the tables$dInvestigate the blackboard in the back",
+      "pt": "Mover as mesas$dInvestigue o quadro no fundo"
+    },
+    {
+      "i": 473,
+      "id": "SEEN2811:108",
+      "en": "That's right. The fact that the floor is level means there's a chance that the ❛door❜ was already open.",
+      "pt": "Isso mesmo. O fato de o chão estar nivelado significa que há uma possibilidade de que a ❛porta❜ já estivesse aberta."
+    },
+    {
+      "i": 474,
+      "id": "SEEN2811:109",
+      "en": "I lifted up the blackboard in the back with both of my hands.",
+      "pt": "Levantei o quadro no fundo com as duas mãos."
+    },
+    {
+      "i": 475,
+      "id": "SEEN2811:110",
+      "en": "It opened with a screeching sound.",
+      "pt": "Ela se abriu com um estrondo estridente."
+    },
+    {
+      "i": 476,
+      "id": "SEEN2811:111",
+      "en": "`Saya@❝Alright...❞",
+      "pt": "`Saya@❝Tá bom...❞"
+    },
+    {
+      "i": 478,
+      "id": "SEEN2811:112",
+      "en": "As I felt the weight in my hand, an ominous feeling came over me.",
+      "pt": "Ao sentir o peso em minha mão, uma sensação sinistra tomou conta de mim."
+    },
+    {
+      "i": 479,
+      "id": "SEEN2811:113",
+      "en": "What would have happened if I had moved the desks that kept the balance first?",
+      "pt": "O que teria acontecido se eu tivesse movido primeiro os mesas que mantinham o equilíbrio?"
+    },
+    {
+      "i": 481,
+      "id": "SEEN2811:114",
+      "en": "I had already noticed that this underground maze was not the same as the one I had created.",
+      "pt": "Eu já tinha percebido que este labirinto subterrâneo não era o mesmo que eu havia criado."
+    },
+    {
+      "i": 482,
+      "id": "SEEN2811:115",
+      "en": "Everything about this from the start was off.",
+      "pt": "Tudo nisso, desde o início, estava errado."
+    },
+    {
+      "i": 483,
+      "id": "SEEN2811:116",
+      "en": "In hindsight, they were meant as nothing more than fun diversions.",
+      "pt": "Olhando para trás, eles não tinham sido mais do que diversões superficiais."
+    },
+    {
+      "i": 484,
+      "id": "SEEN2811:117",
+      "en": "Like that mixed bath, or that hit-and-cover rock-paper-scissors game.",
+      "pt": "Como aquela banheira mista, ou aquele jogo de xadrez-cartas-mesa que é atacar e cobrir."
+    },
+    {
+      "i": 485,
+      "id": "SEEN2811:118",
+      "en": "A friendly joke.",
+      "pt": "Uma piada amigável."
+    },
+    {
+      "i": 486,
+      "id": "SEEN2811:119",
+      "en": "But now it was clearly blocking me.",
+      "pt": "Mas agora ele estava claramente me bloqueando."
+    },
+    {
+      "i": 487,
+      "id": "SEEN2811:120",
+      "en": "The Darkness Executives had become unbelievably strong as well.",
+      "pt": "Os Executivos das Trevas também haviam se tornado inacreditavelmente fortes."
+    },
+    {
+      "i": 488,
+      "id": "SEEN2811:121",
+      "en": "It was ironic that this fight had literally become a life-and-death battle.",
+      "pt": "Era irônico que essa briga havia literalmente se tornado uma batalha de vida ou morte."
+    },
+    {
+      "i": 489,
+      "id": "SEEN2811:122",
+      "en": "I called Riki-kun into the classroom.",
+      "pt": "Chamei Riki-kun para dentro da sala de aula."
+    },
+    {
+      "i": 490,
+      "id": "SEEN2811:123",
+      "en": "`Saya@❝The door opened.❞",
+      "pt": "`Saya@❝A porta se abriu.❞"
+    },
+    {
+      "i": 498,
+      "id": "SEEN2811:124",
+      "en": "`Riki@❝Eh, that's where it was?!❞",
+      "pt": "`Riki@❝Ah, era aí que estava?!❞"
+    },
+    {
+      "i": 499,
+      "id": "SEEN2811:125",
+      "en": "`Riki@❝I'd never have guessed...❞",
+      "pt": "`Riki@❝Eu nunca teria imaginado...❞"
+    },
+    {
+      "i": 500,
+      "id": "SEEN2811:126",
+      "en": "`Saya@❝Riki-kun, wait here.❞",
+      "pt": "`Saya@❝Riki-kun, espere aqui.❞"
+    },
+    {
+      "i": 508,
+      "id": "SEEN2811:127",
+      "en": "`Riki@❝Ah, I don't have to go. That's good...❞",
+      "pt": "`Riki@❝Ah, eu não preciso ir. Isso é bom...❞"
+    },
+    {
+      "i": 509,
+      "id": "SEEN2811:128",
+      "en": "`Saya@❝I need you to learn how to handle a gun. But I don't have time, so you'll have to figure out how to make yourself useful tomorrow.❞",
+      "pt": "`Saya@❝Preciso que você aprenda a lidar com uma arma. Mas não tenho tempo, então você vai ter que descobrir como se tornar útil amanhã.❞"
+    },
+    {
+      "i": 517,
+      "id": "SEEN2811:129",
+      "en": "`Riki@❝What?!❞",
+      "pt": "`Riki@❝O quê?!❞"
+    },
+    {
+      "i": 529,
+      "id": "SEEN2811:130",
+      "en": "I went down to the first floor to scout things out.",
+      "pt": "Eu desci até o primeiro andar para dar uma olhada nos arredores."
+    },
+    {
+      "i": 530,
+      "id": "SEEN2811:131",
+      "en": "I climbed the ladder all the way down and analyzed my surroundings.",
+      "pt": "Eu subi a escada até o fundo e analisei meu entorno."
+    },
+    {
+      "i": 531,
+      "id": "SEEN2811:132",
+      "en": "The number of enemies hadn't changed, but since they were now stronger, the same tactics wouldn't be effective...",
+      "pt": "O número de inimigos não havia mudado, mas, como eles agora eram mais fortes, as mesmas táticas não seriam eficazes..."
+    },
+    {
+      "i": 532,
+      "id": "SEEN2811:133",
+      "en": "Seeing how confused Riki-kun was before, I couldn't ask him to use two guns at the same time...",
+      "pt": "Vendo o quanto Riki-kun estava confuso antes, eu não podia pedir que ele usasse duas armas ao mesmo tempo..."
+    },
+    {
+      "i": 533,
+      "id": "SEEN2811:134",
+      "en": "`Saya@(I need to give it my all...)",
+      "pt": "`Saya@(Tenho que dar o meu máximo...)"
+    },
+    {
+      "i": 553,
+      "id": "SEEN2811:135",
+      "en": "`Riki@❝Ah, you're back.❞",
+      "pt": "`Riki@❝Ah, você voltou.❞"
+    },
+    {
+      "i": 554,
+      "id": "SEEN2811:136",
+      "en": "Once I reached the classroom, Riki-kun came out to greet me.",
+      "pt": "Assim que cheguei à sala de aula, Riki-kun saiu para me cumprimentar."
+    },
+    {
+      "i": 555,
+      "id": "SEEN2811:137",
+      "en": "`Saya@❝So, I am gonna explain the situation. All right?❞",
+      "pt": "`Saya@❝Então, vou explicar a situação. Certo?❞"
+    },
+    {
+      "i": 563,
+      "id": "SEEN2811:138",
+      "en": "`Riki@❝Yeah.❞",
+      "pt": "`Riki@❝Sim.❞"
+    },
+    {
+      "i": 564,
+      "id": "SEEN2811:139",
+      "en": "His face tensed up. ",
+      "pt": "O rosto dele ficou tenso. "
+    },
+    {
+      "i": 565,
+      "id": "SEEN2811:140",
+      "en": "`Saya@❝There's a ladder on the other side, going down to the underground.❞",
+      "pt": "`Saya@❝Há uma escada do outro lado, que desce até o subsolo.❞"
+    },
+    {
+      "i": 566,
+      "id": "SEEN2811:141",
+      "en": "`Saya@❝However, they don't want intruders in the underground maze. There's a bunch of them waiting below.❞",
+      "pt": "`Saya@❝No entanto, eles não querem intrusos no labirinto subterrâneo. Há um monte deles esperando lá embaixo.❞"
+    },
+    {
+      "i": 574,
+      "id": "SEEN2811:142",
+      "en": "`Riki@❝Underground maze...?❞",
+      "pt": "`Riki@❝Labirinto subterrâneo...?❞"
+    },
+    {
+      "i": 575,
+      "id": "SEEN2811:143",
+      "en": "`Saya@❝That's right. There's a maze underground.❞",
+      "pt": "`Saya@❝Isso mesmo. Há um labirinto no subsolo.❞"
+    },
+    {
+      "i": 583,
+      "id": "SEEN2811:144",
+      "en": "`Riki@❝What are we going to do?❞",
+      "pt": "`Riki@❝O que vamos fazer?❞"
+    },
+    {
+      "i": 584,
+      "id": "SEEN2811:145",
+      "en": "`Saya@❝We stop here for today and think of a plan.❞",
+      "pt": "`Saya@❝Paramos por hoje aqui e pensamos em um plano.❞"
+    },
+    {
+      "i": 592,
+      "id": "SEEN2811:146",
+      "en": "`Riki@❝Err...❞",
+      "pt": "`Riki@❝Hm...❞"
+    },
+    {
+      "i": 593,
+      "id": "SEEN2811:147",
+      "en": "`Saya@❝What's wrong?❞",
+      "pt": "`Saya@❝O que houve?❞"
+    },
+    {
+      "i": 601,
+      "id": "SEEN2811:148",
+      "en": "`Riki@❝I was hoping to get it over with tonight...❞",
+      "pt": "`Riki@❝Eu esperava resolver isso hoje à noite...❞"
+    },
+    {
+      "i": 602,
+      "id": "SEEN2811:149",
+      "en": "`Riki@❝All of this is so sudden... I don't know what I should even be doing tomorrow...❞",
+      "pt": "`Riki@❝Tudo isso foi tão repentino... Não sei nem o que devo fazer amanhã...❞"
+    },
+    {
+      "i": 603,
+      "id": "SEEN2811:150",
+      "en": "`Saya@❝Don't worry.❞",
+      "pt": "`Saya@❝Não se preocupa.❞"
+    },
+    {
+      "i": 604,
+      "id": "SEEN2811:151",
+      "en": "This was a game for me and only me.",
+      "pt": "Era um jogo só para mim, e só para mim."
+    }
+  ]
+}

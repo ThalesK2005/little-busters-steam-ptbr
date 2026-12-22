@@ -1,0 +1,2603 @@
+{
+  "script": "SEEN2602",
+  "entries": [
+    {
+      "i": 17,
+      "id": "SEEN2602:1",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 18,
+      "id": "SEEN2602:2",
+      "en": "I am standing.",
+      "pt": "Estou parado."
+    },
+    {
+      "i": 19,
+      "id": "SEEN2602:3",
+      "en": "All I can tell is that I am standing in an unfamiliar place.",
+      "pt": "Tudo que consigo dizer é que estou parado em um lugar desconhecido."
+    },
+    {
+      "i": 20,
+      "id": "SEEN2602:4",
+      "en": "It is really quiet here.",
+      "pt": "Aqui está realmente silencioso."
+    },
+    {
+      "i": 21,
+      "id": "SEEN2602:5",
+      "en": "I can hear no sound at all.",
+      "pt": "Não consigo ouvir absolutamente nenhum som."
+    },
+    {
+      "i": 22,
+      "id": "SEEN2602:6",
+      "en": "I can barely see what is around me, either.",
+      "pt": "Também mal consigo ver o que está ao meu redor."
+    },
+    {
+      "i": 23,
+      "id": "SEEN2602:7",
+      "en": "I am standing alone in such a place.",
+      "pt": "Estou sozinho em um lugar assim."
+    },
+    {
+      "i": 24,
+      "id": "SEEN2602:8",
+      "en": "`Rin@❝Riki...?❞",
+      "pt": "`Rin@❝Riki...?❞"
+    },
+    {
+      "i": 25,
+      "id": "SEEN2602:9",
+      "en": "...He was supposed to be holding my hand.",
+      "pt": "...Ele deveria estar segurando a minha mão."
+    },
+    {
+      "i": 26,
+      "id": "SEEN2602:10",
+      "en": "I don't really get what's going on.",
+      "pt": "Eu não entendo muito bem o que está acontecendo."
+    },
+    {
+      "i": 27,
+      "id": "SEEN2602:11",
+      "en": "I'm a little bit puzzled.",
+      "pt": "Estou um pouco confuso."
+    },
+    {
+      "i": 28,
+      "id": "SEEN2602:12",
+      "en": "Still, I take a careful look around and take a step forward.",
+      "pt": "Ainda assim, dou uma olhada atenta ao redor e dou um passo à frente."
+    },
+    {
+      "i": 53,
+      "id": "SEEN2602:13",
+      "en": "...I find a notebook on a table.",
+      "pt": "...Encontro um caderno em uma mesa."
+    },
+    {
+      "i": 54,
+      "id": "SEEN2602:14",
+      "en": "I feel like I've seen it before.",
+      "pt": "Sinto que já vi isso antes."
+    },
+    {
+      "i": 55,
+      "id": "SEEN2602:15",
+      "en": "And it gives me a feeling of nostalgia.",
+      "pt": "E isso me dá uma sensação de nostalgia."
+    },
+    {
+      "i": 56,
+      "id": "SEEN2602:16",
+      "en": "...I pick up the book and open it.",
+      "pt": "...Eu pego o livro e o abro."
+    },
+    {
+      "i": 57,
+      "id": "SEEN2602:17",
+      "en": "Just like a picture book, it has writing and cute pictures drawn on its pages.",
+      "pt": "Como um livro de imagens, as páginas têm texto e desenhos fofos."
+    },
+    {
+      "i": 58,
+      "id": "SEEN2602:18",
+      "en": "It's a story of a boy, a girl and eight dwarves.",
+      "pt": "É uma história de um menino, uma menina e oito anões."
+    },
+    {
+      "i": 59,
+      "id": "SEEN2602:19",
+      "en": "Each of the eight dwarves has their own troubles.",
+      "pt": "Cada um dos oito anões tem seus próprios problemas."
+    },
+    {
+      "i": 60,
+      "id": "SEEN2602:20",
+      "en": "The girl makes friends with them all.",
+      "pt": "A garota faz amizade com todos eles."
+    },
+    {
+      "i": 61,
+      "id": "SEEN2602:21",
+      "en": "The boy helps each of them get over their problems.",
+      "pt": "O menino ajuda cada um deles a superar seus problemas."
+    },
+    {
+      "i": 62,
+      "id": "SEEN2602:22",
+      "en": "Every time he succeeds in helping one out...",
+      "pt": "Sempre que ele consegue ajudar um deles..."
+    },
+    {
+      "i": 63,
+      "id": "SEEN2602:23",
+      "en": "...they leave the forest, one after another.",
+      "pt": "...eles deixam a floresta, um após o outro."
+    },
+    {
+      "i": 64,
+      "id": "SEEN2602:24",
+      "en": "`Rin@❝.........!!❞",
+      "pt": "`Rin@❝.........!!❞"
+    },
+    {
+      "i": 77,
+      "id": "SEEN2602:25",
+      "en": "`Komari@❝I'm not done with this yet...❞",
+      "pt": "`Komari@❝Ainda não terminei com isso...❞"
+    },
+    {
+      "i": 78,
+      "id": "SEEN2602:26",
+      "en": "`Rin@❝Then, show me when you're done.❞",
+      "pt": "`Rin@❝Então, mostre-me quando você terminar.❞"
+    },
+    {
+      "i": 101,
+      "id": "SEEN2602:27",
+      "en": "`Rin@❝...I like the story a lot.❞",
+      "pt": "`Rin@❝...Eu gosto muito da história.❞"
+    },
+    {
+      "i": 102,
+      "id": "SEEN2602:28",
+      "en": "`Komari@❝Yeah, I'll show you when I'm done～.❞",
+      "pt": "`Komari@❝É, vou mostrar quando eu terminar~.❞"
+    },
+    {
+      "i": 114,
+      "id": "SEEN2602:29",
+      "en": "...I forgot about it.",
+      "pt": "...Eu esqueci disso."
+    },
+    {
+      "i": 115,
+      "id": "SEEN2602:30",
+      "en": "I forgot about something important.",
+      "pt": "Eu esqueci algo importante."
+    },
+    {
+      "i": 116,
+      "id": "SEEN2602:31",
+      "en": "A small piece of paper drops out from between the pages of the notebook.",
+      "pt": "Um pequeno pedaço de papel cai entre as páginas do caderno."
+    },
+    {
+      "i": 129,
+      "id": "SEEN2602:32",
+      "en": "...It is Komari-chan's copy of the picture of us taken at the riverbank.",
+      "pt": "...É a cópia de Komari-chan da foto nossa tirada na margem do rio."
+    },
+    {
+      "i": 130,
+      "id": "SEEN2602:33",
+      "en": "She is really sticking to me.",
+      "pt": "Ela está mesmo ficando fiada em mim."
+    },
+    {
+      "i": 131,
+      "id": "SEEN2602:34",
+      "en": "She and I were friends.",
+      "pt": "Ela e eu éramos amigos."
+    },
+    {
+      "i": 143,
+      "id": "SEEN2602:35",
+      "en": "Why would I forget about all that?",
+      "pt": "Por que eu esqueceria tudo isso?"
+    },
+    {
+      "i": 144,
+      "id": "SEEN2602:36",
+      "en": "Why wouldn't I notice that none of them are around?",
+      "pt": "Por que eu não perceberia que nenhum deles está por perto?"
+    },
+    {
+      "i": 156,
+      "id": "SEEN2602:37",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 157,
+      "id": "SEEN2602:38",
+      "en": "They're not around.",
+      "pt": "Eles não estão por aqui."
+    },
+    {
+      "i": 158,
+      "id": "SEEN2602:39",
+      "en": "How come that is the only thing I know,",
+      "pt": "Como é que isso é a única coisa que eu sei?"
+    },
+    {
+      "i": 159,
+      "id": "SEEN2602:40",
+      "en": "even though so many sad things have happened?",
+      "pt": "Mesmo que tantas coisas tristes tenham acontecido?"
+    },
+    {
+      "i": 183,
+      "id": "SEEN2602:41",
+      "en": "`Rin@❝What are you reading?❞",
+      "pt": "`Rin@❝O que você está lendo?❞"
+    },
+    {
+      "i": 184,
+      "id": "SEEN2602:42",
+      "en": "`Mio@❝This is a tanka collection.❞",
+      "pt": "`Mio@❝Esta é uma coleção de tanka.❞"
+    },
+    {
+      "i": 185,
+      "id": "SEEN2602:43",
+      "en": "`Rin@❝Is that fun?❞",
+      "pt": "`Rin@❝Isso é divertido?❞"
+    },
+    {
+      "i": 186,
+      "id": "SEEN2602:44",
+      "en": "`Mio@❝Fun... I don't think that is the right word to describe it.❞",
+      "pt": "`Mio@❝Diversão... Acho que essa não é a palavra certa para descrever isso.❞"
+    },
+    {
+      "i": 187,
+      "id": "SEEN2602:45",
+      "en": "`Mio@❝Let's see. For instance...❞",
+      "pt": "`Mio@❝Vamos ver. Por exemplo...❞"
+    },
+    {
+      "i": 210,
+      "id": "SEEN2602:46",
+      "en": "`Mio@❝How do you feel about this piece?❞",
+      "pt": "`Mio@❝Como você se sente em relação a este texto?❞"
+    },
+    {
+      "i": 211,
+      "id": "SEEN2602:47",
+      "en": "`Rin@❝I don't really know.❞",
+      "pt": "`Rin@❝Eu não sei muito bem.❞"
+    },
+    {
+      "i": 212,
+      "id": "SEEN2602:48",
+      "en": "`Mio@❝...I see.❞",
+      "pt": "`Mio@❝...Entendi.❞"
+    },
+    {
+      "i": 213,
+      "id": "SEEN2602:49",
+      "en": "`Rin@❝I don't really know, but it feels somewhat beautiful.❞",
+      "pt": "`Rin@❝Eu não sei muito bem, mas parece um pouco bonito.❞"
+    },
+    {
+      "i": 214,
+      "id": "SEEN2602:50",
+      "en": "`Mio@❝...That's just like you, Natsume-san.❞",
+      "pt": "`Mio@❝...Isso é bem parecido com você, Natsume-san.❞"
+    },
+    {
+      "i": 215,
+      "id": "SEEN2602:51",
+      "en": "`Rin@❝Is that bad...?❞",
+      "pt": "`Rin@❝Isso é ruim...?❞"
+    },
+    {
+      "i": 216,
+      "id": "SEEN2602:52",
+      "en": "`Mio@❝No...❞",
+      "pt": "`Mio@❝Não...❞"
+    },
+    {
+      "i": 217,
+      "id": "SEEN2602:53",
+      "en": "`Mio@❝I'd say it's a very good thing.❞",
+      "pt": "`Mio@❝Eu diria que isso é uma coisa muito boa.❞"
+    },
+    {
+      "i": 241,
+      "id": "SEEN2602:54",
+      "en": "`Rin@❝Mio!!❞",
+      "pt": "`Rin@❝Mio!!❞"
+    },
+    {
+      "i": 242,
+      "id": "SEEN2602:55",
+      "en": "...She's not here.",
+      "pt": "...Ela não está aqui."
+    },
+    {
+      "i": 266,
+      "id": "SEEN2602:56",
+      "en": "`Haruka@❝Rin-chan, Rin-chaaan!❞",
+      "pt": "`Haruka@❝Rin-chan, Rin-chaaan!❞"
+    },
+    {
+      "i": 267,
+      "id": "SEEN2602:57",
+      "en": "`Rin@❝Shaddup!❞",
+      "pt": "`Rin@❝Shaddup!❞"
+    },
+    {
+      "i": 268,
+      "id": "SEEN2602:58",
+      "en": "`Haruka@❝Uu, what hurtful words to say first thing when seeing someone!?❞",
+      "pt": "`Haruka@❝Uau, que palavras dolorosas é dizer logo no começo ao ver alguém!?❞"
+    },
+    {
+      "i": 269,
+      "id": "SEEN2602:59",
+      "en": "`Rin@❝Haruka, you're so noisy.❞",
+      "pt": "`Rin@❝Haruka, você é tão barulhenta.❞"
+    },
+    {
+      "i": 270,
+      "id": "SEEN2602:60",
+      "en": "`Haruka@❝Of course I am. That's my identity.❞",
+      "pt": "`Haruka@❝Claro que sou. Essa é a minha identidade.❞"
+    },
+    {
+      "i": 293,
+      "id": "SEEN2602:61",
+      "en": "`Haruka@❝And that just now was so cute!❞",
+      "pt": "`Haruka@❝E isso que foi agora foi tão fofo!❞"
+    },
+    {
+      "i": 294,
+      "id": "SEEN2602:62",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 295,
+      "id": "SEEN2602:63",
+      "en": "`Haruka@❝Hmm?❞",
+      "pt": "`Haruka@❝Hmm?❞"
+    },
+    {
+      "i": 296,
+      "id": "SEEN2602:64",
+      "en": "`Rin@❝You really are noisy.❞",
+      "pt": "`Rin@❝Você é realmente barulhento.❞"
+    },
+    {
+      "i": 297,
+      "id": "SEEN2602:65",
+      "en": "`Haruka@❝Ehh, I think being noisy is more fun.❞",
+      "pt": "`Haruka@❝Ehh, acho que ser barulhento é mais divertido.❞"
+    },
+    {
+      "i": 298,
+      "id": "SEEN2602:66",
+      "en": "`Haruka@❝If you do something fun with fun, you'll get much more fun out of it.❞",
+      "pt": "`Haruka@❝Se você fizer algo divertido com diversão, vai tirar muito mais diversão disso.❞"
+    },
+    {
+      "i": 299,
+      "id": "SEEN2602:67",
+      "en": "`Rin@❝...I don't really get it.❞",
+      "pt": "`Rin@❝...Eu não entendo muito bem.❞"
+    },
+    {
+      "i": 300,
+      "id": "SEEN2602:68",
+      "en": "`Haruka@❝So let's smiiile.❞",
+      "pt": "`Haruka@❝Então vamos rir.❞"
+    },
+    {
+      "i": 301,
+      "id": "SEEN2602:69",
+      "en": "`Rin@❝Hahoheee!!❞",
+      "pt": "`Rin@❝Hahohooo!!❞"
+    },
+    {
+      "i": 302,
+      "id": "SEEN2602:70",
+      "en": "`Haruka@❝Ahahaha! Your cheeks are stretching～.❞",
+      "pt": "`Haruka@❝Ahaaha! Suas bochechas estão esticando~.❞"
+    },
+    {
+      "i": 326,
+      "id": "SEEN2602:71",
+      "en": "`Rin@❝Haruka!!❞",
+      "pt": "`Rin@❝Haruka!!❞"
+    },
+    {
+      "i": 327,
+      "id": "SEEN2602:72",
+      "en": "...She's not here.",
+      "pt": "...Ela não está aqui."
+    },
+    {
+      "i": 351,
+      "id": "SEEN2602:73",
+      "en": "`Rin@❝Kurugaya, I don't get the point of what you're doing.❞",
+      "pt": "`Rin@❝Kurugaya, eu não entendo o que você está fazendo.❞"
+    },
+    {
+      "i": 352,
+      "id": "SEEN2602:74",
+      "en": "`Kurugaya@❝Oh? I find it most fun.❞",
+      "pt": "`Kurugaya@❝Ah? Acho que é o mais divertido.❞"
+    },
+    {
+      "i": 353,
+      "id": "SEEN2602:75",
+      "en": "`Kurugaya@❝Well, since you're here, you should try speaking into the mic.❞",
+      "pt": "`Kurugaya@❝Bem, já que você está aqui, devia tentar falar no microfone.❞"
+    },
+    {
+      "i": 354,
+      "id": "SEEN2602:76",
+      "en": "`Rin@❝I don't wanna, you dummy!❞",
+      "pt": "`Rin@❝Eu não quero, seu idiota!❞"
+    },
+    {
+      "i": 355,
+      "id": "SEEN2602:77",
+      "en": "`Kurugaya@❝Hoh, you dare disobey and lip off to Onee-san like that, Rin-kun?❞",
+      "pt": "`Kurugaya@❝Hoh, você ousaria desobedecer e se aproximar de Onee-san assim, Rin-kun?❞"
+    },
+    {
+      "i": 356,
+      "id": "SEEN2602:78",
+      "en": "`Rin@❝Uuu... Okay, I'll do it, so stop poking my cheeks...❞",
+      "pt": "`Rin@❝Uuu... Tá bom, eu vou fazer, então pare de esfregar nas minhas bochechas...❞"
+    },
+    {
+      "i": 357,
+      "id": "SEEN2602:79",
+      "en": "`Kurugaya@❝Good, here's the script to read.❞",
+      "pt": "`Kurugaya@❝Ótimo, aqui está o roteiro para ler.❞"
+    },
+    {
+      "i": 358,
+      "id": "SEEN2602:80",
+      "en": "`Rin@❝...Ah, ahem, it is very sunny today and...❞",
+      "pt": "`Rin@❝...Ah, ehm, hoje está muito ensolarado e...❞"
+    },
+    {
+      "i": 359,
+      "id": "SEEN2602:81",
+      "en": "`Kurugaya@❝You don't have to read that part.❞",
+      "pt": "`Kurugaya@❝Você não precisa ler aquela parte.❞"
+    },
+    {
+      "i": 382,
+      "id": "SEEN2602:82",
+      "en": "`Kurugaya@❝...You actually did it well.❞",
+      "pt": "`Kurugaya@❝...Você realmente fez isso muito bem.❞"
+    },
+    {
+      "i": 383,
+      "id": "SEEN2602:83",
+      "en": "`Rin@❝I did?❞",
+      "pt": "`Rin@❝Eu consegui?❞"
+    },
+    {
+      "i": 384,
+      "id": "SEEN2602:84",
+      "en": "`Kurugaya@❝Umu... what you lack is aggressiveness.❞",
+      "pt": "`Kurugaya@❝Hm... o que você falta é agressividade.❞"
+    },
+    {
+      "i": 385,
+      "id": "SEEN2602:85",
+      "en": "`Rin@❝Aggressiveness?❞",
+      "pt": "`Rin@❝Agressividade?❞"
+    },
+    {
+      "i": 386,
+      "id": "SEEN2602:86",
+      "en": "`Kurugaya@❝You can do a lot more things than you think yourself able, ergo you should live always facing forward.❞",
+      "pt": "`Kurugaya@❝Você pode fazer muito mais coisas do que você imagina ser capaz, logo você deve viver sempre de frente para a frente.❞"
+    },
+    {
+      "i": 410,
+      "id": "SEEN2602:87",
+      "en": "`Rin@❝Kurugaya...!!❞",
+      "pt": "`Rin@❝Kurugaya...!!❞"
+    },
+    {
+      "i": 411,
+      "id": "SEEN2602:88",
+      "en": "...She's not here.",
+      "pt": "...Ela não está aqui."
+    },
+    {
+      "i": 435,
+      "id": "SEEN2602:89",
+      "en": "`Rin@❝I didn't know that you did calligraphy.❞",
+      "pt": "`Rin@❝Eu não sabia que você faz caligrafia.❞"
+    },
+    {
+      "i": 436,
+      "id": "SEEN2602:90",
+      "en": "`Kud@❝Yes, it makes me very relaxed. If you're interested, why don't you try it?❞",
+      "pt": "`Kud@❝Sim, isso me deixa muito relaxado. Se você estiver interessado, por que não experimenta?❞"
+    },
+    {
+      "i": 437,
+      "id": "SEEN2602:91",
+      "en": "`Rin@❝I'll pass. I'll just watch you do it.❞",
+      "pt": "`Rin@❝Eu vou deixar pra lá. Vou apenas observar você fazendo isso.❞"
+    },
+    {
+      "i": 438,
+      "id": "SEEN2602:92",
+      "en": "`Kud@❝Okay...❞",
+      "pt": "`Kud@❝Tá bom...❞"
+    },
+    {
+      "i": 439,
+      "id": "SEEN2602:93",
+      "en": "`Rin@❝Watching is more fun for me.❞",
+      "pt": "`Rin@❝Para mim, assistir é mais divertido.❞"
+    },
+    {
+      "i": 440,
+      "id": "SEEN2602:94",
+      "en": "`Kud@❝I've got it! Please enjoy watching!❞",
+      "pt": "`Kud@❝Entendi! Aproveite de assistir!❞"
+    },
+    {
+      "i": 463,
+      "id": "SEEN2602:95",
+      "en": "`Kud@❝I'm done! I just wrote 'wa'!❞",
+      "pt": "`Kud@❝Já terminei! Acabei de escrever \"wa\"!❞"
+    },
+    {
+      "i": 464,
+      "id": "SEEN2602:96",
+      "en": "`Rin@❝Kud, you like that character?❞",
+      "pt": "`Rin@❝Kud, você gosta desse personagem?❞"
+    },
+    {
+      "i": 465,
+      "id": "SEEN2602:97",
+      "en": "`Kud@❝Yes, ❛wa❜ means ❛Japan.❜ I love this country in which I and everyone live.❞",
+      "pt": "`Kud@❝Sim, ❛wa❜ significa ❛Japão.❜ Eu adoro esse país onde eu e todos vivemos.❞"
+    },
+    {
+      "i": 466,
+      "id": "SEEN2602:98",
+      "en": "`Kud@❝Plus, the character also means ❛to calm.❜ It makes me feel relaxed and at ease. A very nice character.❞",
+      "pt": "`Kud@❝Além disso, essa personagem também significa ❛para acalmar.❜ Isso me faz sentir relaxado e à vontade. Uma personagem muito legal.❞"
+    },
+    {
+      "i": 467,
+      "id": "SEEN2602:99",
+      "en": "`Kud@❝To put it simply, you feel calm when you're with something you love!❞",
+      "pt": "`Kud@❝Em termos simples, você se sente calmo quando está com algo que ama!❞"
+    },
+    {
+      "i": 468,
+      "id": "SEEN2602:100",
+      "en": "`Rin@❝...I'm calm when I'm with you, Kud.❞",
+      "pt": "`Rin@❝...Eu me sinto calmo quando estou com você, Kud.❞"
+    },
+    {
+      "i": 469,
+      "id": "SEEN2602:101",
+      "en": "`Kud@❝Yes, I also feel very calm when I'm with you, Rin-san!❞",
+      "pt": "`Kud@❝Sim, eu também me sinto muito tranquilo quando estou com você, Rin-san!❞"
+    },
+    {
+      "i": 493,
+      "id": "SEEN2602:102",
+      "en": "`Rin@❝Kud...!❞",
+      "pt": "`Rin@❝Kud...!❞"
+    },
+    {
+      "i": 494,
+      "id": "SEEN2602:103",
+      "en": "...Nobody's here...",
+      "pt": "...Ninguém está aqui..."
+    },
+    {
+      "i": 517,
+      "id": "SEEN2602:104",
+      "en": "Everybody's gone.",
+      "pt": "Todos se foram."
+    },
+    {
+      "i": 518,
+      "id": "SEEN2602:105",
+      "en": "They were all supposed to be here.",
+      "pt": "Eles todos deveriam estar aqui."
+    },
+    {
+      "i": 519,
+      "id": "SEEN2602:106",
+      "en": "`Rin@❝Haah... haah...❞",
+      "pt": "`Rin@❝Haha... haha...❞"
+    },
+    {
+      "i": 520,
+      "id": "SEEN2602:107",
+      "en": "It's beginning to dawn on me...",
+      "pt": "Estou começando a entender..."
+    },
+    {
+      "i": 521,
+      "id": "SEEN2602:108",
+      "en": "that I won't be able to find any of them anywhere.",
+      "pt": "que eu não vou conseguir encontrar nenhum deles em lugar nenhum."
+    },
+    {
+      "i": 522,
+      "id": "SEEN2602:109",
+      "en": "...They are no longer anywhere to be found.",
+      "pt": "...Eles já não estão em lugar nenhum."
+    },
+    {
+      "i": 545,
+      "id": "SEEN2602:110",
+      "en": "I run up the stairs.",
+      "pt": "Eu corro pelas escadas."
+    },
+    {
+      "i": 568,
+      "id": "SEEN2602:111",
+      "en": "...On the path leading up to the rooftop.",
+      "pt": "...No caminho que leva até o telhado."
+    },
+    {
+      "i": 569,
+      "id": "SEEN2602:112",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 570,
+      "id": "SEEN2602:113",
+      "en": "There are piles of desks, chairs and other junk in front of the window leading out to the rooftop.",
+      "pt": "Há pilhas de mesas, cadeiras e outros detritos em frente à janela que dá para o terraço."
+    },
+    {
+      "i": 571,
+      "id": "SEEN2602:114",
+      "en": "There was nothing like this here before.",
+      "pt": "Antes, aqui não havia nada assim."
+    },
+    {
+      "i": 572,
+      "id": "SEEN2602:115",
+      "en": "I must get past them...",
+      "pt": "Eu preciso passar por eles..."
+    },
+    {
+      "i": 596,
+      "id": "SEEN2602:116",
+      "en": "`Komari@❝This is my number one favorite place～.❞",
+      "pt": "`Komari@❝Este é o meu lugar favorito de número um~.❞"
+    },
+    {
+      "i": 597,
+      "id": "SEEN2602:117",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 598,
+      "id": "SEEN2602:118",
+      "en": "`Komari@❝But you're not allowed up here.❞",
+      "pt": "`Komari@❝Mas você não pode subir aqui.❞"
+    },
+    {
+      "i": 599,
+      "id": "SEEN2602:119",
+      "en": "`Komari@❝So it's a secret that we're here.❞",
+      "pt": "`Komari@❝Então é um segredo que estamos aqui.❞"
+    },
+    {
+      "i": 600,
+      "id": "SEEN2602:120",
+      "en": "`Rin@❝...A secret.❞",
+      "pt": "`Rin@❝...Um segredo.❞"
+    },
+    {
+      "i": 601,
+      "id": "SEEN2602:121",
+      "en": "`Komari@❝Yeah, a secret.❞",
+      "pt": "`Komari@❝Sim, um segredo.❞"
+    },
+    {
+      "i": 602,
+      "id": "SEEN2602:122",
+      "en": "`Rin@❝Then, are we the only ones who know about this?❞",
+      "pt": "`Rin@❝Então, somos os únicos que sabem disso?❞"
+    },
+    {
+      "i": 603,
+      "id": "SEEN2602:123",
+      "en": "`Komari@❝No, Riki-kun has been up here before, too.❞",
+      "pt": "`Komari@❝Não, Riki-kun também já esteve aqui antes.❞"
+    },
+    {
+      "i": 604,
+      "id": "SEEN2602:124",
+      "en": "`Komari@❝...But you are the first one that I invited here.❞",
+      "pt": "`Komari@❝...Mas você é a primeira pessoa que eu convidei para cá.❞"
+    },
+    {
+      "i": 605,
+      "id": "SEEN2602:125",
+      "en": "`Rin@❝Why did you invite me?❞",
+      "pt": "`Rin@❝Por que você me convidou?❞"
+    },
+    {
+      "i": 606,
+      "id": "SEEN2602:126",
+      "en": "`Komari@❝Fue? ...Hmmm...❞",
+      "pt": "`Komari@❝Foi? ...Hmm...❞"
+    },
+    {
+      "i": 630,
+      "id": "SEEN2602:127",
+      "en": "...I push aside the items in my way.",
+      "pt": "...Eu empurro para o lado os objetos que estão no meu caminho."
+    },
+    {
+      "i": 631,
+      "id": "SEEN2602:128",
+      "en": "`Rin@❝...Uu...❞",
+      "pt": "`Rin@❝...Uu...❞"
+    },
+    {
+      "i": 632,
+      "id": "SEEN2602:129",
+      "en": "I believed that I would never have any friends.",
+      "pt": "Eu acreditava que nunca teria amigos."
+    },
+    {
+      "i": 633,
+      "id": "SEEN2602:130",
+      "en": "I believed that I was fine as long as I had Riki, Kyousuke, Masato and Kengo.",
+      "pt": "Eu acreditava que estava bem desde que tivesse o Riki, o Kyousuke, o Masato e o Kengo."
+    },
+    {
+      "i": 634,
+      "id": "SEEN2602:131",
+      "en": "...But.",
+      "pt": "...Mas."
+    },
+    {
+      "i": 635,
+      "id": "SEEN2602:132",
+      "en": "I was stupid.",
+      "pt": "Eu fui estúpido."
+    },
+    {
+      "i": 659,
+      "id": "SEEN2602:133",
+      "en": "`Komari@❝...I guess it's because you're my best friend.❞",
+      "pt": "`Komari@❝...Acho que é porque você é minha melhor amiga.❞"
+    },
+    {
+      "i": 660,
+      "id": "SEEN2602:134",
+      "en": "`Komari@❝Because you and I are friends.❞",
+      "pt": "`Komari@❝Porque você e eu somos amigos.❞"
+    },
+    {
+      "i": 661,
+      "id": "SEEN2602:135",
+      "en": "`Rin@❝...Friends.❞",
+      "pt": "`Rin@❝...Amigos.❞"
+    },
+    {
+      "i": 662,
+      "id": "SEEN2602:136",
+      "en": "`Komari@❝Yeah!❞",
+      "pt": "`Komari@❝Sim!❞"
+    },
+    {
+      "i": 663,
+      "id": "SEEN2602:137",
+      "en": "`Rin@❝I don't really get it...❞",
+      "pt": "`Rin@❝Eu não entendo muito bem...❞"
+    },
+    {
+      "i": 664,
+      "id": "SEEN2602:138",
+      "en": "`Rin@❝All the friends I've ever had are guys❞",
+      "pt": "`Rin@❝Todos os amigos que já tive são homens❞"
+    },
+    {
+      "i": 665,
+      "id": "SEEN2602:139",
+      "en": "`Komari@❝...But I'm sure you understand now.❞",
+      "pt": "`Komari@❝...Mas tenho certeza de que você entende agora.❞"
+    },
+    {
+      "i": 666,
+      "id": "SEEN2602:140",
+      "en": "`Rin@❝.........?❞",
+      "pt": "`Rin@❝.........?❞"
+    },
+    {
+      "i": 667,
+      "id": "SEEN2602:141",
+      "en": "`Komari@❝Because you have a lot of friends now.❞",
+      "pt": "`Komari@❝Porque agora você tem muitos amigos.❞"
+    },
+    {
+      "i": 691,
+      "id": "SEEN2602:142",
+      "en": "I've got a lot of friends.",
+      "pt": "Eu tenho muitos amigos."
+    },
+    {
+      "i": 692,
+      "id": "SEEN2602:143",
+      "en": "I never realized.",
+      "pt": "Eu nunca percebi."
+    },
+    {
+      "i": 693,
+      "id": "SEEN2602:144",
+      "en": "Having a lot of friends is fun, I never realized that.",
+      "pt": "Ter muitos amigos é divertido, eu nunca percebi isso."
+    },
+    {
+      "i": 694,
+      "id": "SEEN2602:145",
+      "en": "I know I'm going to lose them soon.",
+      "pt": "Eu sei que vou perder eles em breve."
+    },
+    {
+      "i": 695,
+      "id": "SEEN2602:146",
+      "en": "...Having friends is fun, losing them is sad, I knew nothing about it at all.",
+      "pt": "...Ter amigos é divertido, perdê-los é triste; eu não sabia absolutamente nada sobre isso."
+    },
+    {
+      "i": 696,
+      "id": "SEEN2602:147",
+      "en": "`Rin@❝Uu...❞",
+      "pt": "`Rin@❝Uu...❞"
+    },
+    {
+      "i": 697,
+      "id": "SEEN2602:148",
+      "en": "Fighting back the tears, I keep removing the junk.",
+      "pt": "Contendo as lágrimas, continuo removendo o lixo."
+    },
+    {
+      "i": 698,
+      "id": "SEEN2602:149",
+      "en": "`Rin@❝Haah, haah...❞",
+      "pt": "`Rin@❝Haha, haha...❞"
+    },
+    {
+      "i": 699,
+      "id": "SEEN2602:150",
+      "en": "...And I'm done.",
+      "pt": "...E já acabei."
+    },
+    {
+      "i": 700,
+      "id": "SEEN2602:151",
+      "en": "I climb outside through the window.",
+      "pt": "Eu subo para fora pela janela."
+    },
+    {
+      "i": 724,
+      "id": "SEEN2602:152",
+      "en": "Sunset greets me.",
+      "pt": "O pôr do sol me recebe."
+    },
+    {
+      "i": 725,
+      "id": "SEEN2602:153",
+      "en": "From this high place, I have a good view of the sun setting in the distance.",
+      "pt": "Deste lugar elevado, tenho uma boa visão do sol se pondo ao longe."
+    },
+    {
+      "i": 726,
+      "id": "SEEN2602:154",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 727,
+      "id": "SEEN2602:155",
+      "en": "The city below is painted in flaming scarlet.",
+      "pt": "A cidade lá embaixo está pintada de carmesim flamante."
+    },
+    {
+      "i": 728,
+      "id": "SEEN2602:156",
+      "en": "So is this rooftop.",
+      "pt": "Então, este é o terraço?"
+    },
+    {
+      "i": 729,
+      "id": "SEEN2602:157",
+      "en": "And I'm sure that the color is dyeing me as well.",
+      "pt": "E tenho certeza de que essa cor também está me tingindo."
+    },
+    {
+      "i": 730,
+      "id": "SEEN2602:158",
+      "en": "It reminds me of something.",
+      "pt": "Isso me lembra de algo."
+    },
+    {
+      "i": 731,
+      "id": "SEEN2602:159",
+      "en": "When we were kids, a setting sun signified the time of parting.",
+      "pt": "Quando éramos crianças, o pôr do sol simbolizava o momento da despedida."
+    },
+    {
+      "i": 732,
+      "id": "SEEN2602:160",
+      "en": "Everybody went home before it got dark.",
+      "pt": "Todos foram para casa antes que escurecesse."
+    },
+    {
+      "i": 733,
+      "id": "SEEN2602:161",
+      "en": "No matter how much fun we were having, when we saw the sunset sky we'd end our games.",
+      "pt": "Não importava o quanto nos divertíssemos, quando víamos o céu ao pôr do sol, acabávamos os nossos jogos."
+    },
+    {
+      "i": 734,
+      "id": "SEEN2602:162",
+      "en": "I wonder, how did I feel about it back then?",
+      "pt": "Me pergunto: como eu me sentia com isso naquela época?"
+    },
+    {
+      "i": 735,
+      "id": "SEEN2602:163",
+      "en": "I don't want to know anymore... I don't even want to remember the fact that it actually made me feel something.",
+      "pt": "Eu não quero saber mais... Eu nem quero lembrar o fato de que isso, na verdade, me fez sentir alguma coisa."
+    },
+    {
+      "i": 736,
+      "id": "SEEN2602:164",
+      "en": "It was so sad.",
+      "pt": "Foi tão triste."
+    },
+    {
+      "i": 750,
+      "id": "SEEN2602:165",
+      "en": "Why does the sun have to set?",
+      "pt": "Por que o sol tem que se pôr?"
+    },
+    {
+      "i": 751,
+      "id": "SEEN2602:166",
+      "en": "If we had a blue sky all day long, I wouldn't have to feel this way...",
+      "pt": "Se tivéssemos um céu azul o dia todo, eu não teria que me sentir assim..."
+    },
+    {
+      "i": 752,
+      "id": "SEEN2602:167",
+      "en": "I'm sure that's how I felt.",
+      "pt": "Tenho certeza de que foi assim que me senti."
+    },
+    {
+      "i": 753,
+      "id": "SEEN2602:168",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 754,
+      "id": "SEEN2602:169",
+      "en": "Below me, a long shadow stretches. My shadow.",
+      "pt": "Abaixo de mim, uma longa sombra se estende. Minha sombra."
+    },
+    {
+      "i": 755,
+      "id": "SEEN2602:170",
+      "en": "After following the shadow with my eyes, at the end of it... I find Komari-chan.",
+      "pt": "Depois de seguir a sombra com os meus olhos, no fim dela... encontro Komari-chan."
+    },
+    {
+      "i": 779,
+      "id": "SEEN2602:171",
+      "en": "`Komari@❝...Rin-chan.❞",
+      "pt": "`Komari@❝...Rin-chan.❞"
+    },
+    {
+      "i": 780,
+      "id": "SEEN2602:172",
+      "en": "`Rin@❝...Komari-chan.❞",
+      "pt": "`Rin@❝...Komari-chan.❞"
+    },
+    {
+      "i": 781,
+      "id": "SEEN2602:173",
+      "en": "Komari-chan is there.",
+      "pt": "Komari-chan está lá."
+    },
+    {
+      "i": 782,
+      "id": "SEEN2602:174",
+      "en": "But I can't say anything.",
+      "pt": "Mas eu não consigo dizer nada."
+    },
+    {
+      "i": 783,
+      "id": "SEEN2602:175",
+      "en": "She doesn't speak either.",
+      "pt": "Ela também não fala."
+    },
+    {
+      "i": 784,
+      "id": "SEEN2602:176",
+      "en": "...The sun is going down.",
+      "pt": "...O sol está se pondo."
+    },
+    {
+      "i": 785,
+      "id": "SEEN2602:177",
+      "en": "...The end is coming.",
+      "pt": "...O fim está chegando."
+    },
+    {
+      "i": 786,
+      "id": "SEEN2602:178",
+      "en": "`Rin@❝Ko-Komari... -chan...❞",
+      "pt": "`Rin@❝Ko-Komari... -chan...❞"
+    },
+    {
+      "i": 787,
+      "id": "SEEN2602:179",
+      "en": "I force my voice out, but it sounds feeble even to my ears.",
+      "pt": "Eu forço a minha voz para sair, mas ela soa fraca até aos meus próprios ouvidos."
+    },
+    {
+      "i": 788,
+      "id": "SEEN2602:180",
+      "en": "Everybody else must already be gone.",
+      "pt": "Todos os outros devem já ter ido embora."
+    },
+    {
+      "i": 789,
+      "id": "SEEN2602:181",
+      "en": "...Komari-chan and I are probably the only ones left here.",
+      "pt": "...Eu e Komari-chan provavelmente somos os únicos que ainda estão aqui."
+    },
+    {
+      "i": 797,
+      "id": "SEEN2602:182",
+      "en": "`Komari@❝...I'm sorry, Rin-chan.❞",
+      "pt": "`Komari@❝...Desculpe, Rin-chan.❞"
+    },
+    {
+      "i": 798,
+      "id": "SEEN2602:183",
+      "en": "She opens her mouth.",
+      "pt": "Ela abre a boca."
+    },
+    {
+      "i": 805,
+      "id": "SEEN2602:184",
+      "en": "No.",
+      "pt": "Não."
+    },
+    {
+      "i": 806,
+      "id": "SEEN2602:185",
+      "en": "I know it's me that has to apologize.",
+      "pt": "Eu sei que sou eu quem precisa pedir desculpa."
+    },
+    {
+      "i": 807,
+      "id": "SEEN2602:186",
+      "en": "Because I'd forgotten everything about them.",
+      "pt": "Porque eu tinha esquecido tudo sobre eles."
+    },
+    {
+      "i": 808,
+      "id": "SEEN2602:187",
+      "en": "...But I can't let any words out.",
+      "pt": "...Mas eu não consigo dizer nenhuma palavra."
+    },
+    {
+      "i": 816,
+      "id": "SEEN2602:188",
+      "en": "`Komari@❝...Maybe you already know everything.❞",
+      "pt": "`Komari@❝...Talvez você já saiba de tudo.❞"
+    },
+    {
+      "i": 817,
+      "id": "SEEN2602:189",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 818,
+      "id": "SEEN2602:190",
+      "en": "I vehemently shake my head.",
+      "pt": "Eu balanço a cabeça com veemência."
+    },
+    {
+      "i": 819,
+      "id": "SEEN2602:191",
+      "en": "...I don't know anything.",
+      "pt": "...Eu não sei nada."
+    },
+    {
+      "i": 827,
+      "id": "SEEN2602:192",
+      "en": "`Komari@❝Yeah...❞",
+      "pt": "`Komari@❝Sim...❞"
+    },
+    {
+      "i": 835,
+      "id": "SEEN2602:193",
+      "en": "`Komari@❝I'd like you to know something.❞",
+      "pt": "`Komari@❝Gostaria que você soubesse uma coisa.❞"
+    },
+    {
+      "i": 836,
+      "id": "SEEN2602:194",
+      "en": "`Komari@❝...I'm sure that it's something you also need to know, Rin-chan.❞",
+      "pt": "`Komari@❝...Tenho certeza de que isso é algo que você também precisa saber, Rin-chan.❞"
+    },
+    {
+      "i": 837,
+      "id": "SEEN2602:195",
+      "en": "But it must also be something that I never want to know.",
+      "pt": "Mas também deve ser algo que eu nunca quero saber."
+    },
+    {
+      "i": 845,
+      "id": "SEEN2602:196",
+      "en": "`Komari@❝Everyone else isn't here anymore.❞",
+      "pt": "`Komari@❝Todos os outros já não estão mais aqui.❞"
+    },
+    {
+      "i": 846,
+      "id": "SEEN2602:197",
+      "en": "`Komari@❝Most likely, you can't find them anywhere.❞",
+      "pt": "`Komari@❝Provavelmente, você não consegue encontrá-los em lugar nenhum.❞"
+    },
+    {
+      "i": 847,
+      "id": "SEEN2602:198",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 854,
+      "id": "SEEN2602:199",
+      "en": "I remember what Kyousuke said.",
+      "pt": "Lembro do que Kyousuke disse."
+    },
+    {
+      "i": 855,
+      "id": "SEEN2602:200",
+      "en": "The world where something happened.",
+      "pt": "O mundo em que algo aconteceu."
+    },
+    {
+      "i": 856,
+      "id": "SEEN2602:201",
+      "en": "...This is a fake world...",
+      "pt": "...Este é um mundo falso..."
+    },
+    {
+      "i": 857,
+      "id": "SEEN2602:202",
+      "en": "In the real world, everyone else is already gone...",
+      "pt": "No mundo real, todos os outros já se foram..."
+    },
+    {
+      "i": 858,
+      "id": "SEEN2602:203",
+      "en": "This fake world is breaking...",
+      "pt": "Este mundo falso está se rompendo..."
+    },
+    {
+      "i": 859,
+      "id": "SEEN2602:204",
+      "en": "`Rin@❝Will you be gone too... Komari-chan?❞",
+      "pt": "`Rin@❝Você também vai embora, não é, Komari-chan?❞"
+    },
+    {
+      "i": 867,
+      "id": "SEEN2602:205",
+      "en": "`Komari@❝...Yeah...❞",
+      "pt": "`Komari@❝...Sim...❞"
+    },
+    {
+      "i": 868,
+      "id": "SEEN2602:206",
+      "en": "`Komari@❝Me too.❞",
+      "pt": "`Komari@❝Eu também.❞"
+    },
+    {
+      "i": 876,
+      "id": "SEEN2602:207",
+      "en": "`Komari@❝Actually, I was supposed to disappear even earlier.❞",
+      "pt": "`Komari@❝Na verdade, eu deveria ter desaparecido ainda mais cedo.❞"
+    },
+    {
+      "i": 877,
+      "id": "SEEN2602:208",
+      "en": "`Komari@❝I'm still here because I'm being selfish...❞",
+      "pt": "`Komari@❝Eu ainda estou aqui porque sou egoísta...❞"
+    },
+    {
+      "i": 878,
+      "id": "SEEN2602:209",
+      "en": "Under the light of the setting sun, she goes on.",
+      "pt": "À luz do pôr do sol, ela continua."
+    },
+    {
+      "i": 886,
+      "id": "SEEN2602:210",
+      "en": "`Komari@❝So it's a bad thing that I'm here.❞",
+      "pt": "`Komari@❝Então é uma coisa ruim eu estar aqui.❞"
+    },
+    {
+      "i": 887,
+      "id": "SEEN2602:211",
+      "en": "`Rin@❝You mean...❞",
+      "pt": "`Rin@❝Você quer dizer...❞"
+    },
+    {
+      "i": 888,
+      "id": "SEEN2602:212",
+      "en": "`Rin@❝I can't see you ever again, Komari-chan...?❞",
+      "pt": "`Rin@❝Não vou mais ver você, Komari-chan...?❞"
+    },
+    {
+      "i": 889,
+      "id": "SEEN2602:213",
+      "en": "As I ask,",
+      "pt": "Quando pergunto,"
+    },
+    {
+      "i": 897,
+      "id": "SEEN2602:214",
+      "en": "her face forms into a troubled smile.",
+      "pt": "Seu rosto se transforma em um sorriso preocupado."
+    },
+    {
+      "i": 898,
+      "id": "SEEN2602:215",
+      "en": "I know what it means when she does that.",
+      "pt": "Eu sei o que significa quando ela faz isso."
+    },
+    {
+      "i": 899,
+      "id": "SEEN2602:216",
+      "en": "The answer is yes.",
+      "pt": "A resposta é sim."
+    },
+    {
+      "i": 906,
+      "id": "SEEN2602:217",
+      "en": "`Rin@❝No...❞",
+      "pt": "`Rin@❝Não...❞"
+    },
+    {
+      "i": 930,
+      "id": "SEEN2602:218",
+      "en": "`Rin@❝Komari-chan, why are you wearing those stars?❞",
+      "pt": "`Rin@❝Komari-chan, por que você está usando aquelas estrelas?❞"
+    },
+    {
+      "i": 931,
+      "id": "SEEN2602:219",
+      "en": "`Komari@❝Fue?❞",
+      "pt": "`Komari@❝Foi?❞"
+    },
+    {
+      "i": 932,
+      "id": "SEEN2602:220",
+      "en": "`Komari@❝This is, you see, a wishing star.❞",
+      "pt": "`Komari@❝Isso é, vê, uma estrela do desejo.❞"
+    },
+    {
+      "i": 933,
+      "id": "SEEN2602:221",
+      "en": "`Rin@❝A wishing star?❞",
+      "pt": "`Rin@❝Uma estrela do desejo?❞"
+    },
+    {
+      "i": 934,
+      "id": "SEEN2602:222",
+      "en": "`Komari@❝Yes.❞",
+      "pt": "`Komari@❝Sim.❞"
+    },
+    {
+      "i": 935,
+      "id": "SEEN2602:223",
+      "en": "`Komari@❝Ever since long ago,❞",
+      "pt": "`Komari@❝Desde muito tempo atrás,❞"
+    },
+    {
+      "i": 936,
+      "id": "SEEN2602:224",
+      "en": "`Komari@❝I've always been praying to the stars for my wish to come true.❞",
+      "pt": "`Komari@❝Eu sempre rezei às estrelas para que meu desejo se tornasse realidade.❞"
+    },
+    {
+      "i": 948,
+      "id": "SEEN2602:225",
+      "en": "`Rin@❝I don't want this...❞",
+      "pt": "`Rin@❝Eu não quero isso...❞"
+    },
+    {
+      "i": 960,
+      "id": "SEEN2602:226",
+      "en": "`Rin@❝You have two wishes!?❞",
+      "pt": "`Rin@❝Você tem dois desejos?!❞"
+    },
+    {
+      "i": 961,
+      "id": "SEEN2602:227",
+      "en": "`Komari@❝Fue? Y-yes... now that you mention it, I do have two stars.❞",
+      "pt": "`Komari@❝Foi? E-eu... agora que você menciona isso, eu realmente tenho duas estrelas.❞"
+    },
+    {
+      "i": 962,
+      "id": "SEEN2602:228",
+      "en": "`Komari@❝All right then, I'll use the other one for your wish.❞",
+      "pt": "`Komari@❝Tudo bem então, vou usar a outra para o seu desejo.❞"
+    },
+    {
+      "i": 963,
+      "id": "SEEN2602:229",
+      "en": "`Rin@❝But you're the one wearing the star.❞",
+      "pt": "`Rin@❝Mas você é quem está usando a estrela.❞"
+    },
+    {
+      "i": 964,
+      "id": "SEEN2602:230",
+      "en": "`Komari@❝It's okay if I pray for your wish for you～.❞",
+      "pt": "`Komari@❝Tudo bem se eu rezar pelo seu desejo para você~.❞"
+    },
+    {
+      "i": 965,
+      "id": "SEEN2602:231",
+      "en": "`Rin@❝Then you think of one, Komari-chan.❞",
+      "pt": "`Rin@❝Então você pensa em um, Komari-chan.❞"
+    },
+    {
+      "i": 966,
+      "id": "SEEN2602:232",
+      "en": "`Komari@❝Fuee, m-me!?❞",
+      "pt": "`Komari@❝Fuee, m-me!?❞"
+    },
+    {
+      "i": 967,
+      "id": "SEEN2602:233",
+      "en": "`Rin@❝If it's by you, anything is fine by me.❞",
+      "pt": "`Rin@❝Se for por você, qualquer coisa está bem para mim.❞"
+    },
+    {
+      "i": 968,
+      "id": "SEEN2602:234",
+      "en": "`Komari@❝H-hmm... Okay, I'll think about it.❞",
+      "pt": "`Komari@❝H-hmm... Ok, vou pensar sobre isso.❞"
+    },
+    {
+      "i": 981,
+      "id": "SEEN2602:235",
+      "en": "...I even forgot about this.",
+      "pt": "...Eu até esqueci disso."
+    },
+    {
+      "i": 993,
+      "id": "SEEN2602:236",
+      "en": "`Rin@❝I don't want this...!!❞",
+      "pt": "`Rin@❝Eu não quero isso...!!❞"
+    },
+    {
+      "i": 994,
+      "id": "SEEN2602:237",
+      "en": "`Rin@❝I wanna see everyone again!!❞",
+      "pt": "`Rin@❝Eu quero ver todo mundo de novo!!❞"
+    },
+    {
+      "i": 995,
+      "id": "SEEN2602:238",
+      "en": "`Rin@❝I want Kyousuke with me!! I want Masato and Kengo with me!!❞",
+      "pt": "`Rin@❝Quero o Kyousuke comigo!! Quero o Masato e o Kengo comigo!!❞"
+    },
+    {
+      "i": 996,
+      "id": "SEEN2602:239",
+      "en": "`Rin@❝Haruka, Mio, Kud and Kurugaya too...!!❞",
+      "pt": "`Rin@❝Haruka, Mio, Kud e Kurugaya também...!!❞"
+    },
+    {
+      "i": 997,
+      "id": "SEEN2602:240",
+      "en": "`Rin@❝I don't want any of them to be gone!!❞",
+      "pt": "`Rin@❝Eu não quero que nenhum deles vá embora!!❞"
+    },
+    {
+      "i": 998,
+      "id": "SEEN2602:241",
+      "en": "`Rin@❝I hate it if they aren't all with me...❞",
+      "pt": "`Rin@❝Eu odeio se eles não estiverem todos comigo...❞"
+    },
+    {
+      "i": 1010,
+      "id": "SEEN2602:242",
+      "en": "`Rin@❝I hate it...❞",
+      "pt": "`Rin@❝Eu odeio isso...❞"
+    },
+    {
+      "i": 1011,
+      "id": "SEEN2602:243",
+      "en": "`Rin@❝Komari-chan...❞",
+      "pt": "`Rin@❝Komari-chan...❞"
+    },
+    {
+      "i": 1012,
+      "id": "SEEN2602:244",
+      "en": "I can't stop myself.",
+      "pt": "Eu não consigo me conter."
+    },
+    {
+      "i": 1013,
+      "id": "SEEN2602:245",
+      "en": "...I just can't stop myself.",
+      "pt": "...Eu simplesmente não consigo parar."
+    },
+    {
+      "i": 1014,
+      "id": "SEEN2602:246",
+      "en": "`Komari@❝...Rin-chan.❞",
+      "pt": "`Komari@❝...Rin-chan.❞"
+    },
+    {
+      "i": 1026,
+      "id": "SEEN2602:247",
+      "en": "`Komari@❝Rin-chan, you cry so easily...❞",
+      "pt": "`Komari@❝Rin-chan, você chora tão facilmente...❞"
+    },
+    {
+      "i": 1027,
+      "id": "SEEN2602:248",
+      "en": "`Rin@❝It's you who cries easily... Komari-chan...❞",
+      "pt": "`Rin@❝É você que chora com facilidade... Komari-chan...❞"
+    },
+    {
+      "i": 1028,
+      "id": "SEEN2602:249",
+      "en": "`Komari@❝...But see, I'm smiling.❞",
+      "pt": "`Komari@❝...Mas veja, eu estou sorrindo.❞"
+    },
+    {
+      "i": 1029,
+      "id": "SEEN2602:250",
+      "en": "`Komari@❝There was someone who taught me.❞",
+      "pt": "`Komari@❝Havia alguém que me ensinou.❞"
+    },
+    {
+      "i": 1030,
+      "id": "SEEN2602:251",
+      "en": "`Komari@❝that even when something bad happens, we can still smile.❞",
+      "pt": "`Komari@❝que mesmo quando algo ruim acontece, ainda podemos sorrir.❞"
+    },
+    {
+      "i": 1031,
+      "id": "SEEN2602:252",
+      "en": "`Komari@❝...I think that's amazing.❞",
+      "pt": "`Komari@❝...Acho que isso é incrível.❞"
+    },
+    {
+      "i": 1032,
+      "id": "SEEN2602:253",
+      "en": "`Komari@❝...So I'm trying to do it as well...❞",
+      "pt": "`Komari@❝...Então eu também estou tentando fazer isso...❞"
+    },
+    {
+      "i": 1061,
+      "id": "SEEN2602:254",
+      "en": "`Komari@❝Rin-chan, I want you to become someone who can do that too.❞",
+      "pt": "`Komari@❝Rin-chan, eu quero que você se torne alguém que também consiga fazer isso.❞"
+    },
+    {
+      "i": 1062,
+      "id": "SEEN2602:255",
+      "en": "`Komari@❝So, I want us to...❞",
+      "pt": "`Komari@❝Então, eu quero que nós...❞"
+    },
+    {
+      "i": 1063,
+      "id": "SEEN2602:256",
+      "en": "`Komari@❝...part with a smile.❞",
+      "pt": "`Komari@❝...sair com um sorriso.❞"
+    },
+    {
+      "i": 1088,
+      "id": "SEEN2602:257",
+      "en": "`Komari@❝...Here is my wish for you.❞",
+      "pt": "`Komari@❝...Aqui está o meu desejo para você.❞"
+    },
+    {
+      "i": 1089,
+      "id": "SEEN2602:258",
+      "en": "`Komari@❝May Rin-chan also always keep on smiling.❞",
+      "pt": "`Komari@❝Que Rin-chan também sempre continue sorrindo.❞"
+    },
+    {
+      "i": 1112,
+      "id": "SEEN2602:259",
+      "en": "One of her stars.",
+      "pt": "Uma das suas estrelas."
+    },
+    {
+      "i": 1113,
+      "id": "SEEN2602:260",
+      "en": "I reach over to her hand that holds it.",
+      "pt": "Eu estendo a mão para a mão dela que segura o objeto."
+    },
+    {
+      "i": 1114,
+      "id": "SEEN2602:261",
+      "en": "`Komari@❝.........❞",
+      "pt": "`Komari@❝.........❞"
+    },
+    {
+      "i": 1115,
+      "id": "SEEN2602:262",
+      "en": "...I can no longer hear a thing.",
+      "pt": "...Eu não consigo mais ouvir nada."
+    },
+    {
+      "i": 1116,
+      "id": "SEEN2602:263",
+      "en": "Komari-chan, the rooftop, everything is becoming white, so white.",
+      "pt": "Komari-chan, noite, tudo está ficando branco, tão branco."
+    },
+    {
+      "i": 1117,
+      "id": "SEEN2602:264",
+      "en": "I must say something to her.",
+      "pt": "Eu preciso dizer algo para ela."
+    },
+    {
+      "i": 1118,
+      "id": "SEEN2602:265",
+      "en": "...I'm sorry.",
+      "pt": "...Desculpe."
+    },
+    {
+      "i": 1119,
+      "id": "SEEN2602:266",
+      "en": "I haven't apologized yet.",
+      "pt": "Ainda não me desculpei."
+    },
+    {
+      "i": 1120,
+      "id": "SEEN2602:267",
+      "en": "But...",
+      "pt": "Mas..."
+    },
+    {
+      "i": 1132,
+      "id": "SEEN2602:268",
+      "en": "The star drops down through her hand...",
+      "pt": "A estrela cai através da mão dela..."
+    },
+    {
+      "i": 1133,
+      "id": "SEEN2602:269",
+      "en": "Just like a shooting star...",
+      "pt": "Assim como uma estrela cadente..."
+    },
+    {
+      "i": 1134,
+      "id": "SEEN2602:270",
+      "en": "that tiny star",
+      "pt": "aquela estrelinha"
+    },
+    {
+      "i": 1135,
+      "id": "SEEN2602:271",
+      "en": "falls onto the concrete ground",
+      "pt": "cai no chão de concreto"
+    },
+    {
+      "i": 1136,
+      "id": "SEEN2602:272",
+      "en": "making one tiny, clear sound.",
+      "pt": "emitindo um som tão pequeno e claro."
+    },
+    {
+      "i": 1159,
+      "id": "SEEN2602:273",
+      "en": "`Rin@❝...Komari-chan.❞",
+      "pt": "`Rin@❝...Komari-chan.❞"
+    },
+    {
+      "i": 1160,
+      "id": "SEEN2602:274",
+      "en": "`Komari@❝Yes?❞",
+      "pt": "`Komari@❝Sim?❞"
+    },
+    {
+      "i": 1161,
+      "id": "SEEN2602:275",
+      "en": "`Rin@❝I like you, Komari-chan.❞",
+      "pt": "`Rin@❝Eu gosto de você, Komari-chan.❞"
+    },
+    {
+      "i": 1162,
+      "id": "SEEN2602:276",
+      "en": "`Rin@❝I like all my teammates.❞",
+      "pt": "`Rin@❝Eu gosto de todos os meus colegas de equipe.❞"
+    },
+    {
+      "i": 1163,
+      "id": "SEEN2602:277",
+      "en": "`Komari@❝Ehehe, I like you too, Rin-chan.❞",
+      "pt": "`Komari@❝Hehe, eu também gosto de você, Rin-chan.❞"
+    },
+    {
+      "i": 1164,
+      "id": "SEEN2602:278",
+      "en": "`Komari@❝So we are friends forever.❞",
+      "pt": "`Komari@❝Então, seremos amigos para sempre.❞"
+    },
+    {
+      "i": 1236,
+      "id": "SEEN2602:279",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 1237,
+      "id": "SEEN2602:280",
+      "en": "`Rin@❝School...?❞",
+      "pt": "`Rin@❝Escola...?❞"
+    },
+    {
+      "i": 1238,
+      "id": "SEEN2602:281",
+      "en": "Why did I end up back here?",
+      "pt": "Por que acabei voltando para cá?"
+    },
+    {
+      "i": 1239,
+      "id": "SEEN2602:282",
+      "en": "Even if I thought hard about it, I don't think I'd understand.",
+      "pt": "Mesmo que eu pensasse muito sobre isso, acho que não vou entender."
+    },
+    {
+      "i": 1240,
+      "id": "SEEN2602:283",
+      "en": "But I'm sure there's something here that I still have to do.",
+      "pt": "Mas tenho certeza de que há algo aqui que ainda preciso fazer."
+    },
+    {
+      "i": 1241,
+      "id": "SEEN2602:284",
+      "en": "I should go once again.",
+      "pt": "Eu devo ir mais uma vez."
+    },
+    {
+      "i": 1242,
+      "id": "SEEN2602:285",
+      "en": "My foot takes one step forward.",
+      "pt": "Meu pé dá um passo à frente."
+    },
+    {
+      "i": 1243,
+      "id": "SEEN2602:286",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 1244,
+      "id": "SEEN2602:287",
+      "en": "What is it?",
+      "pt": "O que é isso?"
+    },
+    {
+      "i": 1245,
+      "id": "SEEN2602:288",
+      "en": "It's still so vague I can't tell.",
+      "pt": "Ainda é tão vago que eu não consigo dizer."
+    },
+    {
+      "i": 1246,
+      "id": "SEEN2602:289",
+      "en": "My foot takes another step forward.",
+      "pt": "Meu pé dá mais um passo à frente."
+    },
+    {
+      "i": 1270,
+      "id": "SEEN2602:290",
+      "en": "...I find a notebook on a table.",
+      "pt": "...Eu encontro um caderno em uma mesa."
+    },
+    {
+      "i": 1271,
+      "id": "SEEN2602:291",
+      "en": "I feel like I've seen it before.",
+      "pt": "Sinto que já vi isso antes."
+    },
+    {
+      "i": 1272,
+      "id": "SEEN2602:292",
+      "en": "And it gives me a feeling of nostalgia.",
+      "pt": "E isso me dá uma sensação de nostalgia."
+    },
+    {
+      "i": 1273,
+      "id": "SEEN2602:293",
+      "en": "...I pick up the book and open it.",
+      "pt": "...Eu pego o livro e o abro."
+    },
+    {
+      "i": 1274,
+      "id": "SEEN2602:294",
+      "en": "Just like a picture book, it has writing and cute pictures drawn on its pages.",
+      "pt": "Como um livro de imagens, as páginas têm texto e desenhos fofos."
+    },
+    {
+      "i": 1275,
+      "id": "SEEN2602:295",
+      "en": "It's a story of a boy, a girl and eight dwarves.",
+      "pt": "É uma história de um menino, uma menina e oito anões."
+    },
+    {
+      "i": 1276,
+      "id": "SEEN2602:296",
+      "en": "Each of the eight dwarves has their own troubles.",
+      "pt": "Cada um dos oito anões tem seus próprios problemas."
+    },
+    {
+      "i": 1277,
+      "id": "SEEN2602:297",
+      "en": "The girl makes friends with them all.",
+      "pt": "A garota faz amizade com todos eles."
+    },
+    {
+      "i": 1278,
+      "id": "SEEN2602:298",
+      "en": "The boy helps each of them get over their problems.",
+      "pt": "O garoto ajuda cada um deles a superar seus problemas."
+    },
+    {
+      "i": 1291,
+      "id": "SEEN2602:299",
+      "en": "Everyone is there.",
+      "pt": "Todos estão lá."
+    },
+    {
+      "i": 1292,
+      "id": "SEEN2602:300",
+      "en": "Everything is here.",
+      "pt": "Tudo está aqui."
+    },
+    {
+      "i": 1293,
+      "id": "SEEN2602:301",
+      "en": "There are so many things here.",
+      "pt": "Tem muitas coisas aqui."
+    },
+    {
+      "i": 1294,
+      "id": "SEEN2602:302",
+      "en": "I didn't forget them.",
+      "pt": "Eu não esqueci eles."
+    },
+    {
+      "i": 1295,
+      "id": "SEEN2602:303",
+      "en": "I just cast them aside.",
+      "pt": "Eu simplesmente joguei tudo para o lado."
+    },
+    {
+      "i": 1296,
+      "id": "SEEN2602:304",
+      "en": "I threw them all away because there were some things I didn't like.",
+      "pt": "Eu joguei tudo fora porque havia algumas coisas que eu não gostava."
+    },
+    {
+      "i": 1297,
+      "id": "SEEN2602:305",
+      "en": "As a child, something frightening happened to me.",
+      "pt": "Quando criança, algo assustador aconteceu comigo."
+    },
+    {
+      "i": 1298,
+      "id": "SEEN2602:306",
+      "en": "Huge people, a dark room, and screams.",
+      "pt": "Pessoas enormes, um quarto escuro e gritos."
+    },
+    {
+      "i": 1299,
+      "id": "SEEN2602:307",
+      "en": "I believed that the world was filled with scary things.",
+      "pt": "Eu acreditava que o mundo estava repleto de coisas assustadoras."
+    },
+    {
+      "i": 1300,
+      "id": "SEEN2602:308",
+      "en": "So I shut myself away from it.",
+      "pt": "Então eu me afastei disso."
+    },
+    {
+      "i": 1312,
+      "id": "SEEN2602:309",
+      "en": "...I must go find what I've lost.",
+      "pt": "...Eu preciso ir procurar o que perdi."
+    },
+    {
+      "i": 1324,
+      "id": "SEEN2602:310",
+      "en": "`Rin@❝Is that fun?❞",
+      "pt": "`Rin@❝Isso é divertido?❞"
+    },
+    {
+      "i": 1325,
+      "id": "SEEN2602:311",
+      "en": "`Mio@❝Fun... I don't think that is the right word to describe it.❞",
+      "pt": "`Mio@❝Diversão... Acho que essa não é a palavra certa para descrever isso.❞"
+    },
+    {
+      "i": 1326,
+      "id": "SEEN2602:312",
+      "en": "`Mio@❝Let's see. For instance...❞",
+      "pt": "`Mio@❝Vamos ver. Por exemplo...❞"
+    },
+    {
+      "i": 1349,
+      "id": "SEEN2602:313",
+      "en": "`Mio@❝How do you feel about this piece?❞",
+      "pt": "`Mio@❝Como você se sente em relação a esta obra?❞"
+    },
+    {
+      "i": 1350,
+      "id": "SEEN2602:314",
+      "en": "`Rin@❝I don't really know.❞",
+      "pt": "`Rin@❝Eu não sei muito bem.❞"
+    },
+    {
+      "i": 1351,
+      "id": "SEEN2602:315",
+      "en": "`Mio@❝...I see.❞",
+      "pt": "`Mio@❝...Entendi.❞"
+    },
+    {
+      "i": 1352,
+      "id": "SEEN2602:316",
+      "en": "`Rin@❝I don't really know, but it feels somewhat beautiful.❞",
+      "pt": "`Rin@❝Eu não sei muito bem, mas parece um pouco bonito.❞"
+    },
+    {
+      "i": 1353,
+      "id": "SEEN2602:317",
+      "en": "`Mio@❝...That's just like you, Natsume-san.❞",
+      "pt": "`Mio@❝...Isso é bem parecido com você, Natsume-san.❞"
+    },
+    {
+      "i": 1354,
+      "id": "SEEN2602:318",
+      "en": "`Rin@❝Is that bad...?❞",
+      "pt": "`Rin@❝Isso é ruim...?❞"
+    },
+    {
+      "i": 1355,
+      "id": "SEEN2602:319",
+      "en": "`Mio@❝No...❞",
+      "pt": "`Mio@❝Não...❞"
+    },
+    {
+      "i": 1356,
+      "id": "SEEN2602:320",
+      "en": "`Mio@❝I'd say it's a very good thing.❞",
+      "pt": "`Mio@❝Eu diria que é uma coisa muito boa.❞"
+    },
+    {
+      "i": 1379,
+      "id": "SEEN2602:321",
+      "en": "Everything was here.",
+      "pt": "Tudo estava aqui."
+    },
+    {
+      "i": 1380,
+      "id": "SEEN2602:322",
+      "en": "Everyone was here.",
+      "pt": "Todos estavam aqui."
+    },
+    {
+      "i": 1381,
+      "id": "SEEN2602:323",
+      "en": "I remember all of it.",
+      "pt": "Eu me lembro de tudo."
+    },
+    {
+      "i": 1404,
+      "id": "SEEN2602:324",
+      "en": "`Haruka@❝Rin-chan, Rin-chaaan!❞",
+      "pt": "`Haruka@❝Rin-chan, Rin-chaaan!❞"
+    },
+    {
+      "i": 1405,
+      "id": "SEEN2602:325",
+      "en": "`Rin@❝Shaddup!❞",
+      "pt": "`Rin@❝Pum!❞"
+    },
+    {
+      "i": 1406,
+      "id": "SEEN2602:326",
+      "en": "`Haruka@❝Uu, what hurtful words to say first thing when seeing someone!?❞",
+      "pt": "`Haruka@❝Uau, que palavras dolorosas é dizer logo no começo ao ver alguém!?❞"
+    },
+    {
+      "i": 1407,
+      "id": "SEEN2602:327",
+      "en": "`Rin@❝Haruka, you're so noisy.❞",
+      "pt": "`Rin@❝Haruka, você é tão barulhenta.❞"
+    },
+    {
+      "i": 1408,
+      "id": "SEEN2602:328",
+      "en": "`Haruka@❝Of course I am. That's my identity.❞",
+      "pt": "`Haruka@❝Claro que sou. Essa é a minha identidade.❞"
+    },
+    {
+      "i": 1431,
+      "id": "SEEN2602:329",
+      "en": "`Haruka@❝And that just now was so cute!❞",
+      "pt": "`Haruka@❝E isso agora mesmo foi tão fofo!❞"
+    },
+    {
+      "i": 1432,
+      "id": "SEEN2602:330",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 1433,
+      "id": "SEEN2602:331",
+      "en": "`Haruka@❝Hmm?❞",
+      "pt": "`Haruka@❝Hmm?❞"
+    },
+    {
+      "i": 1434,
+      "id": "SEEN2602:332",
+      "en": "`Rin@❝You really are noisy.❞",
+      "pt": "`Rin@❝Você é realmente barulhento.❞"
+    },
+    {
+      "i": 1435,
+      "id": "SEEN2602:333",
+      "en": "`Haruka@❝Ehh, I think being noisy is more fun.❞",
+      "pt": "`Haruka@❝Ehh, acho que ser barulhento é mais divertido.❞"
+    },
+    {
+      "i": 1436,
+      "id": "SEEN2602:334",
+      "en": "`Haruka@❝If you do something fun with fun, you'll get much more fun out of it.❞",
+      "pt": "`Haruka@❝Se você fizer algo divertido com diversão, vai tirar muito mais diversão disso.❞"
+    },
+    {
+      "i": 1437,
+      "id": "SEEN2602:335",
+      "en": "`Rin@❝...I don't really get it.❞",
+      "pt": "`Rin@❝...Eu não entendo muito bem.❞"
+    },
+    {
+      "i": 1438,
+      "id": "SEEN2602:336",
+      "en": "`Haruka@❝So let's smiiile.❞",
+      "pt": "`Haruka@❝Então vamos rir.❞"
+    },
+    {
+      "i": 1439,
+      "id": "SEEN2602:337",
+      "en": "`Rin@❝Hahoheee!!❞",
+      "pt": "`Rin@❝Hahohooooo!!❞"
+    },
+    {
+      "i": 1440,
+      "id": "SEEN2602:338",
+      "en": "`Haruka@❝Ahahaha! Your cheeks are stretching～.❞",
+      "pt": "`Haruka@❝Ahaaaha! Suas bochechas estão se esticando~❞"
+    },
+    {
+      "i": 1463,
+      "id": "SEEN2602:339",
+      "en": "I had fun back then.",
+      "pt": "Eu me diverti naquela época."
+    },
+    {
+      "i": 1464,
+      "id": "SEEN2602:340",
+      "en": "But even so,",
+      "pt": "Mas mesmo assim,"
+    },
+    {
+      "i": 1465,
+      "id": "SEEN2602:341",
+      "en": "why does remembering it make me sad now?",
+      "pt": "Por que lembrar isso me deixa triste agora?"
+    },
+    {
+      "i": 1466,
+      "id": "SEEN2602:342",
+      "en": "Tough times, sad things.",
+      "pt": "Tempestades difíceis, coisas tristes."
+    },
+    {
+      "i": 1467,
+      "id": "SEEN2602:343",
+      "en": "Those made me throw it all away.",
+      "pt": "Aqueles me fizeram jogar tudo fora."
+    },
+    {
+      "i": 1490,
+      "id": "SEEN2602:344",
+      "en": "`Rin@❝Kurugaya, I don't get the point of what you're doing.❞",
+      "pt": "`Rin@❝Kurugaya, eu não entendo o que você está fazendo.❞"
+    },
+    {
+      "i": 1491,
+      "id": "SEEN2602:345",
+      "en": "`Kurugaya@❝Oh? I find it most fun.❞",
+      "pt": "`Kurugaya@❝Ah? Eu acho que é o mais divertido.❞"
+    },
+    {
+      "i": 1492,
+      "id": "SEEN2602:346",
+      "en": "`Kurugaya@❝Well, since you're here, you should try speaking into the mic.❞",
+      "pt": "`Kurugaya@❝Bem, já que você está aqui, você deveria tentar falar no microfone.❞"
+    },
+    {
+      "i": 1493,
+      "id": "SEEN2602:347",
+      "en": "`Rin@❝I don't wanna, you dummy!❞",
+      "pt": "`Rin@❝Eu não quero, idiota!❞"
+    },
+    {
+      "i": 1494,
+      "id": "SEEN2602:348",
+      "en": "`Kurugaya@❝Hoh, you dare disobey and lip off to Onee-san like that, Rin-kun?❞",
+      "pt": "`Kurugaya@❝Hoh, você ousaria desobedecer e se jogar nos braços da Onee-san assim, Rin-kun?❞"
+    },
+    {
+      "i": 1495,
+      "id": "SEEN2602:349",
+      "en": "`Rin@❝Uuu... Okay, I'll do it, so stop poking my cheeks...❞",
+      "pt": "`Rin@❝Uuu... Tá bom, eu vou fazer, então pare de esfregar nas minhas bochechas...❞"
+    },
+    {
+      "i": 1496,
+      "id": "SEEN2602:350",
+      "en": "`Kurugaya@❝Good, here's the script to read.❞",
+      "pt": "`Kurugaya@❝Ótimo, aqui está o roteiro para ler.❞"
+    },
+    {
+      "i": 1497,
+      "id": "SEEN2602:351",
+      "en": "`Rin@❝...Ah, ahem, it is very sunny today and...❞",
+      "pt": "`Rin@❝...Ah, ehm, hoje está muito ensolarado e...❞"
+    },
+    {
+      "i": 1498,
+      "id": "SEEN2602:352",
+      "en": "`Kurugaya@❝You don't have to read that part.❞",
+      "pt": "`Kurugaya@❝Você não precisa ler aquela parte.❞"
+    },
+    {
+      "i": 1521,
+      "id": "SEEN2602:353",
+      "en": "`Kurugaya@❝...You actually did it well.❞",
+      "pt": "`Kurugaya@❝...Você realmente fez isso muito bem.❞"
+    },
+    {
+      "i": 1522,
+      "id": "SEEN2602:354",
+      "en": "`Rin@❝I did?❞",
+      "pt": "`Rin@❝Eu consegui?❞"
+    },
+    {
+      "i": 1523,
+      "id": "SEEN2602:355",
+      "en": "`Kurugaya@❝Umu... what you lack is aggressiveness.❞",
+      "pt": "`Kurugaya@❝Hmm... o que você falta é agressividade.❞"
+    },
+    {
+      "i": 1524,
+      "id": "SEEN2602:356",
+      "en": "`Rin@❝Aggressiveness?❞",
+      "pt": "`Rin@❝Agressividade?❞"
+    },
+    {
+      "i": 1525,
+      "id": "SEEN2602:357",
+      "en": "`Kurugaya@❝You can do a lot more things than you think yourself able, ergo you should live always facing forward.❞",
+      "pt": "`Kurugaya@❝Você pode fazer muito mais coisas do que imagina ser capaz, logo você deveria viver sempre de frente para a frente.❞"
+    },
+    {
+      "i": 1548,
+      "id": "SEEN2602:358",
+      "en": "I had so much fun being with them.",
+      "pt": "Eu me diverti muito ficando com eles."
+    },
+    {
+      "i": 1549,
+      "id": "SEEN2602:359",
+      "en": "They taught me many things.",
+      "pt": "Eles me ensinaram muitas coisas."
+    },
+    {
+      "i": 1550,
+      "id": "SEEN2602:360",
+      "en": "...Despite that, I think I did something horrible to them.",
+      "pt": "...Apesar disso, acho que fiz algo horrível com eles."
+    },
+    {
+      "i": 1562,
+      "id": "SEEN2602:361",
+      "en": "I want to apologize to them.",
+      "pt": "Eu quero me desculpar com eles."
+    },
+    {
+      "i": 1563,
+      "id": "SEEN2602:362",
+      "en": "But they aren't here anymore.",
+      "pt": "Mas eles não estão mais aqui."
+    },
+    {
+      "i": 1564,
+      "id": "SEEN2602:363",
+      "en": "...I can't say sorry to them.",
+      "pt": "...Eu não posso pedir desculpas a eles."
+    },
+    {
+      "i": 1565,
+      "id": "SEEN2602:364",
+      "en": "That is what it means to lose something.",
+      "pt": "Isso é o que significa perder algo."
+    },
+    {
+      "i": 1588,
+      "id": "SEEN2602:365",
+      "en": "`Rin@❝I didn't know that you did calligraphy.❞",
+      "pt": "`Rin@❝Eu não sabia que você faz caligrafia.❞"
+    },
+    {
+      "i": 1589,
+      "id": "SEEN2602:366",
+      "en": "`Kud@❝Yes, it makes me very relaxed. If you're interested, why don't you try it?❞",
+      "pt": "`Kud@❝Sim, isso me deixa muito relaxado. Se você estiver interessado, por que não experimenta?❞"
+    },
+    {
+      "i": 1590,
+      "id": "SEEN2602:367",
+      "en": "`Rin@❝I'll pass. I'll just watch you do it.❞",
+      "pt": "`Rin@❝Eu vou deixar pra lá. Vou apenas assistir você fazer isso.❞"
+    },
+    {
+      "i": 1591,
+      "id": "SEEN2602:368",
+      "en": "`Kud@❝Okay...❞",
+      "pt": "`Kud@❝Tá bom...❞"
+    },
+    {
+      "i": 1592,
+      "id": "SEEN2602:369",
+      "en": "`Rin@❝Watching is more fun for me.❞",
+      "pt": "`Rin@❝Para mim, assistir é mais divertido.❞"
+    },
+    {
+      "i": 1593,
+      "id": "SEEN2602:370",
+      "en": "`Kud@❝I've got it! Please enjoy watching!❞",
+      "pt": "`Kud@❝Entendi! Por favor, aproveite de assistir!❞"
+    },
+    {
+      "i": 1616,
+      "id": "SEEN2602:371",
+      "en": "`Kud@❝I'm done! I just wrote ❛wa❜!❞",
+      "pt": "`Kud@❝Já terminei! Acabei de escrever ❛wa❜!❞"
+    },
+    {
+      "i": 1617,
+      "id": "SEEN2602:372",
+      "en": "`Rin@❝Kud, you like that character?❞",
+      "pt": "`Rin@❝Kud, você gosta desse personagem?❞"
+    },
+    {
+      "i": 1618,
+      "id": "SEEN2602:373",
+      "en": "`Kud@❝Yes, ❛wa❜ means ❛Japan.❜ I love this country in which I and everyone live.❞",
+      "pt": "`Kud@❝Sim, ❛wa❜ significa ❛Japão.❞ Eu adoro esse país onde eu e todos vivemos.❞"
+    },
+    {
+      "i": 1619,
+      "id": "SEEN2602:374",
+      "en": "`Kud@❝Plus, the character also means ❛to calm.❜ It makes me feel relaxed and at ease. A very nice character.❞",
+      "pt": "`Kud@❝Além disso, o personagem também significa ❛para acalmar.❞ Isso me faz sentir relaxado e à vontade. Um personagem muito legal.❞"
+    },
+    {
+      "i": 1620,
+      "id": "SEEN2602:375",
+      "en": "`Kud@❝To put it simply, you feel calm when you're with something you love!❞",
+      "pt": "`Kud@❝Resumindo, você se sente calmo quando está com algo que ama!❞"
+    },
+    {
+      "i": 1621,
+      "id": "SEEN2602:376",
+      "en": "`Rin@❝...I'm calm when I'm with you, Kud.❞",
+      "pt": "`Rin@❝...Eu me sinto calmo quando estou com você, Kud.❞"
+    },
+    {
+      "i": 1622,
+      "id": "SEEN2602:377",
+      "en": "`Kud@❝Yes, I also feel very calm when I'm with you, Rin-san!❞",
+      "pt": "`Kud@❝Sim, eu também me sinto muito calmo quando estou com você, Rin-san!❞"
+    },
+    {
+      "i": 1645,
+      "id": "SEEN2602:378",
+      "en": "I understand why I'm feeling sad.",
+      "pt": "Eu entendo por que estou me sentindo triste."
+    },
+    {
+      "i": 1646,
+      "id": "SEEN2602:379",
+      "en": "It's because they aren't here anymore.",
+      "pt": "É porque eles não estão mais aqui."
+    },
+    {
+      "i": 1647,
+      "id": "SEEN2602:380",
+      "en": "I know why I'm feeling sad.",
+      "pt": "Eu sei por que estou sentindo tristeza."
+    },
+    {
+      "i": 1648,
+      "id": "SEEN2602:381",
+      "en": "It's because I can't go back there anymore.",
+      "pt": "É porque eu não posso mais voltar para lá."
+    },
+    {
+      "i": 1649,
+      "id": "SEEN2602:382",
+      "en": "...They were all important to me.",
+      "pt": "...Todos eles eram importantes para mim."
+    },
+    {
+      "i": 1650,
+      "id": "SEEN2602:383",
+      "en": "They have become more and more important to me, more so than anything else.",
+      "pt": "Eles se tornaram cada vez mais importantes para mim, mais do que qualquer outra coisa."
+    },
+    {
+      "i": 1673,
+      "id": "SEEN2602:384",
+      "en": "`Komari@❝This is my number one favorite place～.❞",
+      "pt": "`Komari@❝Este é o meu lugar favorito de número um~.❞"
+    },
+    {
+      "i": 1674,
+      "id": "SEEN2602:385",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 1675,
+      "id": "SEEN2602:386",
+      "en": "`Komari@❝But you're not allowed up here.❞",
+      "pt": "`Komari@❝Mas você não pode subir aqui.❞"
+    },
+    {
+      "i": 1676,
+      "id": "SEEN2602:387",
+      "en": "`Komari@❝So it's a secret that we're here.❞",
+      "pt": "`Komari@❝Então é um segredo que estamos aqui.❞"
+    },
+    {
+      "i": 1677,
+      "id": "SEEN2602:388",
+      "en": "`Rin@❝...A secret.❞",
+      "pt": "`Rin@❝...Um segredo.❞"
+    },
+    {
+      "i": 1678,
+      "id": "SEEN2602:389",
+      "en": "`Komari@❝Yeah, a secret.❞",
+      "pt": "`Komari@❝Sim, um segredo.❞"
+    },
+    {
+      "i": 1679,
+      "id": "SEEN2602:390",
+      "en": "`Rin@❝Then, are we the only ones who know about this?❞",
+      "pt": "`Rin@❝Então, somos os únicos que sabem disso?❞"
+    },
+    {
+      "i": 1680,
+      "id": "SEEN2602:391",
+      "en": "`Komari@❝No, Riki-kun has been up here before, too.❞",
+      "pt": "`Komari@❝Não, Riki-kun também já esteve aqui antes.❞"
+    },
+    {
+      "i": 1681,
+      "id": "SEEN2602:392",
+      "en": "`Komari@❝...But you are the first one that I invited here.❞",
+      "pt": "`Komari@❝...Mas você é a primeira pessoa que eu convidei para cá.❞"
+    },
+    {
+      "i": 1682,
+      "id": "SEEN2602:393",
+      "en": "`Rin@❝Why did you invite me?❞",
+      "pt": "`Rin@❝Por que você me convidou?❞"
+    },
+    {
+      "i": 1683,
+      "id": "SEEN2602:394",
+      "en": "`Komari@❝Fue? ...Hmmm...❞",
+      "pt": "`Komari@❝Foi? ...Hmm...❞"
+    },
+    {
+      "i": 1684,
+      "id": "SEEN2602:395",
+      "en": "`Komari@❝...I guess it's because you're my best friend.❞",
+      "pt": "`Komari@❝...Acho que é porque você é minha melhor amiga.❞"
+    },
+    {
+      "i": 1685,
+      "id": "SEEN2602:396",
+      "en": "`Komari@❝Because you and I are friends.❞",
+      "pt": "`Komari@❝Porque você e eu somos amigos.❞"
+    },
+    {
+      "i": 1697,
+      "id": "SEEN2602:397",
+      "en": "They have given me so much.",
+      "pt": "Eles me deram tanto."
+    },
+    {
+      "i": 1698,
+      "id": "SEEN2602:398",
+      "en": "...It is too late that I noticed it after losing them.",
+      "pt": "...É tarde demais para eu perceber isso depois de perdê-los."
+    },
+    {
+      "i": 1710,
+      "id": "SEEN2602:399",
+      "en": "`Komari@❝Because you have a lot of friends now.❞",
+      "pt": "`Komari@❝Porque agora você tem muitos amigos.❞"
+    },
+    {
+      "i": 1722,
+      "id": "SEEN2602:400",
+      "en": "They gave me a lot.",
+      "pt": "Eles me deram muito."
+    },
+    {
+      "i": 1723,
+      "id": "SEEN2602:401",
+      "en": "They showed me what I could do and what was important.",
+      "pt": "Eles me mostraram o que eu podia fazer e o que era importante."
+    },
+    {
+      "i": 1724,
+      "id": "SEEN2602:402",
+      "en": "There are not only scary things in this world.",
+      "pt": "Neste mundo, não são apenas coisas assustadoras."
+    },
+    {
+      "i": 1725,
+      "id": "SEEN2602:403",
+      "en": "There are a lot more other things out there.",
+      "pt": "Há muitas outras coisas por aí."
+    },
+    {
+      "i": 1726,
+      "id": "SEEN2602:404",
+      "en": "I'm sure that I have to do something.",
+      "pt": "Tenho certeza de que preciso fazer algo."
+    },
+    {
+      "i": 1751,
+      "id": "SEEN2602:405",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 1752,
+      "id": "SEEN2602:406",
+      "en": "The sunset sky.",
+      "pt": "O céu ao pôr do sol."
+    },
+    {
+      "i": 1753,
+      "id": "SEEN2602:407",
+      "en": "There is just my long shadow on the ground.",
+      "pt": "Só há minha longa sombra no chão."
+    },
+    {
+      "i": 1754,
+      "id": "SEEN2602:408",
+      "en": "It reminds me of something.",
+      "pt": "Isso me lembra de algo."
+    },
+    {
+      "i": 1755,
+      "id": "SEEN2602:409",
+      "en": "When we were kids, a setting sun signified the time of parting.",
+      "pt": "Quando éramos crianças, o pôr do sol simbolizava o momento da despedida."
+    },
+    {
+      "i": 1756,
+      "id": "SEEN2602:410",
+      "en": "Everybody went home before it got dark.",
+      "pt": "Todos foram para casa antes que escurecesse."
+    },
+    {
+      "i": 1757,
+      "id": "SEEN2602:411",
+      "en": "No matter how much fun we were having, when we saw the sunset sky we'd end our games.",
+      "pt": "Não importava o quanto nos divertíssemos, quando víamos o céu ao pôr do sol, terminávamos nossos jogos."
+    },
+    {
+      "i": 1758,
+      "id": "SEEN2602:412",
+      "en": "I wonder, how did I feel about it back then?",
+      "pt": "Me pergunto: como eu me sentia a respeito disso naquela época?"
+    },
+    {
+      "i": 1759,
+      "id": "SEEN2602:413",
+      "en": "I don't want to know anymore... I don't even want to remember the fact that it actually made me feel something.",
+      "pt": "Eu não quero saber mais... Eu nem quero lembrar o fato de que isso, na verdade, me fez sentir alguma coisa."
+    },
+    {
+      "i": 1760,
+      "id": "SEEN2602:414",
+      "en": "But I must recognize that the name of that feeling was loneliness.",
+      "pt": "Mas preciso reconhecer que o nome daquela sensação era solidão."
+    },
+    {
+      "i": 1761,
+      "id": "SEEN2602:415",
+      "en": "...I never want to part with a ❛goodbye.❜",
+      "pt": "...Eu nunca quero me despedir de um ❛adeus.❜"
+    },
+    {
+      "i": 1762,
+      "id": "SEEN2602:416",
+      "en": "I want to say ❛see you tomorrow,❜",
+      "pt": "Quero dizer: ❛vejo você amanhã.❜"
+    },
+    {
+      "i": 1763,
+      "id": "SEEN2602:417",
+      "en": "and play together with them at the same place again the next day.",
+      "pt": "e brincar com eles novamente no mesmo lugar no dia seguinte."
+    },
+    {
+      "i": 1775,
+      "id": "SEEN2602:418",
+      "en": "`Komari@❝...Here is my wish for you.❞",
+      "pt": "`Komari@❝...Aqui está o meu desejo para você.❞"
+    },
+    {
+      "i": 1776,
+      "id": "SEEN2602:419",
+      "en": "`Komari@❝May Rin-chan also always keep on smiling.❞",
+      "pt": "`Komari@❝Que Rin-chan também sempre continue sorrindo.❞"
+    },
+    {
+      "i": 1788,
+      "id": "SEEN2602:420",
+      "en": "I can't tell if that was exactly when it happened.",
+      "pt": "Não consigo dizer se foi exatamente nesse momento que isso aconteceu."
+    },
+    {
+      "i": 1789,
+      "id": "SEEN2602:421",
+      "en": "But I do remember it. I do remember it all.",
+      "pt": "Mas eu me lembro mesmo disso. Eu me lembro de tudo mesmo."
+    },
+    {
+      "i": 1790,
+      "id": "SEEN2602:422",
+      "en": "What is it I should do to keep myself smiling?",
+      "pt": "O que eu devo fazer para manter o sorriso em mim?"
+    },
+    {
+      "i": 1791,
+      "id": "SEEN2602:423",
+      "en": "How can I smile even when I remember scary things?",
+      "pt": "Como posso sorrir mesmo quando lembro coisas assustadoras?"
+    },
+    {
+      "i": 1792,
+      "id": "SEEN2602:424",
+      "en": "It's easy.",
+      "pt": "É fácil."
+    },
+    {
+      "i": 1793,
+      "id": "SEEN2602:425",
+      "en": "All I have to do is have smiling friends around me.",
+      "pt": "Tudo que preciso fazer é ter amigos sorridentes ao meu redor."
+    },
+    {
+      "i": 1794,
+      "id": "SEEN2602:426",
+      "en": "I'm sure I can still make it happen.",
+      "pt": "Tenho certeza de que ainda consigo fazer isso acontecer."
+    },
+    {
+      "i": 1806,
+      "id": "SEEN2602:427",
+      "en": "`Rin@❝...Komari-chan.❞",
+      "pt": "`Rin@❝...Komari-chan.❞"
+    },
+    {
+      "i": 1807,
+      "id": "SEEN2602:428",
+      "en": "`Rin@❝I'll fulfill your wish.❞",
+      "pt": "`Rin@❝Eu vou realizar o seu desejo.❞"
+    },
+    {
+      "i": 1808,
+      "id": "SEEN2602:429",
+      "en": "...I must go.",
+      "pt": "...Eu preciso ir."
+    },
+    {
+      "i": 1809,
+      "id": "SEEN2602:430",
+      "en": "If it were just me, I probably wouldn't make it, but...",
+      "pt": "Se fosse só eu, provavelmente não conseguiria, mas..."
+    },
+    {
+      "i": 1810,
+      "id": "SEEN2602:431",
+      "en": "`Rin@❝Riki.❞",
+      "pt": "`Rin@❝Riki.❞"
+    },
+    {
+      "i": 1811,
+      "id": "SEEN2602:432",
+      "en": "`Rin@❝Take me by the hand.❞",
+      "pt": "`Rin@❝Pegue-me pela mão.❞"
+    },
+    {
+      "i": 1812,
+      "id": "SEEN2602:433",
+      "en": "Together with him... I'm sure I can definitely make her wish come true.",
+      "pt": "Junto com ele... tenho certeza de que definitivamente consigo realizar o desejo dela."
+    }
+  ]
+}

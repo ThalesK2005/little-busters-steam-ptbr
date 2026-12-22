@@ -1,0 +1,1523 @@
+{
+  "script": "SEEN2817",
+  "entries": [
+    {
+      "i": 442,
+      "id": "SEEN2817:1",
+      "en": "Come on, at least make them move like people!",
+      "pt": "Anda, pelo menos faça com que eles se mexam como pessoas!"
+    },
+    {
+      "i": 443,
+      "id": "SEEN2817:2",
+      "en": "Was that a fish just now!?",
+      "pt": "Isso foi um peixe agora mesmo?!"
+    },
+    {
+      "i": 444,
+      "id": "SEEN2817:3",
+      "en": "It was as though he didn't care anymore, as long as they moved...",
+      "pt": "Era como se ele já não se importasse mais, contanto que eles se movessem..."
+    },
+    {
+      "i": 445,
+      "id": "SEEN2817:4",
+      "en": "Regardless, this floor...",
+      "pt": "De qualquer forma, este andar..."
+    },
+    {
+      "i": 447,
+      "id": "SEEN2817:5",
+      "en": "It felt wrong.",
+      "pt": "Isso parecia errado."
+    },
+    {
+      "i": 448,
+      "id": "SEEN2817:6",
+      "en": "I hadn't even started walking yet and something already felt off.",
+      "pt": "Eu nem tinha começado a andar ainda, e já algo parecia errado."
+    },
+    {
+      "i": 449,
+      "id": "SEEN2817:7",
+      "en": "Had so much really changed...?",
+      "pt": "Tantas coisas realmente mudaram...?"
+    },
+    {
+      "i": 450,
+      "id": "SEEN2817:8",
+      "en": "This level would likely be very different from before.",
+      "pt": "Esse nível provavelmente seria muito diferente do anterior."
+    },
+    {
+      "i": 461,
+      "id": "SEEN2817:9",
+      "en": "`Saya@❝There's a hidden path here.❞",
+      "pt": "`Saya@❝Há um caminho oculto aqui.❞"
+    },
+    {
+      "i": 469,
+      "id": "SEEN2817:10",
+      "en": "`Riki@❝What? How do you know?❞",
+      "pt": "`Riki@❝O quê? Como você sabe?❞"
+    },
+    {
+      "i": 470,
+      "id": "SEEN2817:11",
+      "en": "`Saya@❝It's a talent.❞",
+      "pt": "`Saya@❝É um talento.❞"
+    },
+    {
+      "i": 478,
+      "id": "SEEN2817:12",
+      "en": "`Riki@❝Oh, that's right... you're a spy.❞",
+      "pt": "`Riki@❝Ah, é verdade... você é um espião.❞"
+    },
+    {
+      "i": 505,
+      "id": "SEEN2817:13",
+      "en": "`Saya@❝I'm going to blow up the wall, so take cover.❞",
+      "pt": "`Saya@❝Vou explodir o muro, então se protejam.❞"
+    },
+    {
+      "i": 506,
+      "id": "SEEN2817:14",
+      "en": "I was doing the exact same thing I did before, but it still took a while because I had to get the amount of explosive right each time.",
+      "pt": "Eu estava fazendo exatamente a mesma coisa que fazia antes, mas ainda demorou um pouco porque eu tinha que ajustar a quantidade de explosivo toda vez."
+    },
+    {
+      "i": 507,
+      "id": "SEEN2817:15",
+      "en": "I finished placing it and set it off.",
+      "pt": "Eu terminei de colocá-lo e o acendi."
+    },
+    {
+      "i": 509,
+      "id": "SEEN2817:16",
+      "en": "*Boooom!*",
+      "pt": "*Bum!*"
+    },
+    {
+      "i": 536,
+      "id": "SEEN2817:17",
+      "en": "`Riki@❝*Cough*... amazing. There really was one.❞",
+      "pt": "`Riki@❝*Tosse*... incrível. Realmente havia um.❞"
+    },
+    {
+      "i": 537,
+      "id": "SEEN2817:18",
+      "en": "`Saya@❝There's another one further in. Wait here.❞",
+      "pt": "`Saya@❝Há mais um lá adiante. Espere aqui.❞"
+    },
+    {
+      "i": 549,
+      "id": "SEEN2817:19",
+      "en": "I reduced the amount of explosive I used on the next one in an attempt to be efficient.",
+      "pt": "Reduzi a quantidade de explosivo que usei no próximo, tentando ser mais eficiente."
+    },
+    {
+      "i": 551,
+      "id": "SEEN2817:20",
+      "en": "*Boooom!*",
+      "pt": "*Boom!*"
+    },
+    {
+      "i": 606,
+      "id": "SEEN2817:21",
+      "en": "`Saya@❝Left. This way.❞",
+      "pt": "`Saya@❝Para a esquerda. Por aqui.❞"
+    },
+    {
+      "i": 614,
+      "id": "SEEN2817:22",
+      "en": "`Riki@❝Is it really okay to just rush right in!?❞",
+      "pt": "`Riki@❝É realmente certo simplesmente correr direto para dentro!?❞"
+    },
+    {
+      "i": 615,
+      "id": "SEEN2817:23",
+      "en": "`Saya@❝It's fine. I'm a genius.❞",
+      "pt": "`Saya@❝Está tudo bem. Eu sou um gênio.❞"
+    },
+    {
+      "i": 632,
+      "id": "SEEN2817:24",
+      "en": "`Riki@❝Hey, haven't we already gone all the way around once?❞",
+      "pt": "`Riki@❝Ei, a gente já não passou por tudo de uma vez?❞"
+    },
+    {
+      "i": 633,
+      "id": "SEEN2817:25",
+      "en": "`Saya@❝Let me see the map.❞",
+      "pt": "`Saya@❝Deixe-me ver o mapa.❞"
+    },
+    {
+      "i": 641,
+      "id": "SEEN2817:26",
+      "en": "`Riki@❝Okay.❞",
+      "pt": "`Riki@❝Tá bom.❞"
+    },
+    {
+      "i": 649,
+      "id": "SEEN2817:27",
+      "en": "What...?",
+      "pt": "O quê...?"
+    },
+    {
+      "i": 650,
+      "id": "SEEN2817:28",
+      "en": "Even if we destroyed some of the walls, we wouldn't be able to get the right shape.",
+      "pt": "Mesmo que destruíssemos algumas das paredes, não conseguiríamos ter a forma correta."
+    },
+    {
+      "i": 665,
+      "id": "SEEN2817:29",
+      "en": "`Riki@❝What's wrong? Your hair's all over the place...❞",
+      "pt": "`Riki@❝O que foi? Seu cabelo tá todo desarrumado...❞"
+    },
+    {
+      "i": 666,
+      "id": "SEEN2817:30",
+      "en": "...Huh? I didn't notice.",
+      "pt": "...Hã? Eu não percebi."
+    },
+    {
+      "i": 667,
+      "id": "SEEN2817:31",
+      "en": "Gotta try and be cool. I shook my head to get the hair out of my face.",
+      "pt": "Tem que tentar manter a calma. Balancei a cabeça para tirar o cabelo do rosto."
+    },
+    {
+      "i": 668,
+      "id": "SEEN2817:32",
+      "en": "`Saya@❝Here's the deal, Riki-kun.❞",
+      "pt": "`Saya@❝Opa, é assim que é, Riki-kun.❞"
+    },
+    {
+      "i": 669,
+      "id": "SEEN2817:33",
+      "en": "`Saya@❝There are hidden paths on this floor.❞",
+      "pt": "`Saya@❝Há caminhos ocultos neste andar.❞"
+    },
+    {
+      "i": 677,
+      "id": "SEEN2817:34",
+      "en": "`Riki@❝Wow, it's amazing you figured that out right away.❞",
+      "pt": "`Riki@❝Uau, é incrível que você tenha percebido isso assim que percebeu.❞"
+    },
+    {
+      "i": 678,
+      "id": "SEEN2817:35",
+      "en": "`Saya@❝We're going to use explosives to destroy the walls.❞",
+      "pt": "`Saya@❝Vamos usar explosivos para destruir as paredes.❞"
+    },
+    {
+      "i": 679,
+      "id": "SEEN2817:36",
+      "en": "`Saya@❝Once we find all the hidden paths, the map should resemble something recognizable.❞",
+      "pt": "`Saya@❝Assim que encontraremos todos os caminhos ocultos, o mapa deve se parecer com algo reconhecível.❞"
+    },
+    {
+      "i": 680,
+      "id": "SEEN2817:37",
+      "en": "`Saya@❝Maybe a character. Maybe a picture. Maybe a symbol.❞",
+      "pt": "`Saya@❝Talvez um personagem. Talvez uma imagem. Talvez um símbolo.❞"
+    },
+    {
+      "i": 681,
+      "id": "SEEN2817:38",
+      "en": "`Saya@❝With that in mind, we only have so many chances to find the hidden paths.❞",
+      "pt": "`Saya@❝Considerando isso, nós temos apenas algumas chances de encontrar os caminhos ocultos.❞"
+    },
+    {
+      "i": 682,
+      "id": "SEEN2817:39",
+      "en": "`Saya@❝I only have so many explosives.❞",
+      "pt": "`Saya@❝Eu só tenho tão poucos explosivos.❞"
+    },
+    {
+      "i": 683,
+      "id": "SEEN2817:40",
+      "en": "`Saya@❝Does it look like anything to you, Riki-kun?❞",
+      "pt": "`Saya@❝Para você, parece alguma coisa, Riki-kun?❞"
+    },
+    {
+      "i": 691,
+      "id": "SEEN2817:41",
+      "en": "`Riki@❝Well... at this point it could be anything...❞",
+      "pt": "`Riki@❝Bem... nesse momento, pode ser qualquer coisa...❞"
+    },
+    {
+      "i": 710,
+      "id": "SEEN2817:42",
+      "en": "`Riki@❝How about this wall?❞",
+      "pt": "`Riki@❝Que tal essa parede?❞"
+    },
+    {
+      "i": 711,
+      "id": "SEEN2817:43",
+      "en": "`Saya@❝Are you sure?❞",
+      "pt": "`Saya@❝Tem certeza?❞"
+    },
+    {
+      "i": 719,
+      "id": "SEEN2817:44",
+      "en": "`Riki@❝No... I wouldn't get your hopes up...❞",
+      "pt": "`Riki@❝Não... Eu não vou me iludir demais com isso...❞"
+    },
+    {
+      "i": 720,
+      "id": "SEEN2817:45",
+      "en": "`Saya@❝Whatever. Let's blow it up.❞",
+      "pt": "`Saya@❝Tanto faz. Vamos explodir isso.❞"
+    },
+    {
+      "i": 726,
+      "id": "SEEN2817:46",
+      "en": "I applied some explosive to the wall as if I were playing with clay and connected the cable.",
+      "pt": "Eu coloquei um pouco de explosivo na parede como se estivesse brincando com argila e conectei o cabo."
+    },
+    {
+      "i": 727,
+      "id": "SEEN2817:47",
+      "en": "We hid as I laid out the ignition cord, then I set it off.",
+      "pt": "Nós nos escondemos enquanto eu colocava o cabo de ignição, depois acendi isso."
+    },
+    {
+      "i": 729,
+      "id": "SEEN2817:48",
+      "en": "*Boooooom!*",
+      "pt": "*Buuuum!*"
+    },
+    {
+      "i": 736,
+      "id": "SEEN2817:49",
+      "en": "`Saya@❝A whole lotta nothing.❞",
+      "pt": "`Saya@❝Muito, muito nada.❞"
+    },
+    {
+      "i": 744,
+      "id": "SEEN2817:50",
+      "en": "`Riki@❝Yeah, sorry...❞",
+      "pt": "`Riki@❝É, desculpa...❞"
+    },
+    {
+      "i": 755,
+      "id": "SEEN2817:51",
+      "en": "`Riki@❝How about this wall? Isn't it suspicious?❞",
+      "pt": "`Riki@❝Que tal essa parede? Não parece suspeita?❞"
+    },
+    {
+      "i": 756,
+      "id": "SEEN2817:52",
+      "en": "`Saya@❝If you think it's suspicious, I'll take the chance.❞",
+      "pt": "`Saya@❝Se você achar suspeito, eu vou aproveitar a oportunidade.❞"
+    },
+    {
+      "i": 768,
+      "id": "SEEN2817:53",
+      "en": "Plastic explosives were really easy to use, but the cord was heavy.",
+      "pt": "Explosivos de plástico eram muito fáceis de usar, mas o cabo era pesado."
+    },
+    {
+      "i": 769,
+      "id": "SEEN2817:54",
+      "en": "I wondered if reusable cords existed...",
+      "pt": "Eu me perguntei se existiam cabos reutilizáveis..."
+    },
+    {
+      "i": 771,
+      "id": "SEEN2817:55",
+      "en": "*Boooooom!*",
+      "pt": "*Boooooom!*"
+    },
+    {
+      "i": 778,
+      "id": "SEEN2817:56",
+      "en": "`Saya@❝Another miss.❞",
+      "pt": "`Saya@❝Mais um erro.❞"
+    },
+    {
+      "i": 786,
+      "id": "SEEN2817:57",
+      "en": "`Riki@❝Sorry...❞",
+      "pt": "`Riki@❝Desculpa...❞"
+    },
+    {
+      "i": 787,
+      "id": "SEEN2817:58",
+      "en": "`Saya@❝We only have so many, so we need to pick carefully.❞",
+      "pt": "`Saya@❝Temos apenas tanta quantidade, então precisamos escolher com cuidado.❞"
+    },
+    {
+      "i": 798,
+      "id": "SEEN2817:59",
+      "en": "`Riki@❝This one, definitely. It really feels like it's hiding a path.❞",
+      "pt": "`Riki@❝Esse sim, com certeza. Parece mesmo que está escondendo um caminho.❞"
+    },
+    {
+      "i": 799,
+      "id": "SEEN2817:60",
+      "en": "`Saya@❝Okay, I'm gonna blow it up.❞",
+      "pt": "`Saya@❝Tá bom, vou explodir isso.❞"
+    },
+    {
+      "i": 805,
+      "id": "SEEN2817:61",
+      "en": "I put the fuse in so that it would explode, but when I light it, it would burn slowly...",
+      "pt": "Coloquei o fusível para que explodisse, mas quando acendi, ele queimou lentamente..."
+    },
+    {
+      "i": 807,
+      "id": "SEEN2817:62",
+      "en": "*Boooooom!*",
+      "pt": "*Buuuum!*"
+    },
+    {
+      "i": 814,
+      "id": "SEEN2817:63",
+      "en": "`Saya@❝Wow... another miss.❞",
+      "pt": "`Saya@❝Uau... mais uma falha.❞"
+    },
+    {
+      "i": 815,
+      "id": "SEEN2817:64",
+      "en": "`Saya@❝You've got a talent for getting it wrong...❞",
+      "pt": "`Saya@❝Você tem um talento para errar...❞"
+    },
+    {
+      "i": 823,
+      "id": "SEEN2817:65",
+      "en": "`Riki@❝I don't want that kind of talent...❞",
+      "pt": "`Riki@❝Eu não quero esse tipo de talento...❞"
+    },
+    {
+      "i": 845,
+      "id": "SEEN2817:66",
+      "en": "`Riki@❝Isn't this spot suspicious?❞",
+      "pt": "`Riki@❝Esse lugar não parece suspeito?❞"
+    },
+    {
+      "i": 846,
+      "id": "SEEN2817:67",
+      "en": "`Saya@❝Don't you think any newly made path is suspicious?❞",
+      "pt": "`Saya@❝Você não acha que qualquer caminho recém-criado é suspeito?❞"
+    },
+    {
+      "i": 854,
+      "id": "SEEN2817:68",
+      "en": "`Riki@❝Now that you mention it, yeah...❞",
+      "pt": "`Riki@❝Agora que você mencionou isso, sim...❞"
+    },
+    {
+      "i": 855,
+      "id": "SEEN2817:69",
+      "en": "`Saya@❝Crap, my partner is an idiot... I need a do-over...❞",
+      "pt": "`Saya@❝Merda, meu parceiro é um idiota... Preciso refazer...❞"
+    },
+    {
+      "i": 863,
+      "id": "SEEN2817:70",
+      "en": "`Riki@❝Hey, give me a break!❞",
+      "pt": "`Riki@❝Ei, deixa comigo!❞"
+    },
+    {
+      "i": 864,
+      "id": "SEEN2817:71",
+      "en": "`Saya@❝Okay, this way.❞",
+      "pt": "`Saya@❝Tá bom, por aqui.❞"
+    },
+    {
+      "i": 876,
+      "id": "SEEN2817:72",
+      "en": "`Riki@❝Isn't this spot suspicious?❞",
+      "pt": "`Riki@❝Esse lugar não parece suspeito?❞"
+    },
+    {
+      "i": 877,
+      "id": "SEEN2817:73",
+      "en": "`Saya@❝Crap, my partner is an idiot... I need a do-over...❞",
+      "pt": "`Saya@❝Merda, meu parceiro é um idiota... Preciso refazer...❞"
+    },
+    {
+      "i": 897,
+      "id": "SEEN2817:74",
+      "en": "`Riki@❝Isn't this spot suspicious?❞",
+      "pt": "`Riki@❝Esse lugar não parece suspeito?❞"
+    },
+    {
+      "i": 898,
+      "id": "SEEN2817:75",
+      "en": "`Saya@❝Yeah. I was just thinking the same thing. Maybe you have the talent too?❞",
+      "pt": "`Saya@❝Sim. Eu estava só pensando a mesma coisa. Talvez você também tenha talento?❞"
+    },
+    {
+      "i": 906,
+      "id": "SEEN2817:76",
+      "en": "`Riki@❝You think so? I'm flattered...❞",
+      "pt": "`Riki@❝Você acha mesmo? Fico lisonjeado...❞"
+    },
+    {
+      "i": 907,
+      "id": "SEEN2817:77",
+      "en": "`Saya@❝I'm gonna blow it.❞",
+      "pt": "`Saya@❝Eu vou estragar tudo.❞"
+    },
+    {
+      "i": 917,
+      "id": "SEEN2817:78",
+      "en": "`Riki@❝Isn't this spot suspicious?❞",
+      "pt": "`Riki@❝Esse lugar não parece suspeito?❞"
+    },
+    {
+      "i": 918,
+      "id": "SEEN2817:79",
+      "en": "`Saya@❝Yeah. I was just thinking the same thing.❞",
+      "pt": "`Saya@❝Sim. Eu estava só pensando a mesma coisa.❞"
+    },
+    {
+      "i": 919,
+      "id": "SEEN2817:80",
+      "en": "`Saya@❝Okay, I'm gonna blow it.❞",
+      "pt": "`Saya@❝Tá bom, vou estourar isso.❞"
+    },
+    {
+      "i": 929,
+      "id": "SEEN2817:81",
+      "en": "`Riki@❝Isn't this spot suspicious?❞",
+      "pt": "`Riki@❝Esse lugar não parece suspeito?❞"
+    },
+    {
+      "i": 930,
+      "id": "SEEN2817:82",
+      "en": "`Saya@❝Don't just go around saying that everywhere.❞",
+      "pt": "`Saya@❝Não fique só andando por aí dizendo isso em todos os lugares.❞"
+    },
+    {
+      "i": 938,
+      "id": "SEEN2817:83",
+      "en": "`Riki@❝Sorry...❞",
+      "pt": "`Riki@❝Desculpa...❞"
+    },
+    {
+      "i": 939,
+      "id": "SEEN2817:84",
+      "en": "`Saya@❝But I get the same feeling here.❞",
+      "pt": "`Saya@❝Mas eu tenho a mesma sensação aqui.❞"
+    },
+    {
+      "i": 940,
+      "id": "SEEN2817:85",
+      "en": "`Saya@❝Let's blow it up.❞",
+      "pt": "`Saya@❝Vamos explodir isso.❞"
+    },
+    {
+      "i": 943,
+      "id": "SEEN2817:86",
+      "en": "`Saya@❝This is the last one.❞",
+      "pt": "`Saya@❝Este é o último.❞"
+    },
+    {
+      "i": 944,
+      "id": "SEEN2817:87",
+      "en": "`Saya@❝The process of elimination was a big help.❞",
+      "pt": "`Saya@❝O processo de eliminação foi de grande ajuda.❞"
+    },
+    {
+      "i": 952,
+      "id": "SEEN2817:88",
+      "en": "`Riki@❝I'm really sorry...❞",
+      "pt": "`Riki@❝Sinto muito mesmo...❞"
+    },
+    {
+      "i": 960,
+      "id": "SEEN2817:89",
+      "en": "I cut off the right amount of C4 and stuck it on what looked to be a weak spot.",
+      "pt": "Eu cortei a quantidade certa de C4 e o coloquei no que parecia ser um ponto fraco."
+    },
+    {
+      "i": 961,
+      "id": "SEEN2817:90",
+      "en": "Given the size... 3 points would be enough.",
+      "pt": "Considerando o tamanho... 3 pontos seriam suficientes."
+    },
+    {
+      "i": 962,
+      "id": "SEEN2817:91",
+      "en": "I connected the detonation cord to all 3 points and inserted the fuse.",
+      "pt": "Eu conectei o cabo de detonação aos 3 pontos e inseri a vela."
+    },
+    {
+      "i": 963,
+      "id": "SEEN2817:92",
+      "en": "I connected the timed fuse... and with that I was done.",
+      "pt": "Eu conectei o fusível com temporizador... e com isso eu estava pronto."
+    },
+    {
+      "i": 964,
+      "id": "SEEN2817:93",
+      "en": "I unwound the detonating cord and went to sit next to Riki-kun.",
+      "pt": "Eu desenrolei o cabo de detonação e fui sentar ao lado de Riki-kun."
+    },
+    {
+      "i": 965,
+      "id": "SEEN2817:94",
+      "en": "I set the M60 incendiary device and lightly pulled the pin.",
+      "pt": "Coloquei o dispositivo incendiário M60 e puxei levemente o pino."
+    },
+    {
+      "i": 967,
+      "id": "SEEN2817:95",
+      "en": "*Boooooom!*",
+      "pt": "*Buuuum!*"
+    },
+    {
+      "i": 990,
+      "id": "SEEN2817:96",
+      "en": "`Riki@❝It looks like the character for ❛armor❜ (甲) now.❞",
+      "pt": "`Riki@❝Parece que agora é o personagem para ❛armadura❜ (甲).❞"
+    },
+    {
+      "i": 999,
+      "id": "SEEN2817:97",
+      "en": "`Saya@❝It does, but that doesn't make any sense...❞",
+      "pt": "`Saya@❝É sim, mas isso não faz sentido...❞"
+    },
+    {
+      "i": 1007,
+      "id": "SEEN2817:98",
+      "en": "`Riki@❝Maybe it's part of a bigger character?❞",
+      "pt": "`Riki@❝Talvez faça parte de um personagem maior?❞"
+    },
+    {
+      "i": 1008,
+      "id": "SEEN2817:99",
+      "en": "`Saya@❝True... we still haven't found a room with anything in it. Meaning we should probably keep looking.❞",
+      "pt": "`Saya@❝Verdade... ainda não encontramos nenhuma sala com nada dentro. Ou seja, provavelmente devemos continuar procurando.❞"
+    },
+    {
+      "i": 1016,
+      "id": "SEEN2817:100",
+      "en": "`Riki@❝But what characters have this shape in it...❞",
+      "pt": "`Riki@❝Mas quais personagens têm essa forma dentro deles...❞"
+    },
+    {
+      "i": 1017,
+      "id": "SEEN2817:101",
+      "en": "`Saya@❝The one for ❛cape❜ (岬)... or ❛duck❜ (鴨) maybe...❞",
+      "pt": "`Saya@❝Aquele para ❛cape❜ (岬)... ou ❛duck❜ (鴨) talvez...❞"
+    },
+    {
+      "i": 1025,
+      "id": "SEEN2817:102",
+      "en": "`Riki@❝Or maybe something like ❛foolish❜ (愚) or ❛unexpected❜ (偶). There are a lot of possibilities.❞",
+      "pt": "`Riki@❝Ou talvez algo como ❛tolice❜ (愚) ou ❛inesperado❜ (偶). Há muitas possibilidades.❞"
+    },
+    {
+      "i": 1026,
+      "id": "SEEN2817:103",
+      "en": "`Saya@❝No way, how are we supposed to narrow it down?❞",
+      "pt": "`Saya@❝De jeito que não, como é que vamos conseguir definir isso?❞"
+    },
+    {
+      "i": 1034,
+      "id": "SEEN2817:104",
+      "en": "`Riki@❝We'll just have to keep trying with the explosives until we can narrow it down...❞",
+      "pt": "`Riki@❝Vamos ter que continuar tentando com os explosivos até conseguirmos diminuir a lista de opções...❞"
+    },
+    {
+      "i": 1035,
+      "id": "SEEN2817:105",
+      "en": "`Saya@❝I told you we only have so many. Geez...❞",
+      "pt": "`Saya@❝Eu já te disse que temos só tanta quantidade. Cara...❞"
+    },
+    {
+      "i": 1054,
+      "id": "SEEN2817:106",
+      "en": "`Riki@❝This place is definitely suspicious.❞",
+      "pt": "`Riki@❝Este lugar definitivamente é suspeito.❞"
+    },
+    {
+      "i": 1055,
+      "id": "SEEN2817:107",
+      "en": "`Saya@❝Yeah. It's the path we just opened up.❞",
+      "pt": "`Saya@❝Sim. É o caminho que acabamos de abrir.❞"
+    },
+    {
+      "i": 1056,
+      "id": "SEEN2817:108",
+      "en": "`Saya@❝Okay, let's blow this spot up. Get back.❞",
+      "pt": "`Saya@❝Tá bom, vamos explodir esse ponto. Volte.❞"
+    },
+    {
+      "i": 1066,
+      "id": "SEEN2817:109",
+      "en": "`Riki@❝Isn't this spot suspicious?❞",
+      "pt": "`Riki@❝Esse lugar não parece suspeito?❞"
+    },
+    {
+      "i": 1067,
+      "id": "SEEN2817:110",
+      "en": "`Saya@❝You'll say that anywhere...❞",
+      "pt": "`Saya@❝Você vai dizer isso em qualquer lugar...❞"
+    },
+    {
+      "i": 1075,
+      "id": "SEEN2817:111",
+      "en": "`Riki@❝Sorry... I guess it's nothing...❞",
+      "pt": "`Riki@❝Desculpe... Acho que não é nada...❞"
+    },
+    {
+      "i": 1076,
+      "id": "SEEN2817:112",
+      "en": "`Saya@❝It's definitely suspicious. It's the path we just opened up.❞",
+      "pt": "`Saya@❝É definitivamente suspeito. É o caminho que acabamos de abrir.❞"
+    },
+    {
+      "i": 1077,
+      "id": "SEEN2817:113",
+      "en": "`Saya@❝Okay, let's blow this spot up. Get back.❞",
+      "pt": "`Saya@❝Ok, vamos explodir este ponto. Volte para trás.❞"
+    },
+    {
+      "i": 1085,
+      "id": "SEEN2817:114",
+      "en": "I found a couple of cracks and checked their strength.",
+      "pt": "Encontrei alguns furos e verifiquei sua resistência."
+    },
+    {
+      "i": 1086,
+      "id": "SEEN2817:115",
+      "en": "I did the math in my head and cut off the right amount. It would have been better if I had the means to measure it.",
+      "pt": "Eu fiz as contas na cabeça e cortei a quantidade certa. Teria sido melhor se eu tivesse meios de medir isso."
+    },
+    {
+      "i": 1087,
+      "id": "SEEN2817:116",
+      "en": "I did the rest from muscle memory.",
+      "pt": "O resto fiz com memória muscular."
+    },
+    {
+      "i": 1089,
+      "id": "SEEN2817:117",
+      "en": "*Boooooom!*",
+      "pt": "*Buuuum!*"
+    },
+    {
+      "i": 1102,
+      "id": "SEEN2817:118",
+      "en": "`Saya@❝There you have it, a hidden path.❞",
+      "pt": "`Saya@❝Aí está, um caminho oculto.❞"
+    },
+    {
+      "i": 1111,
+      "id": "SEEN2817:119",
+      "en": "`Riki@❝Yahoooooooo!❞",
+      "pt": "`Riki@❝Yahoooooooo!❞"
+    },
+    {
+      "i": 1112,
+      "id": "SEEN2817:120",
+      "en": "`Saya@❝After being let down so many times, you're a little too happy, Riki-kun.❞",
+      "pt": "`Saya@❝Depois de ter sido decepcionado tantas vezes, você está um pouco demais feliz, Riki-kun.❞"
+    },
+    {
+      "i": 1120,
+      "id": "SEEN2817:121",
+      "en": "We rushed into the still dusty corridor.",
+      "pt": "Corremos para o corredor ainda empoeirado."
+    },
+    {
+      "i": 1121,
+      "id": "SEEN2817:122",
+      "en": "I looked both ways.",
+      "pt": "Eu olhei para os dois lados."
+    },
+    {
+      "i": 1122,
+      "id": "SEEN2817:123",
+      "en": "There seemed to be a room to the left.",
+      "pt": "Parecia haver uma sala à esquerda."
+    },
+    {
+      "i": 1123,
+      "id": "SEEN2817:124",
+      "en": "There was a corner to the right.",
+      "pt": "Havia um canto à direita."
+    },
+    {
+      "i": 1124,
+      "id": "SEEN2817:125",
+      "en": "`Saya@❝I want to look in the room to the left.❞",
+      "pt": "`Saya@❝Quero dar uma olhada na sala à esquerda.❞"
+    },
+    {
+      "i": 1125,
+      "id": "SEEN2817:126",
+      "en": "I readied my gun and cautiously started walking.",
+      "pt": "Preparei minha arma e comecei a caminhar com cautela."
+    },
+    {
+      "i": 1144,
+      "id": "SEEN2817:127",
+      "en": "`Riki@❝Didn't you say you wanted to look in the room to the left?❞",
+      "pt": "`Riki@❝Você não disse que queria olhar na sala à esquerda?❞"
+    },
+    {
+      "i": 1145,
+      "id": "SEEN2817:128",
+      "en": "`Saya@❝Exactly. Let's go.❞",
+      "pt": "`Saya@❝Exatamente. Vamos lá.❞"
+    },
+    {
+      "i": 1156,
+      "id": "SEEN2817:129",
+      "en": "`Riki@❝So we're going this way, after all?❞",
+      "pt": "`Riki@❝Então vamos por este caminho, afinal?❞"
+    },
+    {
+      "i": 1157,
+      "id": "SEEN2817:130",
+      "en": "`Saya@❝No, we're going to the room to the left.❞",
+      "pt": "`Saya@❝Não, vamos para o quarto à esquerda.❞"
+    },
+    {
+      "i": 1165,
+      "id": "SEEN2817:131",
+      "en": "`Riki@❝Then let's go...❞",
+      "pt": "`Riki@❝Então vamos lá...❞"
+    },
+    {
+      "i": 1176,
+      "id": "SEEN2817:132",
+      "en": "`Riki@❝We're going left, aren't we? Let's hurry.❞",
+      "pt": "`Riki@❝Estamos indo para a esquerda, não estamos? Vamos nos apressar.❞"
+    },
+    {
+      "i": 1177,
+      "id": "SEEN2817:133",
+      "en": "`Saya@❝I know that! God, you are so annoying!!❞",
+      "pt": "`Saya@❝Eu sei disso! Meu Deus, você é tão irritante!!❞"
+    },
+    {
+      "i": 1185,
+      "id": "SEEN2817:134",
+      "en": "`Riki@❝Ah, sorry...❞",
+      "pt": "`Riki@❝Ah, desculpa...❞"
+    },
+    {
+      "i": 1196,
+      "id": "SEEN2817:135",
+      "en": "`Riki@❝We're going left, aren't we? Let's hurry.❞",
+      "pt": "`Riki@❝Vamos para a esquerda, não é? Vamos nos apressar.❞"
+    },
+    {
+      "i": 1197,
+      "id": "SEEN2817:136",
+      "en": "`Saya@❝You don't need to keep saying it!! I'm going! Will that make you happy!? I'll go just for you!!❞",
+      "pt": "`Saya@❝Você não precisa ficar dizendo isso todo tempo!! Eu vou! Isso vai te deixar feliz?! Eu vou só por você!!❞"
+    },
+    {
+      "i": 1205,
+      "id": "SEEN2817:137",
+      "en": "`Riki@❝Yes... please...❞",
+      "pt": "`Riki@❝Sim... por favor...❞"
+    },
+    {
+      "i": 1216,
+      "id": "SEEN2817:138",
+      "en": "`Riki@❝We're going left, aren't we? Let's hurry.❞",
+      "pt": "`Riki@❝Vamos para a esquerda, não é? Vamos nos apressar.❞"
+    },
+    {
+      "i": 1217,
+      "id": "SEEN2817:139",
+      "en": "`Saya@❝I know!!❞",
+      "pt": "`Saya@❝Eu sei!!❞"
+    },
+    {
+      "i": 1261,
+      "id": "SEEN2817:140",
+      "en": "There was a sarcophagus sitting in the middle of the room.",
+      "pt": "Havia um sarcófago sentado no meio do quarto."
+    },
+    {
+      "i": 1262,
+      "id": "SEEN2817:141",
+      "en": "`Saya@(So this is the only thing that's the same...)",
+      "pt": "`Saya@(Então essa é a única coisa que é igual...)"
+    },
+    {
+      "i": 1263,
+      "id": "SEEN2817:142",
+      "en": "I had a bad premonition.",
+      "pt": "Eu tive uma má premonição."
+    },
+    {
+      "i": 1271,
+      "id": "SEEN2817:143",
+      "en": "`Riki@❝Is that... a sarcophagus?❞",
+      "pt": "`Riki@❝É isso... um sarcófago?❞"
+    },
+    {
+      "i": 1272,
+      "id": "SEEN2817:144",
+      "en": "`Saya@❝Yes. A sarcophagus.❞",
+      "pt": "`Saya@❝Sim. Um sarcófago.❞"
+    },
+    {
+      "i": 1280,
+      "id": "SEEN2817:145",
+      "en": "`Riki@❝There's a mummy inside, isn't there?❞",
+      "pt": "`Riki@❝Há uma múmia lá dentro, não é?❞"
+    },
+    {
+      "i": 1281,
+      "id": "SEEN2817:146",
+      "en": "`Saya@❝Probably.❞",
+      "pt": "`Saya@❝Provavelmente.❞"
+    },
+    {
+      "i": 1289,
+      "id": "SEEN2817:147",
+      "en": "`Riki@❝So, it's a trap.❞",
+      "pt": "`Riki@❝Então, é uma armadilha.❞"
+    },
+    {
+      "i": 1290,
+      "id": "SEEN2817:148",
+      "en": "`Saya@❝There should be another one on the other side. We have to pick one.❞",
+      "pt": "`Saya@❝Deve haver outro lá do outro lado. Temos que escolher um.❞"
+    },
+    {
+      "i": 1298,
+      "id": "SEEN2817:149",
+      "en": "`Riki@❝Wow, you know a lot.❞",
+      "pt": "`Riki@❝Uau, você sabe muito.❞"
+    },
+    {
+      "i": 1299,
+      "id": "SEEN2817:150",
+      "en": "I ignored Riki-kun's admiration and started back toward the corridor.",
+      "pt": "Ignorei o admiração de Riki-kun e recomecei a caminhar em direção ao corredor."
+    },
+    {
+      "i": 1315,
+      "id": "SEEN2817:151",
+      "en": "As expected, when we arrived there was a sarcophagus just like in the other room.",
+      "pt": "Como esperado, quando chegamos havia um sarcófago exatamente como no outro cômodo."
+    },
+    {
+      "i": 1316,
+      "id": "SEEN2817:152",
+      "en": "`Saya@❝What does the map look like?❞",
+      "pt": "`Saya@❝Como fica o mapa?❞"
+    },
+    {
+      "i": 1324,
+      "id": "SEEN2817:153",
+      "en": "`Riki@❝Some weird character.❞",
+      "pt": "`Riki@❝Um personagem meio estranho.❞"
+    },
+    {
+      "i": 1325,
+      "id": "SEEN2817:154",
+      "en": "`Saya@❝Which one?❞",
+      "pt": "`Saya@❝Qual deles?❞"
+    },
+    {
+      "i": 1326,
+      "id": "SEEN2817:155",
+      "en": "I looked at the map. The character it showed was...",
+      "pt": "Eu olhei para o mapa. O personagem que ele mostrava era..."
+    },
+    {
+      "i": 1334,
+      "id": "SEEN2817:156",
+      "en": "❛(匣).❜",
+      "pt": "❛(匣).❜"
+    },
+    {
+      "i": 1335,
+      "id": "SEEN2817:157",
+      "en": "`Saya@❝Is this an actual character?❞",
+      "pt": "`Saya@❝Isso é um personagem real?❞"
+    },
+    {
+      "i": 1343,
+      "id": "SEEN2817:158",
+      "en": "`Riki@❝I think it means ❛box.❜❞",
+      "pt": "`Riki@❝Acho que significa ❛caixa.❜❞"
+    },
+    {
+      "i": 1344,
+      "id": "SEEN2817:159",
+      "en": "`Saya@❝Box...?❞",
+      "pt": "`Saya@❝Caixa...?❞"
+    },
+    {
+      "i": 1345,
+      "id": "SEEN2817:160",
+      "en": "It looked like a turtle in a box.",
+      "pt": "Parecia uma tartaruga dentro de uma caixa."
+    },
+    {
+      "i": 1346,
+      "id": "SEEN2817:161",
+      "en": "`Saya@❝I hate being made fun of...❞",
+      "pt": "`Saya@❝Eu odeio ser motivo de piada...❞"
+    },
+    {
+      "i": 1347,
+      "id": "SEEN2817:162",
+      "en": "`Saya@❝They're just taunting us, saying ❛you'll never get out of this box.❜❞",
+      "pt": "`Saya@❝Eles estão só nos provocando, dizendo: ❛você nunca vai conseguir sair dessa caixa.❞❞"
+    },
+    {
+      "i": 1355,
+      "id": "SEEN2817:163",
+      "en": "`Riki@❝I wonder...❞",
+      "pt": "`Riki@❝Eu me pergunto...❞"
+    },
+    {
+      "i": 1364,
+      "id": "SEEN2817:164",
+      "en": "`Saya@❝Well, time to make a decision. Which one do we open?❞",
+      "pt": "`Saya@❝Bem, é hora de tomar uma decisão. Qual delas vamos abrir?❞"
+    },
+    {
+      "i": 1372,
+      "id": "SEEN2817:165",
+      "en": "`Riki@❝Do you think the character on the map is a hint?❞",
+      "pt": "`Riki@❝Você acha que o personagem na carta é uma pista?❞"
+    },
+    {
+      "i": 1373,
+      "id": "SEEN2817:166",
+      "en": "`Saya@❝It could be showing a sarcophagus, but it doesn't look like it's telling us which one.❞",
+      "pt": "`Saya@❝Pode ser que apareça um sarcófago, mas não parece estar nos indicando qual deles.❞"
+    },
+    {
+      "i": 1381,
+      "id": "SEEN2817:167",
+      "en": "`Riki@❝Nope...❞",
+      "pt": "`Riki@❝Não...❞"
+    },
+    {
+      "i": 1382,
+      "id": "SEEN2817:168",
+      "en": "The correct answer was one of the two. The wrong answer meant death.",
+      "pt": "A resposta correta era uma das duas. A resposta errada significava morte."
+    },
+    {
+      "i": 1383,
+      "id": "SEEN2817:169",
+      "en": "Open the sarcophagus in this room$dLeave",
+      "pt": "Abrir o sarcófago neste cômodo$dVá embora"
+    },
+    {
+      "i": 1388,
+      "id": "SEEN2817:170",
+      "en": "`Saya@❝It's the other one. Let's go.❞",
+      "pt": "`Saya@❝É o outro. Vamos lá.❞"
+    },
+    {
+      "i": 1399,
+      "id": "SEEN2817:171",
+      "en": "That's right. Didn't I already decide it was the other one?",
+      "pt": "Isso mesmo. Eu não já decidi que era o outro?"
+    },
+    {
+      "i": 1400,
+      "id": "SEEN2817:172",
+      "en": "`Saya@❝Let's go.❞",
+      "pt": "`Saya@❝Vamos lá.❞"
+    },
+    {
+      "i": 1410,
+      "id": "SEEN2817:173",
+      "en": "That's right. Didn't I already decide it was the other one?",
+      "pt": "Isso mesmo. Eu já não tinha decidido que era o outro?"
+    },
+    {
+      "i": 1411,
+      "id": "SEEN2817:174",
+      "en": "`Saya@❝Let's go.❞",
+      "pt": "`Saya@❝Vamos lá.❞"
+    },
+    {
+      "i": 1421,
+      "id": "SEEN2817:175",
+      "en": "`Saya@❝I'm going to open it, so go outside.❞",
+      "pt": "`Saya@❝Vou abrir, então saia lá fora.❞"
+    },
+    {
+      "i": 1429,
+      "id": "SEEN2817:176",
+      "en": "`Riki@❝I can't do something that irresponsible.❞",
+      "pt": "`Riki@❝Eu não posso fazer algo tão irresponsável.❞"
+    },
+    {
+      "i": 1430,
+      "id": "SEEN2817:177",
+      "en": "`Saya@❝Thanks. But all the responsibility lies with me.❞",
+      "pt": "`Saya@❝Obrigado. Mas toda a responsabilidade é minha.❞"
+    },
+    {
+      "i": 1431,
+      "id": "SEEN2817:178",
+      "en": "`Saya@❝So it's fine. Please go outside.❞",
+      "pt": "`Saya@❝Então está tudo bem. Por favor, saia.❞"
+    },
+    {
+      "i": 1439,
+      "id": "SEEN2817:179",
+      "en": "`Riki@❝.........❞",
+      "pt": "`Riki@❝.........❞"
+    },
+    {
+      "i": 1446,
+      "id": "SEEN2817:180",
+      "en": "He didn't voice his dissatisfaction, and left the room.",
+      "pt": "Ele não expressou sua insatisfação e saiu da sala."
+    },
+    {
+      "i": 1447,
+      "id": "SEEN2817:181",
+      "en": "`Saya@❝Well, okay.❞",
+      "pt": "`Saya@❝Bem, ok.❞"
+    },
+    {
+      "i": 1456,
+      "id": "SEEN2817:182",
+      "en": "Was there any way to survive setting off the trap?",
+      "pt": "Havia alguma forma de sobreviver ao acionar a armadilha?"
+    },
+    {
+      "i": 1457,
+      "id": "SEEN2817:183",
+      "en": "If I didn't lift the lid, it wouldn't open, so using a remote controlled gadget wouldn't work.",
+      "pt": "Se eu não levantasse a tampa, ela não abriria, então usar um dispositivo controlado por controle remoto não funcionaria."
+    },
+    {
+      "i": 1458,
+      "id": "SEEN2817:184",
+      "en": "I had to open it with my hands.",
+      "pt": "Eu tive que abrir com as minhas mãos."
+    },
+    {
+      "i": 1459,
+      "id": "SEEN2817:185",
+      "en": "When I do, some violent monster might come out and I'd have no way to defend myself.",
+      "pt": "Quando eu fizer isso, algum monstro violento pode sair e eu não teria como me defender."
+    },
+    {
+      "i": 1460,
+      "id": "SEEN2817:186",
+      "en": "I had to prepare myself for the worst...",
+      "pt": "Eu tive que me preparar para o pior..."
+    },
+    {
+      "i": 1463,
+      "id": "SEEN2817:187",
+      "en": "This was probably the right one. I'd be fine.",
+      "pt": "Provavelmente era a escolha certa. Eu ficaria bem."
+    },
+    {
+      "i": 1465,
+      "id": "SEEN2817:188",
+      "en": "`Saya@❝Here I go...❞",
+      "pt": "`Saya@❝Vamos lá...❞"
+    },
+    {
+      "i": 1466,
+      "id": "SEEN2817:189",
+      "en": "I kneeled in front of the sarcophagus and put my hands on the lid.",
+      "pt": "Eu me ajoelhei em frente ao sarcófago e coloquei as mãos na tampa."
+    },
+    {
+      "i": 1467,
+      "id": "SEEN2817:190",
+      "en": "With one big heave, I lifted it toward the ceiling.",
+      "pt": "Com um grande arranco, levantei-o em direção ao teto."
+    },
+    {
+      "i": 1478,
+      "id": "SEEN2817:191",
+      "en": "Well, what should I do...",
+      "pt": "Bem, o que eu devo fazer..."
+    },
+    {
+      "i": 1481,
+      "id": "SEEN2817:192",
+      "en": "This was the right one.",
+      "pt": "Essa foi a escolha certa."
+    },
+    {
+      "i": 1483,
+      "id": "SEEN2817:193",
+      "en": "Open the sarcophagus in here$dLeave",
+      "pt": "Abra o sarcófago aqui$dDeixar"
+    },
+    {
+      "i": 1496,
+      "id": "SEEN2817:194",
+      "en": "*Thump!* The lid falls to the floor.",
+      "pt": "*Estrondo!* A tampa cai no chão."
+    },
+    {
+      "i": 1512,
+      "id": "SEEN2817:195",
+      "en": "There was a ladder going down at the bottom of the sarcophagus.",
+      "pt": "Havia uma escada descendo no fundo do sarcófago."
+    },
+    {
+      "i": 1513,
+      "id": "SEEN2817:196",
+      "en": "`Saya@❝Hell yeah!❞",
+      "pt": "`Saya@❝Claro que sim!❞"
+    },
+    {
+      "i": 1514,
+      "id": "SEEN2817:197",
+      "en": "Without thinking, I thrust my fist into the air.",
+      "pt": "Sem pensar, eu empurrei meu punho para o alto."
+    },
+    {
+      "i": 1522,
+      "id": "SEEN2817:198",
+      "en": "`Riki@❝Alright!❞",
+      "pt": "`Riki@❝Tá bom!❞"
+    },
+    {
+      "i": 1529,
+      "id": "SEEN2817:199",
+      "en": "Riki-kun was fist pumping behind me too.",
+      "pt": "Riki-kun também estava batendo o punho atrás de mim."
+    },
+    {
+      "i": 1530,
+      "id": "SEEN2817:200",
+      "en": "When I saw that, I started to think that maybe it was okay to be myself.",
+      "pt": "Quando vi isso, comecei a pensar que talvez fosse okay ser eu mesmo."
+    },
+    {
+      "i": 1546,
+      "id": "SEEN2817:201",
+      "en": "Well, what should I do...",
+      "pt": "Bem, o que eu devo fazer..."
+    },
+    {
+      "i": 1549,
+      "id": "SEEN2817:202",
+      "en": "This is the wrong one.",
+      "pt": "Esse não é o certo."
+    },
+    {
+      "i": 1551,
+      "id": "SEEN2817:203",
+      "en": "Open the sarcophagus in this room$dLeave",
+      "pt": "Abra o sarcófago nesta sala$dVá embora"
+    },
+    {
+      "i": 1578,
+      "id": "SEEN2817:204",
+      "en": "*Slash.*",
+      "pt": "*Cortar.*"
+    },
+    {
+      "i": 1579,
+      "id": "SEEN2817:205",
+      "en": "Something sharp stabbed through my chest...",
+      "pt": "Algo afiado perfurou meu peito..."
+    },
+    {
+      "i": 1580,
+      "id": "SEEN2817:206",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 1581,
+      "id": "SEEN2817:207",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 1603,
+      "id": "SEEN2817:208",
+      "en": "*Slash.*",
+      "pt": "*Cortar.*"
+    },
+    {
+      "i": 1604,
+      "id": "SEEN2817:209",
+      "en": "Hey, didn't I just do this...",
+      "pt": "Ei, eu não acabei de fazer isso..."
+    },
+    {
+      "i": 1605,
+      "id": "SEEN2817:210",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 1606,
+      "id": "SEEN2817:211",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 1610,
+      "id": "SEEN2817:212",
+      "en": "`Saya@❝Alright, I'm gonna die! Hey, come on trap!!❞",
+      "pt": "`Saya@❝Tá bom, vou morrer! Ei, vamos lá, trap!!❞"
+    },
+    {
+      "i": 1629,
+      "id": "SEEN2817:213",
+      "en": "*Slash.*",
+      "pt": "*Cortar.*"
+    },
+    {
+      "i": 1630,
+      "id": "SEEN2817:214",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 1631,
+      "id": "SEEN2817:215",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 1671,
+      "id": "SEEN2817:216",
+      "en": "`Saya@❝It's the other one after all. Let's go.❞",
+      "pt": "`Saya@❝É o outro mesmo, afinal. Vamos lá.❞"
+    },
+    {
+      "i": 1675,
+      "id": "SEEN2817:217",
+      "en": "`Saya@❝It's not this one after all.❞",
+      "pt": "`Saya@❝De fato, não é este mesmo.❞"
+    },
+    {
+      "i": 1683,
+      "id": "SEEN2817:218",
+      "en": "`Riki@❝Does it really matter which one?❞",
+      "pt": "`Riki@❝É realmente importante qual é?❞"
+    },
+    {
+      "i": 1684,
+      "id": "SEEN2817:219",
+      "en": "`Saya@❝Does my life mean that little to you?❞",
+      "pt": "`Saya@❝A minha vida significa tão pouco para você?❞"
+    },
+    {
+      "i": 1692,
+      "id": "SEEN2817:220",
+      "en": "`Riki@❝Um... sorry.❞",
+      "pt": "`Riki@❝Um... desculpa.❞"
+    },
+    {
+      "i": 1693,
+      "id": "SEEN2817:221",
+      "en": "`Saya@❝Let's go to the other one.❞",
+      "pt": "`Saya@❝Vamos até o outro.❞"
+    },
+    {
+      "i": 1697,
+      "id": "SEEN2817:222",
+      "en": "`Saya@❝It's the other one, after all.❞",
+      "pt": "`Saya@❝É o outro, afinal.❞"
+    },
+    {
+      "i": 1705,
+      "id": "SEEN2817:223",
+      "en": "`Riki@❝I'm tired...❞",
+      "pt": "`Riki@❝Estou cansado...❞"
+    },
+    {
+      "i": 1706,
+      "id": "SEEN2817:224",
+      "en": "`Saya@❝Shut up! You want to bet your life on it being this one!?❞",
+      "pt": "`Saya@❝Cala a boca! Você quer apostar sua vida que é este?!❞"
+    },
+    {
+      "i": 1714,
+      "id": "SEEN2817:225",
+      "en": "`Riki@❝No... sorry.❞",
+      "pt": "`Riki@❝Não... desculpa.❞"
+    },
+    {
+      "i": 1715,
+      "id": "SEEN2817:226",
+      "en": "`Saya@❝Let's go to the other one.❞",
+      "pt": "`Saya@❝Vamos para o outro.❞"
+    },
+    {
+      "i": 1719,
+      "id": "SEEN2817:227",
+      "en": "`Saya@❝It's the other one, after all.❞",
+      "pt": "`Saya@❝É o outro, afinal de contas.❞"
+    },
+    {
+      "i": 1727,
+      "id": "SEEN2817:228",
+      "en": "`Riki@❝.........❞",
+      "pt": "`Riki@❝.........❞"
+    },
+    {
+      "i": 1728,
+      "id": "SEEN2817:229",
+      "en": "`Saya@❝What? You got something to say?❞",
+      "pt": "`Saya@❝O quê? Você tem algo a dizer?❞"
+    },
+    {
+      "i": 1736,
+      "id": "SEEN2817:230",
+      "en": "`Riki@❝No... let's go.❞",
+      "pt": "`Riki@❝Não... vamos.❞"
+    },
+    {
+      "i": 1740,
+      "id": "SEEN2817:231",
+      "en": "`Saya@❝It's the other one, after all. Definitely. No doubt.❞",
+      "pt": "`Saya@❝É o outro, afinal. Sem dúvida. Sem qualquer hesitação.❞"
+    },
+    {
+      "i": 1748,
+      "id": "SEEN2817:232",
+      "en": "`Riki@❝Yeah, let's go, let's go.❞",
+      "pt": "`Riki@❝É, vamos, vamos.❞"
+    },
+    {
+      "i": 1752,
+      "id": "SEEN2817:233",
+      "en": "`Saya@❝Nope, it's the other one, after all.❞",
+      "pt": "`Saya@❝Não, é o outro, afinal.❞"
+    },
+    {
+      "i": 1760,
+      "id": "SEEN2817:234",
+      "en": "`Riki@❝Hey, isn't it about time to decide...?❞",
+      "pt": "`Riki@❝Ei, não está na hora de decidir...?❞"
+    },
+    {
+      "i": 1761,
+      "id": "SEEN2817:235",
+      "en": "`Saya@❝I just said it was the other one. Isn't that a decision?❞",
+      "pt": "`Saya@❝Eu acabei de dizer que é o outro. Isso já é uma decisão, não é?❞"
+    },
+    {
+      "i": 1769,
+      "id": "SEEN2817:236",
+      "en": "`Riki@❝So, we've decided it's the other one.❞",
+      "pt": "`Riki@❝Então, decidimos que é o outro.❞"
+    },
+    {
+      "i": 1773,
+      "id": "SEEN2817:237",
+      "en": "`Saya@❝It's the other one, after all.❞",
+      "pt": "`Saya@❝É o outro, afinal.❞"
+    },
+    {
+      "i": 1781,
+      "id": "SEEN2817:238",
+      "en": "`Riki@❝.........❞",
+      "pt": "`Riki@❝.........❞"
+    },
+    {
+      "i": 1782,
+      "id": "SEEN2817:239",
+      "en": "`Saya@❝What? You got something to say?❞",
+      "pt": "`Saya@❝O quê? Você tem algo a dizer?❞"
+    },
+    {
+      "i": 1790,
+      "id": "SEEN2817:240",
+      "en": "`Riki@❝Can I just wait here...❞",
+      "pt": "`Riki@❝Posso simplesmente esperar aqui...❞"
+    },
+    {
+      "i": 1791,
+      "id": "SEEN2817:241",
+      "en": "`Saya@❝What are you saying, partner?❞",
+      "pt": "`Saya@❝O que você tá dizendo, parceira?❞"
+    },
+    {
+      "i": 1799,
+      "id": "SEEN2817:242",
+      "en": "`Riki@❝Well, you'll be coming back anyway, right?❞",
+      "pt": "`Riki@❝Bem, você vai voltar de qualquer forma, não é?❞"
+    },
+    {
+      "i": 1800,
+      "id": "SEEN2817:243",
+      "en": "`Saya@❝That's not true. I've decided that it's the other one.❞",
+      "pt": "`Saya@❝Isso não é verdade. Eu já decidi que é o outro.❞"
+    },
+    {
+      "i": 1808,
+      "id": "SEEN2817:244",
+      "en": "`Riki@❝And you'll end up changing your mind...❞",
+      "pt": "`Riki@❝E você acabará mudando de ideia...❞"
+    },
+    {
+      "i": 1809,
+      "id": "SEEN2817:245",
+      "en": "`Saya@❝No I won't.❞",
+      "pt": "`Saya@❝Não, não vou.❞"
+    },
+    {
+      "i": 1817,
+      "id": "SEEN2817:246",
+      "en": "`Riki@❝Really?❞",
+      "pt": "`Riki@❝É sério?❞"
+    },
+    {
+      "i": 1818,
+      "id": "SEEN2817:247",
+      "en": "`Saya@❝Really.❞",
+      "pt": "`Saya@❝De verdade.❞"
+    },
+    {
+      "i": 1826,
+      "id": "SEEN2817:248",
+      "en": "`Riki@❝Okay, I'll go.❞",
+      "pt": "`Riki@❝Tá bom, eu vou.❞"
+    },
+    {
+      "i": 1827,
+      "id": "SEEN2817:249",
+      "en": "`Saya@❝Yeah, let's go.❞",
+      "pt": "`Saya@❝Sim, vamos lá.❞"
+    },
+    {
+      "i": 1831,
+      "id": "SEEN2817:250",
+      "en": "`Saya@❝It's the other one, after all.❞",
+      "pt": "`Saya@❝É o outro, afinal.❞"
+    },
+    {
+      "i": 1839,
+      "id": "SEEN2817:251",
+      "en": "`Riki@❝.........❞",
+      "pt": "`Riki@❝.........❞"
+    },
+    {
+      "i": 1840,
+      "id": "SEEN2817:252",
+      "en": "`Saya@❝What? You got something to say?❞",
+      "pt": "`Saya@❝O quê? Você tem algo a dizer?❞"
+    },
+    {
+      "i": 1848,
+      "id": "SEEN2817:253",
+      "en": "`Riki@❝No... let's go.❞",
+      "pt": "`Riki@❝Não... vamos.❞"
+    }
+  ]
+}

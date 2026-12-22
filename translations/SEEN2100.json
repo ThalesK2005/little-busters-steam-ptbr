@@ -1,0 +1,311 @@
+{
+  "script": "SEEN2100",
+  "entries": [
+    {
+      "i": 13,
+      "id": "SEEN2100:1",
+      "en": "`Masato@❝Oh, wasn't that a curveball just now!?❞",
+      "pt": "`Masato@❝Ah, não foi essa uma surpresa total agora?!❞"
+    },
+    {
+      "i": 21,
+      "id": "SEEN2100:2",
+      "en": "`Kyousuke@❝No... it was imbued with the spirit of cats...❞",
+      "pt": "`Kyousuke@❝Não... ela estava imbuída com o espírito dos gatos...❞"
+    },
+    {
+      "i": 22,
+      "id": "SEEN2100:3",
+      "en": "`Kyousuke@❝So, it's a Purrve.❞",
+      "pt": "`Kyousuke@❝Então, é um Purrve.❞"
+    },
+    {
+      "i": 30,
+      "id": "SEEN2100:4",
+      "en": "`Kyousuke@❝Is that okay?❞",
+      "pt": "`Kyousuke@❝Tudo bem?❞"
+    },
+    {
+      "i": 31,
+      "id": "SEEN2100:5",
+      "en": "`Riki@❝No need to seek my approval with those glittering eyes every time...❞",
+      "pt": "`Riki@❝Não precisa buscar minha aprovação com aqueles olhos brilhantes toda vez...❞"
+    },
+    {
+      "i": 53,
+      "id": "SEEN2100:6",
+      "en": "`Masato@❝Eh, wasn't that a shoot just now!?❞",
+      "pt": "`Masato@❝Eh, não foi aquela cena de tiroteio agora!?❞"
+    },
+    {
+      "i": 61,
+      "id": "SEEN2100:7",
+      "en": "`Kyousuke@❝Yeah, but...❞",
+      "pt": "`Kyousuke@❝É, mas...❞"
+    },
+    {
+      "i": 69,
+      "id": "SEEN2100:8",
+      "en": "`Masato@❝But I'm wrong again, right; what is it this time? A Newt?❞",
+      "pt": "`Masato@❝Mas eu errei de novo, né? O que é dessa vez? Um Newt?❞"
+    },
+    {
+      "i": 77,
+      "id": "SEEN2100:9",
+      "en": "`Kyousuke@❝It's a Shoot!❞",
+      "pt": "`Kyousuke@❝É um tiro!❞"
+    },
+    {
+      "i": 78,
+      "id": "SEEN2100:10",
+      "en": "`Masato@❝Ehh.❞",
+      "pt": "`Masato@❝Ehh.❞"
+    },
+    {
+      "i": 79,
+      "id": "SEEN2100:11",
+      "en": "`Kyousuke@❝Isn't that right, Riki!?❞",
+      "pt": "`Kyousuke@❝Não é isso, Riki!?❞"
+    },
+    {
+      "i": 80,
+      "id": "SEEN2100:12",
+      "en": "I don't get his criteria...",
+      "pt": "Não entendo os critérios dele..."
+    },
+    {
+      "i": 102,
+      "id": "SEEN2100:13",
+      "en": "`Masato@❝Wasn't that a slider!?❞",
+      "pt": "`Masato@❝Isso não foi um slider?!❞"
+    },
+    {
+      "i": 110,
+      "id": "SEEN2100:14",
+      "en": "`Kyousuke@❝Well noticed. That's right... that was a Sly-nya.❞",
+      "pt": "`Kyousuke@❝Observação feita com precisão. Isso mesmo... aquilo foi um Sly-nya.❞"
+    },
+    {
+      "i": 118,
+      "id": "SEEN2100:15",
+      "en": "`Masato@❝So you did add ❛nya❜ again... Just what are your standards...❞",
+      "pt": "`Masato@❝Então você realmente adicionou ❛nya❜ de novo... Quais são exatamente seus critérios...❞"
+    },
+    {
+      "i": 126,
+      "id": "SEEN2100:16",
+      "en": "`Kyousuke@❝Isn't that right, Riki!❞",
+      "pt": "`Kyousuke@❝Não é isso, Riki!❞"
+    },
+    {
+      "i": 128,
+      "id": "SEEN2100:17",
+      "en": "Why is he asking for my approval every single time...",
+      "pt": "Por que ele está pedindo minha aprovação toda vez..."
+    },
+    {
+      "i": 130,
+      "id": "SEEN2100:18",
+      "en": "I have no idea why he even bothers asking me...",
+      "pt": "Não faço ideia de por que ele se dá ao trabalho de me perguntar..."
+    },
+    {
+      "i": 153,
+      "id": "SEEN2100:19",
+      "en": "`Masato@❝She finally managed to pitch a sinker!❞",
+      "pt": "`Masato@❝Ela finalmente conseguiu mandar um sinker!❞"
+    },
+    {
+      "i": 161,
+      "id": "SEEN2100:20",
+      "en": "`Kyousuke@❝Right... This was, without a shade of doubt, a sinker.❞",
+      "pt": "`Kyousuke@❝Tá... Isso, sem sombra de dúvida, foi um sucesso total.❞"
+    },
+    {
+      "i": 169,
+      "id": "SEEN2100:21",
+      "en": "`Masato@❝So will you leave it as sinker this time...❞",
+      "pt": "`Masato@❝Então, dessa vez você vai deixar isso como \"sinker\"?❞"
+    },
+    {
+      "i": 177,
+      "id": "SEEN2100:22",
+      "en": "`Kyousuke@❝❛Nyanker❜ could do too, but it'd be hard to figure out what pitch it's even supposed to be.❞",
+      "pt": "`Kyousuke@❝❛Nyanker❜ também poderia fazer isso, mas seria difícil descobrir qual tipo de pitch ele deveria ter.❞"
+    },
+    {
+      "i": 185,
+      "id": "SEEN2100:23",
+      "en": "`Kyousuke@❝Right, Riki!❞",
+      "pt": "`Kyousuke@❝Tá certo, Riki!❞"
+    },
+    {
+      "i": 187,
+      "id": "SEEN2100:24",
+      "en": "Why is he asking for my approval every single time...",
+      "pt": "Por que ele está pedindo minha aprovação toda vez..."
+    },
+    {
+      "i": 189,
+      "id": "SEEN2100:25",
+      "en": "I have no idea why he even bothers asking me...",
+      "pt": "Eu não faço ideia de por que ele se dá ao trabalho de pedir minha aprovação..."
+    },
+    {
+      "i": 212,
+      "id": "SEEN2100:26",
+      "en": "`Masato@❝It followed a curved trajectory this time... Isn't that a knuckle...?❞",
+      "pt": "`Masato@❝Dessa vez seguiu uma trajetória curva... Isso não parece um nódulo...?❞"
+    },
+    {
+      "i": 220,
+      "id": "SEEN2100:27",
+      "en": "`Kyousuke@❝Absolutely right... That just now was a Nyackle.❞",
+      "pt": "`Kyousuke@❝Absolutamente certo... Agora há pouco foi um Nyackle.❞"
+    },
+    {
+      "i": 228,
+      "id": "SEEN2100:28",
+      "en": "`Masato@❝How's that ❛absolutely right❜...❞",
+      "pt": "`Masato@❝Como foi isso, ❛absolutamente certo❜...❞"
+    },
+    {
+      "i": 236,
+      "id": "SEEN2100:29",
+      "en": "`Kyousuke@❝So, that's a Nyackle.❞",
+      "pt": "`Kyousuke@❝Então, isso é um Nyackle.❞"
+    },
+    {
+      "i": 244,
+      "id": "SEEN2100:30",
+      "en": "`Kyousuke@❝Right, Riki.❞",
+      "pt": "`Kyousuke@❝Tá certo, Riki.❞"
+    },
+    {
+      "i": 245,
+      "id": "SEEN2100:31",
+      "en": "`Riki@❝Yeah, all right...❞",
+      "pt": "`Riki@❝Sim, tá bom...❞"
+    },
+    {
+      "i": 267,
+      "id": "SEEN2100:32",
+      "en": "`Masato@❝Wha... just now...❞",
+      "pt": "`Masato@❝Quê... só agora...❞"
+    },
+    {
+      "i": 268,
+      "id": "SEEN2100:33",
+      "en": "`Masato@❝Oi, Kyousuke, what does the speedometer say!?❞",
+      "pt": "`Masato@❝Oi, Kyousuke, o que o velocímetro diz!?❞"
+    },
+    {
+      "i": 276,
+      "id": "SEEN2100:34",
+      "en": "`Kyousuke@❝Well, Masato-kun. At long last, our research party was blessed to become witnesses to a miracle.❞",
+      "pt": "`Kyousuke@❝Bem, Masato-kun. Finalmente, nossa equipe de pesquisa teve a sorte de ser testemunhas de um milagre.❞"
+    },
+    {
+      "i": 277,
+      "id": "SEEN2100:35",
+      "en": "Kyousuke's voice wavered.",
+      "pt": "A voz de Kyousuke vacilou."
+    },
+    {
+      "i": 285,
+      "id": "SEEN2100:36",
+      "en": "`Masato@❝Hey... What's with this formal manner of speech...❞",
+      "pt": "`Masato@❝Ei... Por que esse jeito de falar tão formal...❞"
+    },
+    {
+      "i": 292,
+      "id": "SEEN2100:37",
+      "en": "I hurried over to Kyousuke to confirm the readings.",
+      "pt": "Eu me apressei até Kyousuke para confirmar as leituras."
+    },
+    {
+      "i": 293,
+      "id": "SEEN2100:38",
+      "en": "...140kph.",
+      "pt": "...140 km/h."
+    },
+    {
+      "i": 294,
+      "id": "SEEN2100:39",
+      "en": "`Riki@❝Eehhh――!!❞",
+      "pt": "`Riki@❝Eehhh――!!❞"
+    },
+    {
+      "i": 302,
+      "id": "SEEN2100:40",
+      "en": "`Masato@❝Haha... It's a manga... A manga world...❞",
+      "pt": "`Masato@❝Haha... É um mangá... Um mundo de mangá...❞"
+    },
+    {
+      "i": 310,
+      "id": "SEEN2100:41",
+      "en": "`Kyousuke@❝What a terrifying world...❞",
+      "pt": "`Kyousuke@❝Que mundo assustador...❞"
+    },
+    {
+      "i": 318,
+      "id": "SEEN2100:42",
+      "en": "`Masato@❝La la la～ la～...❞",
+      "pt": "`Masato@❝La la la~ la~...❞"
+    },
+    {
+      "i": 327,
+      "id": "SEEN2100:43",
+      "en": "`Kyousuke@❝Kengo, let's dance together.❞",
+      "pt": "`Kyousuke@❝Kengo, vamos dançar juntos.❞"
+    },
+    {
+      "i": 335,
+      "id": "SEEN2100:44",
+      "en": "`Kengo@❝Yeah!❞",
+      "pt": "`Kengo@❝Sim!❞"
+    },
+    {
+      "i": 336,
+      "id": "SEEN2100:45",
+      "en": "`Kengo@❝La la la～ la～...❞",
+      "pt": "`Kengo@❝La la la~ la~...❞"
+    },
+    {
+      "i": 344,
+      "id": "SEEN2100:46",
+      "en": "We couldn't think of anything to do but to simply dance around in merriment.",
+      "pt": "Não conseguíamos pensar em nada para fazer, a não ser simplesmente dançar ao redor em alegria."
+    },
+    {
+      "i": 345,
+      "id": "SEEN2100:47",
+      "en": "The event was so completely detached from reality.",
+      "pt": "O acontecimento estava tão completamente desconectado da realidade."
+    },
+    {
+      "i": 346,
+      "id": "SEEN2100:48",
+      "en": "`Riki@❝We can't keep on dancing forever, let's give it a name and go on.❞",
+      "pt": "`Riki@❝Não podemos continuar dançando para sempre, vamos dar um nome e seguir em frente.❞"
+    },
+    {
+      "i": 354,
+      "id": "SEEN2100:49",
+      "en": "`Kyousuke@❝La la la～... ",
+      "pt": "`Kyousuke@❝La la la～... "
+    },
+    {
+      "i": 362,
+      "id": "SEEN2100:50",
+      "en": "Oh yeah, that's right...❞",
+      "pt": "Ah, sim, é isso mesmo..."
+    },
+    {
+      "i": 370,
+      "id": "SEEN2100:51",
+      "en": "`Kyousuke@❝The name will be ❛True Raging Meow Ball.❜❞",
+      "pt": "`Kyousuke@❝O nome será ❛True Raging Meow Ball.❜❞"
+    }
+  ]
+}

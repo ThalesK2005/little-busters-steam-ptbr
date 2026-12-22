@@ -1,0 +1,2933 @@
+{
+  "script": "SEEN2004",
+  "entries": [
+    {
+      "i": 31,
+      "id": "SEEN2004:1",
+      "en": "`Rin@❝So.❞",
+      "pt": "`Rin@❝Então.❞"
+    },
+    {
+      "i": 32,
+      "id": "SEEN2004:2",
+      "en": "`Riki@❝Yeah?❞",
+      "pt": "`Riki@❝É?❞"
+    },
+    {
+      "i": 33,
+      "id": "SEEN2004:3",
+      "en": "`Rin@❝How are we supposed to strengthen our relationship?❞",
+      "pt": "`Rin@❝Como é que a gente deve fortalecer nosso relacionamento?❞"
+    },
+    {
+      "i": 34,
+      "id": "SEEN2004:4",
+      "en": "`Riki@❝Um...❞",
+      "pt": "`Riki@❝Um...❞"
+    },
+    {
+      "i": 35,
+      "id": "SEEN2004:5",
+      "en": "`Rin@❝Yeah?❞",
+      "pt": "`Rin@❝É?❞"
+    },
+    {
+      "i": 36,
+      "id": "SEEN2004:6",
+      "en": "`Riki@❝Well...❞",
+      "pt": "`Riki@❝Bem...❞"
+    },
+    {
+      "i": 37,
+      "id": "SEEN2004:7",
+      "en": "`Rin@❝Yeah?❞",
+      "pt": "`Rin@❝É?❞"
+    },
+    {
+      "i": 38,
+      "id": "SEEN2004:8",
+      "en": "`Riki@❝...There's too much to list.❞",
+      "pt": "`Riki@❝...Há coisas demais para listar.❞"
+    },
+    {
+      "i": 46,
+      "id": "SEEN2004:9",
+      "en": "`Rin@❝Is there really that much?❞",
+      "pt": "`Rin@❝É realmente tanto assim?❞"
+    },
+    {
+      "i": 47,
+      "id": "SEEN2004:10",
+      "en": "`Riki@❝Of course.❞",
+      "pt": "`Riki@❝Claro.❞"
+    },
+    {
+      "i": 55,
+      "id": "SEEN2004:11",
+      "en": "`Rin@❝Hm... I see.❞",
+      "pt": "`Rin@❝Hm... Entendi.❞"
+    },
+    {
+      "i": 56,
+      "id": "SEEN2004:12",
+      "en": "She murmured to herself.",
+      "pt": "Ela murmurou para si mesma."
+    },
+    {
+      "i": 64,
+      "id": "SEEN2004:13",
+      "en": "`Rin@❝So, what's the first thing we should do?❞",
+      "pt": "`Rin@❝Então, qual é a primeira coisa que devemos fazer?❞"
+    },
+    {
+      "i": 65,
+      "id": "SEEN2004:14",
+      "en": "`Riki@❝Huh... Right now?❞",
+      "pt": "`Riki@❝Hã... Agora mesmo?❞"
+    },
+    {
+      "i": 66,
+      "id": "SEEN2004:15",
+      "en": "`Rin@❝Of course. Right now.❞",
+      "pt": "`Rin@❝Claro. Agora mesmo.❞"
+    },
+    {
+      "i": 67,
+      "id": "SEEN2004:16",
+      "en": "`Riki@❝Well, um...❞",
+      "pt": "`Riki@❝Bem, hm...❞"
+    },
+    {
+      "i": 68,
+      "id": "SEEN2004:17",
+      "en": "I frantically sought for an answer.",
+      "pt": "Eu procurei freneticamente por uma resposta."
+    },
+    {
+      "i": 69,
+      "id": "SEEN2004:18",
+      "en": "Nothing that came to my mind felt like an entirely good idea.",
+      "pt": "Nada do que me veio à mente pareceu uma ideia completamente boa."
+    },
+    {
+      "i": 77,
+      "id": "SEEN2004:19",
+      "en": "`Rin@❝...Mm?❞",
+      "pt": "`Rin@❝...Hm?❞"
+    },
+    {
+      "i": 78,
+      "id": "SEEN2004:20",
+      "en": "Rin looked at me with her head cocked in puzzlement.",
+      "pt": "Rin olhou para mim, com a cabeça inclinada em confusão."
+    },
+    {
+      "i": 79,
+      "id": "SEEN2004:21",
+      "en": "`Riki@❝......What we can do right now...❞",
+      "pt": "`Riki@❝......O que podemos fazer agora...❞"
+    },
+    {
+      "i": 80,
+      "id": "SEEN2004:22",
+      "en": "So just what is it?",
+      "pt": "Então, afinal, o que é isso?"
+    },
+    {
+      "i": 81,
+      "id": "SEEN2004:23",
+      "en": "`Riki@❝Ah, the more I think about it, the more confused I become.❞",
+      "pt": "`Riki@❝Ah, quanto mais penso sobre isso, mais confuso fico.❞"
+    },
+    {
+      "i": 89,
+      "id": "SEEN2004:24",
+      "en": "`Rin@❝Giving up already, huh?❞",
+      "pt": "`Rin@❝Já desistiu, né?❞"
+    },
+    {
+      "i": 90,
+      "id": "SEEN2004:25",
+      "en": "`Riki@❝I'd hate to give up right now.❞",
+      "pt": "`Riki@❝Eu não gostaria de desistir agora.❞"
+    },
+    {
+      "i": 98,
+      "id": "SEEN2004:26",
+      "en": "`Rin@❝I feel the same way.❞",
+      "pt": "`Rin@❝Eu sinto o mesmo.❞"
+    },
+    {
+      "i": 99,
+      "id": "SEEN2004:27",
+      "en": "`Rin@❝Let's wait until you can think of a good idea.❞",
+      "pt": "`Rin@❝Vamos esperar até você conseguir pensar em uma boa ideia.❞"
+    },
+    {
+      "i": 100,
+      "id": "SEEN2004:28",
+      "en": "`Riki@❝O, okay.❞",
+      "pt": "`Riki@❝Ah, ok.❞"
+    },
+    {
+      "i": 101,
+      "id": "SEEN2004:29",
+      "en": "She went back to staring at me.",
+      "pt": "Ela voltou a encarar-me."
+    },
+    {
+      "i": 102,
+      "id": "SEEN2004:30",
+      "en": "`Riki@❝Ri, Rin?❞",
+      "pt": "`Riki@❝Riki, Rin?❞"
+    },
+    {
+      "i": 103,
+      "id": "SEEN2004:31",
+      "en": "`Rin@❝What?❞",
+      "pt": "`Rin@❝O quê?❞"
+    },
+    {
+      "i": 104,
+      "id": "SEEN2004:32",
+      "en": "`Riki@❝Never mind...❞",
+      "pt": "`Riki@❝Não importa...❞"
+    },
+    {
+      "i": 105,
+      "id": "SEEN2004:33",
+      "en": "She was prepared to wait for as long as it took.",
+      "pt": "Ela estava pronta para esperar pelo tempo que fosse necessário."
+    },
+    {
+      "i": 106,
+      "id": "SEEN2004:34",
+      "en": "`Riki@(...In that case, I really have to think of something...)",
+      "pt": "`Riki@(...Nesse caso, eu realmente preciso pensar em algo...)"
+    },
+    {
+      "i": 107,
+      "id": "SEEN2004:35",
+      "en": "I went back to thinking.",
+      "pt": "Voltei a pensar."
+    },
+    {
+      "i": 108,
+      "id": "SEEN2004:36",
+      "en": "I was feeling a bit pathetic.",
+      "pt": "Eu me sentia um pouco patético."
+    },
+    {
+      "i": 120,
+      "id": "SEEN2004:37",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 121,
+      "id": "SEEN2004:38",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 133,
+      "id": "SEEN2004:39",
+      "en": "The beeping of my cellphone's alarm informed me of the time.",
+      "pt": "O bip do alarme do meu celular me informou sobre a hora."
+    },
+    {
+      "i": 134,
+      "id": "SEEN2004:40",
+      "en": "`Riki@❝I'm starting to feel hungry...❞",
+      "pt": "`Riki@❝Estou começando a sentir fome...❞"
+    },
+    {
+      "i": 135,
+      "id": "SEEN2004:41",
+      "en": "`Rin@❝Phaa...❞",
+      "pt": "`Rin@❝Phaa...❞"
+    },
+    {
+      "i": 136,
+      "id": "SEEN2004:42",
+      "en": "`Riki@❝Rin?❞",
+      "pt": "`Riki@❝Rin?❞"
+    },
+    {
+      "i": 137,
+      "id": "SEEN2004:43",
+      "en": "She was fast asleep.",
+      "pt": "Ela estava profundamente adormecida."
+    },
+    {
+      "i": 138,
+      "id": "SEEN2004:44",
+      "en": "`Riki@❝Rin...❞",
+      "pt": "`Riki@❝Rin...❞"
+    },
+    {
+      "i": 139,
+      "id": "SEEN2004:45",
+      "en": "When did she fall asleep? I really must've taken too long thinking...",
+      "pt": "Quando ela adormeceu? Eu devo ter demorado muito a pensar..."
+    },
+    {
+      "i": 140,
+      "id": "SEEN2004:46",
+      "en": "`Riki@❝I'm sorry.❞",
+      "pt": "`Riki@❝Desculpe.❞"
+    },
+    {
+      "i": 141,
+      "id": "SEEN2004:47",
+      "en": "I took a long look at her sleeping face.",
+      "pt": "Eu olhei por um bom tempo para o rosto dela dormindo."
+    },
+    {
+      "i": 142,
+      "id": "SEEN2004:48",
+      "en": "Her hair fluttered ever so slightly.",
+      "pt": "Seu cabelo balançou muito levemente."
+    },
+    {
+      "i": 143,
+      "id": "SEEN2004:49",
+      "en": "I slowly reached out with my finger.",
+      "pt": "Eu estendi lentamente o dedo."
+    },
+    {
+      "i": 144,
+      "id": "SEEN2004:50",
+      "en": "At a few inches' distance...",
+      "pt": "A poucos centímetros de distância..."
+    },
+    {
+      "i": 145,
+      "id": "SEEN2004:51",
+      "en": "`Rin@❝Mm...❞",
+      "pt": "`Rin@❝Hmm...❞"
+    },
+    {
+      "i": 146,
+      "id": "SEEN2004:52",
+      "en": "`Riki@❝!❞",
+      "pt": "`Riki@❝!❞"
+    },
+    {
+      "i": 147,
+      "id": "SEEN2004:53",
+      "en": "I halted my movements.",
+      "pt": "Eu parei meus movimentos."
+    },
+    {
+      "i": 148,
+      "id": "SEEN2004:54",
+      "en": "I have to poke her cheek to wake her up.",
+      "pt": "Eu preciso espetar o rosto dela para acordá-la."
+    },
+    {
+      "i": 149,
+      "id": "SEEN2004:55",
+      "en": "Look, she's gonna catch a cold if I don't.",
+      "pt": "Olha, se eu não fizer isso, ela vai pegar um resfriado."
+    },
+    {
+      "i": 150,
+      "id": "SEEN2004:56",
+      "en": "Why was I looking for an excuse...",
+      "pt": "Por que eu estava procurando uma desculpa..."
+    },
+    {
+      "i": 151,
+      "id": "SEEN2004:57",
+      "en": "But I did have to wake her up.",
+      "pt": "Mas eu realmente tive que acordá-la."
+    },
+    {
+      "i": 152,
+      "id": "SEEN2004:58",
+      "en": "That's why, my fingers... to her cheek... Then suddenly...",
+      "pt": "É por isso, meus dedos... para a bochecha dela... Então de repente..."
+    },
+    {
+      "i": 153,
+      "id": "SEEN2004:59",
+      "en": "She dropped her head.",
+      "pt": "Ela abaixou a cabeça."
+    },
+    {
+      "i": 154,
+      "id": "SEEN2004:60",
+      "en": "`Rin@❝Funyaa!?❞",
+      "pt": "`Rin@❝Funyaa!?❞"
+    },
+    {
+      "i": 155,
+      "id": "SEEN2004:61",
+      "en": "`Riki@❝!❞",
+      "pt": "`Riki@❝!❞"
+    },
+    {
+      "i": 156,
+      "id": "SEEN2004:62",
+      "en": "`Rin@❝Muh.❞",
+      "pt": "`Rin@❝Muh.❞"
+    },
+    {
+      "i": 164,
+      "id": "SEEN2004:63",
+      "en": "`Rin@❝Hm...❞",
+      "pt": "`Rin@❝Hm...❞"
+    },
+    {
+      "i": 165,
+      "id": "SEEN2004:64",
+      "en": "She rubbed her eyes.",
+      "pt": "Ela esfregou os olhos."
+    },
+    {
+      "i": 173,
+      "id": "SEEN2004:65",
+      "en": "`Rin@❝Morning.❞",
+      "pt": "`Rin@❝Bom dia.❞"
+    },
+    {
+      "i": 174,
+      "id": "SEEN2004:66",
+      "en": "`Riki@❝Mo, morning.❞",
+      "pt": "`Riki@❝Mo, bom dia.❞"
+    },
+    {
+      "i": 182,
+      "id": "SEEN2004:67",
+      "en": "`Rin@❝Mm... Mmmh?❞",
+      "pt": "`Rin@❝Hmm... Mmmh?❞"
+    },
+    {
+      "i": 183,
+      "id": "SEEN2004:68",
+      "en": "`Rin@❝*Yawn*.❞",
+      "pt": "`Rin@❝*Bocejo*.❞"
+    },
+    {
+      "i": 184,
+      "id": "SEEN2004:69",
+      "en": "`Rin@❝Mm?❞",
+      "pt": "`Rin@❝Hm?❞"
+    },
+    {
+      "i": 185,
+      "id": "SEEN2004:70",
+      "en": "She rested her chin on her hands again.",
+      "pt": "Ela voltou a apoiar o queixo nas mãos."
+    },
+    {
+      "i": 193,
+      "id": "SEEN2004:71",
+      "en": "`Rin@❝Thought of anything yet?❞",
+      "pt": "`Rin@❝Já pensou em alguma coisa?❞"
+    },
+    {
+      "i": 194,
+      "id": "SEEN2004:72",
+      "en": "`Riki@❝Yeah...❞",
+      "pt": "`Riki@❝Sim...❞"
+    },
+    {
+      "i": 195,
+      "id": "SEEN2004:73",
+      "en": "`Rin@❝I'm all ears.❞",
+      "pt": "`Rin@❝Estou à disposição.❞"
+    },
+    {
+      "i": 196,
+      "id": "SEEN2004:74",
+      "en": "`Riki@❝I'm hungry, let's go get something to eat.❞",
+      "pt": "`Riki@❝Estou com fome, vamos comer alguma coisa.❞"
+    },
+    {
+      "i": 204,
+      "id": "SEEN2004:75",
+      "en": "`Rin@❝Yep.❞",
+      "pt": "`Rin@❝Sim.❞"
+    },
+    {
+      "i": 205,
+      "id": "SEEN2004:76",
+      "en": "She nodded her head in assent.",
+      "pt": "Ela acenou com a cabeça em sinal de concordância."
+    },
+    {
+      "i": 230,
+      "id": "SEEN2004:77",
+      "en": "`Riki@❝The cafeteria seems to still be open at this hour.❞",
+      "pt": "`Riki@❝Parece que a cantina ainda está aberta nesse horário.❞"
+    },
+    {
+      "i": 231,
+      "id": "SEEN2004:78",
+      "en": "We sat down at a table for two.",
+      "pt": "Nós nos sentamos em uma mesa para dois."
+    },
+    {
+      "i": 239,
+      "id": "SEEN2004:79",
+      "en": "`Rin@❝What a surprise.❞",
+      "pt": "`Rin@❝Que surpresa.❞"
+    },
+    {
+      "i": 240,
+      "id": "SEEN2004:80",
+      "en": "Although it was open, there were only snacks left.",
+      "pt": "Embora estivesse aberta, só restavam lanches."
+    },
+    {
+      "i": 241,
+      "id": "SEEN2004:81",
+      "en": "Snacks and what looked like food supplements.",
+      "pt": "Lanchinhos e algo que parecia suplemento alimentar."
+    },
+    {
+      "i": 248,
+      "id": "SEEN2004:82",
+      "en": "`Staff Lady@❝Here you go, a sandwich.❞",
+      "pt": "`Staff Lady@❝Aqui está, um sanduíche.❞"
+    },
+    {
+      "i": 249,
+      "id": "SEEN2004:83",
+      "en": "`Riki@❝Th, thank you.❞",
+      "pt": "`Riki@❝Tá, obrigado.❞"
+    },
+    {
+      "i": 250,
+      "id": "SEEN2004:84",
+      "en": "`Riki@❝I'm sorry, you already cleaned up the place.❞",
+      "pt": "`Riki@❝Desculpe, você já limpou o lugar.❞"
+    },
+    {
+      "i": 251,
+      "id": "SEEN2004:85",
+      "en": "`Staff Lady@❝Don't mention it. It can't be helped that you were feeling hungry.❞",
+      "pt": "`Staff Lady@❝De nada. Não dá para evitar que você estivesse com fome.❞"
+    },
+    {
+      "i": 252,
+      "id": "SEEN2004:86",
+      "en": "`Staff Lady@❝Well, I had to use the scraps to make them anyway.❞",
+      "pt": "`Staff Lady@❝Bem, de qualquer forma eu tive que usar os restos para fazer eles.❞"
+    },
+    {
+      "i": 253,
+      "id": "SEEN2004:87",
+      "en": "`Staff Lady@❝Leave the dishes on the tray after you wash them.❞",
+      "pt": "`Staff Lady@❝Deixe os pratos na bandeja depois de lavá-los.❞"
+    },
+    {
+      "i": 254,
+      "id": "SEEN2004:88",
+      "en": "She told us and disappeared into the kitchen.",
+      "pt": "Ela nos falou e desapareceu na cozinha."
+    },
+    {
+      "i": 262,
+      "id": "SEEN2004:89",
+      "en": "`Rin@❝Scraps... what was she talking about?❞",
+      "pt": "`Rin@❝Restos... do que ela estava falando?❞"
+    },
+    {
+      "i": 263,
+      "id": "SEEN2004:90",
+      "en": "`Riki@❝Who knows.❞",
+      "pt": "`Riki@❝Quem sabe.❞"
+    },
+    {
+      "i": 270,
+      "id": "SEEN2004:91",
+      "en": "The bread was slightly toasted on the outside and had a pleasant brown tint.",
+      "pt": "O pão estava levemente torrado por fora e tinha uma agradável tonalidade marrom."
+    },
+    {
+      "i": 271,
+      "id": "SEEN2004:92",
+      "en": "`Riki@❝There's... sunny side up eggs and ham cutlet inside... Or scraps of them.❞",
+      "pt": "`Riki@❝Tem... ovos escalfados e um filé de presunto por dentro... Ou pedaços deles.❞"
+    },
+    {
+      "i": 279,
+      "id": "SEEN2004:93",
+      "en": "`Rin@❝Guh... Spinach and mayonnaise.❞",
+      "pt": "`Rin@❝Hm... Espinafre e maionese.❞"
+    },
+    {
+      "i": 280,
+      "id": "SEEN2004:94",
+      "en": "`Riki@❝A half of a teriyaki hamburger and a half of a meat dumpling...❞",
+      "pt": "`Riki@❝Meio hambúrguer teriyaki e meio bolinho de carne...❞"
+    },
+    {
+      "i": 281,
+      "id": "SEEN2004:95",
+      "en": "`Rin@❝A steak... it seems.❞",
+      "pt": "`Rin@❝Um bife... Parece.❞"
+    },
+    {
+      "i": 282,
+      "id": "SEEN2004:96",
+      "en": "There were all kinds of mysterious things inside.",
+      "pt": "Havia todo tipo de coisas misteriosas por dentro."
+    },
+    {
+      "i": 283,
+      "id": "SEEN2004:97",
+      "en": "`Riki@❝Just what it said on the menu, ❛Surprise Sandwiches.❜❞",
+      "pt": "`Riki@❝É exatamente como está escrito no cardápio, ❛Sanduíches Surpresa.❜❞"
+    },
+    {
+      "i": 284,
+      "id": "SEEN2004:98",
+      "en": "`Rin@❝They're probably different every day.❞",
+      "pt": "`Rin@❝Provavelmente são diferentes a cada dia.❞"
+    },
+    {
+      "i": 285,
+      "id": "SEEN2004:99",
+      "en": "`Riki@❝Want to try it again tomorrow?❞",
+      "pt": "`Riki@❝Quer tentar de novo amanhã?❞"
+    },
+    {
+      "i": 293,
+      "id": "SEEN2004:100",
+      "en": "`Rin@❝If I feel hungry at this time.❞",
+      "pt": "`Rin@❝Se eu sentir fome nesse momento.❞"
+    },
+    {
+      "i": 294,
+      "id": "SEEN2004:101",
+      "en": "`Riki@❝Okay.❞",
+      "pt": "`Riki@❝Tá bom.❞"
+    },
+    {
+      "i": 301,
+      "id": "SEEN2004:102",
+      "en": "Because it wasn't that crowded, I could catch snippets of conversations from the tables.",
+      "pt": "Como não estava tão lotado, consegui captar trechos de conversas das mesas."
+    },
+    {
+      "i": 302,
+      "id": "SEEN2004:103",
+      "en": "We ended up focusing our attention on what the other people were talking about.",
+      "pt": "Acabamos nos concentrando no que as outras pessoas estavam falando."
+    },
+    {
+      "i": 303,
+      "id": "SEEN2004:104",
+      "en": "`Riki@❝The group over there has been pretty loud since a while ago.❞",
+      "pt": "`Riki@❝O grupo ali tem sido bem barulhento desde há algum tempo.❞"
+    },
+    {
+      "i": 311,
+      "id": "SEEN2004:105",
+      "en": "`Rin@❝They sound really excited.❞",
+      "pt": "`Rin@❝Eles parecem muito animados.❞"
+    },
+    {
+      "i": 312,
+      "id": "SEEN2004:106",
+      "en": "I could hear things like ❛Then you pitch!❜ or ❛Catch the ball!❜",
+      "pt": "Eu conseguia ouvir coisas como ❛Então você chuta!❜ ou ❛Pegue a bola!❜"
+    },
+    {
+      "i": 313,
+      "id": "SEEN2004:107",
+      "en": "`Riki@❝Some club related stuff I guess?❞",
+      "pt": "`Riki@❝Acho que é alguma coisa relacionada a um clube?❞"
+    },
+    {
+      "i": 314,
+      "id": "SEEN2004:108",
+      "en": "`Rin@❝Seems like it.❞",
+      "pt": "`Rin@❝Parece que sim.❞"
+    },
+    {
+      "i": 315,
+      "id": "SEEN2004:109",
+      "en": "`Riki@❝Listen, Rin.❞",
+      "pt": "`Riki@❝Ouça, Rin.❞"
+    },
+    {
+      "i": 323,
+      "id": "SEEN2004:110",
+      "en": "`Rin@❝Wha?❞",
+      "pt": "`Rin@❝O quê?❞"
+    },
+    {
+      "i": 324,
+      "id": "SEEN2004:111",
+      "en": "I made a suggestion to Rin, who was occupied with eating her sandwich.",
+      "pt": "Eu fiz uma sugestão para Rin, que estava ocupada comendo seu sanduíche."
+    },
+    {
+      "i": 325,
+      "id": "SEEN2004:112",
+      "en": "`Riki@❝Wanna try to guess what's going on over there?❞",
+      "pt": "`Riki@❝Quer tentar adivinhar o que tá acontecendo ali?❞"
+    },
+    {
+      "i": 333,
+      "id": "SEEN2004:113",
+      "en": "`Rin@❝...Ngu, where did that come from?❞",
+      "pt": "`Rin@❝...Ngu, de onde veio isso?❞"
+    },
+    {
+      "i": 334,
+      "id": "SEEN2004:114",
+      "en": "`Riki@❝Let's make a guess and then take a quick peek over there.❞",
+      "pt": "`Riki@❝Vamos adivinhar e depois dar uma rápida olhada ali.❞"
+    },
+    {
+      "i": 342,
+      "id": "SEEN2004:115",
+      "en": "`Rin@❝Alright then...❞",
+      "pt": "`Rin@❝Tá bom então...❞"
+    },
+    {
+      "i": 343,
+      "id": "SEEN2004:116",
+      "en": "`Riki@❝You, you don't sound very excited...❞",
+      "pt": "`Riki@❝Você, você não parece muito animado...❞"
+    },
+    {
+      "i": 351,
+      "id": "SEEN2004:117",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 352,
+      "id": "SEEN2004:118",
+      "en": "`Riki@❝Rin?❞",
+      "pt": "`Riki@❝Rin?❞"
+    },
+    {
+      "i": 360,
+      "id": "SEEN2004:119",
+      "en": "`Rin@❝What do you think, Riki? About those excited voices over there.❞",
+      "pt": "`Rin@❝O que você acha, Riki? Sobre aquelas vozes animadas ali.❞"
+    },
+    {
+      "i": 361,
+      "id": "SEEN2004:120",
+      "en": "`Riki@❝Mm, the freshman girls are talking to their seniors from the club. Most likely because they're having a match between rookies soon.❞",
+      "pt": "`Riki@❝Hmm, as meninas do primeiro ano estão conversando com os veteranos do clube. Provavelmente porque em breve haverá uma partida entre novatos.❞"
+    },
+    {
+      "i": 362,
+      "id": "SEEN2004:121",
+      "en": "`Riki@❝What about you, Rin?❞",
+      "pt": "`Riki@❝E você, Rin?❞"
+    },
+    {
+      "i": 363,
+      "id": "SEEN2004:122",
+      "en": "`Rin@❝The opposite.❞",
+      "pt": "`Rin@❝O contrário.❞"
+    },
+    {
+      "i": 364,
+      "id": "SEEN2004:123",
+      "en": "`Riki@❝The opposite?❞",
+      "pt": "`Riki@❝O oposto?❞"
+    },
+    {
+      "i": 372,
+      "id": "SEEN2004:124",
+      "en": "`Rin@❝The ones who're talking are the sophomores. Must be lecturing the first years. Most likely because they're having a match between rookies soon.❞",
+      "pt": "`Rin@❝As que estão falando são os calouros. Devem estar dando palestras para os alunos do primeiro ano. Provavelmente porque em breve haverá um confronto entre novatos.❞"
+    },
+    {
+      "i": 373,
+      "id": "SEEN2004:125",
+      "en": "We had polar opinions on the matter.",
+      "pt": "Nós tínhamos opiniões completamente opostas sobre o assunto."
+    },
+    {
+      "i": 374,
+      "id": "SEEN2004:126",
+      "en": "`Rin@❝Alright, let's take a peek. One-two.❞",
+      "pt": "`Rin@❝Tá bom, vamos dar uma espiada. Um-dois.❞"
+    },
+    {
+      "i": 381,
+      "id": "SEEN2004:127",
+      "en": "`Rin@❝Peek-a-boo.❞",
+      "pt": "`Rin@❝Peek-a-boo.❞"
+    },
+    {
+      "i": 382,
+      "id": "SEEN2004:128",
+      "en": "`Riki@❝No need to say ❛peek-a-boo❜ when you do that, Rin.❞",
+      "pt": "`Riki@❝Não precisa dizer ❛peek-a-boo❜ quando você faz isso, Rin.❞"
+    },
+    {
+      "i": 383,
+      "id": "SEEN2004:129",
+      "en": "I took a look as well.",
+      "pt": "Eu também dei uma olhada."
+    },
+    {
+      "i": 384,
+      "id": "SEEN2004:130",
+      "en": "`Riki@❝Ah.❞",
+      "pt": "`Riki@❝Ah.❞"
+    },
+    {
+      "i": 385,
+      "id": "SEEN2004:131",
+      "en": "It was a short girl who was talking, gesturing fervently with her hands.",
+      "pt": "Era uma garota baixinha que estava falando, gesticulando vigorosamente com as mãos."
+    },
+    {
+      "i": 386,
+      "id": "SEEN2004:132",
+      "en": "`Riki@❝So I was right after all?❞",
+      "pt": "`Riki@❝Então, afinal eu estava certo?❞"
+    },
+    {
+      "i": 387,
+      "id": "SEEN2004:133",
+      "en": "`Rin@❝Hm...❞",
+      "pt": "`Rin@❝Hm...❞"
+    },
+    {
+      "i": 388,
+      "id": "SEEN2004:134",
+      "en": "Meanwhile two other people got up from their seats and seemed to be discussing something.",
+      "pt": "Enquanto isso, duas outras pessoas se levantaram de seus assentos e pareciam estar discutindo algo."
+    },
+    {
+      "i": 389,
+      "id": "SEEN2004:135",
+      "en": "They seemed to be telling the male students to take care of the dishes.",
+      "pt": "Parecia que eles estavam dizendo aos estudantes do sexo masculino para cuidarem da louça."
+    },
+    {
+      "i": 390,
+      "id": "SEEN2004:136",
+      "en": "`Riki@❝So that means...❞",
+      "pt": "`Riki@❝Então isso significa...❞"
+    },
+    {
+      "i": 391,
+      "id": "SEEN2004:137",
+      "en": "❛Please take a seat, senpai,❜ I heard someone say.",
+      "pt": "❛Por favor, sente-se, senpai,❜ ouvi alguém dizer."
+    },
+    {
+      "i": 392,
+      "id": "SEEN2004:138",
+      "en": "`Riki@❝Oh, you were right, Rin.❞",
+      "pt": "`Riki@❝Ah, você tinha razão, Rin.❞"
+    },
+    {
+      "i": 393,
+      "id": "SEEN2004:139",
+      "en": "`Riki@❝But how did you figure it out?❞",
+      "pt": "`Riki@❝Mas como você descobriu isso?❞"
+    },
+    {
+      "i": 401,
+      "id": "SEEN2004:140",
+      "en": "`Rin@❝I just took a wild guess.❞",
+      "pt": "`Rin@❝Eu só fiz uma suposição meio especulativa.❞"
+    },
+    {
+      "i": 402,
+      "id": "SEEN2004:141",
+      "en": "`Riki@❝Re, really...❞",
+      "pt": "`Riki@❝Re, sério mesmo...❞"
+    },
+    {
+      "i": 410,
+      "id": "SEEN2004:142",
+      "en": "`Rin@❝Or not, I think I heard that she wasn't using honorifics.❞",
+      "pt": "`Rin@❝Ou não, acho que ouvi dizer que ela não estava usando formas de tratamento.❞"
+    },
+    {
+      "i": 411,
+      "id": "SEEN2004:143",
+      "en": "`Riki@❝Huh, did you...❞",
+      "pt": "`Riki@❝Hã, você...❞"
+    },
+    {
+      "i": 412,
+      "id": "SEEN2004:144",
+      "en": "`Rin@❝You would normally use honorifics when talking to your senpai.❞",
+      "pt": "`Rin@❝Normalmente você usa formas de tratamento ao falar com seu senpai.❞"
+    },
+    {
+      "i": 413,
+      "id": "SEEN2004:145",
+      "en": "`Riki@❝Makes sense. Ugh, I lost this round.❞",
+      "pt": "`Riki@❝Tem sentido. Argh, perdi essa rodada.❞"
+    },
+    {
+      "i": 421,
+      "id": "SEEN2004:146",
+      "en": "`Rin@❝So that's why I'm taking your egg sandwich.❞",
+      "pt": "`Rin@❝Então é por isso que vou pegar o seu sanduíche de ovo.❞"
+    },
+    {
+      "i": 422,
+      "id": "SEEN2004:147",
+      "en": "`Riki@❝Hey!❞",
+      "pt": "`Riki@❝Ei!❞"
+    },
+    {
+      "i": 423,
+      "id": "SEEN2004:148",
+      "en": "It was so good that I had saved it for last!",
+      "pt": "Foi tão bom que eu guardei isso para o final!"
+    },
+    {
+      "i": 424,
+      "id": "SEEN2004:149",
+      "en": "`Riki@❝Did you realize that, Rin...❞",
+      "pt": "`Riki@❝Você percebeu isso, Rin...❞"
+    },
+    {
+      "i": 432,
+      "id": "SEEN2004:150",
+      "en": "`Rin@❝You're the type to leave what you like best for last.❞",
+      "pt": "`Rin@❝Você é o tipo de pessoa que deixa o que mais gosta para o final.❞"
+    },
+    {
+      "i": 433,
+      "id": "SEEN2004:151",
+      "en": "She spoke in the same way as when talking to her cats.",
+      "pt": "Ela falava da mesma forma que quando conversava com seus gatos."
+    },
+    {
+      "i": 434,
+      "id": "SEEN2004:152",
+      "en": "`Rin@❝That's what you get for not eating something when you have the chance.❞",
+      "pt": "`Rin@❝É isso que acontece por não comer algo quando tem a oportunidade.❞"
+    },
+    {
+      "i": 442,
+      "id": "SEEN2004:153",
+      "en": "`Rin@❝Nyafufu.❞",
+      "pt": "`Rin@❝Nyafufu.❞"
+    },
+    {
+      "i": 443,
+      "id": "SEEN2004:154",
+      "en": "She flashed a mischievous grin as she sunk her teeth in the sandwich.",
+      "pt": "Ela lançou um sorriso travesso enquanto enterrava os dentes no sanduíche."
+    },
+    {
+      "i": 444,
+      "id": "SEEN2004:155",
+      "en": "`Riki@❝Re, revenge.❞",
+      "pt": "`Riki@❝Re, vingança.❞"
+    },
+    {
+      "i": 452,
+      "id": "SEEN2004:156",
+      "en": "`Rin@❝Wha.❞",
+      "pt": "`Rin@❝O quê?❞"
+    },
+    {
+      "i": 453,
+      "id": "SEEN2004:157",
+      "en": "What should we do this time...",
+      "pt": "O que devemos fazer desta vez..."
+    },
+    {
+      "i": 460,
+      "id": "SEEN2004:158",
+      "en": "`Riki@❝There seems to be a group of girls all the way over there.❞",
+      "pt": "`Riki@❝Parece que há um grupo de garotas bem ali ao fundo.❞"
+    },
+    {
+      "i": 461,
+      "id": "SEEN2004:159",
+      "en": "`Riki@❝Let's try to guess what they're up to, this time.❞",
+      "pt": "`Riki@❝Vamos tentar adivinhar o que eles estão planejando, desta vez.❞"
+    },
+    {
+      "i": 469,
+      "id": "SEEN2004:160",
+      "en": "`Rin@❝What do you think, Riki?❞",
+      "pt": "`Rin@❝O que você acha, Riki?❞"
+    },
+    {
+      "i": 470,
+      "id": "SEEN2004:161",
+      "en": "`Riki@❝Hm...❞",
+      "pt": "`Riki@❝Hm...❞"
+    },
+    {
+      "i": 471,
+      "id": "SEEN2004:162",
+      "en": "I focused my hearing intently.",
+      "pt": "Eu concentrei minha audição atentamente."
+    },
+    {
+      "i": 472,
+      "id": "SEEN2004:163",
+      "en": "It was as if I was telling myself ❛I won't lose this time no matter what it takes!❜...",
+      "pt": "Era como se eu estivesse me dizendo: ❛Eu não vou perder desta vez, não importa o que seja preciso!❜..."
+    },
+    {
+      "i": 473,
+      "id": "SEEN2004:164",
+      "en": "`Riki@❝Sounds like they're discussing something.❞",
+      "pt": "`Riki@❝Parece que eles estão discutindo alguma coisa.❞"
+    },
+    {
+      "i": 481,
+      "id": "SEEN2004:165",
+      "en": "`Rin@❝That's right.❞",
+      "pt": "`Rin@❝Isso mesmo.❞"
+    },
+    {
+      "i": 482,
+      "id": "SEEN2004:166",
+      "en": "`Riki@❝The problem is what exactly it is they're discussing...❞",
+      "pt": "`Riki@❝O problema é exatamente sobre o que eles estão discutindo...❞"
+    },
+    {
+      "i": 483,
+      "id": "SEEN2004:167",
+      "en": "`Riki@❝It's a group... So it's probably some kind of a team?❞",
+      "pt": "`Riki@❝É um grupo... Então provavelmente é algum tipo de equipe?❞"
+    },
+    {
+      "i": 484,
+      "id": "SEEN2004:168",
+      "en": "I guess it has to be a club?",
+      "pt": "Acho que tem que ser um clube, né?"
+    },
+    {
+      "i": 485,
+      "id": "SEEN2004:169",
+      "en": "`Riki@❝I'm betting they lost a match recently and are now analyzing their mistakes...❞",
+      "pt": "`Riki@❝Acho que eles perderam um jogo recentemente e agora estão analisando seus erros...❞"
+    },
+    {
+      "i": 486,
+      "id": "SEEN2004:170",
+      "en": "`Rin@❝That's what I think as well.❞",
+      "pt": "`Rin@❝Eu também acho que é isso.❞"
+    },
+    {
+      "i": 487,
+      "id": "SEEN2004:171",
+      "en": "`Riki@❝Looks like we agree on that.❞",
+      "pt": "`Riki@❝Parece que concordamos nisso.❞"
+    },
+    {
+      "i": 488,
+      "id": "SEEN2004:172",
+      "en": "But there's no challenge like this.",
+      "pt": "Mas não existe nenhuma desafio como esse."
+    },
+    {
+      "i": 489,
+      "id": "SEEN2004:173",
+      "en": "`Riki@❝It's a volleyball club.❞",
+      "pt": "`Riki@❝É um clube de vôlei.❞"
+    },
+    {
+      "i": 490,
+      "id": "SEEN2004:174",
+      "en": "`Rin@❝A softball club.❞",
+      "pt": "`Rin@❝Um clube de softball.❞"
+    },
+    {
+      "i": 491,
+      "id": "SEEN2004:175",
+      "en": "Our opinions diverged yet again...",
+      "pt": "Nossas opiniões divergiram mais uma vez..."
+    },
+    {
+      "i": 492,
+      "id": "SEEN2004:176",
+      "en": "`Riki@❝Why do you think it's a softball club?❞",
+      "pt": "`Riki@❝Por que você acha que é um clube de softbol?❞"
+    },
+    {
+      "i": 500,
+      "id": "SEEN2004:177",
+      "en": "`Rin@❝They have softball club-like voices.❞",
+      "pt": "`Rin@❝Eles têm vozes semelhantes às de um clube de softball.❞"
+    },
+    {
+      "i": 501,
+      "id": "SEEN2004:178",
+      "en": "`Riki@❝Huh, you think so...❞",
+      "pt": "`Riki@❝Hã, você acha mesmo...❞"
+    },
+    {
+      "i": 502,
+      "id": "SEEN2004:179",
+      "en": "Actually, what kind of voice is that?",
+      "pt": "Na verdade, que tipo de voz é essa?"
+    },
+    {
+      "i": 510,
+      "id": "SEEN2004:180",
+      "en": "`Rin@❝Alright, let's take a peek. One-two.❞",
+      "pt": "`Rin@❝Tá bom, vamos dar uma espiada. Um-dois.❞"
+    },
+    {
+      "i": 517,
+      "id": "SEEN2004:181",
+      "en": "`Rin@❝Peek-a-boo.❞",
+      "pt": "`Rin@❝Peek-a-boo.❞"
+    },
+    {
+      "i": 518,
+      "id": "SEEN2004:182",
+      "en": "`Riki@❝You really don't need to say ❛peek-a-boo❜ when you do that, Rin.❞",
+      "pt": "`Riki@❝Rin, você realmente não precisa dizer ❛peek-a-boo❜ quando faz isso, Riki.❞"
+    },
+    {
+      "i": 519,
+      "id": "SEEN2004:183",
+      "en": "I took a look as well.",
+      "pt": "Eu também dei uma olhada."
+    },
+    {
+      "i": 520,
+      "id": "SEEN2004:184",
+      "en": "`Riki@❝I can't tell, they're all wearing jerseys...❞",
+      "pt": "`Riki@❝Não consigo dizer, todos estão usando camisas de times...❞"
+    },
+    {
+      "i": 521,
+      "id": "SEEN2004:185",
+      "en": "`Rin@❝Pay attention to how they roll up their pants.❞",
+      "pt": "`Rin@❝Fique atento a como eles enrolam as calças.❞"
+    },
+    {
+      "i": 522,
+      "id": "SEEN2004:186",
+      "en": "`Riki@❝Eh? ...Oh, you're right. Why do they only have the right side rolled up?❞",
+      "pt": "`Riki@❝Hã? ...Ah, você tem razão. Por que só o lado direito deles está enrolado?❞"
+    },
+    {
+      "i": 523,
+      "id": "SEEN2004:187",
+      "en": "`Rin@❝I heard it can get entangled when they run.❞",
+      "pt": "`Rin@❝Ouvi dizer que elas podem ficar presas quando correm.❞"
+    },
+    {
+      "i": 524,
+      "id": "SEEN2004:188",
+      "en": "`Riki@❝Oh, you're right. The jersey looks pretty loose on some of the girls.❞",
+      "pt": "`Riki@❝Ah, você está certo. O uniforme parece bem solto em algumas garotas.❞"
+    },
+    {
+      "i": 525,
+      "id": "SEEN2004:189",
+      "en": "She might have actually learned a thing or two.",
+      "pt": "Ela pode ter realmente aprendido umas duas coisas."
+    },
+    {
+      "i": 533,
+      "id": "SEEN2004:190",
+      "en": "`Rin@❝...is what Sasami Sasasegawa told me.❞",
+      "pt": "`Rin@❝...é o que Sasami Sasasegawa me disse.❞"
+    },
+    {
+      "i": 534,
+      "id": "SEEN2004:191",
+      "en": "`Riki@❝Huh!?❞",
+      "pt": "`Riki@❝Hã?!❞"
+    },
+    {
+      "i": 542,
+      "id": "SEEN2004:192",
+      "en": "`Rin@❝They wear the same clothes in the dorm.❞",
+      "pt": "`Rin@❝Eles usam as mesmas roupas no dormitório.❞"
+    },
+    {
+      "i": 543,
+      "id": "SEEN2004:193",
+      "en": "She was one step ahead of me information-wise.",
+      "pt": "Ela estava um passo à frente de mim em termos de informações."
+    },
+    {
+      "i": 544,
+      "id": "SEEN2004:194",
+      "en": "`Riki@❝Ugh... Another loss for me...❞",
+      "pt": "`Riki@❝Argh... Mais uma derrota para mim...❞"
+    },
+    {
+      "i": 545,
+      "id": "SEEN2004:195",
+      "en": "`Rin@❝So, I'm taking your...❞",
+      "pt": "`Rin@❝Então, estou pegando o seu...❞"
+    },
+    {
+      "i": 553,
+      "id": "SEEN2004:196",
+      "en": "`Rin@❝Taking your...❞",
+      "pt": "`Rin@❝Pegando o seu...❞"
+    },
+    {
+      "i": 554,
+      "id": "SEEN2004:197",
+      "en": "`Riki@❝Feel free to pick either of them, Rin.❞",
+      "pt": "`Riki@❝Faz o que quiser, Rin.❞"
+    },
+    {
+      "i": 562,
+      "id": "SEEN2004:198",
+      "en": "`Rin@❝I want neither.❞",
+      "pt": "`Rin@❝Eu não quero nenhum dos dois.❞"
+    },
+    {
+      "i": 563,
+      "id": "SEEN2004:199",
+      "en": "`Riki@❝It's your right as the winner, so you have to pick one.❞",
+      "pt": "`Riki@❝É seu direito como vencedor, então você precisa escolher um.❞"
+    },
+    {
+      "i": 571,
+      "id": "SEEN2004:200",
+      "en": "`Rin@❝Ugh... It sucks to be the winner...❞",
+      "pt": "`Rin@❝Ugh... É horrível ser o vencedor...❞"
+    },
+    {
+      "i": 572,
+      "id": "SEEN2004:201",
+      "en": "A pickle (and nothing else) sandwich on one side.",
+      "pt": "Um sanduíche de pepino (e nada mais) em um lado."
+    },
+    {
+      "i": 573,
+      "id": "SEEN2004:202",
+      "en": "A radish (and nothing else) sandwich on the other.",
+      "pt": "Um sanduíche de rabanete (e nada mais) no outro lado."
+    },
+    {
+      "i": 581,
+      "id": "SEEN2004:203",
+      "en": "`Rin@❝Okay, I'm taking the one with pickles.❞",
+      "pt": "`Rin@❝Tá bom, eu vou pegar o sanduíço com picles.❞"
+    },
+    {
+      "i": 582,
+      "id": "SEEN2004:204",
+      "en": "`Riki@❝I, I knew you'd take that one...❞",
+      "pt": "`Riki@❝Eu, eu sabia que você ia pegar aquele...❞"
+    },
+    {
+      "i": 590,
+      "id": "SEEN2004:205",
+      "en": "`Rin@❝It's still better than radish.❞",
+      "pt": "`Rin@❝Ainda é melhor que rabanete.❞"
+    },
+    {
+      "i": 591,
+      "id": "SEEN2004:206",
+      "en": "`Riki@❝Ugh...❞",
+      "pt": "`Riki@❝Ugh...❞"
+    },
+    {
+      "i": 592,
+      "id": "SEEN2004:207",
+      "en": "*Chomp*chomp*.",
+      "pt": "*Mordisco*mordisco*."
+    },
+    {
+      "i": 599,
+      "id": "SEEN2004:208",
+      "en": "In this fashion, we spent the rest of the day together.",
+      "pt": "Dessa forma, passamos o resto do dia juntos."
+    },
+    {
+      "i": 623,
+      "id": "SEEN2004:209",
+      "en": "`Riki@❝Good night, Rin.❞",
+      "pt": "`Riki@❝Boa noite, Rin.❞"
+    },
+    {
+      "i": 631,
+      "id": "SEEN2004:210",
+      "en": "`Rin@❝Good night.❞",
+      "pt": "`Rin@❝Boa noite.❞"
+    },
+    {
+      "i": 639,
+      "id": "SEEN2004:211",
+      "en": "*Ching*.",
+      "pt": "*Ching*."
+    },
+    {
+      "i": 640,
+      "id": "SEEN2004:212",
+      "en": "The sound of her bell echoed in the darkness and she disappeared into the dorm.",
+      "pt": "O som do sino dela ecoou na escuridão e ela desapareceu dentro do dormitório."
+    },
+    {
+      "i": 665,
+      "id": "SEEN2004:213",
+      "en": "The classes were over for the day.",
+      "pt": "As classes terminaram por hoje."
+    },
+    {
+      "i": 666,
+      "id": "SEEN2004:214",
+      "en": "What should I do today...?",
+      "pt": "O que eu devo fazer hoje...?"
+    },
+    {
+      "i": 690,
+      "id": "SEEN2004:215",
+      "en": "I left the classroom and was headed in the opposite direction than usual.",
+      "pt": "Eu saí da sala de aula e estava indo na direção oposta ao normal."
+    },
+    {
+      "i": 691,
+      "id": "SEEN2004:216",
+      "en": "`Riki@❝Rin!❞",
+      "pt": "`Riki@❝Rin!❞"
+    },
+    {
+      "i": 699,
+      "id": "SEEN2004:217",
+      "en": "`Rin@❝......❞",
+      "pt": "`Rin@❝......❞"
+    },
+    {
+      "i": 701,
+      "id": "SEEN2004:218",
+      "en": "*Ching*.",
+      "pt": "*Ching*."
+    },
+    {
+      "i": 702,
+      "id": "SEEN2004:219",
+      "en": "She emerged from the shadow of the staircase.",
+      "pt": "Ela emergiu da sombra da escada."
+    },
+    {
+      "i": 703,
+      "id": "SEEN2004:220",
+      "en": "It'd make a lot more sense if we just went out together, what with us being classmates...",
+      "pt": "Seria muito mais sensato se simplesmente saíssemos juntos, considerando que somos colegas de classe..."
+    },
+    {
+      "i": 704,
+      "id": "SEEN2004:221",
+      "en": "`Rin@❝It's too embarrassing.❞",
+      "pt": "`Rin@❝Isso é muito constrangedor.❞"
+    },
+    {
+      "i": 705,
+      "id": "SEEN2004:222",
+      "en": "`Riki@❝Well, you have a point.❞",
+      "pt": "`Riki@❝Bem, você tem razão.❞"
+    },
+    {
+      "i": 706,
+      "id": "SEEN2004:223",
+      "en": "That hadn't seemed like a problem so far, but it'd started bugging me now.",
+      "pt": "Até agora isso não parecia ser um problema, mas agora começou a me incomodar."
+    },
+    {
+      "i": 707,
+      "id": "SEEN2004:224",
+      "en": "I didn't even ask myself why.",
+      "pt": "Eu nem me perguntei por que."
+    },
+    {
+      "i": 708,
+      "id": "SEEN2004:225",
+      "en": "Perhaps that was just how it was meant to be.",
+      "pt": "Talvez aquilo fosse simplesmente como deveria ser."
+    },
+    {
+      "i": 716,
+      "id": "SEEN2004:226",
+      "en": "`Rin@❝What will we do today?❞",
+      "pt": "`Rin@❝O que vamos fazer hoje?❞"
+    },
+    {
+      "i": 717,
+      "id": "SEEN2004:227",
+      "en": "`Riki@❝I'd like to know that myself...❞",
+      "pt": "`Riki@❝Eu também gostaria de saber isso...❞"
+    },
+    {
+      "i": 718,
+      "id": "SEEN2004:228",
+      "en": "Like always, we hadn't given it any thought.",
+      "pt": "Como sempre, não tínhamos dado muita atenção a isso."
+    },
+    {
+      "i": 719,
+      "id": "SEEN2004:229",
+      "en": "`Riki@❝Oh, I almost forgot.❞",
+      "pt": "`Riki@❝Ah, quase esqueci.❞"
+    },
+    {
+      "i": 720,
+      "id": "SEEN2004:230",
+      "en": "`Riki@❝There's a book I want to buy, will you go with me?❞",
+      "pt": "`Riki@❝Há um livro que eu quero comprar, você vai comigo?❞"
+    },
+    {
+      "i": 728,
+      "id": "SEEN2004:231",
+      "en": "`Rin@❝To the shopping district?❞",
+      "pt": "`Rin@❝Para o distrito de compras?❞"
+    },
+    {
+      "i": 729,
+      "id": "SEEN2004:232",
+      "en": "`Riki@❝Yeah. If there's something you need to buy, I'll help you too.❞",
+      "pt": "`Riki@❝Sim. Se você precisar comprar alguma coisa, eu também te ajudo.❞"
+    },
+    {
+      "i": 737,
+      "id": "SEEN2004:233",
+      "en": "`Rin@❝Hmmm?❞",
+      "pt": "`Rin@❝Hmm?❞"
+    },
+    {
+      "i": 738,
+      "id": "SEEN2004:234",
+      "en": "She started thinking.",
+      "pt": "Ela começou a pensar."
+    },
+    {
+      "i": 739,
+      "id": "SEEN2004:235",
+      "en": "`Rin@❝...Now that I think of it, there might be a new flavor of Mon Petit out.❞",
+      "pt": "`Rin@❝...Agora que penso nisso, pode haver uma nova versão do Mon Petit.❞"
+    },
+    {
+      "i": 740,
+      "id": "SEEN2004:236",
+      "en": "`Riki@❝In the pet shop?❞",
+      "pt": "`Riki@❝Na loja de animais?❞"
+    },
+    {
+      "i": 748,
+      "id": "SEEN2004:237",
+      "en": "`Rin@❝That's where I go when I need to buy something in large quantities, but I know a different place for new flavors.❞",
+      "pt": "`Rin@❝É aí que eu vou quando preciso comprar alguma coisa em grande quantidade, mas conheço outro lugar para novas versões dos sabores.❞"
+    },
+    {
+      "i": 749,
+      "id": "SEEN2004:238",
+      "en": "`Riki@❝Is it some good place only a select few know of?❞",
+      "pt": "`Riki@❝É algum lugar legal que só alguns poucos conhecem?❞"
+    },
+    {
+      "i": 750,
+      "id": "SEEN2004:239",
+      "en": "She nodded.",
+      "pt": "Ela assentiu."
+    },
+    {
+      "i": 751,
+      "id": "SEEN2004:240",
+      "en": "`Riki@❝Now that we've figured out a destination and purpose, shall we go?❞",
+      "pt": "`Riki@❝Agora que descobrimos um destino e um propósito, vamos nessa?❞"
+    },
+    {
+      "i": 752,
+      "id": "SEEN2004:241",
+      "en": "And so we hit the road.",
+      "pt": "E assim começamos a viagem."
+    },
+    {
+      "i": 777,
+      "id": "SEEN2004:242",
+      "en": "We were walking along the crowded street.",
+      "pt": "Estávamos caminhando pela rua movimentada."
+    },
+    {
+      "i": 778,
+      "id": "SEEN2004:243",
+      "en": "`Riki@❝I sometimes wonder.❞",
+      "pt": "`Riki@❝Às vezes, eu me pergunto.❞"
+    },
+    {
+      "i": 786,
+      "id": "SEEN2004:244",
+      "en": "`Rin@❝Mm?❞",
+      "pt": "`Rin@❝Hmm?❞"
+    },
+    {
+      "i": 787,
+      "id": "SEEN2004:245",
+      "en": "`Riki@❝Whether we stand out from the people around us.❞",
+      "pt": "`Riki@❝Se vamos nos destacar das pessoas ao nosso redor.❞"
+    },
+    {
+      "i": 788,
+      "id": "SEEN2004:246",
+      "en": "`Rin@❝Stand out? Why would we?❞",
+      "pt": "`Rin@❝Destacar? Por que nós faríamos isso?❞"
+    },
+    {
+      "i": 789,
+      "id": "SEEN2004:247",
+      "en": "`Riki@❝...Like, we're in our school uniform.❞",
+      "pt": "`Riki@❝...Tipo, estamos de uniforme escolar.❞"
+    },
+    {
+      "i": 790,
+      "id": "SEEN2004:248",
+      "en": "`Riki@❝I wonder if we stick out too much.❞",
+      "pt": "`Riki@❝Eu me pergunto se nós também chamamos muita atenção.❞"
+    },
+    {
+      "i": 798,
+      "id": "SEEN2004:249",
+      "en": "`Rin@❝Beats me...❞",
+      "pt": "`Rin@❝Tá meio que não sei...❞"
+    },
+    {
+      "i": 799,
+      "id": "SEEN2004:250",
+      "en": "`Rin@❝Hmm...❞",
+      "pt": "`Rin@❝Hmm...❞"
+    },
+    {
+      "i": 806,
+      "id": "SEEN2004:251",
+      "en": "She stopped in front of a shop window.",
+      "pt": "Ela parou em frente à vitrine de uma loja."
+    },
+    {
+      "i": 807,
+      "id": "SEEN2004:252",
+      "en": "We were reflected in the sparkling clean window.",
+      "pt": "Estávamos refletidos na janela brilhante e limpa."
+    },
+    {
+      "i": 815,
+      "id": "SEEN2004:253",
+      "en": "`Rin@❝I don't really see anything strange about us...❞",
+      "pt": "`Rin@❝Eu não vejo realmente nada estranho em nós...❞"
+    },
+    {
+      "i": 816,
+      "id": "SEEN2004:254",
+      "en": "`Riki@❝You're right.❞",
+      "pt": "`Riki@❝Você está certo.❞"
+    },
+    {
+      "i": 823,
+      "id": "SEEN2004:255",
+      "en": "But maybe there was one thing.",
+      "pt": "Mas talvez houvesse uma coisa."
+    },
+    {
+      "i": 824,
+      "id": "SEEN2004:256",
+      "en": "Normally, we would be together with Kyousuke and everyone else.",
+      "pt": "Normalmente, estaríamos juntos com Kyousuke e todos os outros."
+    },
+    {
+      "i": 825,
+      "id": "SEEN2004:257",
+      "en": "`Rin@❝......❞",
+      "pt": "`Rin@❝......❞"
+    },
+    {
+      "i": 826,
+      "id": "SEEN2004:258",
+      "en": "She was standing on tiptoe.",
+      "pt": "Ela estava de pé, na ponta dos pés."
+    },
+    {
+      "i": 827,
+      "id": "SEEN2004:259",
+      "en": "`Riki@❝What's wrong, Rin?❞",
+      "pt": "`Riki@❝O que houve, Rin?❞"
+    },
+    {
+      "i": 835,
+      "id": "SEEN2004:260",
+      "en": "`Rin@❝I can't see well because of the shelf inside.❞",
+      "pt": "`Rin@❝Eu não consigo ver bem por causa da prateleira lá dentro.❞"
+    },
+    {
+      "i": 836,
+      "id": "SEEN2004:261",
+      "en": "`Riki@❝I see... I can see just fine.❞",
+      "pt": "`Riki@❝Entendi... Eu consigo ver perfeitamente.❞"
+    },
+    {
+      "i": 844,
+      "id": "SEEN2004:262",
+      "en": "`Rin@❝Mm!❞",
+      "pt": "`Rin@❝Hmm!❞"
+    },
+    {
+      "i": 846,
+      "id": "SEEN2004:263",
+      "en": "Her bell chimed as she was reaching up.",
+      "pt": "O sino dela tilou quando ela levantava a mão."
+    },
+    {
+      "i": 856,
+      "id": "SEEN2004:264",
+      "en": "`Rin@❝Riki, move aside.❞",
+      "pt": "`Rin@❝Riki, afaste-se.❞"
+    },
+    {
+      "i": 857,
+      "id": "SEEN2004:265",
+      "en": "`Riki@❝It's my fault, huh? Sure thing.❞",
+      "pt": "`Riki@❝É minha culpa, né? Claro.❞"
+    },
+    {
+      "i": 864,
+      "id": "SEEN2004:266",
+      "en": "I let her take my place.",
+      "pt": "Eu deixei ela ocupar meu lugar."
+    },
+    {
+      "i": 872,
+      "id": "SEEN2004:267",
+      "en": "`Rin@❝Mm...❞",
+      "pt": "`Rin@❝Mm...❞"
+    },
+    {
+      "i": 873,
+      "id": "SEEN2004:268",
+      "en": "`Riki@❝Are you satisfied now?❞",
+      "pt": "`Riki@❝Agora você está satisfeito?❞"
+    },
+    {
+      "i": 881,
+      "id": "SEEN2004:269",
+      "en": "`Rin@❝Riki, come back.❞",
+      "pt": "`Rin@❝Riki, volte aqui.❞"
+    },
+    {
+      "i": 882,
+      "id": "SEEN2004:270",
+      "en": "`Riki@❝Huh? So I did something wrong after all? Not that I mind of course...❞",
+      "pt": "`Riki@❝Hã? Então eu fiz algo errado, afinal? Claro que não me importo...❞"
+    },
+    {
+      "i": 889,
+      "id": "SEEN2004:271",
+      "en": "I went back to where I was standing before.",
+      "pt": "Voltei para o lugar onde estava antes."
+    },
+    {
+      "i": 897,
+      "id": "SEEN2004:272",
+      "en": "`Rin@❝Mm!❞",
+      "pt": "`Rin@❝Hmm!❞"
+    },
+    {
+      "i": 898,
+      "id": "SEEN2004:273",
+      "en": "She was standing on tiptoe once again.",
+      "pt": "Ela estava de pé, na ponta dos pés, mais uma vez."
+    },
+    {
+      "i": 899,
+      "id": "SEEN2004:274",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 901,
+      "id": "SEEN2004:275",
+      "en": "*Ching*.",
+      "pt": "*Ching*."
+    },
+    {
+      "i": 909,
+      "id": "SEEN2004:276",
+      "en": "`Rin@❝Can't see well...❞",
+      "pt": "`Rin@❝Não consigo ver bem...❞"
+    },
+    {
+      "i": 910,
+      "id": "SEEN2004:277",
+      "en": "`Riki@❝......?❞",
+      "pt": "`Riki@❝......?❞"
+    },
+    {
+      "i": 911,
+      "id": "SEEN2004:278",
+      "en": "`Riki@❝Oh, I get it...❞",
+      "pt": "`Riki@❝Ah, entendi...❞"
+    },
+    {
+      "i": 912,
+      "id": "SEEN2004:279",
+      "en": "She wanted to see us standing next to each other.",
+      "pt": "Ela queria nos ver parados um ao lado do outro."
+    },
+    {
+      "i": 920,
+      "id": "SEEN2004:280",
+      "en": "`Rin@❝Riki, move aside.❞",
+      "pt": "`Rin@❝Riki, afaste-se um pouco.❞"
+    },
+    {
+      "i": 921,
+      "id": "SEEN2004:281",
+      "en": "`Riki@❝Eeh...❞",
+      "pt": "`Riki@❝Eeh...❞"
+    },
+    {
+      "i": 928,
+      "id": "SEEN2004:282",
+      "en": "I was going back and forth for a while.",
+      "pt": "Eu fiquei indo de um lado para o outro por algum tempo."
+    },
+    {
+      "i": 929,
+      "id": "SEEN2004:283",
+      "en": "`Riki@❝...Are you satisfied yet, Rin?❞",
+      "pt": "`Riki@❝...Você já está satisfeito, Rin?❞"
+    },
+    {
+      "i": 930,
+      "id": "SEEN2004:284",
+      "en": "We ended up eventually trying three different shop windows.",
+      "pt": "No final das contas, acabamos tentando três vitrines de lojas diferentes."
+    },
+    {
+      "i": 942,
+      "id": "SEEN2004:285",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 943,
+      "id": "SEEN2004:286",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 962,
+      "id": "SEEN2004:287",
+      "en": "`Rin@❝What did we even come here for?❞",
+      "pt": "`Rin@❝Para que diabos viemos aqui?❞"
+    },
+    {
+      "i": 963,
+      "id": "SEEN2004:288",
+      "en": "`Riki@❝Have you already forgotten, Rin... We're here to shop.❞",
+      "pt": "`Riki@❝Você já esqueceu, Rin... Estamos aqui para fazer compras.❞"
+    },
+    {
+      "i": 971,
+      "id": "SEEN2004:289",
+      "en": "`Rin@❝...Oh.❞",
+      "pt": "`Rin@❝...Ah.❞"
+    },
+    {
+      "i": 972,
+      "id": "SEEN2004:290",
+      "en": "`Riki@❝How could you forget...❞",
+      "pt": "`Riki@❝Como você poderia esquecer...❞"
+    },
+    {
+      "i": 980,
+      "id": "SEEN2004:291",
+      "en": "`Rin@❝I didn't. Of course I remembered. I think I remembered.❞",
+      "pt": "`Rin@❝Eu não me lembrei. Claro que me lembrei. Acho que me lembrei.❞"
+    },
+    {
+      "i": 981,
+      "id": "SEEN2004:292",
+      "en": "The more she said the more it seemed like she completely forgot about it...",
+      "pt": "Quanto mais ela falava, mais parecia que ela tinha esquecido completamente disso..."
+    },
+    {
+      "i": 982,
+      "id": "SEEN2004:293",
+      "en": "`Riki@❝O, okay. How about we go to the bookstore first?❞",
+      "pt": "`Riki@❝Ah, ok. Que tal primeiro ir à livraria?❞"
+    },
+    {
+      "i": 983,
+      "id": "SEEN2004:294",
+      "en": "`Rin@❝Yeah.❞",
+      "pt": "`Rin@❝Sim.❞"
+    },
+    {
+      "i": 984,
+      "id": "SEEN2004:295",
+      "en": "We headed to the bookstore.",
+      "pt": "Fomos até a livraria."
+    },
+    {
+      "i": 997,
+      "id": "SEEN2004:296",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 998,
+      "id": "SEEN2004:297",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 1011,
+      "id": "SEEN2004:298",
+      "en": "`Riki@❝I'll go to the cashier...❞",
+      "pt": "`Riki@❝Eu vou até o caixa...❞"
+    },
+    {
+      "i": 1012,
+      "id": "SEEN2004:299",
+      "en": "She was enticed by the magazine stands.",
+      "pt": "Ela foi atraída pelas bancadas de revistas."
+    },
+    {
+      "i": 1013,
+      "id": "SEEN2004:300",
+      "en": "`Riki@❝What are you reading?❞",
+      "pt": "`Riki@❝O que você está lendo?❞"
+    },
+    {
+      "i": 1014,
+      "id": "SEEN2004:301",
+      "en": "It was a thin A4-sized magazine.",
+      "pt": "Era um pequeno jornal de tamanho A4."
+    },
+    {
+      "i": 1015,
+      "id": "SEEN2004:302",
+      "en": "The title read:",
+      "pt": "O título dizia:"
+    },
+    {
+      "i": 1016,
+      "id": "SEEN2004:303",
+      "en": "...❛Every Day Is a Cat Day.❜",
+      "pt": "...❛Todo Dia é Dia do Gato.❜"
+    },
+    {
+      "i": 1017,
+      "id": "SEEN2004:304",
+      "en": "There was a large picture of a black cat yawning plastered on the cover.",
+      "pt": "Havia uma grande imagem de um gato preto bocejando colada na capa."
+    },
+    {
+      "i": 1025,
+      "id": "SEEN2004:305",
+      "en": "`Rin@❝Such pretty canine teeth.❞",
+      "pt": "`Rin@❝Tais dentes caninos tão bonitos.❞"
+    },
+    {
+      "i": 1026,
+      "id": "SEEN2004:306",
+      "en": "Do cats even have canine teeth...?",
+      "pt": "Os gatos realmente têm dentes caninos...?"
+    },
+    {
+      "i": 1027,
+      "id": "SEEN2004:307",
+      "en": "Why are they called canine teeth then...",
+      "pt": "Então, por que eles são chamados de dentes caninos..."
+    },
+    {
+      "i": 1028,
+      "id": "SEEN2004:308",
+      "en": "`Riki@❝You're right. They're really white, but it looks like it'd hurt a lot if you were bitten by them...❞",
+      "pt": "`Riki@❝Você está certo. Elas são realmente brancas, mas parece que dói muito se você fosse mordido por elas...❞"
+    },
+    {
+      "i": 1036,
+      "id": "SEEN2004:309",
+      "en": "`Rin@❝Umyuu.❞",
+      "pt": "`Rin@❝Umyuu.❞"
+    },
+    {
+      "i": 1037,
+      "id": "SEEN2004:310",
+      "en": "She was inspecting the picture of the cat intently.",
+      "pt": "Ela estava examinando o retrato do gato com atenção intensa."
+    },
+    {
+      "i": 1045,
+      "id": "SEEN2004:311",
+      "en": "`Rin@❝Lennon lost.❞",
+      "pt": "`Rin@❝Lennon perdeu.❞"
+    },
+    {
+      "i": 1046,
+      "id": "SEEN2004:312",
+      "en": "Apparently, a battle was fought and brought to conclusion inside her head...",
+      "pt": "Aparentemente, uma batalha foi travada e concluída dentro da cabeça dela..."
+    },
+    {
+      "i": 1054,
+      "id": "SEEN2004:313",
+      "en": "`Rin@❝I shall remember the name of the victor...❞",
+      "pt": "`Rin@❝Eu me lembrarei do nome do vencedor...❞"
+    },
+    {
+      "i": 1055,
+      "id": "SEEN2004:314",
+      "en": "`Rin@❝K-R-O-BU...❞",
+      "pt": "`Rin@❝K-R-O-BU...❞"
+    },
+    {
+      "i": 1063,
+      "id": "SEEN2004:315",
+      "en": "`Rin@❝Kurobe?❞",
+      "pt": "`Rin@❝Kurobe?❞"
+    },
+    {
+      "i": 1064,
+      "id": "SEEN2004:316",
+      "en": "`Rin@❝Is that a Japanese cat?❞",
+      "pt": "`Rin@❝É um gato japonês?❞"
+    },
+    {
+      "i": 1065,
+      "id": "SEEN2004:317",
+      "en": "`Riki@❝That's read as Kurofu, Rin.❞",
+      "pt": "`Riki@❝Isso é lido como Kurofu, Rin.❞"
+    },
+    {
+      "i": 1066,
+      "id": "SEEN2004:318",
+      "en": "`Rin@❝Kurofu?❞",
+      "pt": "`Rin@❝Kurofu?❞"
+    },
+    {
+      "i": 1067,
+      "id": "SEEN2004:319",
+      "en": "`Riki@❝Maybe it's short for Crawford.❞",
+      "pt": "`Riki@❝Talvez seja uma abreviação de Crawford.❞"
+    },
+    {
+      "i": 1068,
+      "id": "SEEN2004:320",
+      "en": "`Rin@❝Kurofu?❞",
+      "pt": "`Rin@❝Kurofu?❞"
+    },
+    {
+      "i": 1069,
+      "id": "SEEN2004:321",
+      "en": "`Riki@❝Yeah, that's right. It's black, so Crawford. Or maybe not.❞",
+      "pt": "`Riki@❝Sim, é isso mesmo. É preto, então Crawford. Ou talvez não.❞"
+    },
+    {
+      "i": 1077,
+      "id": "SEEN2004:322",
+      "en": "`Rin@❝Umyuu...❞",
+      "pt": "`Rin@❝Umyuu...❞"
+    },
+    {
+      "i": 1078,
+      "id": "SEEN2004:323",
+      "en": "She was turning the magazine in her hands to look at the picture from different angles.",
+      "pt": "Ela estava virando o revista que tinha nas mãos para olhar a foto de diferentes ângulos."
+    },
+    {
+      "i": 1086,
+      "id": "SEEN2004:324",
+      "en": "`Rin@❝Kurofu is great. I wonder if he would come to me.❞",
+      "pt": "`Rin@❝Kurofu é ótimo. Me pergunto se ele viria até mim.❞"
+    },
+    {
+      "i": 1087,
+      "id": "SEEN2004:325",
+      "en": "`Riki@❝It could happen, you never know.❞",
+      "pt": "`Riki@❝Pode acontecer, nunca se sabe.❞"
+    },
+    {
+      "i": 1088,
+      "id": "SEEN2004:326",
+      "en": "`Rin@❝I hope so.❞",
+      "pt": "`Rin@❝Espero que sim.❞"
+    },
+    {
+      "i": 1089,
+      "id": "SEEN2004:327",
+      "en": "She put the magazine back on the shelf with great reluctance.",
+      "pt": "Ela colocou o jornal de volta na prateleira com grande relutância."
+    },
+    {
+      "i": 1090,
+      "id": "SEEN2004:328",
+      "en": "`Riki@❝Aren't you going to buy it?❞",
+      "pt": "`Riki@❝Você não vai comprar?❞"
+    },
+    {
+      "i": 1098,
+      "id": "SEEN2004:329",
+      "en": "`Rin@❝I need to buy Mon Petit.❞",
+      "pt": "`Rin@❝Preciso comprar Mon Petit.❞"
+    },
+    {
+      "i": 1099,
+      "id": "SEEN2004:330",
+      "en": "`Riki@❝Oh, that's right...❞",
+      "pt": "`Riki@❝Ah, é isso mesmo...❞"
+    },
+    {
+      "i": 1106,
+      "id": "SEEN2004:331",
+      "en": "I thought for a while and took the magazine from the shelf.",
+      "pt": "Pensei por um momento e peguei o revista da prateleira."
+    },
+    {
+      "i": 1107,
+      "id": "SEEN2004:332",
+      "en": "And took it to the cashier.",
+      "pt": "E levou o jornal até o caixa."
+    },
+    {
+      "i": 1130,
+      "id": "SEEN2004:333",
+      "en": "*Hssss*.",
+      "pt": "*Hssss*."
+    },
+    {
+      "i": 1131,
+      "id": "SEEN2004:334",
+      "en": "The automatic doors quietly closed behind us as we left the store.",
+      "pt": "As nossas portas automáticas se fecharam silenciosamente atrás de nós enquanto saíamos da loja."
+    },
+    {
+      "i": 1132,
+      "id": "SEEN2004:335",
+      "en": "`Riki@❝There you go, Rin.❞",
+      "pt": "`Riki@❝Aqui está, Rin.❞"
+    },
+    {
+      "i": 1133,
+      "id": "SEEN2004:336",
+      "en": "I produced the magazine from the bag and handed it to her.",
+      "pt": "Eu retirei o jornal da bolsa e entreguei-o a ela."
+    },
+    {
+      "i": 1141,
+      "id": "SEEN2004:337",
+      "en": "`Rin@❝I can have it?❞",
+      "pt": "`Rin@❝Posso ficar com ele?❞"
+    },
+    {
+      "i": 1142,
+      "id": "SEEN2004:338",
+      "en": "`Riki@❝It wasn't that expensive anyway.❞",
+      "pt": "`Riki@❝De qualquer forma, não foi tão caro assim.❞"
+    },
+    {
+      "i": 1143,
+      "id": "SEEN2004:339",
+      "en": "`Riki@❝I hope Kurofu will come to you.❞",
+      "pt": "`Riki@❝Espero que Kurofu venha até você.❞"
+    },
+    {
+      "i": 1151,
+      "id": "SEEN2004:340",
+      "en": "`Rin@❝Yeah!❞",
+      "pt": "`Rin@❝Sim!❞"
+    },
+    {
+      "i": 1152,
+      "id": "SEEN2004:341",
+      "en": "She hugged the magazine to her chest.",
+      "pt": "Ela abraçou o jornal contra o peito."
+    },
+    {
+      "i": 1160,
+      "id": "SEEN2004:342",
+      "en": "`Rin@❝I hope he does.❞",
+      "pt": "`Rin@❝Espero que ele venha.❞"
+    },
+    {
+      "i": 1161,
+      "id": "SEEN2004:343",
+      "en": "I was delighted to see her in high spirits.",
+      "pt": "Fiquei muito feliz em vê-la animada."
+    },
+    {
+      "i": 1162,
+      "id": "SEEN2004:344",
+      "en": "I had brought a smile to her face with my very own hands.",
+      "pt": "Eu tinha trazido um sorriso no rosto dela com minhas próprias mãos."
+    },
+    {
+      "i": 1163,
+      "id": "SEEN2004:345",
+      "en": "It wasn't a smile for anyone else; it was for me alone.",
+      "pt": "Não foi um sorriso para ninguém mais; foi só para mim."
+    },
+    {
+      "i": 1164,
+      "id": "SEEN2004:346",
+      "en": "`Riki@❝Mon Petit is the only thing left. Will you show me the way, Rin?❞",
+      "pt": "`Riki@❝Mon Petit é a única coisa que restou. Você vai me mostrar o caminho, Rin?❞"
+    },
+    {
+      "i": 1172,
+      "id": "SEEN2004:347",
+      "en": "`Rin@❝Got it.❞",
+      "pt": "`Rin@❝Entendi.❞"
+    },
+    {
+      "i": 1173,
+      "id": "SEEN2004:348",
+      "en": "We went along the road following Rin's lead.",
+      "pt": "Fomos pela estrada seguindo a orientação de Rin."
+    },
+    {
+      "i": 1205,
+      "id": "SEEN2004:349",
+      "en": "`Rin@❝We're here.❞",
+      "pt": "`Rin@❝Estamos aqui.❞"
+    },
+    {
+      "i": 1206,
+      "id": "SEEN2004:350",
+      "en": "`Riki@❝But... this looks like just a convenience store...❞",
+      "pt": "`Riki@❝Mas... isto parece apenas uma loja de conveniência...❞"
+    },
+    {
+      "i": 1207,
+      "id": "SEEN2004:351",
+      "en": "It didn't look like it belonged to any major chain, either.",
+      "pt": "Também não parecia pertencer a nenhuma grande rede."
+    },
+    {
+      "i": 1208,
+      "id": "SEEN2004:352",
+      "en": "Rather, it looked like a remodeled former liquor store.",
+      "pt": "Em vez disso, parecia uma antiga loja de bebidas reformada."
+    },
+    {
+      "i": 1209,
+      "id": "SEEN2004:353",
+      "en": "`Rin@❝......❞",
+      "pt": "`Rin@❝......❞"
+    },
+    {
+      "i": 1210,
+      "id": "SEEN2004:354",
+      "en": "She seemed nervous.",
+      "pt": "Ela parecia nervosa."
+    },
+    {
+      "i": 1211,
+      "id": "SEEN2004:355",
+      "en": "*Clang*!",
+      "pt": "*Clang*!"
+    },
+    {
+      "i": 1219,
+      "id": "SEEN2004:356",
+      "en": "`Rin@❝!❞",
+      "pt": "`Rin@❝!❞"
+    },
+    {
+      "i": 1220,
+      "id": "SEEN2004:357",
+      "en": "She was cowering.",
+      "pt": "Ela estava encolhida."
+    },
+    {
+      "i": 1227,
+      "id": "SEEN2004:358",
+      "en": "`Clerk@❝Oh, the cat girl. Welcome.❞",
+      "pt": "`Clerk@❝Ah, a garota gato. Bem-vinda.❞"
+    },
+    {
+      "i": 1228,
+      "id": "SEEN2004:359",
+      "en": "It was an old woman who came out to greet us.",
+      "pt": "Foi uma senhora idosa que saiu para nos cumprimentar."
+    },
+    {
+      "i": 1236,
+      "id": "SEEN2004:360",
+      "en": "`Rin@❝Go... good afternoon.❞",
+      "pt": "`Rin@❝Vá... boa tarde.❞"
+    },
+    {
+      "i": 1237,
+      "id": "SEEN2004:361",
+      "en": "She bowed.",
+      "pt": "Ela fez uma reverência."
+    },
+    {
+      "i": 1244,
+      "id": "SEEN2004:362",
+      "en": "`Clerk@❝Honey, the cat girl is here. Oh, where did I put it, I wonder...❞",
+      "pt": "`Clerk@❝Querida, a garota gata está aqui. Ah, será que eu deixei isso aí? Será que me pergunto onde...❞"
+    },
+    {
+      "i": 1245,
+      "id": "SEEN2004:363",
+      "en": "The cat girl, huh... Let me guess, she hadn't told them her name...? Well, they seemed to be on good terms regardless...",
+      "pt": "A garota gata, heh... Deixe-me adivinhar, ela não tinha contado a eles o nome dela...? Bem, pareciam ter um bom relacionamento, mesmo assim..."
+    },
+    {
+      "i": 1246,
+      "id": "SEEN2004:364",
+      "en": "`Clerk@❝Hmm? Behind the counter? Could it have been here...❞",
+      "pt": "`Clerk@❝Hmm? Atrás do balcão? Será que poderia ter sido aqui...❞"
+    },
+    {
+      "i": 1247,
+      "id": "SEEN2004:365",
+      "en": "I took a glance inside the shop, and as I suspected, it resembled a liquor shop much more than a convenience store.",
+      "pt": "Eu dei uma olhada dentro da loja, e, como eu suspeitava, ela se parecia muito mais com uma loja de bebidas alcoólicas do que com uma loja de conveniência."
+    },
+    {
+      "i": 1248,
+      "id": "SEEN2004:366",
+      "en": "There were lines of sake bottles and old-looking snacks on the shelves.",
+      "pt": "Havia fileiras de garrafas de saquê e lanches com aparência antiga nas prateleiras."
+    },
+    {
+      "i": 1249,
+      "id": "SEEN2004:367",
+      "en": "`Clerk@❝I'm sorry, it's always the same thing...❞",
+      "pt": "`Clerk@❝Desculpe, é sempre a mesma coisa...❞"
+    },
+    {
+      "i": 1250,
+      "id": "SEEN2004:368",
+      "en": "While speaking, the lady lined up a bunch of cans before Rin.",
+      "pt": "Enquanto falava, a senhora colocou um monte de latas em frente a Rin."
+    },
+    {
+      "i": 1251,
+      "id": "SEEN2004:369",
+      "en": "`Clerk@❝This and that are all I seem to have...❞",
+      "pt": "`Clerk@❝Isso e aquilo é tudo o que parece que tenho...❞"
+    },
+    {
+      "i": 1259,
+      "id": "SEEN2004:370",
+      "en": "`Rin@❝...I want that one.❞",
+      "pt": "`Rin@❝...Eu quero esse.❞"
+    },
+    {
+      "i": 1260,
+      "id": "SEEN2004:371",
+      "en": "`Clerk@❝This one? Just a moment. You mean this green one?❞",
+      "pt": "`Clerk@❝Este aqui? Um momento. Você quer dizer este verde?❞"
+    },
+    {
+      "i": 1267,
+      "id": "SEEN2004:372",
+      "en": "She took a one thousand yen note from Rin, and came back after putting it in the cash register.",
+      "pt": "Ela pegou um bilhete de mil ienes da Rin e voltou depois de colocá-lo na caixa registradora."
+    },
+    {
+      "i": 1268,
+      "id": "SEEN2004:373",
+      "en": "`Clerk@❝Thank you for always stopping by.❞",
+      "pt": "`Clerk@❝Obrigado por sempre passar aqui.❞"
+    },
+    {
+      "i": 1269,
+      "id": "SEEN2004:374",
+      "en": "Rin received the change from her.",
+      "pt": "Rin pegou o troco dela."
+    },
+    {
+      "i": 1270,
+      "id": "SEEN2004:375",
+      "en": "`Clerk@❝Oh, I put a dried squid inside so please help yourself.❞",
+      "pt": "`Clerk@❝Ah, coloquei um lula seca dentro, então por favor, aproveite.❞"
+    },
+    {
+      "i": 1271,
+      "id": "SEEN2004:376",
+      "en": "Rin bowed her head one more time.",
+      "pt": "Rin inclinou a cabeça mais uma vez."
+    },
+    {
+      "i": 1272,
+      "id": "SEEN2004:377",
+      "en": "I did the same.",
+      "pt": "Eu fiz o mesmo."
+    },
+    {
+      "i": 1273,
+      "id": "SEEN2004:378",
+      "en": "Once we got outside, I took the bag from Rin.",
+      "pt": "Assim que saímos para fora, peguei a bolsa da Rin."
+    },
+    {
+      "i": 1274,
+      "id": "SEEN2004:379",
+      "en": "I took the can out from the bag and examined it.",
+      "pt": "Tirei a lata da sacola e examinei-a."
+    },
+    {
+      "i": 1275,
+      "id": "SEEN2004:380",
+      "en": "[Mon Petit - Shark Flakes].",
+      "pt": "[Mon Petit - Camarões de Tubarão]."
+    },
+    {
+      "i": 1276,
+      "id": "SEEN2004:381",
+      "en": "I'd like to know what kind of flavor that is...",
+      "pt": "Gostaria de saber que tipo de sabor é esse..."
+    },
+    {
+      "i": 1277,
+      "id": "SEEN2004:382",
+      "en": "`Riki@❝Hm?❞",
+      "pt": "`Riki@❝Hm?❞"
+    },
+    {
+      "i": 1278,
+      "id": "SEEN2004:383",
+      "en": "I noticed a ❛Sample❜ label on the side of the can.",
+      "pt": "Eu notei um rótulo ❛Amostra❜ na lateral da lata."
+    },
+    {
+      "i": 1286,
+      "id": "SEEN2004:384",
+      "en": "`Rin@❝...Her son apparently works for a cat food manufacturer.❞",
+      "pt": "`Rin@❝...Seu filho aparentemente trabalha para uma fabricante de ração para gatos.❞"
+    },
+    {
+      "i": 1287,
+      "id": "SEEN2004:385",
+      "en": "She revealed the secret to me.",
+      "pt": "Ela revelou o segredo para mim."
+    },
+    {
+      "i": 1288,
+      "id": "SEEN2004:386",
+      "en": "`Riki@❝I see. It's a sample from the cat food manufacturer.❞",
+      "pt": "`Riki@❝Entendi. É uma amostra da fabricante de ração para gatos.❞"
+    },
+    {
+      "i": 1295,
+      "id": "SEEN2004:387",
+      "en": "That explains how she's always able to get the new flavors.",
+      "pt": "Isso explica como ela sempre consegue obter os novos sabores."
+    },
+    {
+      "i": 1303,
+      "id": "SEEN2004:388",
+      "en": "`Rin@❝It seems that I'm supposed to submit them my impressions.❞",
+      "pt": "`Rin@❝Parece que eu deveria enviar minhas impressões.❞"
+    },
+    {
+      "i": 1304,
+      "id": "SEEN2004:389",
+      "en": "`Rin@❝...But I never do, I only buy, so I'm not very helpful.❞",
+      "pt": "`Rin@❝...Mas eu nunca faço isso, só compro, então não sou muito útil.❞"
+    },
+    {
+      "i": 1305,
+      "id": "SEEN2004:390",
+      "en": "`Riki@❝No, I think you're plenty helpful.❞",
+      "pt": "`Riki@❝Não, acho que você é muito útil.❞"
+    },
+    {
+      "i": 1306,
+      "id": "SEEN2004:391",
+      "en": "`Riki@❝They might figure out a lot of things from your reactions.❞",
+      "pt": "`Riki@❝Eles podem descobrir muitas coisas a partir das suas reações.❞"
+    },
+    {
+      "i": 1314,
+      "id": "SEEN2004:392",
+      "en": "`Rin@❝Really?❞",
+      "pt": "`Rin@❝Sério?❞"
+    },
+    {
+      "i": 1315,
+      "id": "SEEN2004:393",
+      "en": "`Riki@❝Probably.❞",
+      "pt": "`Riki@❝Provavelmente.❞"
+    },
+    {
+      "i": 1323,
+      "id": "SEEN2004:394",
+      "en": "`Rin@❝Then I'm glad.❞",
+      "pt": "`Rin@❝Então fico feliz.❞"
+    },
+    {
+      "i": 1324,
+      "id": "SEEN2004:395",
+      "en": "`Riki@❝Rin, you can read the magazine when we get back to the dorms.❞",
+      "pt": "`Riki@❝Rin, você pode ler a revista quando voltarmos para o dormitório.❞"
+    },
+    {
+      "i": 1332,
+      "id": "SEEN2004:396",
+      "en": "`Rin@❝Mm...❞",
+      "pt": "`Rin@❝Hmm...❞"
+    },
+    {
+      "i": 1333,
+      "id": "SEEN2004:397",
+      "en": "I warned her since she had trouble keeping her eyes off the cover as we were walking back to school.",
+      "pt": "Eu avisei ela porque ela tinha dificuldade em não ficar olhando para a capa enquanto caminhávamos de volta para a escola."
+    },
+    {
+      "i": 1358,
+      "id": "SEEN2004:398",
+      "en": "Lunch break.",
+      "pt": "Hora do almoço."
+    },
+    {
+      "i": 1359,
+      "id": "SEEN2004:399",
+      "en": "The weather was so warm it was making me drowsy.",
+      "pt": "O clima estava tão quente que me deixava sonolento."
+    },
+    {
+      "i": 1360,
+      "id": "SEEN2004:400",
+      "en": "We had some time dedicated to self-study, so I asked Rin to join me in the sun.",
+      "pt": "Tivemos um tempo dedicado ao estudo autodidata, então pedi para Rin se juntar a mim sob o sol."
+    },
+    {
+      "i": 1368,
+      "id": "SEEN2004:401",
+      "en": "`Rin@❝Come here.❞",
+      "pt": "`Rin@❝Venha aqui.❞"
+    },
+    {
+      "i": 1376,
+      "id": "SEEN2004:402",
+      "en": "`Rin@❝Hey, are you even listening to me?❞",
+      "pt": "`Rin@❝Ei, você tá até ouvindo o que eu tô dizendo?❞"
+    },
+    {
+      "i": 1384,
+      "id": "SEEN2004:403",
+      "en": "`Rin@❝C'mere.❞",
+      "pt": "`Rin@❝Venha aqui.❞"
+    },
+    {
+      "i": 1391,
+      "id": "SEEN2004:404",
+      "en": "The warm sunshine felt so good the cats were all lethargic.",
+      "pt": "O sol quente parecia tão agradável que os gatos estavam todos letárgicos."
+    },
+    {
+      "i": 1392,
+      "id": "SEEN2004:405",
+      "en": "They'd just roll around, paying no heed to her words.",
+      "pt": "Eles simplesmente se rolavam por aí, ignorando completamente as palavras dela."
+    },
+    {
+      "i": 1393,
+      "id": "SEEN2004:406",
+      "en": "`Riki@❝Ahaha. You're being completely ignored today.❞",
+      "pt": "`Riki@❝Ahaaha. Hoje você está sendo completamente ignorado.❞"
+    },
+    {
+      "i": 1401,
+      "id": "SEEN2004:407",
+      "en": "`Rin@❝Uugh...❞",
+      "pt": "`Rin@❝Ugh...❞"
+    },
+    {
+      "i": 1402,
+      "id": "SEEN2004:408",
+      "en": "Rin showed a look of discontent.",
+      "pt": "Rin mostrou um olhar de descontentamento."
+    },
+    {
+      "i": 1403,
+      "id": "SEEN2004:409",
+      "en": "Her lips curled angrily.",
+      "pt": "Seus lábios se contraíram com raiva."
+    },
+    {
+      "i": 1411,
+      "id": "SEEN2004:410",
+      "en": "`Rin@❝Whatever.❞",
+      "pt": "`Rin@❝Tanto faz.❞"
+    },
+    {
+      "i": 1412,
+      "id": "SEEN2004:411",
+      "en": "`Rin@❝I'm gonna sleep too.❞",
+      "pt": "`Rin@❝Eu também vou dormir.❞"
+    },
+    {
+      "i": 1419,
+      "id": "SEEN2004:412",
+      "en": "*Roll*.",
+      "pt": "*Roll*."
+    },
+    {
+      "i": 1420,
+      "id": "SEEN2004:413",
+      "en": "*Roll*roll*.",
+      "pt": "*rola rolá*."
+    },
+    {
+      "i": 1421,
+      "id": "SEEN2004:414",
+      "en": "`Rin@❝Nyaa.❞",
+      "pt": "`Rin@❝Nyaa.❞"
+    },
+    {
+      "i": 1422,
+      "id": "SEEN2004:415",
+      "en": "*Fumya*fumya*!",
+      "pt": "*Fumya*fumya*!"
+    },
+    {
+      "i": 1423,
+      "id": "SEEN2004:416",
+      "en": "Making a purring sound, she rolled up to the sleeping cats, only to have them run away from her.",
+      "pt": "Ela emitia um som de ronronar e rola até as gatas que estavam dormindo, só para elas fugirem de perto dela."
+    },
+    {
+      "i": 1431,
+      "id": "SEEN2004:417",
+      "en": "`Rin@❝Fuka――!❞",
+      "pt": "`Rin@❝Fuka――!❞"
+    },
+    {
+      "i": 1432,
+      "id": "SEEN2004:418",
+      "en": "`Riki@❝Rin, they sense a threat from you...❞",
+      "pt": "`Riki@❝Rin, eles sentem uma ameaça vinda de você...❞"
+    },
+    {
+      "i": 1439,
+      "id": "SEEN2004:419",
+      "en": "I said with a wry smile.",
+      "pt": "Eu disse com um sorriso irônico."
+    },
+    {
+      "i": 1440,
+      "id": "SEEN2004:420",
+      "en": "`Riki@❝Let them lie around if they want to, Rin.❞",
+      "pt": "`Riki@❝Deixe eles se deitarem onde quiserem, Rin.❞"
+    },
+    {
+      "i": 1448,
+      "id": "SEEN2004:421",
+      "en": "`Rin@❝Why! I wanna play.❞",
+      "pt": "`Rin@❝Por quê! Eu quero brincar.❞"
+    },
+    {
+      "i": 1449,
+      "id": "SEEN2004:422",
+      "en": "`Riki@❝I can play with you instead.❞",
+      "pt": "`Riki@❝Eu posso brincar com você no lugar disso.❞"
+    },
+    {
+      "i": 1457,
+      "id": "SEEN2004:423",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 1464,
+      "id": "SEEN2004:424",
+      "en": "*Rolly*rolly*roll*.",
+      "pt": "*Roli*roli*rol*."
+    },
+    {
+      "i": 1465,
+      "id": "SEEN2004:425",
+      "en": "She returned.",
+      "pt": "Ela voltou."
+    },
+    {
+      "i": 1473,
+      "id": "SEEN2004:426",
+      "en": "`Rin@❝Meow.❞",
+      "pt": "`Rin@❝Miau.❞"
+    },
+    {
+      "i": 1474,
+      "id": "SEEN2004:427",
+      "en": "`Riki@❝Okay, okay. I'm gonna play with you, Rin.❞",
+      "pt": "`Riki@❝Tá bom, tá bom. Eu vou brincar com você, Rin.❞"
+    },
+    {
+      "i": 1475,
+      "id": "SEEN2004:428",
+      "en": "`Riki@❝How about a bristlegrass?❞",
+      "pt": "`Riki@❝Que tal um bristlegrass?❞"
+    },
+    {
+      "i": 1483,
+      "id": "SEEN2004:429",
+      "en": "`Rin@❝I like it when I use it, not when someone dangles it in front of me.❞",
+      "pt": "`Rin@❝Gosto quando eu uso isso, não quando alguém pendura ele na minha frente.❞"
+    },
+    {
+      "i": 1484,
+      "id": "SEEN2004:430",
+      "en": "`Riki@❝But what if it's actually pretty fun?❞",
+      "pt": "`Riki@❝Mas e se isso realmente for bem divertido?❞"
+    },
+    {
+      "i": 1485,
+      "id": "SEEN2004:431",
+      "en": "`Riki@❝Look.❞",
+      "pt": "`Riki@❝Olha.❞"
+    },
+    {
+      "i": 1486,
+      "id": "SEEN2004:432",
+      "en": "I waved it in front of her.",
+      "pt": "Eu acenei com ele na frente dela."
+    },
+    {
+      "i": 1494,
+      "id": "SEEN2004:433",
+      "en": "She reached up for it.",
+      "pt": "Ela esticou a mão para pegá-lo."
+    },
+    {
+      "i": 1495,
+      "id": "SEEN2004:434",
+      "en": "She immediately took the bait.",
+      "pt": "Ela imediatamente se deu ao jogo."
+    },
+    {
+      "i": 1503,
+      "id": "SEEN2004:435",
+      "en": "`Rin@❝Ugh... That's a tough opponent... Were they fighting someone so strong all this time...❞",
+      "pt": "`Rin@❝Ugh... Esse é um adversário difícil... Eles estavam lutando contra alguém tão forte o tempo todo...❞"
+    },
+    {
+      "i": 1504,
+      "id": "SEEN2004:436",
+      "en": "*Shake*shake*.",
+      "pt": "*Balancear*balancear*."
+    },
+    {
+      "i": 1512,
+      "id": "SEEN2004:437",
+      "en": "*Grasp*grasp*.",
+      "pt": "*Agarre*agarre*."
+    },
+    {
+      "i": 1513,
+      "id": "SEEN2004:438",
+      "en": "*Shake*.",
+      "pt": "*Tremo*."
+    },
+    {
+      "i": 1514,
+      "id": "SEEN2004:439",
+      "en": "*Grasp*grasp*.",
+      "pt": "*Agarre*agarre*."
+    },
+    {
+      "i": 1515,
+      "id": "SEEN2004:440",
+      "en": "*Shake*shake*.",
+      "pt": "*Balancear*balancear*."
+    },
+    {
+      "i": 1516,
+      "id": "SEEN2004:441",
+      "en": "*Grasp*grasp*.",
+      "pt": "*Agarre*agarre*."
+    },
+    {
+      "i": 1524,
+      "id": "SEEN2004:442",
+      "en": "`Rin@❝Fuka――――!!❞",
+      "pt": "`Rin@❝Fuka――――!!❞"
+    },
+    {
+      "i": 1525,
+      "id": "SEEN2004:443",
+      "en": "She leaped at me. She was big enough that I was literally caught entirely by her.",
+      "pt": "Ela pulou em cima de mim. Ela era grande o suficiente para que eu fosse literalmente capturado por ela inteiro."
+    },
+    {
+      "i": 1526,
+      "id": "SEEN2004:444",
+      "en": "`Rin@❝That's too frustrating!❞",
+      "pt": "`Rin@❝Isso é muito frustrante!❞"
+    },
+    {
+      "i": 1527,
+      "id": "SEEN2004:445",
+      "en": "`Rin@❝You're supposed to let me catch it every now and then!❞",
+      "pt": "`Rin@❝Você deveria deixar que eu pegue isso de vez em quando!❞"
+    },
+    {
+      "i": 1528,
+      "id": "SEEN2004:446",
+      "en": "`Riki@❝Oh, I forgot...❞",
+      "pt": "`Riki@❝Ah, esqueci...❞"
+    },
+    {
+      "i": 1535,
+      "id": "SEEN2004:447",
+      "en": "*Rolly*rolly*roll*.",
+      "pt": "*Roli*roli*rol*."
+    },
+    {
+      "i": 1536,
+      "id": "SEEN2004:448",
+      "en": "Her mood crashed down and she rolled away from me.",
+      "pt": "O humor dela desabou e ela se afastou de mim."
+    },
+    {
+      "i": 1544,
+      "id": "SEEN2004:449",
+      "en": "`Rin@❝......!❞",
+      "pt": "`Rin@❝......!❞"
+    },
+    {
+      "i": 1545,
+      "id": "SEEN2004:450",
+      "en": "A pair of eyes full of bitterness were gleaming from the shadow of the tree...",
+      "pt": "Um par de olhos cheios de amargura brilhavam à sombra da árvore..."
+    },
+    {
+      "i": 1552,
+      "id": "SEEN2004:451",
+      "en": "She really was just like a cat.",
+      "pt": "Ela era realmente exatamente como um gato."
+    },
+    {
+      "i": 1553,
+      "id": "SEEN2004:452",
+      "en": "I spent all of the lunch break playing with Rin.",
+      "pt": "Eu passei toda a pausa do almoço brincando com Rin."
+    },
+    {
+      "i": 1578,
+      "id": "SEEN2004:453",
+      "en": "Homeroom was over.",
+      "pt": "Aula de abertura terminou."
+    },
+    {
+      "i": 1580,
+      "id": "SEEN2004:454",
+      "en": "The sound of the bell resounded.",
+      "pt": "O som da campainha ecoou."
+    },
+    {
+      "i": 1588,
+      "id": "SEEN2004:455",
+      "en": "As I picked up my school bag, Rin was already standing by my side.",
+      "pt": "Enquanto eu pegava minha mochila, Rin já estava parada ao meu lado."
+    },
+    {
+      "i": 1589,
+      "id": "SEEN2004:456",
+      "en": "`Riki@❝Shall we go, Rin?❞",
+      "pt": "`Riki@❝Vamos, Rin?❞"
+    },
+    {
+      "i": 1596,
+      "id": "SEEN2004:457",
+      "en": "We quietly left the bustling classroom.",
+      "pt": "Saímos silenciosamente da sala de aula movimentada."
+    },
+    {
+      "i": 1597,
+      "id": "SEEN2004:458",
+      "en": "Rin was able to walk without making any sound whatsoever, just like a cat.",
+      "pt": "Rin conseguia andar sem fazer absolutamente nenhum som, como um gato."
+    },
+    {
+      "i": 1598,
+      "id": "SEEN2004:459",
+      "en": "I was trying to learn that trick by watching her.",
+      "pt": "Eu estava tentando aprender aquela tática observando-a."
+    },
+    {
+      "i": 1599,
+      "id": "SEEN2004:460",
+      "en": "It started to feel really funny once we were in the corridor.",
+      "pt": "Assim que entramos no corredor, começou a parecer realmente engraçado."
+    },
+    {
+      "i": 1629,
+      "id": "SEEN2004:461",
+      "en": "`Rin@❝What's been so funny since a while ago?❞",
+      "pt": "`Rin@❝O que tem sido tão engraçado desde há algum tempo?❞"
+    },
+    {
+      "i": 1630,
+      "id": "SEEN2004:462",
+      "en": "`Riki@❝Oh, I'm sorry...❞",
+      "pt": "`Riki@❝Ah, desculpe...❞"
+    },
+    {
+      "i": 1631,
+      "id": "SEEN2004:463",
+      "en": "`Riki@❝I just thought that we've become so good at ducking out of the classroom together.❞",
+      "pt": "`Riki@❝Eu só pensei que ficamos tão bons em fugir juntos da sala de aula.❞"
+    },
+    {
+      "i": 1632,
+      "id": "SEEN2004:464",
+      "en": "It was something hard to even imagine before.",
+      "pt": "Isso era algo difícil até de imaginar antes."
+    },
+    {
+      "i": 1633,
+      "id": "SEEN2004:465",
+      "en": "I had this bittersweet, uplifting feeling, like I was feeling hot and chilly at the same time.",
+      "pt": "Eu tinha essa sensação agridoce e animadora, como se estivesse sentindo calor e frio ao mesmo tempo."
+    },
+    {
+      "i": 1634,
+      "id": "SEEN2004:466",
+      "en": "It was very ticklish.",
+      "pt": "Isso era muito sensível."
+    },
+    {
+      "i": 1642,
+      "id": "SEEN2004:467",
+      "en": "`Rin@❝But you still make a sound when you step.❞",
+      "pt": "`Rin@❝Mas você ainda faz um barulho quando pisa.❞"
+    },
+    {
+      "i": 1643,
+      "id": "SEEN2004:468",
+      "en": "`Riki@❝But my shoes just make it every time I step on the floor...❞",
+      "pt": "`Riki@❝Mas meus sapatos só fazem isso toda vez que eu piso no chão...❞"
+    },
+    {
+      "i": 1651,
+      "id": "SEEN2004:469",
+      "en": "`Rin@❝You have to shift your weight like this...❞",
+      "pt": "`Rin@❝Você precisa mudar o peso do corpo assim...❞"
+    },
+    {
+      "i": 1652,
+      "id": "SEEN2004:470",
+      "en": "I walked along the corridor while listening to her explanation.",
+      "pt": "Eu caminhei pelo corredor enquanto ouvia sua explicação."
+    },
+    {
+      "i": 1653,
+      "id": "SEEN2004:471",
+      "en": "And at that instant, it came.",
+      "pt": "E naquele instante, ele veio."
+    },
+    {
+      "i": 1655,
+      "id": "SEEN2004:472",
+      "en": "It was the usual thing.",
+      "pt": "Era a coisa de sempre."
+    },
+    {
+      "i": 1663,
+      "id": "SEEN2004:473",
+      "en": "`Rin@❝Riki!❞",
+      "pt": "`Rin@❝Riki!❞"
+    },
+    {
+      "i": 1664,
+      "id": "SEEN2004:474",
+      "en": "But it was okay this time. I had a partner named Rin.",
+      "pt": "Mas desta vez foi bem. Eu tinha uma parceira chamada Rin."
+    },
+    {
+      "i": 1665,
+      "id": "SEEN2004:475",
+      "en": "She's a lot more reliable than I thought.",
+      "pt": "Ela é muito mais confiável do que eu pensava."
+    },
+    {
+      "i": 1666,
+      "id": "SEEN2004:476",
+      "en": "And she's my girlfriend.",
+      "pt": "E ela é minha namorada."
+    },
+    {
+      "i": 1667,
+      "id": "SEEN2004:477",
+      "en": "That's why I could even accept my condition.",
+      "pt": "É por isso que eu consegui até aceitar minha condição."
+    },
+    {
+      "i": 1680,
+      "id": "SEEN2004:478",
+      "en": "`Rin@❝Riki!❞",
+      "pt": "`Rin@❝Riki!❞"
+    },
+    {
+      "i": 1681,
+      "id": "SEEN2004:479",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 1682,
+      "id": "SEEN2004:480",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 1683,
+      "id": "SEEN2004:481",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 1690,
+      "id": "SEEN2004:482",
+      "en": "As I crossed the border between the reality and dream, I heard a voice.",
+      "pt": "Ao cruzar a fronteira entre a realidade e o sonho, ouvi uma voz."
+    },
+    {
+      "i": 1715,
+      "id": "SEEN2004:483",
+      "en": "I was falling...",
+      "pt": "Eu estava caindo..."
+    },
+    {
+      "i": 1716,
+      "id": "SEEN2004:484",
+      "en": "...I was falling...",
+      "pt": "...Eu estava caindo..."
+    },
+    {
+      "i": 1717,
+      "id": "SEEN2004:485",
+      "en": "Through the endless darkness...",
+      "pt": "Através da escuridão sem fim..."
+    },
+    {
+      "i": 1718,
+      "id": "SEEN2004:486",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 1719,
+      "id": "SEEN2004:487",
+      "en": "I reached out my hand, but there was nothing...",
+      "pt": "Eu estendi a mão, mas não havia nada..."
+    },
+    {
+      "i": 1720,
+      "id": "SEEN2004:488",
+      "en": "At the end there was fear.",
+      "pt": "No final, havia medo."
+    }
+  ]
+}

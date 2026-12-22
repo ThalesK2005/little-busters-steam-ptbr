@@ -1,0 +1,833 @@
+{
+  "script": "SEEN2513",
+  "entries": [
+    {
+      "i": 44,
+      "id": "SEEN2513:1",
+      "en": "`Voice@❝Kyousuke's back!❞",
+      "pt": "`Voice@❝Kyousuke está de volta!❞"
+    },
+    {
+      "i": 56,
+      "id": "SEEN2513:2",
+      "en": "A distant voice.",
+      "pt": "Uma voz distante."
+    },
+    {
+      "i": 58,
+      "id": "SEEN2513:3",
+      "en": "It drew me out of sleep... even as I became aware of a bizarre feeling within me.",
+      "pt": "Isso me tirou do sono... mesmo enquanto percebia uma sensação estranha dentro de mim."
+    },
+    {
+      "i": 59,
+      "id": "SEEN2513:4",
+      "en": "The dream I had been seeing.",
+      "pt": "O sonho que eu vinha tendo."
+    },
+    {
+      "i": 60,
+      "id": "SEEN2513:5",
+      "en": "I desperately tried to hold onto its details.",
+      "pt": "Eu tentei desesperadamente segurar os detalhes dele."
+    },
+    {
+      "i": 61,
+      "id": "SEEN2513:6",
+      "en": "Needless to say, it had been another nightmare...",
+      "pt": "É claro que foi mais um pesadelo..."
+    },
+    {
+      "i": 62,
+      "id": "SEEN2513:7",
+      "en": "However, it was different from those usual ❛nightmares❜ I kept on seeing over and over.",
+      "pt": "No entanto, era diferente daquelas habituais ❛pesadelos❜ que eu continuava a ver repetidamente."
+    },
+    {
+      "i": 63,
+      "id": "SEEN2513:8",
+      "en": "Much more gruesome than any of the others I'd ever seen... ",
+      "pt": "Muito mais macabro do que qualquer um dos outros que já vi... "
+    },
+    {
+      "i": 64,
+      "id": "SEEN2513:9",
+      "en": "beyond all salvation.",
+      "pt": "Além de toda salvação."
+    },
+    {
+      "i": 65,
+      "id": "SEEN2513:10",
+      "en": "It truly had been despair made manifest.",
+      "pt": "Realmente, aquilo tinha sido o desespero tornado manifesto."
+    },
+    {
+      "i": 66,
+      "id": "SEEN2513:11",
+      "en": "...I had never seen such a hideous scene in my entire life.",
+      "pt": "...Eu nunca tinha visto uma cena tão horrível em toda a minha vida."
+    },
+    {
+      "i": 67,
+      "id": "SEEN2513:12",
+      "en": "Geez, what parts of my memories had mashed up to create that horrible vision...?",
+      "pt": "Caramba, quais partes das minhas memórias se misturaram para criar aquela visão horrível...?"
+    },
+    {
+      "i": 68,
+      "id": "SEEN2513:13",
+      "en": "...Wait, I think I've got it.",
+      "pt": "...Espera, acho que entendi."
+    },
+    {
+      "i": 69,
+      "id": "SEEN2513:14",
+      "en": "The other day, I read a news article about a group of students who had gotten involved in an accident during their school trip.",
+      "pt": "Há pouco, li um artigo de notícias sobre um grupo de estudantes que se envolveram em um acidente durante uma viagem escolar."
+    },
+    {
+      "i": 70,
+      "id": "SEEN2513:15",
+      "en": "How on earth could I draw such a detailed picture of the accident that I knew nothing about except for what I had read in the article?",
+      "pt": "Como diabos eu poderia desenhar uma imagem tão detalhada do acidente, sobre o qual não sabia absolutamente nada, exceto o que tinha lido no artigo?"
+    },
+    {
+      "i": 71,
+      "id": "SEEN2513:16",
+      "en": "The dream had felt as real as if I was actually experiencing the accident myself...",
+      "pt": "O sonho parecia tão real quanto se eu estivesse realmente vivenciando o acidente por conta própria..."
+    },
+    {
+      "i": 72,
+      "id": "SEEN2513:17",
+      "en": "It had been something so terrifying that I would count myself blessed to never see its like again...",
+      "pt": "Tinha sido algo tão aterrorizante que eu me consideraria abençoado por nunca mais ver algo parecido..."
+    },
+    {
+      "i": 74,
+      "id": "SEEN2513:18",
+      "en": "I immediately gave a silent prayer that it would be the first and last time I saw it...",
+      "pt": "Imediatamente fiz uma oração silenciosa para que fosse a primeira e última vez que eu vê-la..."
+    },
+    {
+      "i": 75,
+      "id": "SEEN2513:19",
+      "en": "`Voice@❝Finally, the time has come...❞",
+      "pt": "`Voice@❝Finalmente, chegou a hora...❞"
+    },
+    {
+      "i": 76,
+      "id": "SEEN2513:20",
+      "en": "I heard somebody's voice quivering in joy.",
+      "pt": "Ouvi a voz de alguém tremendo de alegria."
+    },
+    {
+      "i": 77,
+      "id": "SEEN2513:21",
+      "en": "With rushed breath, the owner of the voice jumped down to the floor.",
+      "pt": "Com uma respiração ofegante, o dono da voz pulou para o chão."
+    },
+    {
+      "i": 82,
+      "id": "SEEN2513:22",
+      "en": "`Riki@❝Masato... where are you going at this hour...?❞",
+      "pt": "`Riki@❝Masato... para onde você vai a esta hora...?❞"
+    },
+    {
+      "i": 83,
+      "id": "SEEN2513:23",
+      "en": "I asked timidly.",
+      "pt": "Perguntei timidamente."
+    },
+    {
+      "i": 91,
+      "id": "SEEN2513:24",
+      "en": "`Masato@❝...To the fight.❞",
+      "pt": "`Masato@❝...Para a luta.❞"
+    },
+    {
+      "i": 92,
+      "id": "SEEN2513:25",
+      "en": "`Riki@❝...Huh? This late at night? Where?❞",
+      "pt": "`Riki@❝...Hã? Tão tarde da noite? Onde?❞"
+    },
+    {
+      "i": 100,
+      "id": "SEEN2513:26",
+      "en": "`Masato@❝Right here.❞",
+      "pt": "`Masato@❝Aqui mesmo.❞"
+    },
+    {
+      "i": 101,
+      "id": "SEEN2513:27",
+      "en": "With his thumb down, he pointed to the floor.",
+      "pt": "Com o polegar para baixo, ele apontou para o chão."
+    },
+    {
+      "i": 108,
+      "id": "SEEN2513:28",
+      "en": "Leaving with a daring smile, Masato swung the door open and flew out of the room.",
+      "pt": "Saindo com um sorriso ousado, Masato abriu a porta de golpe e saiu voando do quarto."
+    },
+    {
+      "i": 109,
+      "id": "SEEN2513:29",
+      "en": "`Riki@❝.........❞",
+      "pt": "`Riki@❝.........❞"
+    },
+    {
+      "i": 110,
+      "id": "SEEN2513:30",
+      "en": "`Riki@❝Right here... does he mean the dorm?❞",
+      "pt": "`Riki@❝Aqui... ele quer dizer o dormitório?❞"
+    },
+    {
+      "i": 111,
+      "id": "SEEN2513:31",
+      "en": "`Riki@❝Uwaa.❞",
+      "pt": "`Riki@❝Uwaa.❞"
+    },
+    {
+      "i": 112,
+      "id": "SEEN2513:32",
+      "en": "I jumped to my feet upon realizing that, and chased after Masato into the corridor.",
+      "pt": "Assim que percebeu isso, levantei-me de um salto e persegui Masato pelo corredor."
+    },
+    {
+      "i": 137,
+      "id": "SEEN2513:33",
+      "en": "I could hear the sound of tables being overturned in the distance.",
+      "pt": "Eu podia ouvir o som de mesas sendo viradas ao longe."
+    },
+    {
+      "i": 160,
+      "id": "SEEN2513:34",
+      "en": "There was a crowd at the entrance of the cafeteria jostling their way inside.",
+      "pt": "Havia uma multidão na entrada da cantina, empurrando-se para dentro."
+    },
+    {
+      "i": 161,
+      "id": "SEEN2513:35",
+      "en": "I peeked in, and sure enough, there was a fight.",
+      "pt": "Eu espiou lá dentro, e, de fato, havia uma briga."
+    },
+    {
+      "i": 162,
+      "id": "SEEN2513:36",
+      "en": "On one side was Masato Inohara, my roommate.",
+      "pt": "De um lado estava Masato Inohara, meu colega de quarto."
+    },
+    {
+      "i": 163,
+      "id": "SEEN2513:37",
+      "en": "Across from him, wearing a hakama, was Kengo Miyazawa.",
+      "pt": "Em frente a ele, vestindo um hakama, estava Kengo Miyazawa."
+    },
+    {
+      "i": 164,
+      "id": "SEEN2513:38",
+      "en": "Both of them were my childhood friends.",
+      "pt": "Ambos eram amigos de infância."
+    },
+    {
+      "i": 165,
+      "id": "SEEN2513:39",
+      "en": "They had always been like oil and water, fighting whenever their opinions differed.",
+      "pt": "Eles sempre foram como óleo e água, brigando sempre que suas opiniões divergiam."
+    },
+    {
+      "i": 173,
+      "id": "SEEN2513:40",
+      "en": "Masato started attacking.",
+      "pt": "Masato começou a atacar."
+    },
+    {
+      "i": 174,
+      "id": "SEEN2513:41",
+      "en": "Twisting his body for momentum, he threw a heavy punch.",
+      "pt": "Girando o corpo para ganhar impulso, ele lançou um soco pesado."
+    },
+    {
+      "i": 183,
+      "id": "SEEN2513:42",
+      "en": "Kengo dodged narrowly.",
+      "pt": "Kengo contornou por pouco."
+    },
+    {
+      "i": 192,
+      "id": "SEEN2513:43",
+      "en": "*Bang*! And behind him lay a cracked desk.",
+      "pt": "*Bang*! E atrás dele havia uma mesa rachada."
+    },
+    {
+      "i": 193,
+      "id": "SEEN2513:44",
+      "en": "`Male Student 1@❝As expected of Inohara...❞",
+      "pt": "`Male Student 1@❝Como esperado de Inohara...❞"
+    },
+    {
+      "i": 194,
+      "id": "SEEN2513:45",
+      "en": "`Male Student 2@❝Building his muscles without reason, despite not having joined any clubs, and using this opportunity to show them off...❞",
+      "pt": "`Male Student 2@❝Construindo músculos sem motivo, apesar de não ter participado de nenhum clube, e aproveitando essa oportunidade para exibi-los...❞"
+    },
+    {
+      "i": 195,
+      "id": "SEEN2513:46",
+      "en": "A commentary had already begun.",
+      "pt": "Um comentário já havia começado."
+    },
+    {
+      "i": 203,
+      "id": "SEEN2513:47",
+      "en": "Now was Kengo's turn to counterattack.",
+      "pt": "Agora era a vez de Kengo contra-atacar."
+    },
+    {
+      "i": 204,
+      "id": "SEEN2513:48",
+      "en": "In his hands, he gripped his shinai.",
+      "pt": "Em suas mãos, ele segurou seu shinai."
+    },
+    {
+      "i": 212,
+      "id": "SEEN2513:49",
+      "en": "His hand movement was only visible for an instant.",
+      "pt": "O movimento da mão dele foi visível por apenas um instante."
+    },
+    {
+      "i": 220,
+      "id": "SEEN2513:50",
+      "en": "`Masato@❝Whoa!?❞",
+      "pt": "`Masato@❝Opa!?❞"
+    },
+    {
+      "i": 221,
+      "id": "SEEN2513:51",
+      "en": "Receiving a thrust to his side, Masato lost his balance.",
+      "pt": "Recebendo um golpe no lado, Masato perdeu o equilíbrio."
+    },
+    {
+      "i": 222,
+      "id": "SEEN2513:52",
+      "en": "`Boy A@❝C'mon, Masato, that can't be all you've got!❞",
+      "pt": "`Boy A@❝Anda, Masato, não pode ser só isso que você tem!❞"
+    },
+    {
+      "i": 230,
+      "id": "SEEN2513:53",
+      "en": "`Masato@❝Shut the hell up...❞",
+      "pt": "`Masato@❝Cale a boca, porra...❞"
+    },
+    {
+      "i": 239,
+      "id": "SEEN2513:54",
+      "en": "Catching Masato off-guard, Kengo kept attacking him with his shinai.",
+      "pt": "Pegando Masato de surpresa, Kengo continuou atacando-o com seu shinai."
+    },
+    {
+      "i": 240,
+      "id": "SEEN2513:55",
+      "en": "It was a heavy rain of blows...",
+      "pt": "Foi uma chuva pesada de golpes..."
+    },
+    {
+      "i": 247,
+      "id": "SEEN2513:56",
+      "en": "`Riki@❝Can't anyone stop this!?❞",
+      "pt": "`Riki@❝Ninguém pode parar isso?!❞"
+    },
+    {
+      "i": 248,
+      "id": "SEEN2513:57",
+      "en": "I appealed to the onlookers.",
+      "pt": "Eu me dirigi aos espectadores."
+    },
+    {
+      "i": 249,
+      "id": "SEEN2513:58",
+      "en": "`Male Student 3@❝Eh, but it's getting interesting.❞",
+      "pt": "`Male Student 3@❝Ah, mas está ficando interessante.❞"
+    },
+    {
+      "i": 250,
+      "id": "SEEN2513:59",
+      "en": "Their fights on the campus had already turned into an attraction.",
+      "pt": "As suas brigas no campus já haviam se transformado em uma atração."
+    },
+    {
+      "i": 251,
+      "id": "SEEN2513:60",
+      "en": "`Riki@❝But Kengo looks serious... Masato's gonna get hurt!❞",
+      "pt": "`Riki@❝Mas Kengo parece sério... Masato vai se machucar!❞"
+    },
+    {
+      "i": 252,
+      "id": "SEEN2513:61",
+      "en": "`Male Student 1@❝Stop them yourself, then.❞",
+      "pt": "`Male Student 1@❝Então, pare eles você mesmo.❞"
+    },
+    {
+      "i": 253,
+      "id": "SEEN2513:62",
+      "en": "`Riki@❝Eh?❞",
+      "pt": "`Riki@❝Hã?❞"
+    },
+    {
+      "i": 254,
+      "id": "SEEN2513:63",
+      "en": "`Riki@❝Ah...❞",
+      "pt": "`Riki@❝Ah...❞"
+    },
+    {
+      "i": 255,
+      "id": "SEEN2513:64",
+      "en": "He's totally right.",
+      "pt": "Ele tem toda a razão."
+    },
+    {
+      "i": 256,
+      "id": "SEEN2513:65",
+      "en": "Why was I getting wound up by myself? I guess that's one of my bad habits.",
+      "pt": "Por que eu estava ficando irritado sozinho? Acho que esse é um dos meus maus hábitos."
+    },
+    {
+      "i": 257,
+      "id": "SEEN2513:66",
+      "en": "Two people I know were fighting.",
+      "pt": "Duas pessoas que conheço estavam brigando."
+    },
+    {
+      "i": 258,
+      "id": "SEEN2513:67",
+      "en": "They were tough ones both.",
+      "pt": "Ambos eram pessoas duras."
+    },
+    {
+      "i": 259,
+      "id": "SEEN2513:68",
+      "en": "However, they were my friends.",
+      "pt": "No entanto, eles eram meus amigos."
+    },
+    {
+      "i": 260,
+      "id": "SEEN2513:69",
+      "en": "That's why I should be able to stop them without using force.",
+      "pt": "É por isso que eu deveria conseguir impedi-los sem usar força."
+    },
+    {
+      "i": 261,
+      "id": "SEEN2513:70",
+      "en": "I ran in and placed myself between the two of them, shielding Masato.",
+      "pt": "Eu corri até lá e me coloquei entre os dois, protegendo Masato."
+    },
+    {
+      "i": 262,
+      "id": "SEEN2513:71",
+      "en": "`Riki@❝That's enough...❞",
+      "pt": "`Riki@❝Já chega...❞"
+    },
+    {
+      "i": 264,
+      "id": "SEEN2513:72",
+      "en": "*Bang*!",
+      "pt": "*Bang*!"
+    },
+    {
+      "i": 269,
+      "id": "SEEN2513:73",
+      "en": "An intense pain shot up my back.",
+      "pt": "Uma dor intensa subiu pela minha lombar."
+    },
+    {
+      "i": 270,
+      "id": "SEEN2513:74",
+      "en": "`Riki@❝...That's enough...❞",
+      "pt": "`Riki@❝...Chega...❞"
+    },
+    {
+      "i": 271,
+      "id": "SEEN2513:75",
+      "en": "I repeated.",
+      "pt": "Eu repeti."
+    },
+    {
+      "i": 272,
+      "id": "SEEN2513:76",
+      "en": "`Riki@❝The fight is over... Kengo...❞",
+      "pt": "`Riki@❝A luta acabou... Kengo...❞"
+    },
+    {
+      "i": 273,
+      "id": "SEEN2513:77",
+      "en": "`Masato@❝No, it's not... Don't interrupt us, Riki.❞",
+      "pt": "`Masato@❝Não, não é... Não nos interrompa, Riki.❞"
+    },
+    {
+      "i": 274,
+      "id": "SEEN2513:78",
+      "en": "`Masato@❝I was just biding my time. Get outta my way.❞",
+      "pt": "`Masato@❝Eu só estava esperando meu momento. Afasta-se de mim.❞"
+    },
+    {
+      "i": 282,
+      "id": "SEEN2513:79",
+      "en": "Masato pushed me aside and faced Kengo yet again.",
+      "pt": "Masato empurrou-me para o lado e voltou a encarar Kengo."
+    },
+    {
+      "i": 283,
+      "id": "SEEN2513:80",
+      "en": "A cheering ovation erupted for them.",
+      "pt": "Um aplauso entusiasmado explodiu em volta deles."
+    },
+    {
+      "i": 284,
+      "id": "SEEN2513:81",
+      "en": "`Riki@❝You can't beat Kengo when he's using his shinai!❞",
+      "pt": "`Riki@❝Você não pode superar o Kengo quando ele está usando seu shinai!❞"
+    },
+    {
+      "i": 285,
+      "id": "SEEN2513:82",
+      "en": "`Masato@❝Yes, I can...❞",
+      "pt": "`Masato@❝Sim, posso...❞"
+    },
+    {
+      "i": 286,
+      "id": "SEEN2513:83",
+      "en": "`Riki@❝Oh yeah, why don't we make some rules?❞",
+      "pt": "`Riki@❝Ah, sim, por que não fazemos algumas regras?❞"
+    },
+    {
+      "i": 287,
+      "id": "SEEN2513:84",
+      "en": "I just said whatever rolled off my tongue since they felt certain to charge each other again at any moment.",
+      "pt": "Eu só disse o que saiu da minha boca, já que eles tinham certeza de que iam atacar um ao outro de novo a qualquer momento."
+    },
+    {
+      "i": 288,
+      "id": "SEEN2513:85",
+      "en": "`Riki@❝In bare-handed fighting, Masato's too strong.❞",
+      "pt": "`Riki@❝No combate à mão nua, Masato é muito forte.❞"
+    },
+    {
+      "i": 289,
+      "id": "SEEN2513:86",
+      "en": "`Riki@❝Conversely, Kengo becomes too strong when he uses his shinai.❞",
+      "pt": "`Riki@❝Por outro lado, Kengo fica muito forte quando usa seu shinai.❞"
+    },
+    {
+      "i": 290,
+      "id": "SEEN2513:87",
+      "en": "`Riki@❝So...❞",
+      "pt": "`Riki@❝Então...❞"
+    },
+    {
+      "i": 297,
+      "id": "SEEN2513:88",
+      "en": "I turned to face the onlookers.",
+      "pt": "Virei-me para encarar os espectadores."
+    },
+    {
+      "i": 298,
+      "id": "SEEN2513:89",
+      "en": "`Riki@❝You over there, throw in whatever you think would work as a weapon.❞",
+      "pt": "`Riki@❝Você ali, joga o que achar que funcionaria como arma.❞"
+    },
+    {
+      "i": 299,
+      "id": "SEEN2513:90",
+      "en": "`Riki@❝The more worthless, the better.❞",
+      "pt": "`Riki@❝Quanto mais sem valor, melhor.❞"
+    },
+    {
+      "i": 300,
+      "id": "SEEN2513:91",
+      "en": "I turned back toward Masato and Kengo.",
+      "pt": "Voltei-me novamente em direção a Masato e Kengo."
+    },
+    {
+      "i": 301,
+      "id": "SEEN2513:92",
+      "en": "`Riki@❝Whatever you can grab will be your weapon.❞",
+      "pt": "`Riki@❝Tudo o que conseguir pegar será sua arma.❞"
+    },
+    {
+      "i": 302,
+      "id": "SEEN2513:93",
+      "en": "`Riki@❝And those are the rules.❞",
+      "pt": "`Riki@❝E essas são as regras.❞"
+    },
+    {
+      "i": 310,
+      "id": "SEEN2513:94",
+      "en": "`Masato@❝...What gives you the right to set some retarded rules?❞",
+      "pt": "`Masato@❝...De que você tem o direito de estabelecer regras idiotas?❞"
+    },
+    {
+      "i": 318,
+      "id": "SEEN2513:95",
+      "en": "`Kengo@❝I won't accept them either. This is a fight between Masato and I.❞",
+      "pt": "`Kengo@❝Eu também não vou aceitar essas regras. Esta é uma briga entre o Masato e eu.❞"
+    },
+    {
+      "i": 319,
+      "id": "SEEN2513:96",
+      "en": "They both answered coldly, their eyes focused on one another, paying little heed to me.",
+      "pt": "Ambos responderam friamente, os olhares fixos um no outro, dando pouca atenção a mim."
+    },
+    {
+      "i": 320,
+      "id": "SEEN2513:97",
+      "en": "As I thought... I just can't stop these two?",
+      "pt": "Como eu pensei... Eu simplesmente não consigo parar esses dois?"
+    },
+    {
+      "i": 321,
+      "id": "SEEN2513:98",
+      "en": "Then I can only resort to the usual.",
+      "pt": "Então só posso recorrer ao habitual."
+    },
+    {
+      "i": 328,
+      "id": "SEEN2513:99",
+      "en": "`Riki@❝Kyousuke!❞",
+      "pt": "`Riki@❝Kyousuke!❞"
+    },
+    {
+      "i": 329,
+      "id": "SEEN2513:100",
+      "en": "I looked around for him.",
+      "pt": "Eu olhei ao redor em busca dele."
+    },
+    {
+      "i": 330,
+      "id": "SEEN2513:101",
+      "en": "`Riki@❝...Where's Kyousuke!?❞",
+      "pt": "`Riki@❝...Onde está o Kyousuke?!❞"
+    },
+    {
+      "i": 331,
+      "id": "SEEN2513:102",
+      "en": "`Male Student@❝Eh, oh, I saw him sleeping over there until a few minutes ago.❞",
+      "pt": "`Male Student@❝Ah, ah, eu vi ele dormindo ali até alguns minutos atrás.❞"
+    },
+    {
+      "i": 332,
+      "id": "SEEN2513:103",
+      "en": "Although I looked at where he pointed, all I saw was a tight crowd of students.",
+      "pt": "Embora eu tenha olhado para onde ele apontava, tudo o que vi foi uma aglomeração densa de estudantes."
+    },
+    {
+      "i": 333,
+      "id": "SEEN2513:104",
+      "en": "No one could possibly sleep in such a place.",
+      "pt": "Ninguém poderia sequer dormir em um lugar assim."
+    },
+    {
+      "i": 334,
+      "id": "SEEN2513:105",
+      "en": "He must have already gotten up and moved somewhere else.",
+      "pt": "Ele deve ter já se levantado e se mudado para outro lugar."
+    },
+    {
+      "i": 335,
+      "id": "SEEN2513:106",
+      "en": "I kept looking for him, yelling his name, pushing through the onlookers.",
+      "pt": "Eu continuei procurando por ele, gritando seu nome, empurrando entre os espectadores."
+    },
+    {
+      "i": 359,
+      "id": "SEEN2513:107",
+      "en": "Soon enough, people started to leave the cafeteria.",
+      "pt": "Em pouco tempo, as pessoas começaram a sair da cantina."
+    },
+    {
+      "i": 360,
+      "id": "SEEN2513:108",
+      "en": "It seemed like the fight was over.",
+      "pt": "Parecia que a briga havia acabado."
+    },
+    {
+      "i": 362,
+      "id": "SEEN2513:109",
+      "en": "Eventually there was only the beaten-up Masato left.",
+      "pt": "Por fim, só restou o Masato em estado de desgraça."
+    },
+    {
+      "i": 363,
+      "id": "SEEN2513:110",
+      "en": "I stood in front of him with a blank expression.",
+      "pt": "Eu fiquei em frente a ele, com uma expressão vazia."
+    },
+    {
+      "i": 364,
+      "id": "SEEN2513:111",
+      "en": "To the end, I couldn't find Kyousuke.",
+      "pt": "Até o fim, não consegui encontrar Kyousuke."
+    },
+    {
+      "i": 372,
+      "id": "SEEN2513:112",
+      "en": "`Masato@❝...What's that, pitying me?❞",
+      "pt": "`Masato@❝...O que é isso, sentindo pena de mim?❞"
+    },
+    {
+      "i": 373,
+      "id": "SEEN2513:113",
+      "en": "`Masato@❝Worry not... Kengo's injured too.❞",
+      "pt": "`Masato@❝Não se preocupe... O Kengo também está ferido.❞"
+    },
+    {
+      "i": 374,
+      "id": "SEEN2513:114",
+      "en": "`Riki@❝That makes me even more worried!❞",
+      "pt": "`Riki@❝Isso me deixa ainda mais preocupado!❞"
+    },
+    {
+      "i": 375,
+      "id": "SEEN2513:115",
+      "en": "`Riki@❝Why did this whole mess have to happen...❞",
+      "pt": "`Riki@❝Por que toda essa confusão tinha que acontecer...❞"
+    },
+    {
+      "i": 398,
+      "id": "SEEN2513:116",
+      "en": "Lending my shoulder to Masato, who couldn't walk by himself, we slowly made our way back to our room.",
+      "pt": "Oferecendo meu ombro para Masato, que não conseguia andar sozinho, caminhamos lentamente de volta para nosso quarto."
+    },
+    {
+      "i": 406,
+      "id": "SEEN2513:117",
+      "en": "`Masato@❝Ouchie...❞",
+      "pt": "`Masato@❝Ai...❞"
+    },
+    {
+      "i": 407,
+      "id": "SEEN2513:118",
+      "en": "Feeling the heat radiating from his sweaty skin... I was thinking about something.",
+      "pt": "Sentindo o calor emanando da pele suada dele... Eu estava pensando em algo."
+    },
+    {
+      "i": 408,
+      "id": "SEEN2513:119",
+      "en": "`Riki@❝Hey, Masato...❞",
+      "pt": "`Riki@❝Ei, Masato...❞"
+    },
+    {
+      "i": 409,
+      "id": "SEEN2513:120",
+      "en": "`Riki@❝Just when did we turn out like this?❞",
+      "pt": "`Riki@❝Quando é que nos tornamos assim?❞"
+    },
+    {
+      "i": 421,
+      "id": "SEEN2513:121",
+      "en": "There used to be a team called the Little Busters.",
+      "pt": "Costumavam haver uma equipe chamada Little Busters."
+    },
+    {
+      "i": 422,
+      "id": "SEEN2513:122",
+      "en": "And we were all members of it.",
+      "pt": "E todos nós éramos membros daquilo."
+    },
+    {
+      "i": 434,
+      "id": "SEEN2513:123",
+      "en": "Those were the roughest days of my life.",
+      "pt": "Foram os dias mais difíceis da minha vida."
+    },
+    {
+      "i": 435,
+      "id": "SEEN2513:124",
+      "en": "My life after I lost my parents.",
+      "pt": "Minha vida depois que perdi meus pais."
+    },
+    {
+      "i": 436,
+      "id": "SEEN2513:125",
+      "en": "Every day of my life was depressing.",
+      "pt": "Cada dia da minha vida era deprimente."
+    },
+    {
+      "i": 437,
+      "id": "SEEN2513:126",
+      "en": "But in front of me, four boys appeared, and one held out his hand.",
+      "pt": "Mas na minha frente, quatro garotos apareceram, e um deles estendeu a mão."
+    },
+    {
+      "i": 438,
+      "id": "SEEN2513:127",
+      "en": "`Boy@❝There's a formidable enemy! We need your power!❞",
+      "pt": "`Boy@❝Há um inimigo formidável! Precisamos do seu poder!❞"
+    },
+    {
+      "i": 439,
+      "id": "SEEN2513:128",
+      "en": "`Boy@❝What's your name?❞",
+      "pt": "`Boy@❝Qual é o seu nome?❞"
+    },
+    {
+      "i": 440,
+      "id": "SEEN2513:129",
+      "en": "`Riki@❝...Riki Naoe.❞",
+      "pt": "`Riki@❝...Riki Naoe.❞"
+    },
+    {
+      "i": 441,
+      "id": "SEEN2513:130",
+      "en": "`Boy@❝Okay, let's go, Riki!❞",
+      "pt": "`Boy@❝Tá bom, vamos, Riki!❞"
+    },
+    {
+      "i": 442,
+      "id": "SEEN2513:131",
+      "en": "He grabbed my hand and pulled me along as he started running.",
+      "pt": "Ele segurou minha mão e me puxou enquanto começava a correr."
+    },
+    {
+      "i": 443,
+      "id": "SEEN2513:132",
+      "en": "`Riki@❝Hey, who are you!?❞",
+      "pt": "`Riki@❝Ei, quem é você?!❞"
+    },
+    {
+      "i": 444,
+      "id": "SEEN2513:133",
+      "en": "I asked him, desperately clinging onto his hand to prevent myself from falling.",
+      "pt": "Eu perguntei a ele, me agarrado desesperadamente à mão dele para evitar cair."
+    },
+    {
+      "i": 445,
+      "id": "SEEN2513:134",
+      "en": "`Boy@❝Who we are?❞",
+      "pt": "`Boy@❝Quem somos nós?❞"
+    },
+    {
+      "i": 446,
+      "id": "SEEN2513:135",
+      "en": "`Boy@❝We punish evil and preserve justice.❞",
+      "pt": "`Boy@❝Nós punimos o mal e preservamos a justiça.❞"
+    },
+    {
+      "i": 447,
+      "id": "SEEN2513:136",
+      "en": "`Boy@❝We are called...❞",
+      "pt": "`Boy@❝Nós somos chamados...❞"
+    },
+    {
+      "i": 448,
+      "id": "SEEN2513:137",
+      "en": "`Boy@❝Little Busters!❞",
+      "pt": "`Boy@❝Little Busters!❞"
+    },
+    {
+      "i": 449,
+      "id": "SEEN2513:138",
+      "en": "A broad grin split his face as he said the name.",
+      "pt": "Um sorriso amplo se espalhou pelo rosto enquanto ele pronunciava o nome."
+    }
+  ]
+}

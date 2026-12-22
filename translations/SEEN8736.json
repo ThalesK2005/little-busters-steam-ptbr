@@ -1,0 +1,59 @@
+{
+  "script": "SEEN8736",
+  "entries": [
+    {
+      "i": 10,
+      "id": "SEEN8736:1",
+      "en": "`Kyousuke@❝Different weapons have different attack types. You should use the most effective weapon whenever possible.❞ ",
+      "pt": "`Kyousuke@❝Armas diferentes têm tipos de ataque diferentes. Você deve usar a arma mais eficaz sempre que possível.❞ "
+    },
+    {
+      "i": 21,
+      "id": "SEEN8736:2",
+      "en": "`Kyousuke@❝Are you using your weapons regularly? Every weapon has a limited number of attacks. You can raise the limit by using a particular weapon for a while.❞",
+      "pt": "`Kyousuke@❝Você usa suas armas regularmente? Cada arma tem um número limitado de ataques. Você pode aumentar esse limite usando uma determinada arma por algum tempo.❞"
+    },
+    {
+      "i": 32,
+      "id": "SEEN8736:3",
+      "en": "`Kyousuke@❝No matter how weak someone is, they can turn into a tough opponent once they get their hands on a weapon. Don't let your guard down.❞",
+      "pt": "`Kyousuke@❝Não importa o quão fraco alguém seja, ele pode se tornar um adversário resistente assim que conseguir uma arma. Não baixe a guarda.❞"
+    },
+    {
+      "i": 43,
+      "id": "SEEN8736:4",
+      "en": "`Kyousuke@❝Items may have different effects like increasing your skills, or restoring your HP; they're all activated at different times. Some items may decrease your skills, so watch out.❞",
+      "pt": "`Kyousuke@❝Os itens podem ter efeitos diferentes, como aumentar suas habilidades ou restaurar sua vida máxima; todos eles são ativados em momentos distintos. Alguns itens podem diminuir suas habilidades, então cuidado.❞"
+    },
+    {
+      "i": 54,
+      "id": "SEEN8736:5",
+      "en": "`Kyousuke@❝Weapons have different types. If you master one, it will affect others of the same type. By using many weapons of the same type, you'll become better with them.❞",
+      "pt": "`Kyousuke@❝As armas têm tipos diferentes. Se você dominar uma delas, ela afetará as outras do mesmo tipo. Ao usar várias armas do mesmo tipo, você se tornará melhor nelas.❞"
+    },
+    {
+      "i": 65,
+      "id": "SEEN8736:6",
+      "en": "`Kyousuke@❝When your opponent misses or you successfully stop their attack, you get a chance to counter-attack. It's the best feeling when you manage to land a critical hit from that.❞",
+      "pt": "`Kyousuke@❝Quando o seu adversário erra ou você consegue parar com sucesso o ataque dele, você tem uma chance de contra-atacar. É a sensação mais boa quando você consegue realizar um golpe crítico com isso.❞"
+    },
+    {
+      "i": 76,
+      "id": "SEEN8736:7",
+      "en": "`Kyousuke@❝The damage is calculated based on the weapon's attack, and the physical strength of the user.❞",
+      "pt": "`Kyousuke@❝O dano é calculado com base no ataque da arma e na força física do usuário.❞"
+    },
+    {
+      "i": 87,
+      "id": "SEEN8736:8",
+      "en": "`Kyousuke@❝The number of attacks for every weapon can grow substantially, so it's effective to use a weapon with hidden potential.❞",
+      "pt": "`Kyousuke@❝O número de ataques para cada arma pode aumentar consideravelmente, então é eficaz usar uma arma com potencial oculto.❞"
+    },
+    {
+      "i": 95,
+      "id": "SEEN8736:9",
+      "en": "Kyousuke left me with these words.",
+      "pt": "Kyousuke me deixou com estas palavras."
+    }
+  ]
+}

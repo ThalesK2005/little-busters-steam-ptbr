@@ -1,0 +1,1265 @@
+{
+  "script": "SEEN8735",
+  "entries": [
+    {
+      "i": 13,
+      "id": "SEEN8735:1",
+      "en": "`Rin@❝What's that nice thing you have there?❞",
+      "pt": "`Rin@❝O que é aquela coisa legal que você tem aí?❞"
+    },
+    {
+      "i": 24,
+      "id": "SEEN8735:2",
+      "en": "`Rin@❝Lemme see!❞",
+      "pt": "`Rin@❝Deixa eu ver!❞"
+    },
+    {
+      "i": 37,
+      "id": "SEEN8735:3",
+      "en": "`Komari@❝Would you like to trade?❞",
+      "pt": "`Komari@❝Gostaria de trocar?❞"
+    },
+    {
+      "i": 48,
+      "id": "SEEN8735:4",
+      "en": "`Komari@❝Would that be useful to you?❞",
+      "pt": "`Komari@❝Is isso útil para você?❞"
+    },
+    {
+      "i": 59,
+      "id": "SEEN8735:5",
+      "en": "`Komari@❝Let's trade.❞",
+      "pt": "`Komari@❝Vamos trocar.❞"
+    },
+    {
+      "i": 72,
+      "id": "SEEN8735:6",
+      "en": "`Kurugaya@❝Are you saying you want to trade with Onee-san?❞",
+      "pt": "`Kurugaya@❝Você está dizendo que quer trocar com Onee-san?❞"
+    },
+    {
+      "i": 83,
+      "id": "SEEN8735:7",
+      "en": "`Kurugaya@❝A trade? No, no, I understand, let's do it.❞",
+      "pt": "`Kurugaya@❝Um troca? Não, não, eu entendi, vamos fazer isso.❞"
+    },
+    {
+      "i": 94,
+      "id": "SEEN8735:8",
+      "en": "`Kurugaya@❝Hmph, which one should I trade?❞",
+      "pt": "`Kurugaya@❝Hmph, qual delas devo trocar?❞"
+    },
+    {
+      "i": 107,
+      "id": "SEEN8735:9",
+      "en": "`Kud@❝Rettsu go- baataa!❞",
+      "pt": "`Kud@❝Rettsu go-baataa!❞"
+    },
+    {
+      "i": 118,
+      "id": "SEEN8735:10",
+      "en": "`Kud@❝Forewarned is forearmed. How about a trade?❞",
+      "pt": "`Kud@❝Se você já sabe, está preparado. Que tal trocar algo?❞"
+    },
+    {
+      "i": 129,
+      "id": "SEEN8735:11",
+      "en": "`Kud@❝Pozhaluista (Please accept this).❞",
+      "pt": "`Kud@❝Por favor, aceite isso.❞"
+    },
+    {
+      "i": 141,
+      "id": "SEEN8735:12",
+      "en": "`Kud@❝Senpai! Let's trade! ...I tried saying it for a change.❞",
+      "pt": "`Kud@❝Senpai! Vamos trocar! ...Tentei dizer isso por diversão.❞"
+    },
+    {
+      "i": 153,
+      "id": "SEEN8735:13",
+      "en": "`Kud@❝Naoe-senpai! Thank you very much! ...I tried speaking like an underling.❞",
+      "pt": "`Kud@❝Naoe-senpai! Muito obrigado! ...Eu tentei falar como um subordinado.❞"
+    },
+    {
+      "i": 166,
+      "id": "SEEN8735:14",
+      "en": "`Haruka@❝Hey, hey! Let's trade!❞",
+      "pt": "`Haruka@❝Ei, ei! Vamos trocar!❞"
+    },
+    {
+      "i": 177,
+      "id": "SEEN8735:15",
+      "en": "`Haruka@❝Oh! You have something nice! Let's make an exchange!❞",
+      "pt": "`Haruka@❝Ah! Você tem algo legal! Vamos trocar!❞"
+    },
+    {
+      "i": 188,
+      "id": "SEEN8735:16",
+      "en": "`Haruka@❝I want that, how about a trade?❞",
+      "pt": "`Haruka@❝Eu quero isso, que tal trocar?❞"
+    },
+    {
+      "i": 199,
+      "id": "SEEN8735:17",
+      "en": "`Haruka@❝I demand a trade!❞",
+      "pt": "`Haruka@❝Eu exijo um troco!❞"
+    },
+    {
+      "i": 222,
+      "id": "SEEN8735:18",
+      "en": "`Nishizono@❝You can't get something for nothing.❞",
+      "pt": "`Nishizono@❝Você não pode ganhar algo sem pagar.❞"
+    },
+    {
+      "i": 243,
+      "id": "SEEN8735:19",
+      "en": "`Nishizono@❝It's all about give and take.❞",
+      "pt": "`Nishizono@❝Tudo se trata de dar e receber.❞"
+    },
+    {
+      "i": 264,
+      "id": "SEEN8735:20",
+      "en": "`Nishizono@❝Th, that's the phantom... N, no, never mind... If you don't need it, please give it to me.❞",
+      "pt": "`Nishizono@❝T: É o fantasma... N: Não, deixa pra lá... Se você não precisa dele, por favor, dê-o para mim.❞"
+    },
+    {
+      "i": 279,
+      "id": "SEEN8735:21",
+      "en": "`Masato@❝Do you want my muscle supplements?❞",
+      "pt": "`Masato@❝Quer os suplementos musculares meus?❞"
+    },
+    {
+      "i": 290,
+      "id": "SEEN8735:22",
+      "en": "`Masato@❝If you want to get stronger, it'd be faster to use my muscle supplements, y'know?❞",
+      "pt": "`Masato@❝Se você quer ficar mais forte, seria mais rápido usar meus suplementos de músculo, sabe?❞"
+    },
+    {
+      "i": 301,
+      "id": "SEEN8735:23",
+      "en": "`Masato@❝Alright, it's muscle today too.❞",
+      "pt": "`Masato@❝Tá bom, hoje também é sobre músculos.❞"
+    },
+    {
+      "i": 317,
+      "id": "SEEN8735:24",
+      "en": "`Kengo@❝Haha, I didn't think you had all this stuff. Do you want to trade?❞",
+      "pt": "`Kengo@❝Haha, eu não achei que você tivesse todas essas coisas. Você quer trocar?❞"
+    },
+    {
+      "i": 357,
+      "id": "SEEN8735:25",
+      "en": "`Kengo@❝You have something I want. Will you trade with me?❞",
+      "pt": "`Kengo@❝Você tem algo que eu quero. Vai trocar comigo?❞"
+    },
+    {
+      "i": 371,
+      "id": "SEEN8735:26",
+      "en": "`Kyousuke@❝Welcome, how about trading something?❞",
+      "pt": "`Kyousuke@❝Bem-vindo, que tal trocar alguma coisa?❞"
+    },
+    {
+      "i": 382,
+      "id": "SEEN8735:27",
+      "en": "`Kyousuke@❝What do you think? I have some awesome stuff here.❞",
+      "pt": "`Kyousuke@❝O que você acha? Eu tenho algumas coisas incríveis aqui.❞"
+    },
+    {
+      "i": 393,
+      "id": "SEEN8735:28",
+      "en": "`Mask the Saito@❝Umauu?❞",
+      "pt": "`Mask the Saito@❝Umauu?❞"
+    },
+    {
+      "i": 394,
+      "id": "SEEN8735:29",
+      "en": "Trade$dRefuse to trade",
+      "pt": "Trocar$dRecusar trocar"
+    },
+    {
+      "i": 396,
+      "id": "SEEN8735:30",
+      "en": "Which one do you want to trade?",
+      "pt": "Qual você quer trocar?"
+    },
+    {
+      "i": 525,
+      "id": "SEEN8735:31",
+      "en": "`Rin@❝Fufufu... Nice trade... I can't stop laughing...❞",
+      "pt": "`Rin@❝Fufufu... Boa troca... Não consigo parar de rir...❞"
+    },
+    {
+      "i": 536,
+      "id": "SEEN8735:32",
+      "en": "`Rin@❝Are you stupid? Why did you trade something like this?❞",
+      "pt": "`Rin@❝Você é idiota? Por que você trocou algo assim?❞"
+    },
+    {
+      "i": 549,
+      "id": "SEEN8735:33",
+      "en": "`Komari@❝Thaaanks.❞",
+      "pt": "`Komari@❝Obrigado.❞"
+    },
+    {
+      "i": 560,
+      "id": "SEEN8735:34",
+      "en": "`Komari@❝Yeah, I'm glad if it's of use to you.❞",
+      "pt": "`Komari@❝Sim, fico feliz se isso for útil para você.❞"
+    },
+    {
+      "i": 571,
+      "id": "SEEN8735:35",
+      "en": "`Komari@❝Take good care of it, okay?❞",
+      "pt": "`Komari@❝Cuide bem disso, tá bom?❞"
+    },
+    {
+      "i": 582,
+      "id": "SEEN8735:36",
+      "en": "`Komari@❝Berry, berry thank you.❞",
+      "pt": "`Komari@❝Beeri, beeri, obrigado.❞"
+    },
+    {
+      "i": 595,
+      "id": "SEEN8735:37",
+      "en": "`Kurugaya@❝You must take good care of it.❞",
+      "pt": "`Kurugaya@❝Você precisa cuidar bem disso.❞"
+    },
+    {
+      "i": 606,
+      "id": "SEEN8735:38",
+      "en": "`Kurugaya@❝Umu, well, that's it.❞",
+      "pt": "`Kurugaya@❝Humm, bem, é só isso.❞"
+    },
+    {
+      "i": 617,
+      "id": "SEEN8735:39",
+      "en": "`Kurugaya@❝That's a fair exchange.❞",
+      "pt": "`Kurugaya@❝Essa troca é justa.❞"
+    },
+    {
+      "i": 631,
+      "id": "SEEN8735:40",
+      "en": "`Kud@❝Thanks for the traaade.❞",
+      "pt": "`Kud@❝Obrigado pelo traaade.❞"
+    },
+    {
+      "i": 642,
+      "id": "SEEN8735:41",
+      "en": "`Kud@❝Please treasure it until it turns into a tsukumogami.❞",
+      "pt": "`Kud@❝Por favor, guarde isso até se transformar em um tsukumogami.❞"
+    },
+    {
+      "i": 653,
+      "id": "SEEN8735:42",
+      "en": "`Kud@❝Wafuuu, spasibo (Thank you).❞",
+      "pt": "`Kud@❝Wafu, obrigado (Obrigado).❞"
+    },
+    {
+      "i": 666,
+      "id": "SEEN8735:43",
+      "en": "`Kud@❝Cheers, senpai! Thank you!❞",
+      "pt": "`Kud@❝Vamos lá, senpai! Obrigado!❞"
+    },
+    {
+      "i": 679,
+      "id": "SEEN8735:44",
+      "en": "`Kud@❝Naoe-senpai! Thank you very much!❞",
+      "pt": "`Kud@❝Naoe-senpai! Muito obrigado!❞"
+    },
+    {
+      "i": 693,
+      "id": "SEEN8735:45",
+      "en": "`Haruka@❝Yahaha, thanks.❞",
+      "pt": "`Haruka@❝Haha, obrigado.❞"
+    },
+    {
+      "i": 704,
+      "id": "SEEN8735:46",
+      "en": "`Haruka@❝You're so kind to trade with me... Haruchin is moved to tears.❞",
+      "pt": "`Haruka@❝Você é tão gentil em trocar comigo... Haruchin fica emocionada a chorar.❞"
+    },
+    {
+      "i": 715,
+      "id": "SEEN8735:47",
+      "en": "`Haruka@❝It's my treasure, so take good care of it! Promise me!❞",
+      "pt": "`Haruka@❝É meu tesouro, então cuide bem dele! Prometa-me!❞"
+    },
+    {
+      "i": 726,
+      "id": "SEEN8735:48",
+      "en": "`Haruka@❝Haruchin smiles happily.❞",
+      "pt": "`Haruka@❝Haruchin sorri alegremente.❞"
+    },
+    {
+      "i": 749,
+      "id": "SEEN8735:49",
+      "en": "`Nishizono@❝If you don't take good care of it... I shall say no more.❞",
+      "pt": "`Nishizono@❝Se você não cuidar bem disso... Eu não direi mais nada.❞"
+    },
+    {
+      "i": 770,
+      "id": "SEEN8735:50",
+      "en": "`Nishizono@❝...You'll be a Straw Millionaire, go for it.❞",
+      "pt": "`Nishizono@❝...Você vai se tornar um Milionário de Palha, vá em frente.❞"
+    },
+    {
+      "i": 791,
+      "id": "SEEN8735:51",
+      "en": "`Nishizono@❝Okay, I will go back to my room to savor its flavor.❞",
+      "pt": "`Nishizono@❝Tá bom, vou voltar para o meu quarto para saborear o sabor daquilo.❞"
+    },
+    {
+      "i": 806,
+      "id": "SEEN8735:52",
+      "en": "`Masato@❝Thanks. We shall meet again under a good muscle.❞",
+      "pt": "`Masato@❝Obrigado. Vamos nos encontrar de novo sob um bom músculo.❞"
+    },
+    {
+      "i": 817,
+      "id": "SEEN8735:53",
+      "en": "`Masato@❝Hah, stop flattering me. Well, see your muscle later.❞",
+      "pt": "`Masato@❝Haha, pare de me elogiar. Bem, vejo seu músculo mais tarde.❞"
+    },
+    {
+      "i": 859,
+      "id": "SEEN8735:54",
+      "en": "`Kengo@❝Take good care of it. Thank you and farewell.❞",
+      "pt": "`Kengo@❝Cuide bem disso. Obrigado e adeus.❞"
+    },
+    {
+      "i": 898,
+      "id": "SEEN8735:55",
+      "en": "`Kengo@❝It looks like it was more beneficial for me. But if you're okay with this, I don't mind. Thank you.❞",
+      "pt": "`Kengo@❝Parece que foi mais benéfico para mim. Mas se você está ok com isso, não tenho problema. Obrigado.❞"
+    },
+    {
+      "i": 910,
+      "id": "SEEN8735:56",
+      "en": "`Kengo@❝Haha, it will definitely help you. Awesome, awesome. I'll catch you later.❞",
+      "pt": "`Kengo@❝Haha, isso vai definitivamente te ajudar. Incrível, incrível. Te vejo mais tarde.❞"
+    },
+    {
+      "i": 923,
+      "id": "SEEN8735:57",
+      "en": "`Kyousuke@❝Thanks. See you again later.❞",
+      "pt": "`Kyousuke@❝Obrigado. Nos vemos mais tarde.❞"
+    },
+    {
+      "i": 934,
+      "id": "SEEN8735:58",
+      "en": "`Mask the Saito@❝Harya hore...❞",
+      "pt": "`Mask the Saito@❝Ah, que maravilha...❞"
+    },
+    {
+      "i": 948,
+      "id": "SEEN8735:59",
+      "en": "`Rin@❝Say what... How can you not understand the greatness of this? Honestly...❞",
+      "pt": "`Rin@❝Diga logo... Como você não consegue perceber a magnitude disso? Sinceramente...❞"
+    },
+    {
+      "i": 959,
+      "id": "SEEN8735:60",
+      "en": "`Rin@❝So you didn't need that, even though you looked like you really wanted it? You should have said so earlier.❞",
+      "pt": "`Rin@❝Então você não precisava disso, mesmo que parecesse que realmente queria? Você deveria ter dito isso antes.❞"
+    },
+    {
+      "i": 972,
+      "id": "SEEN8735:61",
+      "en": "`Komari@❝Hm... Oh well.❞",
+      "pt": "`Komari@❝Hm... Tá bom.❞"
+    },
+    {
+      "i": 983,
+      "id": "SEEN8735:62",
+      "en": "`Komari@❝Oh dear... You didn't need it～...❞",
+      "pt": "`Komari@❝Ah, meu Deus... Você não precisava disso~...❞"
+    },
+    {
+      "i": 994,
+      "id": "SEEN8735:63",
+      "en": "`Komari@❝Bummer...❞",
+      "pt": "`Komari@❝Que decepção...❞"
+    },
+    {
+      "i": 1007,
+      "id": "SEEN8735:64",
+      "en": "`Kurugaya@❝You have nerve refusing Onee-san's offer...❞",
+      "pt": "`Kurugaya@❝Você tem ousadia de recusar a oferta da Onee-san...❞"
+    },
+    {
+      "i": 1018,
+      "id": "SEEN8735:65",
+      "en": "`Kurugaya@❝You don't need that? Oh, as you wish.❞",
+      "pt": "`Kurugaya@❝Você não precisa disso? Ah, como quiser.❞"
+    },
+    {
+      "i": 1029,
+      "id": "SEEN8735:66",
+      "en": "`Kurugaya@❝Is it not to your liking?❞",
+      "pt": "`Kurugaya@❝Não está agradando a você?❞"
+    },
+    {
+      "i": 1043,
+      "id": "SEEN8735:67",
+      "en": "`Kud@❝Uu, you don't need it? Roger...❞",
+      "pt": "`Kud@❝Uu, você não precisa disso? Ok...❞"
+    },
+    {
+      "i": 1054,
+      "id": "SEEN8735:68",
+      "en": "`Kud@❝Really? It can't be helped then, it's no ginger...❞",
+      "pt": "`Kud@❝Sério? Então não tem como evitar, isso não é nada de graça...❞"
+    },
+    {
+      "i": 1065,
+      "id": "SEEN8735:69",
+      "en": "`Kud@❝Wafuu, izvinite (I'm sorry).❞",
+      "pt": "`Kud@❝Wafu, desculpe.❞"
+    },
+    {
+      "i": 1078,
+      "id": "SEEN8735:70",
+      "en": "`Kud@❝It was no good..? This idea of mine...❞",
+      "pt": "`Kud@❝Não deu certo...? Essa minha ideia...❞"
+    },
+    {
+      "i": 1089,
+      "id": "SEEN8735:71",
+      "en": "`Kud@❝I'm sorry, senpai...❞",
+      "pt": "`Kud@❝Desculpe, senpai...❞"
+    },
+    {
+      "i": 1100,
+      "id": "SEEN8735:72",
+      "en": "`Kud@❝I'm sorry, Naoe-senpai...❞",
+      "pt": "`Kud@❝Desculpe, Naoe-senpai...❞"
+    },
+    {
+      "i": 1114,
+      "id": "SEEN8735:73",
+      "en": "`Haruka@❝Uu... You're horrible. Sob.❞",
+      "pt": "`Haruka@❝Uu... Você é horrível. Sob.❞"
+    },
+    {
+      "i": 1125,
+      "id": "SEEN8735:74",
+      "en": "`Haruka@❝What... Are you sure? Are you really sure? Okay... You broke my heart.❞",
+      "pt": "`Haruka@❝O quê... Você tem certeza? Você realmente tem certeza? Tá bom... Você quebrou meu coração.❞"
+    },
+    {
+      "i": 1136,
+      "id": "SEEN8735:75",
+      "en": "`Haruka@❝Well, it can't be helped. This kind of thing happens too.❞",
+      "pt": "`Haruka@❝Bem, não dá para evitar. Coisas desse tipo também acontecem.❞"
+    },
+    {
+      "i": 1147,
+      "id": "SEEN8735:76",
+      "en": "`Haruka@❝I never thought you could be that mean!❞",
+      "pt": "`Haruka@❝Eu nunca pensei que você pudesse ser tão cruel!❞"
+    },
+    {
+      "i": 1170,
+      "id": "SEEN8735:77",
+      "en": "`Nishizono@❝...I'm shocked.❞",
+      "pt": "`Nishizono@❝...Estou chocado.❞"
+    },
+    {
+      "i": 1191,
+      "id": "SEEN8735:78",
+      "en": "`Nishizono@❝I didn't expect this turn of events.❞",
+      "pt": "`Nishizono@❝Eu não esperava esse desenrolar dos acontecimentos.❞"
+    },
+    {
+      "i": 1212,
+      "id": "SEEN8735:79",
+      "en": "`Nishizono@❝...I'm not crying.❞",
+      "pt": "`Nishizono@❝...Eu não estou chorando.❞"
+    },
+    {
+      "i": 1225,
+      "id": "SEEN8735:80",
+      "en": "`Masato@❝Whaat? No, I'm perfectly fine. Actually, I knew you'd say so... See ya.❞",
+      "pt": "`Masato@❝O quê? Não, estou perfeitamente bem. Na verdade, eu já sabia que você ia dizer isso... Até mais.❞"
+    },
+    {
+      "i": 1236,
+      "id": "SEEN8735:81",
+      "en": "`Masato@❝You think you can live without that...? Are you serious...? Alright... Later.❞",
+      "pt": "`Masato@❝Você acha que consegue viver sem isso...? Você tá falando sério...? Tá bom... Até mais tarde.❞"
+    },
+    {
+      "i": 1276,
+      "id": "SEEN8735:82",
+      "en": "`Kengo@❝Why are you so cold? Oh well, see you later.❞",
+      "pt": "`Kengo@❝Por que você está tão frio? Ah, tudo bem, até mais tarde.❞"
+    },
+    {
+      "i": 1288,
+      "id": "SEEN8735:83",
+      "en": "`Kengo@❝So it was stylish for you after all... Later.❞",
+      "pt": "`Kengo@❝Então, no fim das contas, foi estiloso da sua parte... Até mais tarde.❞"
+    },
+    {
+      "i": 1303,
+      "id": "SEEN8735:84",
+      "en": "`Kyousuke@❝Say what? Well, I'm not surprised you don't need it. Bye.❞",
+      "pt": "`Kyousuke@❝O que você disse? Bem, não me surpreende que você não precise disso. Tchau.❞"
+    },
+    {
+      "i": 1314,
+      "id": "SEEN8735:85",
+      "en": "`Kyousuke@❝Say what? It's pretty useful. Alright, see you around.❞",
+      "pt": "`Kyousuke@❝O que foi? É bem útil. Tá bom, até mais.❞"
+    },
+    {
+      "i": 1327,
+      "id": "SEEN8735:86",
+      "en": "`Mask the Saito@❝Hara Taira!❞",
+      "pt": "`Mask the Saito@❝Harirerua!❞"
+    },
+    {
+      "i": 1338,
+      "id": "SEEN8735:87",
+      "en": "`Mask the Saito@❝Harirerua!❞",
+      "pt": "`Mask the Saito@❝Harirerua!❞"
+    },
+    {
+      "i": 1359,
+      "id": "SEEN8735:88",
+      "en": "`Rin@❝This was made just for you. You'll definitely like it. Do you want it? You do, right?❞",
+      "pt": "`Rin@❝Isso foi feito só para você. Você vai adorar com certeza. Quer ele? Você quer, né?❞"
+    },
+    {
+      "i": 1370,
+      "id": "SEEN8735:89",
+      "en": "`Rin@❝I have a spare, do you want one?❞",
+      "pt": "`Rin@❝Eu tenho um extra, você quer um?❞"
+    },
+    {
+      "i": 1383,
+      "id": "SEEN8735:90",
+      "en": "`Komari@❝Hm... I'll give you this.❞",
+      "pt": "`Komari@❝Hm... Eu vou te dar isso.❞"
+    },
+    {
+      "i": 1394,
+      "id": "SEEN8735:91",
+      "en": "`Komari@❝It's a present～.❞",
+      "pt": "`Komari@❝É um presente～.❞"
+    },
+    {
+      "i": 1405,
+      "id": "SEEN8735:92",
+      "en": "`Komari@❝Please accept it.❞",
+      "pt": "`Komari@❝Por favor, aceite-o.❞"
+    },
+    {
+      "i": 1418,
+      "id": "SEEN8735:93",
+      "en": "`Kurugaya@❝Well, if you don't have anything, take this.❞",
+      "pt": "`Kurugaya@❝Bem, se você não tem nada, pegue isso.❞"
+    },
+    {
+      "i": 1429,
+      "id": "SEEN8735:94",
+      "en": "`Kurugaya@❝I'll give you that.❞",
+      "pt": "`Kurugaya@❝Eu vou te dar isso.❞"
+    },
+    {
+      "i": 1440,
+      "id": "SEEN8735:95",
+      "en": "`Kurugaya@❝Kneel down and accept it.❞",
+      "pt": "`Kurugaya@❝Ajoa e aceite-o.❞"
+    },
+    {
+      "i": 1453,
+      "id": "SEEN8735:96",
+      "en": "`Kud@❝I will presento foo yoou!❞",
+      "pt": "`Kud@❝Eu vou apresentar foo yoou!❞"
+    },
+    {
+      "i": 1464,
+      "id": "SEEN8735:97",
+      "en": "`Kud@❝I think it's pretty useful.❞",
+      "pt": "`Kud@❝Acho que isso é bem útil.❞"
+    },
+    {
+      "i": 1475,
+      "id": "SEEN8735:98",
+      "en": "`Kud@❝I'll be happy if you accept this, wafuu.❞",
+      "pt": "`Kud@❝Ficarei feliz se você aceitar isso, wafuu.❞"
+    },
+    {
+      "i": 1487,
+      "id": "SEEN8735:99",
+      "en": "`Kud@❝Nii-chan, Nii-chan, don't forget to take this! ...I tried fawning.❞",
+      "pt": "`Kud@❝Nii-chan, Nii-chan, não se esqueça de levar isso! ...Eu tentei fazer uma reverência.❞"
+    },
+    {
+      "i": 1500,
+      "id": "SEEN8735:100",
+      "en": "`Haruka@❝I don't need that anymore! You know what I'm getting at.❞",
+      "pt": "`Haruka@❝Eu não preciso mais disso! Você sabe do que estou falando.❞"
+    },
+    {
+      "i": 1511,
+      "id": "SEEN8735:101",
+      "en": "`Haruka@❝Mm! Haruchin got an idea! You will need this!❞",
+      "pt": "`Haruka@❝Mm! A ideia da Haruchin! Você vai precisar disso!❞"
+    },
+    {
+      "i": 1522,
+      "id": "SEEN8735:102",
+      "en": "`Haruka@❝Everyday Haruchin is a Yellow Patrinia! ...Err?❞",
+      "pt": "`Haruka@❝Todos os dias, Haruchin é uma Patrinia Amarela! ...Hã?❞"
+    },
+    {
+      "i": 1533,
+      "id": "SEEN8735:103",
+      "en": "`Haruka@❝Ahaha. I'll be happy if you take that...❞",
+      "pt": "`Haruka@❝Ahaa. Vou ficar feliz se você aceitar isso...❞"
+    },
+    {
+      "i": 1556,
+      "id": "SEEN8735:104",
+      "en": "`Nishizono@❝I'm the benefactor. You're the beneficiary... It seems.❞",
+      "pt": "`Nishizono@❝Eu sou o benfeitor. Você é a beneficiária... Parece.❞"
+    },
+    {
+      "i": 1577,
+      "id": "SEEN8735:105",
+      "en": "`Nishizono@❝The leftover monster will come for me if I throw it away.❞",
+      "pt": "`Nishizono@❝O monstro que sobrou virá atrás de mim se eu o jogar fora.❞"
+    },
+    {
+      "i": 1598,
+      "id": "SEEN8735:106",
+      "en": "`Nishizono@❝It's useless for me so I give it to you.❞",
+      "pt": "`Nishizono@❝Isso não serve para mim, então eu te dou.❞"
+    },
+    {
+      "i": 1614,
+      "id": "SEEN8735:107",
+      "en": "`Masato@❝I have no need for this, but maybe you can put it to use. What say you?❞",
+      "pt": "`Masato@❝Não preciso disso, mas talvez você possa usá-lo. O que acha?❞"
+    },
+    {
+      "i": 1626,
+      "id": "SEEN8735:108",
+      "en": "`Masato@❝When's your birthday? Anyway, it might be too early or too late, but here's your birthday present.❞",
+      "pt": "`Masato@❝Quando é seu aniversário? Enfim, pode ser muito cedo ou muito tarde, mas aqui está o presente de aniversário para você.❞"
+    },
+    {
+      "i": 1638,
+      "id": "SEEN8735:109",
+      "en": "`Masato@❝I'm your Santa. Come on, take it.❞",
+      "pt": "`Masato@❝Eu sou o seu Papai Noel. Vamos, pegue.❞"
+    },
+    {
+      "i": 1653,
+      "id": "SEEN8735:110",
+      "en": "`Kengo@❝This is too stylish for me... Alright, I'll give it to you.❞",
+      "pt": "`Kengo@❝Isso é muito estiloso para mim... Tá bom, vou dar isso pra você.❞"
+    },
+    {
+      "i": 1691,
+      "id": "SEEN8735:111",
+      "en": "`Kengo@❝I have no need for this... Alright, I'll give it to you.❞",
+      "pt": "`Kengo@❝Não preciso disso... Tá bom, vou te dar.❞"
+    },
+    {
+      "i": 1705,
+      "id": "SEEN8735:112",
+      "en": "`Kyousuke@❝It's a perfect fit for you, take it.❞",
+      "pt": "`Kyousuke@❝É perfeito para você, aceite.❞"
+    },
+    {
+      "i": 1716,
+      "id": "SEEN8735:113",
+      "en": "`Kyousuke@❝It's calling out to you... It's breaking my heart, but I'll give it to you.❞",
+      "pt": "`Kyousuke@❝Ele está chamando por você... Me dói o coração, mas eu vou te dar.❞"
+    },
+    {
+      "i": 1727,
+      "id": "SEEN8735:114",
+      "en": "`Mask the Saito@❝Umamauu?❞",
+      "pt": "`Mask the Saito@❝Umamauu?❞"
+    },
+    {
+      "i": 1728,
+      "id": "SEEN8735:115",
+      "en": "Accept item$dRefuse item",
+      "pt": "Aceitar o item$dRecusar item"
+    },
+    {
+      "i": 1814,
+      "id": "SEEN8735:116",
+      "en": "`Rin@❝It's going to be your lucky item from today on, don't ever let go of it.❞",
+      "pt": "`Rin@❝Vai ser o seu item da sorte de hoje em diante; nunca deixe ele cair das mãos.❞"
+    },
+    {
+      "i": 1825,
+      "id": "SEEN8735:117",
+      "en": "`Rin@❝This is of no use to me, but yep, it suits you great.❞",
+      "pt": "`Rin@❝Isso não me serve de nada, mas sim, combina muito bem com você.❞"
+    },
+    {
+      "i": 1838,
+      "id": "SEEN8735:118",
+      "en": "`Komari@❝No need to thank me～.❞",
+      "pt": "`Komari@❝Não precisa me agradecer~.❞"
+    },
+    {
+      "i": 1849,
+      "id": "SEEN8735:119",
+      "en": "`Komari@❝I'm glad you like it～.❞",
+      "pt": "`Komari@❝Fico feliz que você goste disso~.❞"
+    },
+    {
+      "i": 1860,
+      "id": "SEEN8735:120",
+      "en": "`Komari@❝Well, I'll see you later～.❞",
+      "pt": "`Komari@❝Bem, até mais!❞"
+    },
+    {
+      "i": 1873,
+      "id": "SEEN8735:121",
+      "en": "`Kurugaya@❝Keep your gratitude to yourself.❞",
+      "pt": "`Kurugaya@❝Guarde sua gratidão para si mesmo.❞"
+    },
+    {
+      "i": 1884,
+      "id": "SEEN8735:122",
+      "en": "`Kurugaya@❝But don't expect me to go easy on you next time our paths cross.❞",
+      "pt": "`Kurugaya@❝Mas não espere que eu seja gentil com você da próxima vez que nossos caminhos se cruzarem.❞"
+    },
+    {
+      "i": 1895,
+      "id": "SEEN8735:123",
+      "en": "`Kurugaya@❝Fufufu... Take good care of it.❞",
+      "pt": "`Kurugaya@❝Fufufu... Cuide bem disso.❞"
+    },
+    {
+      "i": 1909,
+      "id": "SEEN8735:124",
+      "en": "`Kud@❝No, no, no. It's no big deal.❞",
+      "pt": "`Kud@❝Não, não, não. Não é nada demais.❞"
+    },
+    {
+      "i": 1920,
+      "id": "SEEN8735:125",
+      "en": "`Kud@❝No, no. Don't let it bother you.❞",
+      "pt": "`Kud@❝Não, não. Não deixe isso te incomodar.❞"
+    },
+    {
+      "i": 1931,
+      "id": "SEEN8735:126",
+      "en": "`Kud@❝I should be the one thanking you.❞",
+      "pt": "`Kud@❝Devo ser eu quem lhe agradeça.❞"
+    },
+    {
+      "i": 1942,
+      "id": "SEEN8735:127",
+      "en": "`Kud@❝Thank you, Nii-chan!❞",
+      "pt": "`Kud@❝Obrigado, Nii-chan!❞"
+    },
+    {
+      "i": 1956,
+      "id": "SEEN8735:128",
+      "en": "`Haruka@❝You're welcome! I hope it'll be useful to you.❞",
+      "pt": "`Haruka@❝De nada! Espero que seja útil para você.❞"
+    },
+    {
+      "i": 1967,
+      "id": "SEEN8735:129",
+      "en": "`Haruka@❝Let me know later if it was of use to you～.❞",
+      "pt": "`Haruka@❝Me avise mais tarde se isso foi útil para você~.❞"
+    },
+    {
+      "i": 1978,
+      "id": "SEEN8735:130",
+      "en": "`Haruka@❝With this, everything changed... Narrated by Haruchin.❞",
+      "pt": "`Haruka@❝Com isso, tudo mudou... Narrado por Haruchin.❞"
+    },
+    {
+      "i": 1989,
+      "id": "SEEN8735:131",
+      "en": "`Haruka@❝Thanks. I'm so glad you accepted it.❞",
+      "pt": "`Haruka@❝Obrigado. Fico muito feliz que você tenha aceitado.❞"
+    },
+    {
+      "i": 2012,
+      "id": "SEEN8735:132",
+      "en": "`Nishizono@❝It's not something you should thank me for.❞",
+      "pt": "`Nishizono@❝Não é algo pelo qual você deveria me agradecer.❞"
+    },
+    {
+      "i": 2033,
+      "id": "SEEN8735:133",
+      "en": "`Nishizono@❝I got it for free... I mean, never mind.❞",
+      "pt": "`Nishizono@❝Eu ganhei de graça... Quer dizer, não importa.❞"
+    },
+    {
+      "i": 2054,
+      "id": "SEEN8735:134",
+      "en": "`Nishizono@❝I can only hope it'll be useful.❞",
+      "pt": "`Nishizono@❝Só posso torcer para que seja útil.❞"
+    },
+    {
+      "i": 2066,
+      "id": "SEEN8735:135",
+      "en": "`Masato@❝It's now a part of your body. Make good use of it. Talk to you later.❞",
+      "pt": "`Masato@❝Agora faz parte do seu corpo. Aproveite bem isso. Fala mais tarde.❞"
+    },
+    {
+      "i": 2077,
+      "id": "SEEN8735:136",
+      "en": "`Masato@❝It's your birthday present, make good use of it. Talk to you later.❞",
+      "pt": "`Masato@❝É o presente de aniversário seu, aproveite bem. Fala mais tarde.❞"
+    },
+    {
+      "i": 2088,
+      "id": "SEEN8735:137",
+      "en": "`Masato@❝It's a present from Santa, make good use of it. Talk to you later.❞",
+      "pt": "`Masato@❝É um presente da Papai Noel, aproveite bem. Falamos mais tarde.❞"
+    },
+    {
+      "i": 2129,
+      "id": "SEEN8735:138",
+      "en": "`Kengo@❝Wow, it actually looks good on you. I'm glad. See you later.❞",
+      "pt": "`Kengo@❝Uau, ele realmente fica ótimo em você. Que bom. Até mais tarde.❞"
+    },
+    {
+      "i": 2140,
+      "id": "SEEN8735:139",
+      "en": "`Kengo@❝Haha, it looks great on you. Awesome, awesome. See you later.❞",
+      "pt": "`Kengo@❝Haha, fica ótimo em você. Incrível, incrível. Até mais.❞"
+    },
+    {
+      "i": 2154,
+      "id": "SEEN8735:140",
+      "en": "`Kyousuke@❝It will help you with your survival.❞",
+      "pt": "`Kyousuke@❝Isso vai ajudar você na sua sobrevivência.❞"
+    },
+    {
+      "i": 2165,
+      "id": "SEEN8735:141",
+      "en": "`Kyousuke@❝Always carry it with you.❞",
+      "pt": "`Kyousuke@❝Sempre leve isso com você.❞"
+    },
+    {
+      "i": 2176,
+      "id": "SEEN8735:142",
+      "en": "`Mask the Saito@❝Horya hare hireuu!❞",
+      "pt": "`Mask the Saito@❝Vamos lá, vamos lá!❞"
+    },
+    {
+      "i": 2190,
+      "id": "SEEN8735:143",
+      "en": "`Rin@❝Way to be ungrateful! I'm off!❞",
+      "pt": "`Rin@❝Que falta de gratidão! Eu tô indo!❞"
+    },
+    {
+      "i": 2201,
+      "id": "SEEN8735:144",
+      "en": "`Rin@❝Say what... Something's definitely not right with you if you don't want that... I'm off!❞",
+      "pt": "`Rin@❝Diga só... Se você não quer isso, definitivamente tem alguma coisa errada com você... Eu tô indo!❞"
+    },
+    {
+      "i": 2214,
+      "id": "SEEN8735:145",
+      "en": "`Komari@❝Well, it can't be helped.❞",
+      "pt": "`Komari@❝Bem, não há muito que se possa fazer.❞"
+    },
+    {
+      "i": 2225,
+      "id": "SEEN8735:146",
+      "en": "`Komari@❝Sh, shock... to think you didn't need it～...❞",
+      "pt": "`Komari@❝Sh, choque... pensar que você não precisava disso...❞"
+    },
+    {
+      "i": 2236,
+      "id": "SEEN8735:147",
+      "en": "`Komari@❝So sad...❞",
+      "pt": "`Komari@❝Que triste...❞"
+    },
+    {
+      "i": 2249,
+      "id": "SEEN8735:148",
+      "en": "`Kurugaya@❝What? You're not taking it?❞",
+      "pt": "`Kurugaya@❝O quê? Você não vai aceitar?❞"
+    },
+    {
+      "i": 2260,
+      "id": "SEEN8735:149",
+      "en": "`Kurugaya@❝Are you sure about that?❞",
+      "pt": "`Kurugaya@❝Tem certeza disso?❞"
+    },
+    {
+      "i": 2271,
+      "id": "SEEN8735:150",
+      "en": "`Kurugaya@❝...Well, so be it.❞",
+      "pt": "`Kurugaya@❝...Bem, então seja assim.❞"
+    },
+    {
+      "i": 2282,
+      "id": "SEEN8735:151",
+      "en": "`Kurugaya@❝Hmm, there's no helping it.❞",
+      "pt": "`Kurugaya@❝Hmm, não tem como evitar.❞"
+    },
+    {
+      "i": 2296,
+      "id": "SEEN8735:152",
+      "en": "`Kud@❝I, I see... I'll put it away...❞",
+      "pt": "`Kud@❝Eu, eu entendi... Vou guardar isso...❞"
+    },
+    {
+      "i": 2307,
+      "id": "SEEN8735:153",
+      "en": "`Kud@❝I, I knew it was weird after all...❞",
+      "pt": "`Kud@❝Eu, eu sabia que era estranho, afinal...❞"
+    },
+    {
+      "i": 2318,
+      "id": "SEEN8735:154",
+      "en": "`Kud@❝I'm, I'm sorry for being such a useless doggy...❞",
+      "pt": "`Kud@❝Eu, eu sinto muito por ser um cachorrinho tão inútil...❞"
+    },
+    {
+      "i": 2329,
+      "id": "SEEN8735:155",
+      "en": "`Kud@❝Uuh, Nii-chan, you're so mean... I tried acting timid.❞",
+      "pt": "`Kud@❝Uuh, Nii-chan, você é tão malvado... Eu tentei agir com timidez.❞"
+    },
+    {
+      "i": 2343,
+      "id": "SEEN8735:156",
+      "en": "`Haruka@❝Okay... I just thought it'd be useful...❞",
+      "pt": "`Haruka@❝Tá bom... Eu só achei que seria útil...❞"
+    },
+    {
+      "i": 2354,
+      "id": "SEEN8735:157",
+      "en": "`Haruka@❝I shouldn't have pestered you. Sorry.❞",
+      "pt": "`Haruka@❝Eu não deveria ter te incomodado. Desculpa.❞"
+    },
+    {
+      "i": 2365,
+      "id": "SEEN8735:158",
+      "en": "`Haruka@❝That was the beginning of everything... Narrated by Haruchin.❞",
+      "pt": "`Haruka@❝Isso foi o começo de tudo... Narrado por Haruchin.❞"
+    },
+    {
+      "i": 2376,
+      "id": "SEEN8735:159",
+      "en": "`Haruka@❝Sob. Curse you, curse you to hell!❞",
+      "pt": "`Haruka@❝Sob. Amaldiçoa, amaldiçoa para o inferno!❞"
+    },
+    {
+      "i": 2399,
+      "id": "SEEN8735:160",
+      "en": "`Nishizono@❝...I knew you wouldn't need it.❞",
+      "pt": "`Nishizono@❝...Eu sabia que você não precisaria disso.❞"
+    },
+    {
+      "i": 2420,
+      "id": "SEEN8735:161",
+      "en": "`Nishizono@❝Never mind. I will go ask someone else.❞",
+      "pt": "`Nishizono@❝Não importa. Vou perguntar a outra pessoa.❞"
+    },
+    {
+      "i": 2441,
+      "id": "SEEN8735:162",
+      "en": "`Nishizono@❝In life, you only get one chance.❞",
+      "pt": "`Nishizono@❝Na vida, você só tem uma chance.❞"
+    },
+    {
+      "i": 2452,
+      "id": "SEEN8735:163",
+      "en": "`Masato@❝No way... You're so unfriendly... Damn... I'm fine... I can live with that...❞",
+      "pt": "`Masato@❝Não pode... Você é tão desinteressado... Droga... Estou bem... Consigo lidar com isso...❞"
+    },
+    {
+      "i": 2492,
+      "id": "SEEN8735:164",
+      "en": "`Kengo@❝No way...❞",
+      "pt": "`Kengo@❝De jeito nenhum...❞"
+    },
+    {
+      "i": 2504,
+      "id": "SEEN8735:165",
+      "en": "`Kengo@❝It was too stylish for you after all...? See you later.❞",
+      "pt": "`Kengo@❝Afinal, isso era demais para você, não é? Até mais tarde.❞"
+    },
+    {
+      "i": 2517,
+      "id": "SEEN8735:166",
+      "en": "`Kyousuke@❝Didn't you tell me you want this before!❞",
+      "pt": "`Kyousuke@❝Você não me disse que queria isso antes?!❞"
+    },
+    {
+      "i": 2528,
+      "id": "SEEN8735:167",
+      "en": "`Mask the Saito@❝HWHATSHAPPEN.❞",
+      "pt": "`Mask the Saito@❝OQUE VAI ACONTECER?❞"
+    },
+    {
+      "i": 2549,
+      "id": "SEEN8735:168",
+      "en": "`Rin@❝Huh, what are you doing here? I'll go this way. See you later.❞",
+      "pt": "`Rin@❝Hã, você está fazendo o quê aqui? Eu vou por esse caminho. Até mais.❞"
+    },
+    {
+      "i": 2560,
+      "id": "SEEN8735:169",
+      "en": "`Rin@❝Have you seen Tezuka? Of course I'm talking about the cat. Who else could have a name like that? Tezucchi, where did you go...? Well, laters.❞",
+      "pt": "`Rin@❝Você viu o Tezuka? Claro que estou falando do gato. Quem mais poderia ter um nome assim? Tezucchi, onde você foi...? Bem, depois.❞"
+    },
+    {
+      "i": 2571,
+      "id": "SEEN8735:170",
+      "en": "`Rin@❝Have you seen Cobain? Of course I'm talking about the cat. Who else could have a name like that? Coby, where did you go...? Well, laters.❞",
+      "pt": "`Rin@❝Você viu o Cobain? Claro que estou falando do gato. Quem mais poderia ter um nome assim? Coby, onde você foi...? Bem, depois.❞"
+    },
+    {
+      "i": 2584,
+      "id": "SEEN8735:171",
+      "en": "`Komari@❝Great weather today～.❞",
+      "pt": "`Komari@❝Hoje está um tempo ótimo~❞"
+    },
+    {
+      "i": 2595,
+      "id": "SEEN8735:172",
+      "en": "`Komari@❝I want to go to an amusement park with everyone～.❞",
+      "pt": "`Komari@❝Eu quero ir ao parque de diversões com todo mundo~.❞"
+    },
+    {
+      "i": 2606,
+      "id": "SEEN8735:173",
+      "en": "`Komari@❝Let's go have some snacks together.❞",
+      "pt": "`Komari@❝Vamos comer algum lanche juntos.❞"
+    },
+    {
+      "i": 2619,
+      "id": "SEEN8735:174",
+      "en": "`Kurugaya@❝Gossiping, huh? You have too much time on your hands.❞",
+      "pt": "`Kurugaya@❝Falando maldosamente, hein? Você tem muito tempo livre.❞"
+    },
+    {
+      "i": 2630,
+      "id": "SEEN8735:175",
+      "en": "`Kurugaya@❝Umu, but more importantly, have you seen Komari-kun or Kudryavka-kun?❞",
+      "pt": "`Kurugaya@❝É, mas, mais importante ainda, você viu o Komari-kun ou o Kudryavka-kun?❞"
+    },
+    {
+      "i": 2641,
+      "id": "SEEN8735:176",
+      "en": "`Kurugaya@❝It can't be helped. Let's cut classes and go to the sidewalk cafe.❞",
+      "pt": "`Kurugaya@❝Não dá para evitar. Vamos faltar à aula e ir ao café na calçada.❞"
+    },
+    {
+      "i": 2654,
+      "id": "SEEN8735:177",
+      "en": "`Kud@❝Guddo weather, isn't it? I want to get a tan～.❞",
+      "pt": "`Kud@❝O tempo está ótimo, não é? Quero me bronzear!❞"
+    },
+    {
+      "i": 2665,
+      "id": "SEEN8735:178",
+      "en": "`Kud@❝I will pray that today will be a good day for you.❞",
+      "pt": "`Kud@❝Vou rezar para que hoje seja um dia bom para você.❞"
+    },
+    {
+      "i": 2676,
+      "id": "SEEN8735:179",
+      "en": "`Kud@❝Fushiibo Haroshiboo (Good luck)!❞",
+      "pt": "`Kud@❝Fushiibo Haroshiboo (Boa sorte)!❞"
+    },
+    {
+      "i": 2689,
+      "id": "SEEN8735:180",
+      "en": "`Haruka@❝Today is Trap Day! Did'ya know?❞",
+      "pt": "`Haruka@❝Hoje é Dia da Armadilha! Você sabia?❞"
+    },
+    {
+      "i": 2700,
+      "id": "SEEN8735:181",
+      "en": "`Haruka@❝Irregularities can be good too sometimes.❞",
+      "pt": "`Haruka@❝Às vezes, irregularidades também podem ser boas.❞"
+    },
+    {
+      "i": 2711,
+      "id": "SEEN8735:182",
+      "en": "`Haruka@❝Guess I should go bake some muffins.❞",
+      "pt": "`Haruka@❝Acho que devo ir fazer alguns muffins.❞"
+    },
+    {
+      "i": 2722,
+      "id": "SEEN8735:183",
+      "en": "`Haruka@❝Guess I should go bake some scones.❞",
+      "pt": "`Haruka@❝Acho que devo ir assar uns scones.❞"
+    },
+    {
+      "i": 2733,
+      "id": "SEEN8735:184",
+      "en": "`Haruka@❝Guess I should practice making a chiffon cake.❞",
+      "pt": "`Haruka@❝Acho que devo praticar fazer um bolo chiffon.❞"
+    },
+    {
+      "i": 2736,
+      "id": "SEEN8735:185",
+      "en": "I talked with Nishizono-san for a while.",
+      "pt": "Falei um pouco com Nishizono-san."
+    },
+    {
+      "i": 2757,
+      "id": "SEEN8735:186",
+      "en": "`Nishizono@❝That was an insightful discussion.❞",
+      "pt": "`Nishizono@❝Foi uma discussão perspicaz.❞"
+    },
+    {
+      "i": 2778,
+      "id": "SEEN8735:187",
+      "en": "`Nishizono@❝If you're interested, I can lend it to you next time.❞",
+      "pt": "`Nishizono@❝Se você estiver interessado, posso emprestá-lo para você na próxima vez.❞"
+    },
+    {
+      "i": 2799,
+      "id": "SEEN8735:188",
+      "en": "`Nishizono@❝I have to go now, or I'm going to miss it.❞",
+      "pt": "`Nishizono@❝Eu preciso ir agora, senão vou sentir falta disso.❞"
+    },
+    {
+      "i": 2802,
+      "id": "SEEN8735:189",
+      "en": "I talked with Masato for a while.",
+      "pt": "Falei com Masato por um tempo."
+    },
+    {
+      "i": 2813,
+      "id": "SEEN8735:190",
+      "en": "`Masato@❝Well, what can I say... Your Muscle Theory seems to make some valid points. I'm not denying that, okay? Well, see you around.❞",
+      "pt": "`Masato@❝Bem, o que posso dizer... A sua Teoria dos Músculos parece fazer alguns pontos válidos. Não estou negando isso, tá bom? Bem, até mais.❞"
+    },
+    {
+      "i": 2824,
+      "id": "SEEN8735:191",
+      "en": "`Masato@❝Haha, there are all kinds of muscles. Well, see you around.❞",
+      "pt": "`Masato@❝Haha, existem todos os tipos de músculos. Bem, até mais.❞"
+    },
+    {
+      "i": 2835,
+      "id": "SEEN8735:192",
+      "en": "`Masato@❝I don't like the looks of this muscle... Let me pinch it. Well, see ya.❞",
+      "pt": "`Masato@❝Não gosto da aparência desse músculo... Deixe-me apertá-lo. Bem, até mais.❞"
+    },
+    {
+      "i": 2846,
+      "id": "SEEN8735:193",
+      "en": "`Masato@❝Are you using your muscle there? Are you loyal enough to your muscle? ...Oh, I gotta go.❞",
+      "pt": "`Masato@❝Você está usando seu músculo ali? Você é leal o suficiente para o seu músculo?... Ah, preciso ir.❞"
+    },
+    {
+      "i": 2849,
+      "id": "SEEN8735:194",
+      "en": "I talked with Kengo for a while.",
+      "pt": "Falei com Kengo por um bom tempo."
+    },
+    {
+      "i": 2888,
+      "id": "SEEN8735:195",
+      "en": "`Kengo@❝Yeah, Masato is so silly he should be made into a protected species. Other people shouldn't be let in contact with him.❞",
+      "pt": "`Kengo@❝É, Masato é tão bobo que deveria ser transformado em uma espécie protegida. As outras pessoas não deveriam ter contato com ele.❞"
+    },
+    {
+      "i": 2927,
+      "id": "SEEN8735:196",
+      "en": "`Kengo@❝I must buy a wooden sword when we go on the field trip. If I don't get one, there won't be any fond memories to actually look back at.❞",
+      "pt": "`Kengo@❝Eu preciso comprar uma espada de madeira quando formos à excursão. Se eu não conseguir uma, não haverá nenhum bom recado para lembrar quando realmente olhar para trás.❞"
+    },
+    {
+      "i": 2966,
+      "id": "SEEN8735:197",
+      "en": "`Kengo@❝Hoo, you've been lucky. But I will pave my way using my own strength. With this body and skill that I've honed for that purpose.❞",
+      "pt": "`Kengo@❝Hoo, você teve sorte. Mas eu vou abrir caminho usando minha própria força. Com esse corpo e habilidade que desenvolvi para esse propósito.❞"
+    },
+    {
+      "i": 2981,
+      "id": "SEEN8735:198",
+      "en": "`Kyousuke@❝What? Mask? Saito? Whatever are you talking about... oh alas, I gotta go now.❞",
+      "pt": "`Kyousuke@❝O quê? Máscara? Saito? O que você tá falando mesmo... ah, infelizmente, preciso ir agora.❞"
+    },
+    {
+      "i": 2996,
+      "id": "SEEN8735:199",
+      "en": "`Kyousuke@❝Yo, Riki. You look bored, wanna play? Oh alas, I gotta go.❞",
+      "pt": "`Kyousuke@❝Ei, Riki. Você tá entediado, quer jogar? Ah, infelizmente, eu preciso ir.❞"
+    },
+    {
+      "i": 3007,
+      "id": "SEEN8735:200",
+      "en": "`Kyousuke@❝Yo, Riki. Is it fun to be studying all the time? Why don't you take it easy? Oh alas, I gotta go.❞",
+      "pt": "`Kyousuke@❝Ei, Riki. É divertido estudar o tempo todo? Por que não relaxa um pouco? Ah, infelizmente, preciso ir.❞"
+    },
+    {
+      "i": 3018,
+      "id": "SEEN8735:201",
+      "en": "`Kyousuke@❝Yo, Riki. Listen, I have good news, but keep it a secret... oh alas, I gotta go.❞",
+      "pt": "`Kyousuke@❝Ei, Riki. Ouça, eu tenho boas notícias, mas mantenha isso em segredo... ah, infelizmente, preciso ir.❞"
+    },
+    {
+      "i": 3029,
+      "id": "SEEN8735:202",
+      "en": "`Kyousuke@❝Yo, Riki. Listen, I have bad news, but keep it a secret... oh alas, I gotta go.❞",
+      "pt": "`Kyousuke@❝Ei, Riki. Ouça, tenho más notícias, mas mantenha em segredo... ah, infelizmente, preciso ir.❞"
+    },
+    {
+      "i": 3040,
+      "id": "SEEN8735:203",
+      "en": "`Kyousuke@❝Yo, Riki. What do you think about my sister? I think she has a good attitude, but there are some problems with everything else... oh alas, I gotta go.❞",
+      "pt": "`Kyousuke@❝Ei, Riki. O que você acha da minha irmã? Acho que ela tem uma atitude boa, mas há alguns problemas em tudo o resto... ah, infelizmente, preciso ir.❞"
+    },
+    {
+      "i": 3051,
+      "id": "SEEN8735:204",
+      "en": "`Kyousuke@❝Riki, are you enjoying the fights? I know you can do it. I'm sure of it. Oh alas, I gotta go.❞",
+      "pt": "`Kyousuke@❝Riki, você está gostando das lutas? Eu sei que você consegue fazer isso. Tenho certeza disso. Ah, infelizmente, preciso ir.❞"
+    },
+    {
+      "i": 3067,
+      "id": "SEEN8735:205",
+      "en": "`Mask the Saito@❝I'm starting to get tired of this character...❞",
+      "pt": "`Mask the Saito@❝Estou começando a ficar cansado desse personagem...❞"
+    },
+    {
+      "i": 3082,
+      "id": "SEEN8735:206",
+      "en": "`Mask the Saito@❝Hare Hore!❞",
+      "pt": "`Mask the Saito@❝Viva!❞"
+    },
+    {
+      "i": 3093,
+      "id": "SEEN8735:207",
+      "en": "`Mask the Saito@❝Taaira Haara.❞",
+      "pt": "`Mask the Saito@❝Taaira Haara.❞"
+    },
+    {
+      "i": 3104,
+      "id": "SEEN8735:208",
+      "en": "`Mask the Saito@❝Reeeadea ornot, heere I come.❞",
+      "pt": "`Mask the Saito@❝Olha lá, eu tô chegando.❞"
+    },
+    {
+      "i": 3115,
+      "id": "SEEN8735:209",
+      "en": "`Mask the Saito@❝C'moooon, giiime moooney.❞",
+      "pt": "`Mask the Saito@❝C'moooon, giiime moooney.❞"
+    },
+    {
+      "i": 3126,
+      "id": "SEEN8735:210",
+      "en": "`Mask the Saito@❝Waaana my tomaato.❞",
+      "pt": "`Mask the Saito@❝É o meu tomate.❞"
+    }
+  ]
+}

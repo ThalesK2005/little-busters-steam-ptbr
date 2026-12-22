@@ -1,0 +1,317 @@
+{
+  "script": "SEEN2809",
+  "entries": [
+    {
+      "i": 65,
+      "id": "SEEN2809:1",
+      "en": "`$(1,1)@ ❝Seems fine.❞",
+      "pt": "`$(1,1)@ ❝Pare que está tudo bem.❞"
+    },
+    {
+      "i": 68,
+      "id": "SEEN2809:2",
+      "en": "`$(1,1)@ ❝It's safe.❞",
+      "pt": "`$(1,1)@ ❝Está seguro.❞"
+    },
+    {
+      "i": 71,
+      "id": "SEEN2809:3",
+      "en": "`$(1,1)@ ❝Nothing here, huh.❞",
+      "pt": "`$(1,1)@ ❝Não tem nada aqui, né?❞"
+    },
+    {
+      "i": 74,
+      "id": "SEEN2809:4",
+      "en": "`$(1,1)@ ❝There's no danger.❞",
+      "pt": "`$(1,1)@ ❝Não há perigo.❞"
+    },
+    {
+      "i": 77,
+      "id": "SEEN2809:5",
+      "en": "`$(1,1)@ ❝Fuu...❞",
+      "pt": "`$(1,1)@ ❝Fuu...❞"
+    },
+    {
+      "i": 80,
+      "id": "SEEN2809:6",
+      "en": "`$(1,1)@ ❝There's nothing here.❞",
+      "pt": "`$(1,1)@ ❝Não há nada aqui.❞"
+    },
+    {
+      "i": 83,
+      "id": "SEEN2809:7",
+      "en": "`$(1,1)@ ❝This is completely empty.❞",
+      "pt": "`$(1,1)@ ❝Isso está completamente vazio.❞"
+    },
+    {
+      "i": 86,
+      "id": "SEEN2809:8",
+      "en": "`$(1,1)@ ❝No-thing here.❞",
+      "pt": "`$(1,1)@ ❝Nada aqui.❞"
+    },
+    {
+      "i": 89,
+      "id": "SEEN2809:9",
+      "en": "`$(1,1)@ ❝It's an empty room.❞",
+      "pt": "`$(1,1)@ ❝É um cômodo vazio.❞"
+    },
+    {
+      "i": 92,
+      "id": "SEEN2809:10",
+      "en": "`$(1,1)@ ❝You can turn on the light.❞",
+      "pt": "`$(1,1)@ ❝Você pode ligar a luz.❞"
+    },
+    {
+      "i": 95,
+      "id": "SEEN2809:11",
+      "en": "`$(1,1)@ ❝No enemies, no traps.❞",
+      "pt": "`$(1,1)@ ❝Sem inimigos, sem armadilhas.❞"
+    },
+    {
+      "i": 99,
+      "id": "SEEN2809:12",
+      "en": "`$(1,1)@ ❝Turn on the light, carefully.❞",
+      "pt": "`$(1,1)@ ❝Acenda a luz com cuidado.❞"
+    },
+    {
+      "i": 102,
+      "id": "SEEN2809:13",
+      "en": "`$(1,1)@ ❝Light, on.❞",
+      "pt": "`$(1,1)@ ❝Luz, acesse.❞"
+    },
+    {
+      "i": 105,
+      "id": "SEEN2809:14",
+      "en": "`$(1,1)@ ❝You might as well turn on the light.❞",
+      "pt": "`$(1,1)@ ❝É melhor você acender a luz.❞"
+    },
+    {
+      "i": 177,
+      "id": "SEEN2809:15",
+      "en": "`$(1,1)@ ❝Riki-kun, are you alright!? We're retreating!❞",
+      "pt": "`$(1,1)@ ❝Riki-kun, você está bem?! Estamos recuando!❞"
+    },
+    {
+      "i": 180,
+      "id": "SEEN2809:16",
+      "en": "`$(1,1)@ ❝Riki-kun, hang in there! Retreat!❞",
+      "pt": "`$(1,1)@ ❝Riki-kun, aguente firme! Recue-se!❞"
+    },
+    {
+      "i": 183,
+      "id": "SEEN2809:17",
+      "en": "`$(1,1)@ ❝Riki-kun, retreat!❞",
+      "pt": "`$(1,1)@ ❝Riki-kun, recua!❞"
+    },
+    {
+      "i": 186,
+      "id": "SEEN2809:18",
+      "en": "`$(1,1)@ ❝Riki-kun, we're retreating!❞",
+      "pt": "`$(1,1)@ ❝Riki-kun, estamos recuando!❞"
+    },
+    {
+      "i": 189,
+      "id": "SEEN2809:19",
+      "en": "`$(1,1)@ ❝Riki-kun, let's get away!❞",
+      "pt": "`$(1,1)@ ❝Riki-kun, vamos fugir!❞"
+    },
+    {
+      "i": 192,
+      "id": "SEEN2809:20",
+      "en": "`$(1,1)@ ❝Riki-kun, we are running!❞",
+      "pt": "`$(1,1)@ ❝Riki-kun, estamos correndo!❞"
+    },
+    {
+      "i": 195,
+      "id": "SEEN2809:21",
+      "en": "`$(1,1)@ ❝Riki-kun, it's impossible, let's return!❞",
+      "pt": "`$(1,1)@ ❝Riki-kun, é impossível, vamos voltar!❞"
+    },
+    {
+      "i": 198,
+      "id": "SEEN2809:22",
+      "en": "`$(1,1)@ ❝Riki-kun, we're falling back!❞",
+      "pt": "`$(1,1)@ ❝Riki-kun, estamos recuando!❞"
+    },
+    {
+      "i": 201,
+      "id": "SEEN2809:23",
+      "en": "`$(1,1)@ ❝Riki-kun, let's come back later!❞",
+      "pt": "`$(1,1)@ ❝Riki-kun, vamos voltar mais tarde!❞"
+    },
+    {
+      "i": 204,
+      "id": "SEEN2809:24",
+      "en": "`$(1,1)@ ❝Riki-kun, don't! Let's come back later!❞",
+      "pt": "`$(1,1)@ ❝Riki-kun, não faça isso! Vamos voltar mais tarde!❞"
+    },
+    {
+      "i": 207,
+      "id": "SEEN2809:25",
+      "en": "`$(1,1)@ ❝Riki-kun, we're pulling out!❞",
+      "pt": "`$(1,1)@ ❝Riki-kun, estamos saindo!❞"
+    },
+    {
+      "i": 210,
+      "id": "SEEN2809:26",
+      "en": "`$(1,1)@ ❝Riki-kun, don't! Let's go back!❞",
+      "pt": "`$(1,1)@ ❝Riki-kun, não! Vamos voltar!❞"
+    },
+    {
+      "i": 213,
+      "id": "SEEN2809:27",
+      "en": "`$(1,1)@ ❝Riki-kun, we're moving back! Let's come back later!❞",
+      "pt": "`$(1,1)@ ❝Riki-kun, estamos voltando! Vamos voltar mais tarde!❞"
+    },
+    {
+      "i": 242,
+      "id": "SEEN2809:28",
+      "en": "`Tokido@❝It's a trap, retreat!❞",
+      "pt": "`Tokido@❝É uma armadilha, recue!❞"
+    },
+    {
+      "i": 259,
+      "id": "SEEN2809:29",
+      "en": "`Tokido@❝Are you an idiot!?　This room has a trap. What do you want, going into it again!?❞",
+      "pt": "`Tokido@❝Você é idiota?! Essa sala tem uma armadilha. Você quer o quê, entrar nela de novo?!❞"
+    },
+    {
+      "i": 260,
+      "id": "SEEN2809:30",
+      "en": "`Tokido@❝Huh? But why?! Explain, Riki-kun.❞",
+      "pt": "`Tokido@❝Hã? Mas por quê?! Explique, Riki-kun.❞"
+    },
+    {
+      "i": 261,
+      "id": "SEEN2809:31",
+      "en": "`Riki@❝This is not the time to be shooting the breeze. It's dangerous, let's get out!❞",
+      "pt": "`Riki@❝Agora não é hora de conversar sem fim. É perigoso, vamos sair!❞"
+    },
+    {
+      "i": 277,
+      "id": "SEEN2809:32",
+      "en": "`Tokido@❝Wait, Riki-kun. Come here.❞",
+      "pt": "`Tokido@❝Espera, Riki-kun. Venha aqui.❞"
+    },
+    {
+      "i": 278,
+      "id": "SEEN2809:33",
+      "en": "`Riki@❝What?❞",
+      "pt": "`Riki@❝O quê?❞"
+    },
+    {
+      "i": 294,
+      "id": "SEEN2809:34",
+      "en": "`Tokido@❝Uga-!!❞",
+      "pt": "`Tokido@❝Uga-!!❞"
+    },
+    {
+      "i": 295,
+      "id": "SEEN2809:35",
+      "en": "`Riki@❝Woah, scary... I just checked it out...❞",
+      "pt": "`Riki@❝Uau, assustador... Acabei de assistir...❞"
+    },
+    {
+      "i": 313,
+      "id": "SEEN2809:36",
+      "en": "`Tokido@❝What's up with you, do you have a habit of triggering a trap twice?❞",
+      "pt": "`Tokido@❝O que você está fazendo, você tem o hábito de ativar uma armadilha duas vezes?❞"
+    },
+    {
+      "i": 321,
+      "id": "SEEN2809:37",
+      "en": "`Tokido@❝Is that your fetish!? Does it turn you on?! You pervert!❞",
+      "pt": "`Tokido@❝É esse o seu fetiche?! Isso te excita?! Você é pervertido!❞"
+    },
+    {
+      "i": 337,
+      "id": "SEEN2809:38",
+      "en": "`Tokido@❝You're totally enjoying it, aren't you? Super gross!!❞",
+      "pt": "`Tokido@❝Você está curtindo muito, não é? Que nojento!!❞"
+    },
+    {
+      "i": 360,
+      "id": "SEEN2809:39",
+      "en": "`Tokido@❝You're not very bright, huh?❞",
+      "pt": "`Tokido@❝Você não é muito esperto, né?❞"
+    },
+    {
+      "i": 361,
+      "id": "SEEN2809:40",
+      "en": "`Riki@❝Yeah, sorry...❞",
+      "pt": "`Riki@❝É, desculpa...❞"
+    },
+    {
+      "i": 378,
+      "id": "SEEN2809:41",
+      "en": "`Tokido@❝What are you trying to do?❞",
+      "pt": "`Tokido@❝Você está tentando fazer o quê?❞"
+    },
+    {
+      "i": 379,
+      "id": "SEEN2809:42",
+      "en": "`Riki@❝Sorry...❞",
+      "pt": "`Riki@❝Desculpa...❞"
+    },
+    {
+      "i": 396,
+      "id": "SEEN2809:43",
+      "en": "`Tokido@❝Why did you do that?❞",
+      "pt": "`Tokido@❝Por que você fez isso?❞"
+    },
+    {
+      "i": 397,
+      "id": "SEEN2809:44",
+      "en": "`Riki@❝Sorry...❞",
+      "pt": "`Riki@❝Desculpa...❞"
+    },
+    {
+      "i": 409,
+      "id": "SEEN2809:45",
+      "en": "`Riki@❝Phew... That was a close call.❞",
+      "pt": "`Riki@❝Ufa... Foi por pouco.❞"
+    },
+    {
+      "i": 417,
+      "id": "SEEN2809:46",
+      "en": "`Tokido@❝Should I punch you once...❞",
+      "pt": "`Tokido@❝Vou te dar um soco uma vez...❞"
+    },
+    {
+      "i": 430,
+      "id": "SEEN2809:47",
+      "en": "*SMACK*!!",
+      "pt": "*SCHWAAAP*!!"
+    },
+    {
+      "i": 431,
+      "id": "SEEN2809:48",
+      "en": "She punched me with all her strength...",
+      "pt": "Ela me socou com toda a força que tinha..."
+    },
+    {
+      "i": 432,
+      "id": "SEEN2809:49",
+      "en": "`Riki@❝That's cruel...❞",
+      "pt": "`Riki@❝Isso é cruel...❞"
+    },
+    {
+      "i": 440,
+      "id": "SEEN2809:50",
+      "en": "`Tokido@❝I decided that I'd punch you next time.❞",
+      "pt": "`Tokido@❝Eu decidi que vou te dar um soco na próxima vez.❞"
+    },
+    {
+      "i": 441,
+      "id": "SEEN2809:51",
+      "en": "`Riki@❝You are brutal...❞",
+      "pt": "`Riki@❝Você é brutal...❞"
+    },
+    {
+      "i": 442,
+      "id": "SEEN2809:52",
+      "en": "`Tokido@❝It's better than a trap...❞",
+      "pt": "`Tokido@❝É melhor do que uma armadilha...❞"
+    }
+  ]
+}

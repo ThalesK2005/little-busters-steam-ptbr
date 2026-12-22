@@ -1,0 +1,3785 @@
+{
+  "script": "SEEN2523",
+  "entries": [
+    {
+      "i": 25,
+      "id": "SEEN2523:1",
+      "en": "I woke up.",
+      "pt": "Eu acordei."
+    },
+    {
+      "i": 26,
+      "id": "SEEN2523:2",
+      "en": "Pain wracked my entire body.",
+      "pt": "A dor percorreu todo o meu corpo."
+    },
+    {
+      "i": 27,
+      "id": "SEEN2523:3",
+      "en": "I tried to move.",
+      "pt": "Tentei me mover."
+    },
+    {
+      "i": 28,
+      "id": "SEEN2523:4",
+      "en": "I couldn't tell which side was up or down.",
+      "pt": "Eu não conseguia distinguir qual lado era para cima ou para baixo."
+    },
+    {
+      "i": 29,
+      "id": "SEEN2523:5",
+      "en": "I could move my fingers.",
+      "pt": "Eu conseguia mover meus dedos."
+    },
+    {
+      "i": 30,
+      "id": "SEEN2523:6",
+      "en": "...My eyes caught a light.",
+      "pt": "...Meus olhos captaram uma luz."
+    },
+    {
+      "i": 31,
+      "id": "SEEN2523:7",
+      "en": "Twisting my body, I crawled toward it.",
+      "pt": "Giro meu corpo e rastejei em direção a ele."
+    },
+    {
+      "i": 32,
+      "id": "SEEN2523:8",
+      "en": "There were... many obstacles in my way.",
+      "pt": "Havia... muitos obstáculos no meu caminho."
+    },
+    {
+      "i": 33,
+      "id": "SEEN2523:9",
+      "en": "My vision still wasn't clear.",
+      "pt": "A minha visão ainda não estava clara."
+    },
+    {
+      "i": 34,
+      "id": "SEEN2523:10",
+      "en": "`Voice@❝...Riki...❞",
+      "pt": "`Voice@❝...Riki...❞"
+    },
+    {
+      "i": 35,
+      "id": "SEEN2523:11",
+      "en": "Someone called my name. It was Rin's voice!",
+      "pt": "Alguém chamou meu nome. Era a voz de Rin!"
+    },
+    {
+      "i": 36,
+      "id": "SEEN2523:12",
+      "en": "`Riki@❝Rin, right here, I'm right here!❞",
+      "pt": "`Riki@❝Rin, bem aqui, eu estou bem aqui!❞"
+    },
+    {
+      "i": 37,
+      "id": "SEEN2523:13",
+      "en": "I desperately called to her.",
+      "pt": "Eu gritei desesperadamente para ela."
+    },
+    {
+      "i": 38,
+      "id": "SEEN2523:14",
+      "en": "I extended my arm.",
+      "pt": "Eu estendi o braço."
+    },
+    {
+      "i": 39,
+      "id": "SEEN2523:15",
+      "en": "*Grab*.",
+      "pt": "*Pegar*."
+    },
+    {
+      "i": 40,
+      "id": "SEEN2523:16",
+      "en": "We seized each other's hand.",
+      "pt": "Nós nos agarramos pela mão um do outro."
+    },
+    {
+      "i": 41,
+      "id": "SEEN2523:17",
+      "en": "Her hand was warm...",
+      "pt": "A mão dela estava quente..."
+    },
+    {
+      "i": 42,
+      "id": "SEEN2523:18",
+      "en": "`Rin@❝Riki... My body hurts.❞",
+      "pt": "`Rin@❝Riki... Meu corpo dói.❞"
+    },
+    {
+      "i": 43,
+      "id": "SEEN2523:19",
+      "en": "`Riki@❝So does mine...❞",
+      "pt": "`Riki@❝Então o meu também...❞"
+    },
+    {
+      "i": 44,
+      "id": "SEEN2523:20",
+      "en": "I crawled up to her and looked into her face.",
+      "pt": "Eu rastejei até ela e olhei para o rosto dela."
+    },
+    {
+      "i": 45,
+      "id": "SEEN2523:21",
+      "en": "I felt like I was seeing her face for the first time after a long separation.",
+      "pt": "Senti como se estivesse vendo o rosto dela pela primeira vez, após uma longa separação."
+    },
+    {
+      "i": 46,
+      "id": "SEEN2523:22",
+      "en": "Taking her by the hand, we crawled out of there together.",
+      "pt": "Pegando-a pela mão, saímos juntos de lá."
+    },
+    {
+      "i": 58,
+      "id": "SEEN2523:23",
+      "en": "`Riki@❝We've come back here...❞",
+      "pt": "`Riki@❝Voltamos aqui...❞"
+    },
+    {
+      "i": 59,
+      "id": "SEEN2523:24",
+      "en": "`Rin@❝Where... are we...?❞",
+      "pt": "`Rin@❝Onde... estamos...?❞"
+    },
+    {
+      "i": 60,
+      "id": "SEEN2523:25",
+      "en": "`Riki@❝We are...❞",
+      "pt": "`Riki@❝Estamos...❞"
+    },
+    {
+      "i": 61,
+      "id": "SEEN2523:26",
+      "en": "`Riki@❝...at the bottom of the cliff...❞",
+      "pt": "`Riki@❝...no fundo do penhasco...❞"
+    },
+    {
+      "i": 62,
+      "id": "SEEN2523:27",
+      "en": "`Riki@❝Our bus fell down here in the middle of our field trip...❞",
+      "pt": "`Riki@❝O nosso ônibus caiu aqui no meio da nossa excursão...❞"
+    },
+    {
+      "i": 63,
+      "id": "SEEN2523:28",
+      "en": "I regained one memory after another.",
+      "pt": "Eu recuperava uma memória após a outra."
+    },
+    {
+      "i": 64,
+      "id": "SEEN2523:29",
+      "en": "I could clearly remember how the events had unfolded inside the bus.",
+      "pt": "Eu me lembrava claramente como os acontecimentos se desenrolaram dentro do ônibus."
+    },
+    {
+      "i": 65,
+      "id": "SEEN2523:30",
+      "en": "It had crashed into something.",
+      "pt": "Ele havia colidido com algo."
+    },
+    {
+      "i": 66,
+      "id": "SEEN2523:31",
+      "en": "The violent shaking had thrown classmates from right to left.",
+      "pt": "O tremor violento havia jogado colegas de classe da direita para a esquerda."
+    },
+    {
+      "i": 67,
+      "id": "SEEN2523:32",
+      "en": "Everybody had panicked.",
+      "pt": "Todos entraram em pânico."
+    },
+    {
+      "i": 68,
+      "id": "SEEN2523:33",
+      "en": "In the next moment, the bus had turned upside down.",
+      "pt": "No momento seguinte, o ônibus havia virado de cabeça para baixo."
+    },
+    {
+      "i": 69,
+      "id": "SEEN2523:34",
+      "en": "The floor became the ceiling.",
+      "pt": "O chão se tornou o teto."
+    },
+    {
+      "i": 70,
+      "id": "SEEN2523:35",
+      "en": "And Masato, from the seat ahead of mine, had stood up right in front of me.",
+      "pt": "E Masato, do assento à minha frente, havia se levantado bem na minha frente."
+    },
+    {
+      "i": 71,
+      "id": "SEEN2523:36",
+      "en": "`Riki@❝Masato... He saved me...❞",
+      "pt": "`Riki@❝Masato... Ele me salvou...❞"
+    },
+    {
+      "i": 72,
+      "id": "SEEN2523:37",
+      "en": "`Riki@❝What about you, Rin...?❞",
+      "pt": "`Riki@❝E você, Rin...?❞"
+    },
+    {
+      "i": 73,
+      "id": "SEEN2523:38",
+      "en": "`Rin@❝Kengo... He came and hugged me.❞",
+      "pt": "`Rin@❝Kengo... Ele veio e me abraçou.❞"
+    },
+    {
+      "i": 74,
+      "id": "SEEN2523:39",
+      "en": "`Riki@❝No... He saved you...❞",
+      "pt": "`Riki@❝Não... Ele te salvou...❞"
+    },
+    {
+      "i": 75,
+      "id": "SEEN2523:40",
+      "en": "`Rin@❝Is that it...❞",
+      "pt": "`Rin@❝É só isso...❞"
+    },
+    {
+      "i": 76,
+      "id": "SEEN2523:41",
+      "en": "`Riki@❝Can you stand...?❞",
+      "pt": "`Riki@❝Você consegue ficar de pé...?❞"
+    },
+    {
+      "i": 77,
+      "id": "SEEN2523:42",
+      "en": "`Rin@❝Not sure... I'll give it a try...❞",
+      "pt": "`Rin@❝Não tenho certeza... Vou tentar...❞"
+    },
+    {
+      "i": 78,
+      "id": "SEEN2523:43",
+      "en": "Bearing the pain, I wrenched myself upright.",
+      "pt": "Carregando a dor, eu me arrastei para ficar de pé."
+    },
+    {
+      "i": 79,
+      "id": "SEEN2523:44",
+      "en": "Every inch of my body hurt... My entire body was screaming in pain.",
+      "pt": "Cada centímetro do meu corpo doía... Todo o meu corpo gritava de dor."
+    },
+    {
+      "i": 80,
+      "id": "SEEN2523:45",
+      "en": "Then I noticed Rin having a little trouble standing up on her own, so I helped her up.",
+      "pt": "Então percebi que Rin estava tendo um pequeno problema para se levantar sozinha, então a ajudei a se erguer."
+    },
+    {
+      "i": 81,
+      "id": "SEEN2523:46",
+      "en": "We leaned against each other.",
+      "pt": "Nós nos encostamos um no outro."
+    },
+    {
+      "i": 93,
+      "id": "SEEN2523:47",
+      "en": "Right in front of our eyes...",
+      "pt": "Just bem antes dos nossos olhos..."
+    },
+    {
+      "i": 94,
+      "id": "SEEN2523:48",
+      "en": "...lay the hopeless scene of my nightmares...",
+      "pt": "...descrever a cena desesperadora dos meus pesadelos..."
+    },
+    {
+      "i": 95,
+      "id": "SEEN2523:49",
+      "en": "Now I was facing it unfiltered...",
+      "pt": "Agora eu estava enfrentando isso sem filtros..."
+    },
+    {
+      "i": 96,
+      "id": "SEEN2523:50",
+      "en": "I wanted to look away...",
+      "pt": "Eu queria desviar o olhar..."
+    },
+    {
+      "i": 97,
+      "id": "SEEN2523:51",
+      "en": "But I couldn't, because everyone else was in there.",
+      "pt": "Mas eu não podia, porque todos os outros estavam lá dentro."
+    },
+    {
+      "i": 98,
+      "id": "SEEN2523:52",
+      "en": "I had to help them out...",
+      "pt": "Eu tive que ajudá-los..."
+    },
+    {
+      "i": 99,
+      "id": "SEEN2523:53",
+      "en": "Or should I leave here right away with Rin...?",
+      "pt": "Ou devo sair daqui imediatamente com a Rin...?"
+    },
+    {
+      "i": 101,
+      "id": "SEEN2523:54",
+      "en": "Rescue everyone$dEscape with Rin",
+      "pt": "Resgatar todos$dSair com Rin"
+    },
+    {
+      "i": 104,
+      "id": "SEEN2523:55",
+      "en": "We had to rescue them all...",
+      "pt": "Tivemos que resgatar todos eles..."
+    },
+    {
+      "i": 105,
+      "id": "SEEN2523:56",
+      "en": "`Riki@❝Rin! We've got to help everyone out.❞",
+      "pt": "`Riki@❝Rin! Precisamos ajudar todos.❞"
+    },
+    {
+      "i": 113,
+      "id": "SEEN2523:57",
+      "en": "`Rin@❝Yeah.❞",
+      "pt": "`Rin@❝Sim.❞"
+    },
+    {
+      "i": 120,
+      "id": "SEEN2523:58",
+      "en": "An oily smell hung in the air.",
+      "pt": "Um cheiro oleoso pairava no ar."
+    },
+    {
+      "i": 121,
+      "id": "SEEN2523:59",
+      "en": "If we didn't help them fast, there was a danger of the oil catching fire!",
+      "pt": "Se não ajudássemos rapidamente, havia o risco de o óleo pegar fogo!"
+    },
+    {
+      "i": 122,
+      "id": "SEEN2523:60",
+      "en": "I dragged a classmate out from the smashed-up front of the bus.",
+      "pt": "Eu arrastei um colega de classe para fora da parte frontal do ônibus destruída."
+    },
+    {
+      "i": 123,
+      "id": "SEEN2523:61",
+      "en": "`Riki@❝...Ugh!❞",
+      "pt": "`Riki@❝...Argh!❞"
+    },
+    {
+      "i": 124,
+      "id": "SEEN2523:62",
+      "en": "The weight of a passed-out human being was surprisingly heavy.",
+      "pt": "O peso de um ser humano inconsciente era surpreendentemente pesado."
+    },
+    {
+      "i": 125,
+      "id": "SEEN2523:63",
+      "en": "Rin was also at a loss, looking at me worriedly.",
+      "pt": "Rin também estava perdida, olhando para mim com preocupação."
+    },
+    {
+      "i": 137,
+      "id": "SEEN2523:64",
+      "en": "And time kept ticking by...",
+      "pt": "E o tempo continuava passando..."
+    },
+    {
+      "i": 150,
+      "id": "SEEN2523:65",
+      "en": "We heard a loud blast.",
+      "pt": "Ouvimos um estrondo alto."
+    },
+    {
+      "i": 152,
+      "id": "SEEN2523:66",
+      "en": "There was a fire blazing up out of the rear of the bus.",
+      "pt": "Havia um incêndio ardendo vindo da parte de trás do ônibus."
+    },
+    {
+      "i": 153,
+      "id": "SEEN2523:67",
+      "en": "Ugh, what should I do...!?",
+      "pt": "Urgh, o que devo fazer...!?"
+    },
+    {
+      "i": 154,
+      "id": "SEEN2523:68",
+      "en": "I was totally panicking.",
+      "pt": "Eu estava completamente em pânico."
+    },
+    {
+      "i": 166,
+      "id": "SEEN2523:69",
+      "en": "――The world shook.",
+      "pt": "――O mundo tremeu."
+    },
+    {
+      "i": 167,
+      "id": "SEEN2523:70",
+      "en": "Why now, of all times...",
+      "pt": "Por que agora, de todos os tempos..."
+    },
+    {
+      "i": 168,
+      "id": "SEEN2523:71",
+      "en": "The hateful illness I had... ",
+      "pt": "A doença odiosa que eu tinha... "
+    },
+    {
+      "i": 169,
+      "id": "SEEN2523:72",
+      "en": "narcolepsy...",
+      "pt": "narcolepsia..."
+    },
+    {
+      "i": 184,
+      "id": "SEEN2523:73",
+      "en": "Even as my consciousness faded away, we were wrapped in a flash of hot wind.",
+      "pt": "Mesmo enquanto minha consciência se dissipava, estávamos envoltos por um lampejo de vento quente."
+    },
+    {
+      "i": 185,
+      "id": "SEEN2523:74",
+      "en": "Everything was simply turning white.",
+      "pt": "Tudo simplesmente estava ficando branco."
+    },
+    {
+      "i": 186,
+      "id": "SEEN2523:75",
+      "en": "I was losing all my senses...",
+      "pt": "Eu estava perdendo todos os meus sentidos..."
+    },
+    {
+      "i": 187,
+      "id": "SEEN2523:76",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 188,
+      "id": "SEEN2523:77",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 189,
+      "id": "SEEN2523:78",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 225,
+      "id": "SEEN2523:79",
+      "en": "That's right, I had to stay cool.",
+      "pt": "Isso mesmo, eu tive que manter a calma."
+    },
+    {
+      "i": 226,
+      "id": "SEEN2523:80",
+      "en": "Anyone else... ",
+      "pt": "Alguém mais... "
+    },
+    {
+      "i": 227,
+      "id": "SEEN2523:81",
+      "en": "was not gonna make it.",
+      "pt": "Não ia aguentar."
+    },
+    {
+      "i": 228,
+      "id": "SEEN2523:82",
+      "en": "It was only a matter of time before the leaked oil caught fire.",
+      "pt": "Só era questão de tempo até o petróleo vazado pegar fogo."
+    },
+    {
+      "i": 229,
+      "id": "SEEN2523:83",
+      "en": "This area was going to turn into a sea of flame...",
+      "pt": "Essa área ia se transformar em um mar de chamas..."
+    },
+    {
+      "i": 230,
+      "id": "SEEN2523:84",
+      "en": "Before that, we've got to get as far as we can.",
+      "pt": "Antes disso, precisamos ir o mais longe possível."
+    },
+    {
+      "i": 231,
+      "id": "SEEN2523:85",
+      "en": "I've got to take Rin and run...",
+      "pt": "Eu preciso levar a Rin e fugir..."
+    },
+    {
+      "i": 233,
+      "id": "SEEN2523:86",
+      "en": "`Riki@❝Rin... Let's get going...❞",
+      "pt": "`Riki@❝Rin... Vamos lá...❞"
+    },
+    {
+      "i": 234,
+      "id": "SEEN2523:87",
+      "en": "I took her by the hand.",
+      "pt": "Eu segurei a mão dela."
+    },
+    {
+      "i": 235,
+      "id": "SEEN2523:88",
+      "en": "And began running in the opposite direction from the bus...",
+      "pt": "E começou a correr na direção oposta ao ônibus..."
+    },
+    {
+      "i": 236,
+      "id": "SEEN2523:89",
+      "en": "`Rin@❝Where...❞",
+      "pt": "`Rin@❝Onde...❞"
+    },
+    {
+      "i": 237,
+      "id": "SEEN2523:90",
+      "en": "`Riki@❝We're going to live...❞",
+      "pt": "`Riki@❝Vamos viver...❞"
+    },
+    {
+      "i": 238,
+      "id": "SEEN2523:91",
+      "en": "`Rin@❝Everyone is...❞",
+      "pt": "`Rin@❝Todos estão...❞"
+    },
+    {
+      "i": 250,
+      "id": "SEEN2523:92",
+      "en": "Even if I had explained, she wouldn't have accepted it.",
+      "pt": "Mesmo que eu tivesse explicado, ela não teria aceitado."
+    },
+    {
+      "i": 251,
+      "id": "SEEN2523:93",
+      "en": "So I just kept on walking in silence.",
+      "pt": "Então eu continuei andando em silêncio."
+    },
+    {
+      "i": 252,
+      "id": "SEEN2523:94",
+      "en": "We'd gotten back here in order to keep on living.",
+      "pt": "Tínhamos voltado aqui para continuar vivendo."
+    },
+    {
+      "i": 253,
+      "id": "SEEN2523:95",
+      "en": "They had all given us the strength to make it possible.",
+      "pt": "Todos eles nos deram a força para tornar isso possível."
+    },
+    {
+      "i": 254,
+      "id": "SEEN2523:96",
+      "en": "I had made the right decision.",
+      "pt": "Eu tinha tomado a decisão certa."
+    },
+    {
+      "i": 255,
+      "id": "SEEN2523:97",
+      "en": "Right.",
+      "pt": "Certo."
+    },
+    {
+      "i": 256,
+      "id": "SEEN2523:98",
+      "en": "Left.",
+      "pt": "Para a esquerda."
+    },
+    {
+      "i": 257,
+      "id": "SEEN2523:99",
+      "en": "Right.",
+      "pt": "Certo."
+    },
+    {
+      "i": 258,
+      "id": "SEEN2523:100",
+      "en": "Left.",
+      "pt": "Esquerda."
+    },
+    {
+      "i": 259,
+      "id": "SEEN2523:101",
+      "en": "Taking one step after another, we moved.",
+      "pt": "Dando um passo após o outro, avançamos."
+    },
+    {
+      "i": 260,
+      "id": "SEEN2523:102",
+      "en": "Having left the scene of the accident, I was walking by Rin's side.",
+      "pt": "Tendo deixado o local do acidente, eu estava caminhando ao lado de Rin."
+    },
+    {
+      "i": 261,
+      "id": "SEEN2523:103",
+      "en": "But... Kyousuke.",
+      "pt": "Mas... Kyousuke."
+    },
+    {
+      "i": 262,
+      "id": "SEEN2523:104",
+      "en": "I'm sorry...",
+      "pt": "Desculpe..."
+    },
+    {
+      "i": 263,
+      "id": "SEEN2523:105",
+      "en": "I just can't stop crying...",
+      "pt": "Eu simplesmente não consigo parar de chorar..."
+    },
+    {
+      "i": 264,
+      "id": "SEEN2523:106",
+      "en": "Please forgive me...",
+      "pt": "Por favor, perdoe-me..."
+    },
+    {
+      "i": 265,
+      "id": "SEEN2523:107",
+      "en": "I will protect Rin...",
+      "pt": "Eu vou proteger Rin..."
+    },
+    {
+      "i": 266,
+      "id": "SEEN2523:108",
+      "en": "I will protect her till the end of time...",
+      "pt": "Eu a protegerei até o fim dos tempos..."
+    },
+    {
+      "i": 267,
+      "id": "SEEN2523:109",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 268,
+      "id": "SEEN2523:110",
+      "en": "All of a sudden, my legs went weak.",
+      "pt": "De repente, minhas pernas ficaram fracas."
+    },
+    {
+      "i": 269,
+      "id": "SEEN2523:111",
+      "en": "Wow... I never expected that it would hit now, of all times...",
+      "pt": "Uau... Eu nunca esperava que isso acontecesse agora, justamente nesse momento..."
+    },
+    {
+      "i": 270,
+      "id": "SEEN2523:112",
+      "en": "The hateful illness I had... ",
+      "pt": "A doença odiosa que eu tinha... "
+    },
+    {
+      "i": 271,
+      "id": "SEEN2523:113",
+      "en": "narcolepsy.",
+      "pt": "narcolepsia."
+    },
+    {
+      "i": 272,
+      "id": "SEEN2523:114",
+      "en": "I see...",
+      "pt": "Entendo..."
+    },
+    {
+      "i": 273,
+      "id": "SEEN2523:115",
+      "en": "If I had ventured into the bus or kept hesitating back there...",
+      "pt": "Se eu tivesse me aventurado no ônibus ou ficado hesitando ali para trás..."
+    },
+    {
+      "i": 274,
+      "id": "SEEN2523:116",
+      "en": "I would have ended up falling asleep...",
+      "pt": "Eu teria acabado dormindo..."
+    },
+    {
+      "i": 275,
+      "id": "SEEN2523:117",
+      "en": "Rin wouldn't have been able to figure out what to do...",
+      "pt": "Rin não teria conseguido descobrir o que fazer..."
+    },
+    {
+      "i": 276,
+      "id": "SEEN2523:118",
+      "en": "We'd both have been surrounded by fire...",
+      "pt": "Nós dois teríamos sido cercados pelo fogo..."
+    },
+    {
+      "i": 277,
+      "id": "SEEN2523:119",
+      "en": "Thank god that we had made it straight here...",
+      "pt": "Graças a Deus que conseguimos chegar até aqui direitinho..."
+    },
+    {
+      "i": 278,
+      "id": "SEEN2523:120",
+      "en": "I'm glad I was able to bring Rin here with me.",
+      "pt": "Fico feliz por ter conseguido levar a Rin para cá comigo."
+    },
+    {
+      "i": 279,
+      "id": "SEEN2523:121",
+      "en": "I wonder if we're safe here.",
+      "pt": "Me pergunto se estamos seguros aqui."
+    },
+    {
+      "i": 280,
+      "id": "SEEN2523:122",
+      "en": "I wonder if we're far enough from the bus.",
+      "pt": "Me pergunto se estamos longe o suficiente do ônibus."
+    },
+    {
+      "i": 281,
+      "id": "SEEN2523:123",
+      "en": "`Rin@❝Riki!❞",
+      "pt": "`Rin@❝Riki!❞"
+    },
+    {
+      "i": 284,
+      "id": "SEEN2523:124",
+      "en": "I'm fine...",
+      "pt": "Estou bem..."
+    },
+    {
+      "i": 285,
+      "id": "SEEN2523:125",
+      "en": "It's just the same as usual, Rin.",
+      "pt": "É exatamente como sempre, Rin."
+    },
+    {
+      "i": 298,
+      "id": "SEEN2523:126",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 299,
+      "id": "SEEN2523:127",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 300,
+      "id": "SEEN2523:128",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 326,
+      "id": "SEEN2523:129",
+      "en": "When I opened my eyes, I found myself in a white world.",
+      "pt": "Quando abri os olhos, me encontrei em um mundo branco."
+    },
+    {
+      "i": 327,
+      "id": "SEEN2523:130",
+      "en": "This was a white which I'd seen before...",
+      "pt": "Era um branco que eu já tinha visto antes..."
+    },
+    {
+      "i": 328,
+      "id": "SEEN2523:131",
+      "en": "The memory of it was too old for me to recall clearly.",
+      "pt": "A memória disso era demasiado antiga para que eu pudesse recordá-la claramente."
+    },
+    {
+      "i": 340,
+      "id": "SEEN2523:132",
+      "en": "I was on a drip.",
+      "pt": "Eu estava em infusão."
+    },
+    {
+      "i": 345,
+      "id": "SEEN2523:133",
+      "en": "When I opened my eyes, I found myself in a white world.",
+      "pt": "Quando abri os olhos, encontrei-me em um mundo branco."
+    },
+    {
+      "i": 346,
+      "id": "SEEN2523:134",
+      "en": "There sure were a lot of different worlds...",
+      "pt": "Com certeza havia muitos mundos diferentes..."
+    },
+    {
+      "i": 347,
+      "id": "SEEN2523:135",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 348,
+      "id": "SEEN2523:136",
+      "en": "...I saw a ceiling.",
+      "pt": "...Eu vi um teto."
+    },
+    {
+      "i": 349,
+      "id": "SEEN2523:137",
+      "en": "A white ceiling...",
+      "pt": "Um teto branco..."
+    },
+    {
+      "i": 350,
+      "id": "SEEN2523:138",
+      "en": "There was a pain in my right arm...",
+      "pt": "Havia uma dor no meu braço direito..."
+    },
+    {
+      "i": 351,
+      "id": "SEEN2523:139",
+      "en": "I brought it up and found a needle in it.",
+      "pt": "Eu levantei esse assunto e encontrei uma agulha dentro dele."
+    },
+    {
+      "i": 352,
+      "id": "SEEN2523:140",
+      "en": "A drip...",
+      "pt": "Um gota..."
+    },
+    {
+      "i": 365,
+      "id": "SEEN2523:141",
+      "en": "Apparently this was a hospital...",
+      "pt": "Aparentemente, este era um hospital..."
+    },
+    {
+      "i": 367,
+      "id": "SEEN2523:142",
+      "en": "I was lying in bed.",
+      "pt": "Eu estava deitado na cama."
+    },
+    {
+      "i": 368,
+      "id": "SEEN2523:143",
+      "en": "Where is Rin...?",
+      "pt": "Onde está Rin...?"
+    },
+    {
+      "i": 369,
+      "id": "SEEN2523:144",
+      "en": "`Riki@❝Rin!❞",
+      "pt": "`Riki@❝Rin!❞"
+    },
+    {
+      "i": 370,
+      "id": "SEEN2523:145",
+      "en": "I called out her name.",
+      "pt": "Eu gritei o nome dela."
+    },
+    {
+      "i": 371,
+      "id": "SEEN2523:146",
+      "en": "`Riki@❝Rin!❞",
+      "pt": "`Riki@❝Rin!❞"
+    },
+    {
+      "i": 372,
+      "id": "SEEN2523:147",
+      "en": "`Rin@❝I'm right here... Riki.❞",
+      "pt": "`Rin@❝Estou bem aqui... Riki.❞"
+    },
+    {
+      "i": 373,
+      "id": "SEEN2523:148",
+      "en": "Her voice came from beside me.",
+      "pt": "A voz dela vinha ao meu lado."
+    },
+    {
+      "i": 387,
+      "id": "SEEN2523:149",
+      "en": "I turned my eyes in that direction and found her crouching in the corner of the room.",
+      "pt": "Virei o olhar naquela direção e a vi agachada no canto do quarto."
+    },
+    {
+      "i": 388,
+      "id": "SEEN2523:150",
+      "en": "`Riki@❝Thank goodness...❞",
+      "pt": "`Riki@❝Graças a Deus...❞"
+    },
+    {
+      "i": 389,
+      "id": "SEEN2523:151",
+      "en": "I was relieved.",
+      "pt": "Senti-me aliviado."
+    },
+    {
+      "i": 390,
+      "id": "SEEN2523:152",
+      "en": "I wanted to hold her hand.",
+      "pt": "Eu queria segurar a mão dela."
+    },
+    {
+      "i": 391,
+      "id": "SEEN2523:153",
+      "en": "But I couldn't, because I couldn't even sit up.",
+      "pt": "Mas eu não consegui, porque nem conseguia me sentar direito."
+    },
+    {
+      "i": 392,
+      "id": "SEEN2523:154",
+      "en": "`Rin@❝You slept for so long.❞",
+      "pt": "`Rin@❝Você dormiu tanto tempo.❞"
+    },
+    {
+      "i": 393,
+      "id": "SEEN2523:155",
+      "en": "`Riki@❝Yeah...❞",
+      "pt": "`Riki@❝Sim...❞"
+    },
+    {
+      "i": 394,
+      "id": "SEEN2523:156",
+      "en": "`Riki@❝I was tired...❞",
+      "pt": "`Riki@❝Eu estava cansado...❞"
+    },
+    {
+      "i": 395,
+      "id": "SEEN2523:157",
+      "en": "`Riki@❝Because I worked really hard...❞",
+      "pt": "`Riki@❝Porque eu trabalhei muito duro...❞"
+    },
+    {
+      "i": 396,
+      "id": "SEEN2523:158",
+      "en": "`Rin@❝I see...❞",
+      "pt": "`Rin@❝Entendi...❞"
+    },
+    {
+      "i": 397,
+      "id": "SEEN2523:159",
+      "en": "`Riki@❝Aren't you injured...?❞",
+      "pt": "`Riki@❝Você não está machucado...?❞"
+    },
+    {
+      "i": 398,
+      "id": "SEEN2523:160",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 399,
+      "id": "SEEN2523:161",
+      "en": "She didn't answer my question.",
+      "pt": "Ela não respondeu à minha pergunta."
+    },
+    {
+      "i": 400,
+      "id": "SEEN2523:162",
+      "en": "Well, she should be all right since she wasn't in bed.",
+      "pt": "Bem, ela deve estar bem, já que não estava na cama."
+    },
+    {
+      "i": 401,
+      "id": "SEEN2523:163",
+      "en": "`Rin@❝You know what.❞",
+      "pt": "`Rin@❝Sabe de uma coisa.❞"
+    },
+    {
+      "i": 402,
+      "id": "SEEN2523:164",
+      "en": "`Rin@❝I saw the doctor.❞",
+      "pt": "`Rin@❝Eu fui ao médico.❞"
+    },
+    {
+      "i": 403,
+      "id": "SEEN2523:165",
+      "en": "`Riki@❝Yeah...❞",
+      "pt": "`Riki@❝Sim...❞"
+    },
+    {
+      "i": 404,
+      "id": "SEEN2523:166",
+      "en": "`Rin@❝And I asked him about everyone else.❞",
+      "pt": "`Rin@❝E eu perguntei a ele sobre todos os outros.❞"
+    },
+    {
+      "i": 405,
+      "id": "SEEN2523:167",
+      "en": "`Riki@❝Yeah...❞",
+      "pt": "`Riki@❝Sim...❞"
+    },
+    {
+      "i": 406,
+      "id": "SEEN2523:168",
+      "en": "`Rin@❝But he didn't tell me anything.❞",
+      "pt": "`Rin@❝Mas ele não me contou nada.❞"
+    },
+    {
+      "i": 407,
+      "id": "SEEN2523:169",
+      "en": "`Riki@❝I see...❞",
+      "pt": "`Riki@❝Entendi...❞"
+    },
+    {
+      "i": 408,
+      "id": "SEEN2523:170",
+      "en": "`Rin@❝Aren't you worried about them, Riki?❞",
+      "pt": "`Rin@❝Você não está preocupada com eles, Riki?❞"
+    },
+    {
+      "i": 409,
+      "id": "SEEN2523:171",
+      "en": "`Riki@❝Look, Rin.❞",
+      "pt": "`Riki@❝Olha, Rin.❞"
+    },
+    {
+      "i": 410,
+      "id": "SEEN2523:172",
+      "en": "`Rin@❝Yes?❞",
+      "pt": "`Rin@❝Sim?❞"
+    },
+    {
+      "i": 413,
+      "id": "SEEN2523:173",
+      "en": "`Riki@❝I'm going to protect you for the rest of my life.❞",
+      "pt": "`Riki@❝Eu vou proteger você pelo resto da minha vida.❞"
+    },
+    {
+      "i": 414,
+      "id": "SEEN2523:174",
+      "en": "`Rin@❝...What's that all of a sudden?❞",
+      "pt": "`Rin@❝...O que é isso de repente?❞"
+    },
+    {
+      "i": 415,
+      "id": "SEEN2523:175",
+      "en": "`Riki@❝I mean...❞",
+      "pt": "`Riki@❝Quer dizer...❞"
+    },
+    {
+      "i": 416,
+      "id": "SEEN2523:176",
+      "en": "`Riki@❝Whatever happens to you, I will be right beside you.❞",
+      "pt": "`Riki@❝Seja o que for que acontecer com você, eu estarei bem ao seu lado.❞"
+    },
+    {
+      "i": 417,
+      "id": "SEEN2523:177",
+      "en": "`Riki@❝So there's nothing to be worried about.❞",
+      "pt": "`Riki@❝Então não há motivo para se preocupar.❞"
+    },
+    {
+      "i": 418,
+      "id": "SEEN2523:178",
+      "en": "`Riki@❝I'll take you by the hand.❞",
+      "pt": "`Riki@❝Eu vou segurar sua mão.❞"
+    },
+    {
+      "i": 419,
+      "id": "SEEN2523:179",
+      "en": "`Riki@❝And I'll stick with you wherever you go...❞",
+      "pt": "`Riki@❝E eu vou ficar ao seu lado, onde quer que você vá...❞"
+    },
+    {
+      "i": 420,
+      "id": "SEEN2523:180",
+      "en": "`Riki@❝I want you to live with me.❞",
+      "pt": "`Riki@❝Quero que você viva comigo.❞"
+    },
+    {
+      "i": 421,
+      "id": "SEEN2523:181",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 422,
+      "id": "SEEN2523:182",
+      "en": "`Rin@❝...Is that a proposal?❞",
+      "pt": "`Rin@❝...Isso é uma proposta?❞"
+    },
+    {
+      "i": 424,
+      "id": "SEEN2523:183",
+      "en": "Yes$dNo",
+      "pt": "Sim$dNão"
+    },
+    {
+      "i": 426,
+      "id": "SEEN2523:184",
+      "en": "`Riki@❝Yes.❞",
+      "pt": "`Riki@❝Sim.❞"
+    },
+    {
+      "i": 427,
+      "id": "SEEN2523:185",
+      "en": "`Rin@❝It's so sudden...❞",
+      "pt": "`Rin@❝É tão repentino...❞"
+    },
+    {
+      "i": 428,
+      "id": "SEEN2523:186",
+      "en": "`Riki@❝Yes...❞",
+      "pt": "`Riki@❝Sim...❞"
+    },
+    {
+      "i": 429,
+      "id": "SEEN2523:187",
+      "en": "`Rin@❝Hmm...❞",
+      "pt": "`Rin@❝Hmm...❞"
+    },
+    {
+      "i": 430,
+      "id": "SEEN2523:188",
+      "en": "`Rin@❝If it's you, it's okay.❞",
+      "pt": "`Rin@❝Se for você, está tudo bem.❞"
+    },
+    {
+      "i": 431,
+      "id": "SEEN2523:189",
+      "en": "`Rin@❝Yep, I accept your proposal.❞",
+      "pt": "`Rin@❝Sim, aceito sua proposta.❞"
+    },
+    {
+      "i": 435,
+      "id": "SEEN2523:190",
+      "en": "`Riki@❝No, it's nothing that grand...❞",
+      "pt": "`Riki@❝Não, não é nada tão grande assim...❞"
+    },
+    {
+      "i": 436,
+      "id": "SEEN2523:191",
+      "en": "`Riki@❝I just want to stay by you and protect you always...❞",
+      "pt": "`Riki@❝Eu só quero ficar ao seu lado e protegê-lo sempre...❞"
+    },
+    {
+      "i": 437,
+      "id": "SEEN2523:192",
+      "en": "`Rin@❝Okay...❞",
+      "pt": "`Rin@❝Tá bom...❞"
+    },
+    {
+      "i": 441,
+      "id": "SEEN2523:193",
+      "en": "`Riki@❝No, it's nothing that grand...❞",
+      "pt": "`Riki@❝Não, não é nada tão grandioso assim...❞"
+    },
+    {
+      "i": 442,
+      "id": "SEEN2523:194",
+      "en": "`Riki@❝I just want to stay by you and protect you always...❞",
+      "pt": "`Riki@❝Eu só quero ficar ao seu lado e protegê-lo sempre...❞"
+    },
+    {
+      "i": 443,
+      "id": "SEEN2523:195",
+      "en": "`Rin@❝Okay...❞",
+      "pt": "`Rin@❝Tá bom...❞"
+    },
+    {
+      "i": 446,
+      "id": "SEEN2523:196",
+      "en": "`Rin@❝If you are beside me... I think I can go on.❞",
+      "pt": "`Rin@❝Se você estiver ao meu lado... acho que consigo continuar.❞"
+    },
+    {
+      "i": 447,
+      "id": "SEEN2523:197",
+      "en": "`Rin@❝So, don't go away.❞",
+      "pt": "`Rin@❝Então, não vai embora.❞"
+    },
+    {
+      "i": 448,
+      "id": "SEEN2523:198",
+      "en": "`Riki@❝Sure... I won't.❞",
+      "pt": "`Riki@❝Tudo bem... Eu não vou.❞"
+    },
+    {
+      "i": 449,
+      "id": "SEEN2523:199",
+      "en": "`Rin@❝...I'm glad.❞",
+      "pt": "`Rin@❝...Estou feliz.❞"
+    },
+    {
+      "i": 450,
+      "id": "SEEN2523:200",
+      "en": "She sounds positive about the future because I'm with her.",
+      "pt": "Ela parece otimista em relação ao futuro porque estou com ela."
+    },
+    {
+      "i": 451,
+      "id": "SEEN2523:201",
+      "en": "From now on, I will be with you forever.",
+      "pt": "A partir de agora, eu ficarei com você para sempre."
+    },
+    {
+      "i": 461,
+      "id": "SEEN2523:202",
+      "en": "`Rin@❝If you are beside me... I think I can go on.❞",
+      "pt": "`Rin@❝Se você estiver ao meu lado... acho que consigo continuar.❞"
+    },
+    {
+      "i": 462,
+      "id": "SEEN2523:203",
+      "en": "`Rin@❝So, don't go away.❞",
+      "pt": "`Rin@❝Então, não vá embora.❞"
+    },
+    {
+      "i": 463,
+      "id": "SEEN2523:204",
+      "en": "`Riki@❝Sure... I won't.❞",
+      "pt": "`Riki@❝Claro... Eu não vou.❞"
+    },
+    {
+      "i": 464,
+      "id": "SEEN2523:205",
+      "en": "`Rin@❝All right...❞",
+      "pt": "`Rin@❝Tudo bem...❞"
+    },
+    {
+      "i": 465,
+      "id": "SEEN2523:206",
+      "en": "`Rin@❝I'm glad.❞",
+      "pt": "`Rin@❝Fico feliz.❞"
+    },
+    {
+      "i": 489,
+      "id": "SEEN2523:207",
+      "en": "It's enough$dIt's not enough",
+      "pt": "Já é suficiente$dNão é suficiente"
+    },
+    {
+      "i": 523,
+      "id": "SEEN2523:208",
+      "en": "Everyone else is not here.",
+      "pt": "Todos os outros não estão aqui."
+    },
+    {
+      "i": 524,
+      "id": "SEEN2523:209",
+      "en": "Only us two.",
+      "pt": "Só nós dois."
+    },
+    {
+      "i": 536,
+      "id": "SEEN2523:210",
+      "en": "We did have a chance of rescuing them,",
+      "pt": "Tínhamos mesmo uma chance de resgatá-los,"
+    },
+    {
+      "i": 537,
+      "id": "SEEN2523:211",
+      "en": "if only I could have overcome my narcolepsy.",
+      "pt": "Se ao menos eu pudesse superar minha narcolepsia."
+    },
+    {
+      "i": 550,
+      "id": "SEEN2523:212",
+      "en": "I'll make myself stronger too.",
+      "pt": "Eu também vou me tornar mais forte."
+    },
+    {
+      "i": 555,
+      "id": "SEEN2523:213",
+      "en": "We're all connected to one another, Kyousuke.",
+      "pt": "Estamos todos conectados uns aos outros, Kyousuke."
+    },
+    {
+      "i": 563,
+      "id": "SEEN2523:214",
+      "en": "It's going to be all right.",
+      "pt": "Vai ficar tudo bem."
+    },
+    {
+      "i": 564,
+      "id": "SEEN2523:215",
+      "en": "Rin and I will create a world.",
+      "pt": "Rin e eu vamos criar um mundo."
+    },
+    {
+      "i": 565,
+      "id": "SEEN2523:216",
+      "en": "Let's go, Rin.",
+      "pt": "Vamos, Rin."
+    },
+    {
+      "i": 566,
+      "id": "SEEN2523:217",
+      "en": "Her bell chimed.",
+      "pt": "O sino dela tocou."
+    },
+    {
+      "i": 567,
+      "id": "SEEN2523:218",
+      "en": "And as it did, a ripple spread.",
+      "pt": "E assim que isso aconteceu, uma ondulação se espalhou."
+    },
+    {
+      "i": 594,
+      "id": "SEEN2523:219",
+      "en": "How far... should I go back?",
+      "pt": "Até onde... devo voltar?"
+    },
+    {
+      "i": 595,
+      "id": "SEEN2523:220",
+      "en": "This is all about myself, so I can retrace as much as I need.",
+      "pt": "Isso tudo é sobre mim, então posso revisitar tanto quanto precisar."
+    },
+    {
+      "i": 625,
+      "id": "SEEN2523:221",
+      "en": "`Masato@❝Holy crap... even Rin is with us.❞",
+      "pt": "`Masato@❝Caramba... até a Rin está conosco.❞"
+    },
+    {
+      "i": 633,
+      "id": "SEEN2523:222",
+      "en": "`Masato@❝Dammit, I don't need Kengo...❞",
+      "pt": "`Masato@❝Porra, eu não preciso do Kengo...❞"
+    },
+    {
+      "i": 634,
+      "id": "SEEN2523:223",
+      "en": "`Riki@❝We're all together except for Kyousuke...❞",
+      "pt": "`Riki@❝Estamos todos juntos, exceto Kyousuke...❞"
+    },
+    {
+      "i": 642,
+      "id": "SEEN2523:224",
+      "en": "`Masato@❝Riki, good for you. You get to be together with me.❞",
+      "pt": "`Masato@❝Riki, ótimo por você. Você pode ficar comigo.❞"
+    },
+    {
+      "i": 643,
+      "id": "SEEN2523:225",
+      "en": "`Riki@❝Having you as just my roommate was enough for me, though...❞",
+      "pt": "`Riki@❝Ter você apenas como meu colega de quarto já era suficiente para mim, porém...❞"
+    },
+    {
+      "i": 644,
+      "id": "SEEN2523:226",
+      "en": "This was... spring.",
+      "pt": "Era... primavera."
+    },
+    {
+      "i": 645,
+      "id": "SEEN2523:227",
+      "en": "When we checked out the class distribution announcement.",
+      "pt": "Quando verificamos o anúncio da distribuição de turmas."
+    },
+    {
+      "i": 646,
+      "id": "SEEN2523:228",
+      "en": "It's too recent, I can't find my weakness here.",
+      "pt": "É muito recente, não consigo achar minha fraqueza aqui."
+    },
+    {
+      "i": 647,
+      "id": "SEEN2523:229",
+      "en": "I need to go back more.",
+      "pt": "Preciso voltar mais vezes."
+    },
+    {
+      "i": 671,
+      "id": "SEEN2523:230",
+      "en": "`Riki@❝S-slow down, you're too fast!❞",
+      "pt": "`Riki@❝P-pare com calma, você tá rápido demais!❞"
+    },
+    {
+      "i": 672,
+      "id": "SEEN2523:231",
+      "en": "`Young Boy@❝Stupid, there's no evil that waits for the heroes to come to them.❞",
+      "pt": "`Young Boy@❝Idiota, não há mal algum que espere os heróis chegarem até eles.❞"
+    },
+    {
+      "i": 673,
+      "id": "SEEN2523:232",
+      "en": "`Young Boy@❝Waaahahaha! The Little Busters have arrived!❞",
+      "pt": "`Young Boy@❝Uauauaha! O Little Busters chegaram!❞"
+    },
+    {
+      "i": 674,
+      "id": "SEEN2523:233",
+      "en": "`Young Boy@❝We aren't there yet.❞",
+      "pt": "`Young Boy@❝Ainda não chegamos lá.❞"
+    },
+    {
+      "i": 675,
+      "id": "SEEN2523:234",
+      "en": "`Young Boy@❝.........❞",
+      "pt": "`Young Boy@❝.........❞"
+    },
+    {
+      "i": 676,
+      "id": "SEEN2523:235",
+      "en": "This was... the original Little Busters.",
+      "pt": "Isso foi... o Little Busters original."
+    },
+    {
+      "i": 677,
+      "id": "SEEN2523:236",
+      "en": "The five of us were running about the town day after day.",
+      "pt": "Nós cinco corríamos pela cidade dia após dia."
+    },
+    {
+      "i": 678,
+      "id": "SEEN2523:237",
+      "en": "Those days were so thrilling.",
+      "pt": "Aqueles dias foram tão emocionantes."
+    },
+    {
+      "i": 679,
+      "id": "SEEN2523:238",
+      "en": "But I'm sure my heart was still wounded at that time.",
+      "pt": "Mas tenho certeza de que meu coração ainda estava ferido naquela época."
+    },
+    {
+      "i": 680,
+      "id": "SEEN2523:239",
+      "en": "I hadn't been completely cured.",
+      "pt": "Eu ainda não estava completamente curado."
+    },
+    {
+      "i": 681,
+      "id": "SEEN2523:240",
+      "en": "I had just put it out of my mind.",
+      "pt": "Eu tinha simplesmente esquecido disso."
+    },
+    {
+      "i": 682,
+      "id": "SEEN2523:241",
+      "en": "I think I need to go back much more.",
+      "pt": "Acho que preciso voltar muito mais atrás."
+    },
+    {
+      "i": 683,
+      "id": "SEEN2523:242",
+      "en": "Let's go.",
+      "pt": "Vamos."
+    },
+    {
+      "i": 706,
+      "id": "SEEN2523:243",
+      "en": "There were two large bodies... lying...",
+      "pt": "Havia dois corpos enormes... deitados..."
+    },
+    {
+      "i": 707,
+      "id": "SEEN2523:244",
+      "en": "I touched them.",
+      "pt": "Eu toquei neles."
+    },
+    {
+      "i": 708,
+      "id": "SEEN2523:245",
+      "en": "They were both cold.",
+      "pt": "Ambos estavam frios."
+    },
+    {
+      "i": 709,
+      "id": "SEEN2523:246",
+      "en": "Why were they so cold?",
+      "pt": "Por que eles estavam tão frios?"
+    },
+    {
+      "i": 710,
+      "id": "SEEN2523:247",
+      "en": "I didn't know...",
+      "pt": "Eu não sabia..."
+    },
+    {
+      "i": 711,
+      "id": "SEEN2523:248",
+      "en": "Someone hugged me.",
+      "pt": "Alguém me abraçou."
+    },
+    {
+      "i": 712,
+      "id": "SEEN2523:249",
+      "en": "Ah, I get it...",
+      "pt": "Ah, entendi..."
+    },
+    {
+      "i": 713,
+      "id": "SEEN2523:250",
+      "en": "I was in shock.",
+      "pt": "Eu estava em choque."
+    },
+    {
+      "i": 714,
+      "id": "SEEN2523:251",
+      "en": "So this stranger was comforting me.",
+      "pt": "Então, esse estranho estava me confortando."
+    },
+    {
+      "i": 715,
+      "id": "SEEN2523:252",
+      "en": "That is the ❛dream❜ of mine that I've been seeing since that day.",
+      "pt": "Esse é o ❛sonho❜ meu que venho tendo desde aquele dia."
+    },
+    {
+      "i": 716,
+      "id": "SEEN2523:253",
+      "en": "And",
+      "pt": "E então"
+    },
+    {
+      "i": 728,
+      "id": "SEEN2523:254",
+      "en": "in that dream, I fell asleep.",
+      "pt": "Naquela sonho, eu adormeci."
+    },
+    {
+      "i": 740,
+      "id": "SEEN2523:255",
+      "en": "This is it, this is the beginning.",
+      "pt": "É isso, este é o começo."
+    },
+    {
+      "i": 741,
+      "id": "SEEN2523:256",
+      "en": "I didn't want to learn.",
+      "pt": "Eu não queria aprender."
+    },
+    {
+      "i": 742,
+      "id": "SEEN2523:257",
+      "en": "I didn't want to learn that living meant losing something.",
+      "pt": "Eu não queria aprender que viver significava perder algo."
+    },
+    {
+      "i": 743,
+      "id": "SEEN2523:258",
+      "en": "I stopped walking there.",
+      "pt": "Eu parei de ir até lá."
+    },
+    {
+      "i": 744,
+      "id": "SEEN2523:259",
+      "en": "And started falling...",
+      "pt": "E começou a cair..."
+    },
+    {
+      "i": 745,
+      "id": "SEEN2523:260",
+      "en": "Falling deeper and deeper...",
+      "pt": "Caindo cada vez mais fundo..."
+    },
+    {
+      "i": 746,
+      "id": "SEEN2523:261",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 747,
+      "id": "SEEN2523:262",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 748,
+      "id": "SEEN2523:263",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 771,
+      "id": "SEEN2523:264",
+      "en": "Ah...",
+      "pt": "Ah..."
+    },
+    {
+      "i": 772,
+      "id": "SEEN2523:265",
+      "en": "I'm not even born yet.",
+      "pt": "Eu nem sequer nasci ainda."
+    },
+    {
+      "i": 773,
+      "id": "SEEN2523:266",
+      "en": "I don't know anything about the world.",
+      "pt": "Eu não sei absolutamente nada sobre o mundo."
+    },
+    {
+      "i": 774,
+      "id": "SEEN2523:267",
+      "en": "I don't even know of living.",
+      "pt": "Eu nem sei o que é viver."
+    },
+    {
+      "i": 775,
+      "id": "SEEN2523:268",
+      "en": "But nonetheless, I know of loss.",
+      "pt": "Mas, ainda assim, eu conheço a perda."
+    },
+    {
+      "i": 776,
+      "id": "SEEN2523:269",
+      "en": "That is what living means.",
+      "pt": "Isso é o que significa viver."
+    },
+    {
+      "i": 777,
+      "id": "SEEN2523:270",
+      "en": "Living is just so painful.",
+      "pt": "Viver é simplesmente tão doloroso."
+    },
+    {
+      "i": 778,
+      "id": "SEEN2523:271",
+      "en": "Then, I just don't have to be born.",
+      "pt": "Então, eu simplesmente não preciso nascer."
+    },
+    {
+      "i": 779,
+      "id": "SEEN2523:272",
+      "en": "It's comfortable in here.",
+      "pt": "Aqui é confortável."
+    },
+    {
+      "i": 780,
+      "id": "SEEN2523:273",
+      "en": "It's warm...",
+      "pt": "Está quente..."
+    },
+    {
+      "i": 781,
+      "id": "SEEN2523:274",
+      "en": "I wanna stay in here forever.",
+      "pt": "Eu quero ficar aqui para sempre."
+    },
+    {
+      "i": 782,
+      "id": "SEEN2523:275",
+      "en": "I don't wanna be alone.",
+      "pt": "Eu não quero ficar sozinho."
+    },
+    {
+      "i": 783,
+      "id": "SEEN2523:276",
+      "en": "I'm scared.",
+      "pt": "Estou com medo."
+    },
+    {
+      "i": 784,
+      "id": "SEEN2523:277",
+      "en": "I don't want anything hard.",
+      "pt": "Eu não quero nada difícil."
+    },
+    {
+      "i": 785,
+      "id": "SEEN2523:278",
+      "en": "I don't want anything cruel.",
+      "pt": "Eu não quero nada cruel."
+    },
+    {
+      "i": 786,
+      "id": "SEEN2523:279",
+      "en": "Ah... Please let me stay in this warmth forever.",
+      "pt": "Ah... Por favor, deixe-me ficar nesta calor para sempre."
+    },
+    {
+      "i": 798,
+      "id": "SEEN2523:280",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 799,
+      "id": "SEEN2523:281",
+      "en": "Who's... there?",
+      "pt": "Quem... está aí?"
+    },
+    {
+      "i": 800,
+      "id": "SEEN2523:282",
+      "en": "There is somebody.",
+      "pt": "Há alguém."
+    },
+    {
+      "i": 801,
+      "id": "SEEN2523:283",
+      "en": "There is somebody in this memory of mine, somebody who is not even born yet.",
+      "pt": "Há alguém nesta memória minha, alguém que ainda nem sequer nasceu."
+    },
+    {
+      "i": 802,
+      "id": "SEEN2523:284",
+      "en": "Who are you?",
+      "pt": "Quem é você?"
+    },
+    {
+      "i": 804,
+      "id": "SEEN2523:285",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 805,
+      "id": "SEEN2523:286",
+      "en": "You're so silent.",
+      "pt": "Você está tão silencioso."
+    },
+    {
+      "i": 806,
+      "id": "SEEN2523:287",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 807,
+      "id": "SEEN2523:288",
+      "en": "I wonder why...",
+      "pt": "Me pergunto por que..."
+    },
+    {
+      "i": 808,
+      "id": "SEEN2523:289",
+      "en": "I want to meet you.",
+      "pt": "Eu quero te conhecer."
+    },
+    {
+      "i": 809,
+      "id": "SEEN2523:290",
+      "en": "I have that feeling.",
+      "pt": "Eu tenho esse sentimento."
+    },
+    {
+      "i": 810,
+      "id": "SEEN2523:291",
+      "en": "What is that feeling?",
+      "pt": "Que é esse sentimento?"
+    },
+    {
+      "i": 811,
+      "id": "SEEN2523:292",
+      "en": "I know everything will be lost in the end.",
+      "pt": "Eu sei que tudo será perdido no final."
+    },
+    {
+      "i": 812,
+      "id": "SEEN2523:293",
+      "en": "But I still want to meet you.",
+      "pt": "Mas eu ainda quero te conhecer."
+    },
+    {
+      "i": 813,
+      "id": "SEEN2523:294",
+      "en": "What's that sensation?",
+      "pt": "Que sensação é essa?"
+    },
+    {
+      "i": 814,
+      "id": "SEEN2523:295",
+      "en": "...Other faces are rising to my mind.",
+      "pt": "...Outras faces surgem na minha mente."
+    },
+    {
+      "i": 959,
+      "id": "SEEN2523:296",
+      "en": "Who are you all?",
+      "pt": "Quem vocês são todos?"
+    },
+    {
+      "i": 960,
+      "id": "SEEN2523:297",
+      "en": "But there is also warmth there.",
+      "pt": "Mas também há calor ali."
+    },
+    {
+      "i": 961,
+      "id": "SEEN2523:298",
+      "en": "It feels like a comfortable place to be.",
+      "pt": "Parece um lugar confortável para estar."
+    },
+    {
+      "i": 962,
+      "id": "SEEN2523:299",
+      "en": "But if I meet someone, I'll end up losing them some day.",
+      "pt": "Mas se eu conhecer alguém, um dia acabarei perdendo essa pessoa."
+    },
+    {
+      "i": 963,
+      "id": "SEEN2523:300",
+      "en": "That's scary.",
+      "pt": "Isquele assustador."
+    },
+    {
+      "i": 964,
+      "id": "SEEN2523:301",
+      "en": "Even knowing that, I want to meet them. What is this sensation...?",
+      "pt": "Mesmo sabendo disso, eu quero encontrá-los. Que sensação é essa...?"
+    },
+    {
+      "i": 965,
+      "id": "SEEN2523:302",
+      "en": "Ah... I know now.",
+      "pt": "Ah... Agora eu entendi."
+    },
+    {
+      "i": 966,
+      "id": "SEEN2523:303",
+      "en": "That is because... ",
+      "pt": "Isso porque... "
+    },
+    {
+      "i": 967,
+      "id": "SEEN2523:304",
+      "en": "I have learned that... the encounter is much more important than the loss.",
+      "pt": "Aprendi que... o encontro é muito mais importante do que a perda."
+    },
+    {
+      "i": 968,
+      "id": "SEEN2523:305",
+      "en": "Losing people is sad and painful.",
+      "pt": "Perder pessoas é triste e doloroso."
+    },
+    {
+      "i": 969,
+      "id": "SEEN2523:306",
+      "en": "Yet I now know that, compared to that pain...",
+      "pt": "Mas agora eu sei que, em comparação com aquela dor..."
+    },
+    {
+      "i": 970,
+      "id": "SEEN2523:307",
+      "en": "...coming to know people and spending time with them is much, much more valuable...",
+      "pt": "...conhecer pessoas e passar tempo com elas é muito, muito mais valioso..."
+    },
+    {
+      "i": 971,
+      "id": "SEEN2523:308",
+      "en": "...That those encounters are something precious and irreplaceable.",
+      "pt": "...Que essas interações são algo precioso e insubstituível."
+    },
+    {
+      "i": 972,
+      "id": "SEEN2523:309",
+      "en": "I must stop being scared...",
+      "pt": "Eu preciso parar de ter medo..."
+    },
+    {
+      "i": 973,
+      "id": "SEEN2523:310",
+      "en": "Of course, losing things is sad...",
+      "pt": "Claro, perder coisas é triste..."
+    },
+    {
+      "i": 974,
+      "id": "SEEN2523:311",
+      "en": "But there are so many people waiting for me to meet them.",
+      "pt": "Mas há tantas pessoas esperando que eu as conheça."
+    },
+    {
+      "i": 975,
+      "id": "SEEN2523:312",
+      "en": "There are so many precious moments waiting to be spent.",
+      "pt": "Há tantos momentos preciosos esperando para serem vividos."
+    },
+    {
+      "i": 976,
+      "id": "SEEN2523:313",
+      "en": "And some day, I will make everyone know",
+      "pt": "E um dia, eu vou mostrar a todos."
+    },
+    {
+      "i": 977,
+      "id": "SEEN2523:314",
+      "en": "that having been born is such a wonderful thing.",
+      "pt": "que ter nascido é algo tão maravilhoso."
+    },
+    {
+      "i": 978,
+      "id": "SEEN2523:315",
+      "en": "I will tell even those who are afraid of being born",
+      "pt": "Eu vou contar até mesmo aqueles que têm medo de ter nascido."
+    },
+    {
+      "i": 979,
+      "id": "SEEN2523:316",
+      "en": "of all those wonderful people I met,",
+      "pt": "de todos aqueles pessoas maravilhosas que conheci,"
+    },
+    {
+      "i": 980,
+      "id": "SEEN2523:317",
+      "en": "and how happy they made me.",
+      "pt": "e como eles me fizeram feliz."
+    },
+    {
+      "i": 981,
+      "id": "SEEN2523:318",
+      "en": "I will tell people in another world, far from here.",
+      "pt": "Eu vou contar às pessoas de outro mundo, longe daqui."
+    },
+    {
+      "i": 982,
+      "id": "SEEN2523:319",
+      "en": "So...",
+      "pt": "Então..."
+    },
+    {
+      "i": 983,
+      "id": "SEEN2523:320",
+      "en": "I will accept my birth.",
+      "pt": "Eu aceitarei meu nascimento."
+    },
+    {
+      "i": 984,
+      "id": "SEEN2523:321",
+      "en": "I will be born",
+      "pt": "Eu nascerei"
+    },
+    {
+      "i": 985,
+      "id": "SEEN2523:322",
+      "en": "into a whole new world.",
+      "pt": "para um mundo completamente novo."
+    },
+    {
+      "i": 987,
+      "id": "SEEN2523:323",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 988,
+      "id": "SEEN2523:324",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 989,
+      "id": "SEEN2523:325",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 1015,
+      "id": "SEEN2523:326",
+      "en": "I woke up.",
+      "pt": "Eu acordei."
+    },
+    {
+      "i": 1016,
+      "id": "SEEN2523:327",
+      "en": "I had this vivid feeling, like I had at this moment been born into this world.",
+      "pt": "Eu tive essa sensação vívida, como se naquele momento eu tivesse nascido neste mundo."
+    },
+    {
+      "i": 1017,
+      "id": "SEEN2523:328",
+      "en": "A world different from the one I had been in.",
+      "pt": "Um mundo diferente do que eu estava antes."
+    },
+    {
+      "i": 1018,
+      "id": "SEEN2523:329",
+      "en": "Pain wracked my entire body.",
+      "pt": "A dor percorreu todo o meu corpo."
+    },
+    {
+      "i": 1019,
+      "id": "SEEN2523:330",
+      "en": "And the pain told me everything.",
+      "pt": "E a dor me contou tudo."
+    },
+    {
+      "i": 1020,
+      "id": "SEEN2523:331",
+      "en": "It told me I was back in the real world.",
+      "pt": "Isso me disse que eu estava de volta ao mundo real."
+    },
+    {
+      "i": 1021,
+      "id": "SEEN2523:332",
+      "en": "I tried to move.",
+      "pt": "Tentei me mover."
+    },
+    {
+      "i": 1022,
+      "id": "SEEN2523:333",
+      "en": "I couldn't tell which side was up or down.",
+      "pt": "Eu não conseguia distinguir qual lado era para cima ou para baixo."
+    },
+    {
+      "i": 1023,
+      "id": "SEEN2523:334",
+      "en": "`Voice@❝...Riki...❞",
+      "pt": "`Voice@❝...Riki...❞"
+    },
+    {
+      "i": 1024,
+      "id": "SEEN2523:335",
+      "en": "Someone called my name. It was Rin's voice!",
+      "pt": "Alguém chamou meu nome. Era a voz de Rin!"
+    },
+    {
+      "i": 1025,
+      "id": "SEEN2523:336",
+      "en": "`Riki@❝Rin, right here, I'm right here!❞",
+      "pt": "`Riki@❝Rin, bem aqui, eu estou bem aqui!❞"
+    },
+    {
+      "i": 1026,
+      "id": "SEEN2523:337",
+      "en": "I desperately called to her.",
+      "pt": "Eu chamei desesperadamente para ela."
+    },
+    {
+      "i": 1027,
+      "id": "SEEN2523:338",
+      "en": "I extended my arm.",
+      "pt": "Eu estendi o braço."
+    },
+    {
+      "i": 1028,
+      "id": "SEEN2523:339",
+      "en": "*Grab*.",
+      "pt": "*Agarre*."
+    },
+    {
+      "i": 1029,
+      "id": "SEEN2523:340",
+      "en": "We seized each other's hand.",
+      "pt": "Nós segurámos as mãos um do outro."
+    },
+    {
+      "i": 1030,
+      "id": "SEEN2523:341",
+      "en": "Her hand was warm...",
+      "pt": "A mão dela estava quente..."
+    },
+    {
+      "i": 1031,
+      "id": "SEEN2523:342",
+      "en": "`Rin@❝Riki... My body hurts.❞",
+      "pt": "`Rin@❝Riki... Meu corpo dói.❞"
+    },
+    {
+      "i": 1032,
+      "id": "SEEN2523:343",
+      "en": "`Riki@❝So does mine...❞",
+      "pt": "`Riki@❝Então o meu também dói...❞"
+    },
+    {
+      "i": 1033,
+      "id": "SEEN2523:344",
+      "en": "I crawled up to her and looked into her face.",
+      "pt": "Eu rastejei até ela e olhei para o rosto dela."
+    },
+    {
+      "i": 1034,
+      "id": "SEEN2523:345",
+      "en": "I felt like I was seeing her face for the first time after a long separation.",
+      "pt": "Senti como se estivesse vendo o rosto dela pela primeira vez, após uma longa separação."
+    },
+    {
+      "i": 1035,
+      "id": "SEEN2523:346",
+      "en": "Taking her by the hand, we crawled out of there together.",
+      "pt": "Pegando-a pela mão, saímos juntos de lá."
+    },
+    {
+      "i": 1047,
+      "id": "SEEN2523:347",
+      "en": "`Riki@❝We've come back here...❞",
+      "pt": "`Riki@❝Voltamos aqui...❞"
+    },
+    {
+      "i": 1048,
+      "id": "SEEN2523:348",
+      "en": "`Rin@❝Yeah...❞",
+      "pt": "`Rin@❝Sim...❞"
+    },
+    {
+      "i": 1049,
+      "id": "SEEN2523:349",
+      "en": "We had fallen down onto the bottom of this cliff... in the middle of our field trip.",
+      "pt": "Tínhamos caído no fundo deste penhasco... no meio da nossa excursão escolar."
+    },
+    {
+      "i": 1050,
+      "id": "SEEN2523:350",
+      "en": "I regained one memory after another.",
+      "pt": "Recuperei uma lembrança após a outra."
+    },
+    {
+      "i": 1051,
+      "id": "SEEN2523:351",
+      "en": "I could clearly remember how the events had unfolded inside the bus.",
+      "pt": "Eu me lembrava claramente como os acontecimentos se desenrolaram dentro do ônibus."
+    },
+    {
+      "i": 1052,
+      "id": "SEEN2523:352",
+      "en": "It had crashed into something.",
+      "pt": "Ele havia colidido com alguma coisa."
+    },
+    {
+      "i": 1053,
+      "id": "SEEN2523:353",
+      "en": "The violent shaking had thrown classmates from right to left.",
+      "pt": "O tremor violento havia jogado os colegas de classe da direita para a esquerda."
+    },
+    {
+      "i": 1054,
+      "id": "SEEN2523:354",
+      "en": "Everybody had panicked.",
+      "pt": "Todos entraram em pânico."
+    },
+    {
+      "i": 1055,
+      "id": "SEEN2523:355",
+      "en": "In the next moment, the bus had turned upside down.",
+      "pt": "No momento seguinte, o ônibus havia virado de cabeça para baixo."
+    },
+    {
+      "i": 1056,
+      "id": "SEEN2523:356",
+      "en": "The floor became the ceiling.",
+      "pt": "O chão se tornou o teto."
+    },
+    {
+      "i": 1057,
+      "id": "SEEN2523:357",
+      "en": "And Masato, from the seat ahead of mine, had stood up right in front of me.",
+      "pt": "E Masato, do assento à minha frente, havia se levantado bem na minha frente."
+    },
+    {
+      "i": 1058,
+      "id": "SEEN2523:358",
+      "en": "He had saved me.",
+      "pt": "Ele me salvou."
+    },
+    {
+      "i": 1059,
+      "id": "SEEN2523:359",
+      "en": "Kengo had shielded Rin.",
+      "pt": "Kengo protegeu Rin."
+    },
+    {
+      "i": 1060,
+      "id": "SEEN2523:360",
+      "en": "That was how the two of us had survived.",
+      "pt": "Foi assim que nós dois sobrevivemos."
+    },
+    {
+      "i": 1061,
+      "id": "SEEN2523:361",
+      "en": "`Riki@❝Those two saved us...❞",
+      "pt": "`Riki@❝Aqueles dois nos salvaram...❞"
+    },
+    {
+      "i": 1062,
+      "id": "SEEN2523:362",
+      "en": "`Rin@❝Yeah...❞",
+      "pt": "`Rin@❝É...❞"
+    },
+    {
+      "i": 1063,
+      "id": "SEEN2523:363",
+      "en": "`Riki@❝Can you stand...?❞",
+      "pt": "`Riki@❝Você consegue ficar...?❞"
+    },
+    {
+      "i": 1064,
+      "id": "SEEN2523:364",
+      "en": "`Rin@❝Not sure... I'll give it a try...❞",
+      "pt": "`Rin@❝Não tenho certeza... Vou tentar...❞"
+    },
+    {
+      "i": 1065,
+      "id": "SEEN2523:365",
+      "en": "Bearing the pain, I wrenched myself upright.",
+      "pt": "Carregando a dor, eu me arrastei para ficar de pé."
+    },
+    {
+      "i": 1066,
+      "id": "SEEN2523:366",
+      "en": "Every inch of my body hurt... My entire body was screaming in pain.",
+      "pt": "Cada centímetro do meu corpo doía... Todo o meu corpo gritava de dor."
+    },
+    {
+      "i": 1067,
+      "id": "SEEN2523:367",
+      "en": "Then I noticed Rin having a little trouble standing up on her own, so I helped her up.",
+      "pt": "Então percebi que Rin estava tendo um pouco de dificuldade para se levantar sozinha, então ajudei-a a se erguer."
+    },
+    {
+      "i": 1068,
+      "id": "SEEN2523:368",
+      "en": "We leaned against each other.",
+      "pt": "Nós nos encostamos um no outro."
+    },
+    {
+      "i": 1081,
+      "id": "SEEN2523:369",
+      "en": "Right in front of our eyes...",
+      "pt": "Bem diante dos nossos olhos..."
+    },
+    {
+      "i": 1082,
+      "id": "SEEN2523:370",
+      "en": "...lay the hopeless scene of my nightmares...",
+      "pt": "...descrevi a cena desesperadora dos meus pesadelos..."
+    },
+    {
+      "i": 1083,
+      "id": "SEEN2523:371",
+      "en": "Now I was facing it unfiltered...",
+      "pt": "Agora eu estava enfrentando isso de forma crua..."
+    },
+    {
+      "i": 1084,
+      "id": "SEEN2523:372",
+      "en": "I wanted to look away...",
+      "pt": "Eu queria desviar o olhar..."
+    },
+    {
+      "i": 1085,
+      "id": "SEEN2523:373",
+      "en": "But I couldn't, because everyone else was in there.",
+      "pt": "Mas eu não consegui, porque todos os outros estavam lá dentro."
+    },
+    {
+      "i": 1086,
+      "id": "SEEN2523:374",
+      "en": "I had to help them out...",
+      "pt": "Eu tive que ajudá-los..."
+    },
+    {
+      "i": 1089,
+      "id": "SEEN2523:375",
+      "en": "Calm myself down$dSurvey the inside of the bus$dEscape with Rin",
+      "pt": "Eu me acalmo$dInspecione o interior do ônibus$dSair com Rin"
+    },
+    {
+      "i": 1103,
+      "id": "SEEN2523:376",
+      "en": "I took a deep breath. Another.",
+      "pt": "Respirei fundo. Outra vez."
+    },
+    {
+      "i": 1104,
+      "id": "SEEN2523:377",
+      "en": "I had to help them all out.",
+      "pt": "Eu tive que ajudar todos eles."
+    },
+    {
+      "i": 1112,
+      "id": "SEEN2523:378",
+      "en": "`Rin@❝...What is it?❞",
+      "pt": "`Rin@❝...O que é isso?❞"
+    },
+    {
+      "i": 1113,
+      "id": "SEEN2523:379",
+      "en": "`Riki@❝Wait just a bit.❞",
+      "pt": "`Riki@❝Espere só um pouco.❞"
+    },
+    {
+      "i": 1120,
+      "id": "SEEN2523:380",
+      "en": "I suppressed the fear trying to force its way out from within me.",
+      "pt": "Eu reprimi o medo, tentando forçar sua saída de dentro de mim."
+    },
+    {
+      "i": 1121,
+      "id": "SEEN2523:381",
+      "en": "I faintly smelled... something like gasoline.",
+      "pt": "Eu senti vagamente o cheiro de... algo parecido com gasolina."
+    },
+    {
+      "i": 1122,
+      "id": "SEEN2523:382",
+      "en": "At this rate, the bus was plainly going to end up exploding. ",
+      "pt": "Nesse ritmo, o ônibus obviamente ia explodir. "
+    },
+    {
+      "i": 1123,
+      "id": "SEEN2523:383",
+      "en": "There was little time left, but I needed to use some of it to cool myself down.",
+      "pt": "Faltava pouco tempo, mas eu precisava usar parte dele para me acalmar um pouco."
+    },
+    {
+      "i": 1124,
+      "id": "SEEN2523:384",
+      "en": "Getting swept away by emotion had never done me any good so far.",
+      "pt": "Ser levado pela emoção nunca me trouxe nenhum benefício até agora."
+    },
+    {
+      "i": 1125,
+      "id": "SEEN2523:385",
+      "en": "It was something I had experienced first hand countless times.",
+      "pt": "Era algo que eu havia vivido em primeira mão inúmeras vezes."
+    },
+    {
+      "i": 1126,
+      "id": "SEEN2523:386",
+      "en": "It was time to learn from my mistakes.",
+      "pt": "Era hora de aprender com meus erros."
+    },
+    {
+      "i": 1134,
+      "id": "SEEN2523:387",
+      "en": "`Riki@❝We're rescuing everybody.❞",
+      "pt": "`Riki@❝Estamos resgatando todo mundo.❞"
+    },
+    {
+      "i": 1135,
+      "id": "SEEN2523:388",
+      "en": "`Riki@❝But we need a plan.❞",
+      "pt": "`Riki@❝Mas precisamos de um plano.❞"
+    },
+    {
+      "i": 1136,
+      "id": "SEEN2523:389",
+      "en": "`Riki@❝We have to think.❞",
+      "pt": "`Riki@❝Temos que pensar.❞"
+    },
+    {
+      "i": 1137,
+      "id": "SEEN2523:390",
+      "en": "`Riki@❝Rin, trust in me.❞",
+      "pt": "`Riki@❝Rin, confia em mim.❞"
+    },
+    {
+      "i": 1145,
+      "id": "SEEN2523:391",
+      "en": "`Rin@❝...Sure.❞",
+      "pt": "`Rin@❝...Claro.❞"
+    },
+    {
+      "i": 1146,
+      "id": "SEEN2523:392",
+      "en": "`Rin@❝No worries, I trust you.❞",
+      "pt": "`Rin@❝Não tem problema, eu confio em você.❞"
+    },
+    {
+      "i": 1147,
+      "id": "SEEN2523:393",
+      "en": "`Rin@❝Shouldn't we call the police?❞",
+      "pt": "`Rin@❝Não deveríamos chamar a polícia?❞"
+    },
+    {
+      "i": 1148,
+      "id": "SEEN2523:394",
+      "en": "`Riki@❝Great idea.❞",
+      "pt": "`Riki@❝Ótima ideia.❞"
+    },
+    {
+      "i": 1149,
+      "id": "SEEN2523:395",
+      "en": "`Riki@❝Can you explain things to them?❞",
+      "pt": "`Riki@❝Você consegue explicar as coisas para eles?❞"
+    },
+    {
+      "i": 1150,
+      "id": "SEEN2523:396",
+      "en": "`Rin@❝Sure.❞",
+      "pt": "`Rin@❝Tá bom.❞"
+    },
+    {
+      "i": 1157,
+      "id": "SEEN2523:397",
+      "en": "She called the emergency number level-headedly.",
+      "pt": "Ela ligou para o número de emergência com clareza e concentração."
+    },
+    {
+      "i": 1158,
+      "id": "SEEN2523:398",
+      "en": "Despite stumbling over her words and having trouble figuring out what to say at times, she seemed to be doing well.",
+      "pt": "Apesar de tropeçar nas palavras e ter dificuldade para descobrir o que dizer às vezes, ela parecia estar se saindo bem."
+    },
+    {
+      "i": 1159,
+      "id": "SEEN2523:399",
+      "en": "That reminded me of the time the four of us had taught her how to behave properly toward other people.",
+      "pt": "Isso me lembrou da vez em que nós quatro a ensinamos a se comportar adequadamente com os outros."
+    },
+    {
+      "i": 1160,
+      "id": "SEEN2523:400",
+      "en": "I couldn't remember any details, but I thought it had been worth it.",
+      "pt": "Eu não conseguia me lembrar de nenhum detalhe, mas achei que valeu a pena."
+    },
+    {
+      "i": 1161,
+      "id": "SEEN2523:401",
+      "en": "Well then, I also had my own things to do.",
+      "pt": "Bem, então, eu também tinha minhas próprias coisas para fazer."
+    },
+    {
+      "i": 1164,
+      "id": "SEEN2523:402",
+      "en": "I had to help everyone out...!!",
+      "pt": "Eu tive que ajudar todo mundo...!!"
+    },
+    {
+      "i": 1165,
+      "id": "SEEN2523:403",
+      "en": "Forcing myself to bear all the pain in my body, I climbed inside the bus to see what it was like.",
+      "pt": "Forçando-me a suportar toda a dor no meu corpo, subi para dentro do ônibus para ver como era lá dentro."
+    },
+    {
+      "i": 1166,
+      "id": "SEEN2523:404",
+      "en": "...What a horrible scene it was.",
+      "pt": "...Que cena horrível era aquela."
+    },
+    {
+      "i": 1167,
+      "id": "SEEN2523:405",
+      "en": "`Riki@(What should I do...!?)",
+      "pt": "`Riki@(O que devo fazer...!?)"
+    },
+    {
+      "i": 1168,
+      "id": "SEEN2523:406",
+      "en": "Recognizing the full extent of the situation made me even more agitated.",
+      "pt": "Perceber a extensão total da situação me deixou ainda mais agitado."
+    },
+    {
+      "i": 1169,
+      "id": "SEEN2523:407",
+      "en": "`Riki@(What should I do... What should I do...!!)",
+      "pt": "`Riki@(O que devo fazer... O que devo fazer...!!)"
+    },
+    {
+      "i": 1170,
+      "id": "SEEN2523:408",
+      "en": "How could I come up with any ideas at a place like this!?",
+      "pt": "Como eu poderia ter alguma ideia em um lugar como este?!"
+    },
+    {
+      "i": 1171,
+      "id": "SEEN2523:409",
+      "en": "I decided to go outside for a moment to steady my breathing...",
+      "pt": "Decidi sair um pouco para me acalmar um pouco..."
+    },
+    {
+      "i": 1194,
+      "id": "SEEN2523:410",
+      "en": "Break off branches$dStart rescuing the classmates",
+      "pt": "Quebre galhos$dComece a resgatar os colegas."
+    },
+    {
+      "i": 1196,
+      "id": "SEEN2523:411",
+      "en": "Suppressing the pain, I jumped at a thick-looking branch.",
+      "pt": "Reprimindo a dor, saltei em direção a uma rama que parecia grossa."
+    },
+    {
+      "i": 1197,
+      "id": "SEEN2523:412",
+      "en": "Hanging from it, my weight made it break off.",
+      "pt": "Pendurado nele, meu peso fez com que ele se partisse."
+    },
+    {
+      "i": 1198,
+      "id": "SEEN2523:413",
+      "en": "I repeated this one more time.",
+      "pt": "Eu repeti isso mais uma vez."
+    },
+    {
+      "i": 1206,
+      "id": "SEEN2523:414",
+      "en": "`Rin@❝What are you doing?❞",
+      "pt": "`Rin@❝O que você está fazendo?❞"
+    },
+    {
+      "i": 1207,
+      "id": "SEEN2523:415",
+      "en": "Rin must have finished her call, as she came back to me.",
+      "pt": "Acho que Rin terminou sua ligação, pois voltou para mim."
+    },
+    {
+      "i": 1208,
+      "id": "SEEN2523:416",
+      "en": "`Riki@❝You'll see soon.❞",
+      "pt": "`Riki@❝Você vai ver em breve.❞"
+    },
+    {
+      "i": 1215,
+      "id": "SEEN2523:417",
+      "en": "I snapped off the twigs to smoothen the branches.",
+      "pt": "Eu quebrei os galhos para suavizar as ramas."
+    },
+    {
+      "i": 1216,
+      "id": "SEEN2523:418",
+      "en": "Then I took off my jacket and fastened its buttons.",
+      "pt": "Então tirei minha jaqueta e fechei os botões."
+    },
+    {
+      "i": 1217,
+      "id": "SEEN2523:419",
+      "en": "I put the two branches into the sleeves and pushed them out of the hem.",
+      "pt": "Coloquei as duas ramas nas mangas e as empurrei para fora do bordo."
+    },
+    {
+      "i": 1218,
+      "id": "SEEN2523:420",
+      "en": "After that, I folded the hem and sleeves over to make the fabric thicker.",
+      "pt": "Depois disso, dobrei o bordo e as mangas para deixar o tecido mais espesso."
+    },
+    {
+      "i": 1219,
+      "id": "SEEN2523:421",
+      "en": "I needed a couple more jackets.",
+      "pt": "Eu precisava de mais algumas jaquetas."
+    },
+    {
+      "i": 1220,
+      "id": "SEEN2523:422",
+      "en": "I found a sweater in someone's bag and pulled it over the branches as well.",
+      "pt": "Encontrei um suéter na bolsa de alguém e coloquei também por cima das folhas de árvore."
+    },
+    {
+      "i": 1221,
+      "id": "SEEN2523:423",
+      "en": "Then I added one more.",
+      "pt": "Então eu acrescentei mais uma."
+    },
+    {
+      "i": 1222,
+      "id": "SEEN2523:424",
+      "en": "`Riki@❝All right, I'm done.❞",
+      "pt": "`Riki@❝Tudo bem, já terminei.❞"
+    },
+    {
+      "i": 1223,
+      "id": "SEEN2523:425",
+      "en": "`Riki@❝Rin, grab that side!❞",
+      "pt": "`Riki@❝Rin, pega aquele lado!❞"
+    },
+    {
+      "i": 1224,
+      "id": "SEEN2523:426",
+      "en": "Now she could tell what I had made.",
+      "pt": "Agora ela podia ver o que eu tinha feito."
+    },
+    {
+      "i": 1233,
+      "id": "SEEN2523:427",
+      "en": "With a chime of her bell, she moved to take the other side.",
+      "pt": "Com um tilintar de seu sino, ela se moveu para pegar o outro lado."
+    },
+    {
+      "i": 1240,
+      "id": "SEEN2523:428",
+      "en": "Using the improvised stretcher... we carried one classmate after another out of the bus.",
+      "pt": "Usando o maca improvisado... levamos um colega de classe após o outro para fora do ônibus."
+    },
+    {
+      "i": 1263,
+      "id": "SEEN2523:429",
+      "en": "The front bumper of the bus had suffered the heaviest damage.",
+      "pt": "O para-brisa frontal do ônibus sofreu os danos mais graves."
+    },
+    {
+      "i": 1264,
+      "id": "SEEN2523:430",
+      "en": "Fortunately the passenger compartment wasn't that badly messed up, so we could pass through the windshield.",
+      "pt": "Felizmente, o compartimento de passageiros não estava tão danificado, então conseguimos passar pelo para-brisa."
+    },
+    {
+      "i": 1265,
+      "id": "SEEN2523:431",
+      "en": "Although, since the bus was lying on its left side, it was not an easy task for us to move around inside the bus.",
+      "pt": "No entanto, como o ônibus estava deitado no lado esquerdo, não foi uma tarefa fácil para nós nos deslocarmos dentro do veículo."
+    },
+    {
+      "i": 1266,
+      "id": "SEEN2523:432",
+      "en": "The driver's seat was crushed, and I couldn't see the situation behind it.",
+      "pt": "O assento do motorista estava esmagado, e eu não conseguia ver o que havia atrás dele."
+    },
+    {
+      "i": 1267,
+      "id": "SEEN2523:433",
+      "en": "Cautious of the shattered glass, we carried out one person at a time.",
+      "pt": "Tendo cuidado com o vidro quebrado, levamos uma pessoa de cada vez."
+    },
+    {
+      "i": 1290,
+      "id": "SEEN2523:434",
+      "en": "Placing one on the stretcher, carrying them away at full speed and then getting right back inside the bus.",
+      "pt": "Colocando um deles no colchão de macas, levando-os para fora em alta velocidade e depois voltando imediatamente para dentro do ônibus."
+    },
+    {
+      "i": 1315,
+      "id": "SEEN2523:435",
+      "en": "The first thing I had to finish was getting them all out of the bus.",
+      "pt": "A primeira coisa que precisei fazer foi tirar todos dela do ônibus."
+    },
+    {
+      "i": 1316,
+      "id": "SEEN2523:436",
+      "en": "I had no time to waste on anything unnecessary.",
+      "pt": "Eu não tive tempo a perder em nada desnecessário."
+    },
+    {
+      "i": 1339,
+      "id": "SEEN2523:437",
+      "en": "I pulled a classmate out through a window.",
+      "pt": "Eu tirei um colega de sala pela janela."
+    },
+    {
+      "i": 1340,
+      "id": "SEEN2523:438",
+      "en": "`Riki@(Dammit...)",
+      "pt": "`Riki@(Droga...)"
+    },
+    {
+      "i": 1341,
+      "id": "SEEN2523:439",
+      "en": "I hadn't known how heavy an unconscious person could be...!",
+      "pt": "Eu não sabia o quanto uma pessoa inconsciente podia pesar...!"
+    },
+    {
+      "i": 1342,
+      "id": "SEEN2523:440",
+      "en": "Hoisting him on my shoulders, I took him away from the bus.",
+      "pt": "Levantando-o nos ombros, levei-o para longe do ônibus."
+    },
+    {
+      "i": 1343,
+      "id": "SEEN2523:441",
+      "en": "`Riki@❝Hahh, haah...❞",
+      "pt": "`Riki@❝Hahh, haah...❞"
+    },
+    {
+      "i": 1344,
+      "id": "SEEN2523:442",
+      "en": "I had no time to rest.",
+      "pt": "Eu não tive tempo para descansar."
+    },
+    {
+      "i": 1345,
+      "id": "SEEN2523:443",
+      "en": "But my body was rapidly growing tired.",
+      "pt": "Mas meu corpo estava ficando rapidamente exausto."
+    },
+    {
+      "i": 1353,
+      "id": "SEEN2523:444",
+      "en": "`Rin@❝Riki, hurry!❞",
+      "pt": "`Rin@❝Riki, corre!❞"
+    },
+    {
+      "i": 1354,
+      "id": "SEEN2523:445",
+      "en": "She was calling out to me from afar.",
+      "pt": "Ela estava chamando por mim de longe."
+    },
+    {
+      "i": 1361,
+      "id": "SEEN2523:446",
+      "en": "`Riki@❝Sure...❞",
+      "pt": "`Riki@❝Claro...❞"
+    },
+    {
+      "i": 1362,
+      "id": "SEEN2523:447",
+      "en": "...I had spent so much time carrying just one single person here...",
+      "pt": "...Eu passei tanto tempo carregando apenas uma única pessoa aqui..."
+    },
+    {
+      "i": 1363,
+      "id": "SEEN2523:448",
+      "en": "I regretted how thoughtless I had been.",
+      "pt": "Lamentei o quão insensível eu tinha sido."
+    },
+    {
+      "i": 1364,
+      "id": "SEEN2523:449",
+      "en": "Maybe I should use thick branches to make...",
+      "pt": "Talvez eu deva usar galhos grossos para fazer..."
+    },
+    {
+      "i": 1368,
+      "id": "SEEN2523:450",
+      "en": "Suddenly I saw dragging marks on the ground.",
+      "pt": "De repente, vi marcas de arrasto no chão."
+    },
+    {
+      "i": 1369,
+      "id": "SEEN2523:451",
+      "en": "On the path of the trail, the grass was pressed down and dyed in blood.",
+      "pt": "No caminho do trilho, a grama estava pressionada e tingida de sangue."
+    },
+    {
+      "i": 1370,
+      "id": "SEEN2523:452",
+      "en": "The marks led me to the bottom of the upturned bus.",
+      "pt": "As marcas me levaram até o fundo do ônibus virado para cima."
+    },
+    {
+      "i": 1371,
+      "id": "SEEN2523:453",
+      "en": "Smelling the source of leaked fuel or oil close by, I avoided the still hot engine and looked over it to find...",
+      "pt": "Sentindo o cheiro da fonte de combustível ou óleo derramado próximo, evitei o motor ainda quente e olhei por cima dele para encontrar..."
+    },
+    {
+      "i": 1395,
+      "id": "SEEN2523:454",
+      "en": "`Riki@❝Kyousuke!❞",
+      "pt": "`Riki@❝Kyousuke!❞"
+    },
+    {
+      "i": 1396,
+      "id": "SEEN2523:455",
+      "en": "Kyousuke was there.",
+      "pt": "Kyousuke estava lá."
+    },
+    {
+      "i": 1427,
+      "id": "SEEN2523:456",
+      "en": "`Kyousuke@❝Totally unacceptable... How come I'm gonna have to stay in school while you guys go on a field trip!❞",
+      "pt": "`Kyousuke@❝Totalmente inaceitável... Como é que eu vou ter que ficar na escola enquanto vocês vão fazer uma excursão!❞"
+    },
+    {
+      "i": 1428,
+      "id": "SEEN2523:457",
+      "en": "`Riki@❝That's because you're a third-year, had your field trip last year and are currently busy looking for a job.❞",
+      "pt": "`Riki@❝Isso porque você é do terceiro ano, já fez sua viagem de campo no ano passado e agora está ocupado procurando emprego.❞"
+    },
+    {
+      "i": 1436,
+      "id": "SEEN2523:458",
+      "en": "`Kengo@❝If you ask me, YOU are what's unacceptable here.❞",
+      "pt": "`Kengo@❝Se você me perguntar, VOCÊ é o que é inaceitável aqui.❞"
+    },
+    {
+      "i": 1444,
+      "id": "SEEN2523:459",
+      "en": "`Masato@❝But I'm pretty sure that following his principles, there's no way he'll just give up here.❞",
+      "pt": "`Masato@❝Mas tenho certeza de que, seguindo seus princípios, ele não vai desistir daqui por acaso.❞"
+    },
+    {
+      "i": 1452,
+      "id": "SEEN2523:460",
+      "en": "`Kyousuke@❝Of course I won't... Field trips are way too much fun!❞",
+      "pt": "`Kyousuke@❝Claro que não vou... As visitas escolares são muito divertidas demais!❞"
+    },
+    {
+      "i": 1460,
+      "id": "SEEN2523:461",
+      "en": "`Rin@❝Are you a child?❞",
+      "pt": "`Rin@❝Você é uma criança?❞"
+    },
+    {
+      "i": 1472,
+      "id": "SEEN2523:462",
+      "en": "He had been on the bus also.",
+      "pt": "Ele também estava no ônibus."
+    },
+    {
+      "i": 1473,
+      "id": "SEEN2523:463",
+      "en": "We had suspected that he must have hidden himself somewhere on the bus.",
+      "pt": "Tínhamos suspeitado que ele devia ter se escondido em algum lugar no ônibus."
+    },
+    {
+      "i": 1486,
+      "id": "SEEN2523:464",
+      "en": "And now he lay there, his white shirt soaked with blood, leaning against the center area of the bottom of the bus.",
+      "pt": "E agora ele estava ali deitado, a camisa branca encharcada de sangue, encostado na área central da parte inferior do ônibus."
+    },
+    {
+      "i": 1487,
+      "id": "SEEN2523:465",
+      "en": "Why on earth was he there...? His back was on the hot engine...",
+      "pt": "Por que diabos ele estava ali...? Ele estava de costas para o motor quente..."
+    },
+    {
+      "i": 1488,
+      "id": "SEEN2523:466",
+      "en": "I dashed up to him.",
+      "pt": "Eu corri até ele."
+    },
+    {
+      "i": 1489,
+      "id": "SEEN2523:467",
+      "en": "`Riki@❝You all right!?❞",
+      "pt": "`Riki@❝Você está bem?!❞"
+    },
+    {
+      "i": 1490,
+      "id": "SEEN2523:468",
+      "en": "I shook him, but there was no reply!",
+      "pt": "Eu o sacudi, mas não houve resposta!"
+    },
+    {
+      "i": 1491,
+      "id": "SEEN2523:469",
+      "en": "I put my ear onto his chest... It was weak and irregular, but his heart was still barely beating.",
+      "pt": "Coloquei o ouvido no peito dele... Era fraco e irregular, mas seu coração ainda mal batia."
+    },
+    {
+      "i": 1492,
+      "id": "SEEN2523:470",
+      "en": "I had to help him... But just as I was about to slide my arm behind his back, I noticed something.",
+      "pt": "Eu tive que ajudá-lo... Mas bem quando ia passar o braço por trás das costas dele, percebi algo."
+    },
+    {
+      "i": 1493,
+      "id": "SEEN2523:471",
+      "en": "There was oil leaking out of the bus and making a pool on the ground.",
+      "pt": "Havia óleo saindo do ônibus e formando uma poça no chão."
+    },
+    {
+      "i": 1494,
+      "id": "SEEN2523:472",
+      "en": "Postpone his rescue$dRescue him without delay",
+      "pt": "Atrasar o resgate$dResgate-o imediatamente"
+    },
+    {
+      "i": 1496,
+      "id": "SEEN2523:473",
+      "en": "He must have been blocking the hole with his body.",
+      "pt": "Ele deve ter bloqueado o buraco com o corpo."
+    },
+    {
+      "i": 1497,
+      "id": "SEEN2523:474",
+      "en": "I withdrew my arm and released his body.",
+      "pt": "Eu retirei o braço e soltei seu corpo."
+    },
+    {
+      "i": 1498,
+      "id": "SEEN2523:475",
+      "en": "Despite being injured so severely... he was even now protecting us all.",
+      "pt": "Apesar de estar tão gravemente ferido... ele ainda estava protegendo a todos nós agora mesmo."
+    },
+    {
+      "i": 1499,
+      "id": "SEEN2523:476",
+      "en": "I could not let his devotion go to waste; I had to rescue the other classmates before him...!",
+      "pt": "Eu não podia deixar sua devoção ser desperdiçada; eu precisava resgatar os outros colegas de classe antes dele...!"
+    },
+    {
+      "i": 1511,
+      "id": "SEEN2523:477",
+      "en": "I ripped part of my shirt off and wrapped the strip around his bleeding forehead.",
+      "pt": "Eu arranquei uma parte da minha camisa e envolvi a faixa ao redor de sua testa sangrando."
+    },
+    {
+      "i": 1512,
+      "id": "SEEN2523:478",
+      "en": "`Riki@❝Kyousuke... I'll be right back for you.❞",
+      "pt": "`Riki@❝Kyousuke... Eu volto logo para você.❞"
+    },
+    {
+      "i": 1515,
+      "id": "SEEN2523:479",
+      "en": "`Riki@❝Kyousuke!!❞",
+      "pt": "`Riki@❝Kyousuke!!❞"
+    },
+    {
+      "i": 1516,
+      "id": "SEEN2523:480",
+      "en": "I reached toward him without another thought.",
+      "pt": "Eu me dirigi até ele sem pensar mais nada."
+    },
+    {
+      "i": 1539,
+      "id": "SEEN2523:481",
+      "en": "...I should have been aware",
+      "pt": "...Eu deveria ter percebido"
+    },
+    {
+      "i": 1540,
+      "id": "SEEN2523:482",
+      "en": "of why he was there...",
+      "pt": "sobre por que ele estava ali..."
+    },
+    {
+      "i": 1541,
+      "id": "SEEN2523:483",
+      "en": "...why he had needed to be there.",
+      "pt": "...por que ele precisava estar ali."
+    },
+    {
+      "i": 1542,
+      "id": "SEEN2523:484",
+      "en": "He had been protecting us.",
+      "pt": "Ele estava nos protegendo."
+    },
+    {
+      "i": 1543,
+      "id": "SEEN2523:485",
+      "en": "He had been protecting us from that inevitable flame.",
+      "pt": "Ele estava nos protegendo daquela chama inevitável."
+    },
+    {
+      "i": 1545,
+      "id": "SEEN2523:486",
+      "en": "...A wind blew.",
+      "pt": "...Um vento soprou."
+    },
+    {
+      "i": 1559,
+      "id": "SEEN2523:487",
+      "en": "And I could only see white...",
+      "pt": "E eu só conseguia ver branco..."
+    },
+    {
+      "i": 1560,
+      "id": "SEEN2523:488",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 1561,
+      "id": "SEEN2523:489",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 1562,
+      "id": "SEEN2523:490",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 1590,
+      "id": "SEEN2523:491",
+      "en": "I eventually made it to the very rear of the bus.",
+      "pt": "No final das contas, consegui chegar até o fundo do ônibus."
+    },
+    {
+      "i": 1591,
+      "id": "SEEN2523:492",
+      "en": "There I found Masato and Kengo lying limp.",
+      "pt": "Lá encontrei Masato e Kengo caídos inertes."
+    },
+    {
+      "i": 1592,
+      "id": "SEEN2523:493",
+      "en": "Since Kengo was atop Masato, I pulled him out first.",
+      "pt": "Como Kengo estava em cima de Masato, eu o tirei primeiro."
+    },
+    {
+      "i": 1593,
+      "id": "SEEN2523:494",
+      "en": "There was no strength in my fingers.",
+      "pt": "Minhas mãos não tinham força alguma."
+    },
+    {
+      "i": 1594,
+      "id": "SEEN2523:495",
+      "en": "My entire body was shouting for oxygen.",
+      "pt": "Todo o meu corpo estava gritando por oxigênio."
+    },
+    {
+      "i": 1595,
+      "id": "SEEN2523:496",
+      "en": "If I sat down now, I probably wouldn't be able to get up again.",
+      "pt": "Se eu me sentasse agora, provavelmente não conseguiria levantar novamente."
+    },
+    {
+      "i": 1596,
+      "id": "SEEN2523:497",
+      "en": "Clenching my teeth, I hoisted myself onto my feet with him on my shoulder.",
+      "pt": "Com os dentes cerrados, levantei-me em pé, carregando-o no ombro."
+    },
+    {
+      "i": 1597,
+      "id": "SEEN2523:498",
+      "en": "`Riki@❝A... gh...❞",
+      "pt": "`Riki@❝A... gh...❞"
+    },
+    {
+      "i": 1598,
+      "id": "SEEN2523:499",
+      "en": "My back screamed in protest.",
+      "pt": "Minha costa gritou em protesto."
+    },
+    {
+      "i": 1599,
+      "id": "SEEN2523:500",
+      "en": "Yet, I stood.",
+      "pt": "Mas, eu me levantei."
+    },
+    {
+      "i": 1600,
+      "id": "SEEN2523:501",
+      "en": "There was no time to waste.",
+      "pt": "Não havia tempo a perder."
+    },
+    {
+      "i": 1601,
+      "id": "SEEN2523:502",
+      "en": "I had to go forward.",
+      "pt": "Eu precisava avançar."
+    },
+    {
+      "i": 1602,
+      "id": "SEEN2523:503",
+      "en": "One step after another.",
+      "pt": "Um passo após o outro."
+    },
+    {
+      "i": 1603,
+      "id": "SEEN2523:504",
+      "en": "As fast as I could.",
+      "pt": "Tão rápido quanto eu podia."
+    },
+    {
+      "i": 1604,
+      "id": "SEEN2523:505",
+      "en": "Because I had decided to rescue them all.",
+      "pt": "Porque eu tinha decidido resgatar todos eles."
+    },
+    {
+      "i": 1627,
+      "id": "SEEN2523:506",
+      "en": "How many round-trips had I made so far...?",
+      "pt": "Quantas voltas já fiz até agora...?"
+    },
+    {
+      "i": 1628,
+      "id": "SEEN2523:507",
+      "en": "I couldn't tell anymore...",
+      "pt": "Eu não conseguia mais distinguir..."
+    },
+    {
+      "i": 1651,
+      "id": "SEEN2523:508",
+      "en": "I helped the last one out of the bus.",
+      "pt": "Eu ajudei o último a sair do ônibus."
+    },
+    {
+      "i": 1652,
+      "id": "SEEN2523:509",
+      "en": "`Riki@❝...You're so heavy. You've got too much muscle on you.❞",
+      "pt": "`Riki@❝...Você é tão pesado. Tem muita massa muscular.❞"
+    },
+    {
+      "i": 1653,
+      "id": "SEEN2523:510",
+      "en": "Masato didn't make any reply.",
+      "pt": "Masato não respondeu nada."
+    },
+    {
+      "i": 1654,
+      "id": "SEEN2523:511",
+      "en": "I didn't know why, but I couldn't help a laugh escaping my lips.",
+      "pt": "Não sabia por quê, mas não consegui evitar que um riso escapasse dos meus lábios."
+    },
+    {
+      "i": 1655,
+      "id": "SEEN2523:512",
+      "en": "Holding his gigantic body on my back, I made my way out of the bus step by painstaking step.",
+      "pt": "Segurando seu corpo gigantesco nas minhas costas, eu me afastei do ônibus passo a passo, com cuidado extremo."
+    },
+    {
+      "i": 1663,
+      "id": "SEEN2523:513",
+      "en": "`Rin@❝Should we use the stretcher?❞",
+      "pt": "`Rin@❝Vamos usar a maca?❞"
+    },
+    {
+      "i": 1664,
+      "id": "SEEN2523:514",
+      "en": "`Riki@❝No... It's too small for him.❞",
+      "pt": "`Riki@❝Não... É muito pequeno para ele.❞"
+    },
+    {
+      "i": 1665,
+      "id": "SEEN2523:515",
+      "en": "`Riki@❝I'll just keep carrying him this way.❞",
+      "pt": "`Riki@❝Vou continuar carregando ele por aqui.❞"
+    },
+    {
+      "i": 1666,
+      "id": "SEEN2523:516",
+      "en": "`Riki@❝Rin, there's something I need you to bring from the bus.❞",
+      "pt": "`Riki@❝Rin, preciso que você leve algo do ônibus.❞"
+    },
+    {
+      "i": 1667,
+      "id": "SEEN2523:517",
+      "en": "Tell her to check the luggage$dTell her to remove some seats",
+      "pt": "Diga a ela para verificar a bagagem.$dDiga a ela para tirar alguns assentos."
+    },
+    {
+      "i": 1677,
+      "id": "SEEN2523:518",
+      "en": "`Riki@❝!?❞",
+      "pt": "`Riki@❝!?❞"
+    },
+    {
+      "i": 1678,
+      "id": "SEEN2523:519",
+      "en": "There was a pillar of fire swirling up from the rear of the bus!!",
+      "pt": "Havia uma coluna de fogo girando para cima vinda da parte de trás do ônibus!!"
+    },
+    {
+      "i": 1680,
+      "id": "SEEN2523:520",
+      "en": "If the oil caught the fire, we would all be done for... No time left...!!",
+      "pt": "Se o óleo pegar fogo, todos nós estaríamos acabados... Não temos tempo...!!"
+    },
+    {
+      "i": 1682,
+      "id": "SEEN2523:521",
+      "en": "`Rin@❝It's getting a lot worse. What do we do, Riki!?❞",
+      "pt": "`Rin@❝As coisas estão ficando muito piores. O que fazemos, Riki?!❞"
+    },
+    {
+      "i": 1683,
+      "id": "SEEN2523:522",
+      "en": "`Riki@❝I need you to look into the bags.❞",
+      "pt": "`Riki@❝Preciso que você investigue os sacos.❞"
+    },
+    {
+      "i": 1684,
+      "id": "SEEN2523:523",
+      "en": "`Riki@❝Collect whatever you think is useful.❞",
+      "pt": "`Riki@❝Coletem o que acharem útil.❞"
+    },
+    {
+      "i": 1685,
+      "id": "SEEN2523:524",
+      "en": "I wasn't sure if she'd understood my purpose, but she nodded and ran off.",
+      "pt": "Eu não tinha certeza se ela havia entendido meu propósito, mas ela assentiu e correu embora."
+    },
+    {
+      "i": 1688,
+      "id": "SEEN2523:525",
+      "en": "`Riki@❝Can you look into the bags...?❞",
+      "pt": "`Riki@❝Você pode olhar nos sacos...?❞"
+    },
+    {
+      "i": 1689,
+      "id": "SEEN2523:526",
+      "en": "`Riki@❝Everybody's injured, so we need stuff that we can use as braces, or clothes to stop their bleeding.❞",
+      "pt": "`Riki@❝Todos estão feridos, então precisamos de coisas que possamos usar como apoios ou roupas para parar o sangramento.❞"
+    },
+    {
+      "i": 1690,
+      "id": "SEEN2523:527",
+      "en": "`Riki@❝Collect whatever you think is useful.❞",
+      "pt": "`Riki@❝Coletem o que acharem útil.❞"
+    },
+    {
+      "i": 1699,
+      "id": "SEEN2523:528",
+      "en": "With a cling of the bell, she ran off.",
+      "pt": "Com um estalo do sino, ela correu para longe."
+    },
+    {
+      "i": 1706,
+      "id": "SEEN2523:529",
+      "en": "Some of the more lightly injured classmates had started to regain consciousness.",
+      "pt": "Alguns dos colegas mais levemente feridos começaram a recuperar a consciência."
+    },
+    {
+      "i": 1707,
+      "id": "SEEN2523:530",
+      "en": "She quickly gathered more clothes while a female classmate treated the injured.",
+      "pt": "Ela rapidamente recolheu mais roupas enquanto uma colega de classe cuidava dos feridos."
+    },
+    {
+      "i": 1708,
+      "id": "SEEN2523:531",
+      "en": "Even though she occasionally wore a look of anxiety on her face, she tried hard to figure out what to do next and moved to action.",
+      "pt": "Embora às vezes tivesse um ar de ansiedade no rosto, ela se esforçou ao máximo para descobrir o que fazer em seguida e passou a agir."
+    },
+    {
+      "i": 1709,
+      "id": "SEEN2523:532",
+      "en": "She even asked me for advice every once in a while.",
+      "pt": "Ela até me pedia conselhos de vez em quando."
+    },
+    {
+      "i": 1710,
+      "id": "SEEN2523:533",
+      "en": "She'd become far more reliable than she used to be.",
+      "pt": "Ela havia se tornado muito mais confiável do que antes."
+    },
+    {
+      "i": 1714,
+      "id": "SEEN2523:534",
+      "en": "`Riki@❝Take some of the seats off.❞",
+      "pt": "`Riki@❝Tire alguns dos assentos.❞"
+    },
+    {
+      "i": 1715,
+      "id": "SEEN2523:535",
+      "en": "`Riki@❝...I think we can use them as beds.❞",
+      "pt": "`Riki@❝...Acho que podemos usar eles como camas.❞"
+    },
+    {
+      "i": 1723,
+      "id": "SEEN2523:536",
+      "en": "`Rin@❝Got it.❞",
+      "pt": "`Rin@❝Entendi.❞"
+    },
+    {
+      "i": 1730,
+      "id": "SEEN2523:537",
+      "en": "She got into the bus.",
+      "pt": "Ela entrou no ônibus."
+    },
+    {
+      "i": 1731,
+      "id": "SEEN2523:538",
+      "en": "...However, it wasn't so easy to detach a seat.",
+      "pt": "...No entanto, não foi tão fácil separar um assento."
+    },
+    {
+      "i": 1732,
+      "id": "SEEN2523:539",
+      "en": "I had judged that the injured needed them.",
+      "pt": "Eu tinha julgado que os feridos precisavam deles."
+    },
+    {
+      "i": 1733,
+      "id": "SEEN2523:540",
+      "en": "...But I realized that there were many other things they needed much more.",
+      "pt": "...Mas percebi que havia muitas outras coisas de que eles precisavam muito mais."
+    },
+    {
+      "i": 1734,
+      "id": "SEEN2523:541",
+      "en": "I thought again.",
+      "pt": "Eu pensei de novo."
+    },
+    {
+      "i": 1735,
+      "id": "SEEN2523:542",
+      "en": "`Riki@❝Sorry, Rin.❞",
+      "pt": "`Riki@❝Desculpa, Rin.❞"
+    },
+    {
+      "i": 1762,
+      "id": "SEEN2523:543",
+      "en": "We carried Masato to a grassy patch some distance away.",
+      "pt": "Levamos Masato para um prado a alguma distância."
+    },
+    {
+      "i": 1763,
+      "id": "SEEN2523:544",
+      "en": "We'd gotten all the classmates out of the bus.",
+      "pt": "Tínhamos retirado todos os colegas do ônibus."
+    },
+    {
+      "i": 1764,
+      "id": "SEEN2523:545",
+      "en": "The only one left was Kyousuke.",
+      "pt": "O único que restava era Kyousuke."
+    },
+    {
+      "i": 1791,
+      "id": "SEEN2523:546",
+      "en": "At long last, I had come back for him.",
+      "pt": "Por fim, eu voltei para buscá-lo."
+    },
+    {
+      "i": 1807,
+      "id": "SEEN2523:547",
+      "en": "But it was already too late.",
+      "pt": "Mas já era tarde demais."
+    },
+    {
+      "i": 1823,
+      "id": "SEEN2523:548",
+      "en": "I couldn't see anything.",
+      "pt": "Eu não conseguia ver nada."
+    },
+    {
+      "i": 1824,
+      "id": "SEEN2523:549",
+      "en": "Everything was swept away.",
+      "pt": "Tudo foi levado embora."
+    },
+    {
+      "i": 1825,
+      "id": "SEEN2523:550",
+      "en": "Me... and Kyousuke as well...",
+      "pt": "Eu... e Kyousuke também..."
+    },
+    {
+      "i": 1846,
+      "id": "SEEN2523:551",
+      "en": "`Riki@❝!?❞",
+      "pt": "`Riki@❝!?❞"
+    },
+    {
+      "i": 1847,
+      "id": "SEEN2523:552",
+      "en": "There was a pillar of fire swirling up from the rear of the bus!!",
+      "pt": "Havia uma coluna de fogo girando para cima vindo da parte de trás do ônibus!!"
+    },
+    {
+      "i": 1849,
+      "id": "SEEN2523:553",
+      "en": "If the oil caught the fire, we would all be done for... No time left...!!",
+      "pt": "Se o óleo pegar fogo, todos nós estariamos acabados... Não temos tempo...!!"
+    },
+    {
+      "i": 1855,
+      "id": "SEEN2523:554",
+      "en": "Rescue Kyousuke$dThink it through",
+      "pt": "Salvar Kyousuke$dPense bem"
+    },
+    {
+      "i": 1857,
+      "id": "SEEN2523:555",
+      "en": "`Riki@❝Kyousuke!!❞",
+      "pt": "`Riki@❝Kyousuke!!❞"
+    },
+    {
+      "i": 1858,
+      "id": "SEEN2523:556",
+      "en": "I reached toward him without another thought.",
+      "pt": "Eu me dirigi em direção a ele sem pensar mais nada."
+    },
+    {
+      "i": 1859,
+      "id": "SEEN2523:557",
+      "en": "...I should have been aware",
+      "pt": "...Eu deveria ter percebido"
+    },
+    {
+      "i": 1860,
+      "id": "SEEN2523:558",
+      "en": "of why he was there...",
+      "pt": "sobre por que ele estava lá..."
+    },
+    {
+      "i": 1861,
+      "id": "SEEN2523:559",
+      "en": "...why he had needed to be there.",
+      "pt": "...por que ele precisava estar ali."
+    },
+    {
+      "i": 1862,
+      "id": "SEEN2523:560",
+      "en": "He had been protecting us.",
+      "pt": "Ele estava nos protegendo."
+    },
+    {
+      "i": 1863,
+      "id": "SEEN2523:561",
+      "en": "He had been protecting us from that inevitable flame.",
+      "pt": "Ele sempre nos protegia daquela chama inevitável."
+    },
+    {
+      "i": 1877,
+      "id": "SEEN2523:562",
+      "en": "...A wind blew.",
+      "pt": "...Uma ventania soprou."
+    },
+    {
+      "i": 1892,
+      "id": "SEEN2523:563",
+      "en": "And I could only see white...",
+      "pt": "E eu só conseguia ver branco..."
+    },
+    {
+      "i": 1893,
+      "id": "SEEN2523:564",
+      "en": ".........",
+      "pt": "........."
+    },
+    {
+      "i": 1894,
+      "id": "SEEN2523:565",
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "i": 1895,
+      "id": "SEEN2523:566",
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "i": 1915,
+      "id": "SEEN2523:567",
+      "en": "That's right...!",
+      "pt": "Isso mesmo...!"
+    },
+    {
+      "i": 1916,
+      "id": "SEEN2523:568",
+      "en": "He was using his own body to prevent an explosion.",
+      "pt": "Ele estava usando seu próprio corpo para evitar uma explosão."
+    },
+    {
+      "i": 1917,
+      "id": "SEEN2523:569",
+      "en": "...Therefore, I needed something to take his place!",
+      "pt": "...Portanto, eu precisava de algo para ocupar o lugar dele!"
+    },
+    {
+      "i": 1918,
+      "id": "SEEN2523:570",
+      "en": "`Riki@(A replacement...!?)",
+      "pt": "`Riki@(Um substituto...!?)"
+    },
+    {
+      "i": 1919,
+      "id": "SEEN2523:571",
+      "en": "I'd already used my jacket to make the stretcher.",
+      "pt": "Eu já tinha usado minha jaqueta para fazer a maca."
+    },
+    {
+      "i": 1920,
+      "id": "SEEN2523:572",
+      "en": "Anything would do as long as it could gain us the time to get far enough...",
+      "pt": "Qualquer coisa serve, desde que possa nos dar tempo para chegar longe o suficiente..."
+    },
+    {
+      "i": 1921,
+      "id": "SEEN2523:573",
+      "en": "I looked down.",
+      "pt": "Eu olhei para baixo."
+    },
+    {
+      "i": 1922,
+      "id": "SEEN2523:574",
+      "en": "...There was a girl's jacket, covered in shards of glass from the window.",
+      "pt": "...Havia uma jaqueta de menina, coberta de fragmentos de vidro vindos da janela."
+    },
+    {
+      "i": 1923,
+      "id": "SEEN2523:575",
+      "en": "This would do!",
+      "pt": "Isso serviria!"
+    },
+    {
+      "i": 1924,
+      "id": "SEEN2523:576",
+      "en": "I moved Kyousuke aside and stuffed the jacket into the hole.",
+      "pt": "Eu afastei Kyousuke e coloquei a jaqueta no buraco."
+    },
+    {
+      "i": 1927,
+      "id": "SEEN2523:577",
+      "en": "`Riki@❝!?❞",
+      "pt": "`Riki@❝!?❞"
+    },
+    {
+      "i": 1928,
+      "id": "SEEN2523:578",
+      "en": "There was a pillar of fire swirling up from the rear of the bus!!",
+      "pt": "Havia uma coluna de fogo girando para cima vinda da parte de trás do ônibus!!"
+    },
+    {
+      "i": 1930,
+      "id": "SEEN2523:579",
+      "en": "If the oil caught fire, we would all be done for... No time left...!!",
+      "pt": "Se o óleo pegar fogo, todos nós estariamos acabados... Não temos tempo...!!"
+    },
+    {
+      "i": 1932,
+      "id": "SEEN2523:580",
+      "en": "I'm sure I've done everything I need to!",
+      "pt": "Tenho certeza de que fiz tudo o que preciso!"
+    },
+    {
+      "i": 1933,
+      "id": "SEEN2523:581",
+      "en": "Rescue Kyousuke$dThink more",
+      "pt": "Resgatar Kyousuke$dPense mais"
+    },
+    {
+      "i": 1959,
+      "id": "SEEN2523:582",
+      "en": "`Riki@(Is there something I haven't done yet...?)",
+      "pt": "`Riki@(Há algo que ainda não fiz...?)"
+    },
+    {
+      "i": 1960,
+      "id": "SEEN2523:583",
+      "en": "I stopped walking with Kyousuke on my shoulder.",
+      "pt": "Eu parei de andar com Kyousuke no meu ombro."
+    },
+    {
+      "i": 1961,
+      "id": "SEEN2523:584",
+      "en": "...You don't have time for that.",
+      "pt": "...Você não tem tempo para isso."
+    },
+    {
+      "i": 1962,
+      "id": "SEEN2523:585",
+      "en": "I felt like I heard someone say that inside my head.",
+      "pt": "Senti como se ouvisse alguém dizer isso dentro da minha cabeça."
+    },
+    {
+      "i": 1963,
+      "id": "SEEN2523:586",
+      "en": "`Riki@❝Uh...❞",
+      "pt": "`Riki@❝Hm...❞"
+    },
+    {
+      "i": 1965,
+      "id": "SEEN2523:587",
+      "en": "I saw the wind blow the jacket away from the tank.",
+      "pt": "Vi o vent levar a jaqueta para longe do tanque."
+    },
+    {
+      "i": 1966,
+      "id": "SEEN2523:588",
+      "en": "...I heard someone's voice.",
+      "pt": "...Eu ouvi a voz de alguém."
+    },
+    {
+      "i": 1980,
+      "id": "SEEN2523:589",
+      "en": "Perhaps it was Rin's.",
+      "pt": "Talvez tenha sido o de Rin."
+    },
+    {
+      "i": 1994,
+      "id": "SEEN2523:590",
+      "en": "I couldn't make it.",
+      "pt": "Eu não consegui chegar."
+    },
+    {
+      "i": 1995,
+      "id": "SEEN2523:591",
+      "en": "It was too late.",
+      "pt": "Já era tarde demais."
+    },
+    {
+      "i": 1996,
+      "id": "SEEN2523:592",
+      "en": "Rin, even if it's just you...",
+      "pt": "Rin, mesmo que seja só você..."
+    },
+    {
+      "i": 1997,
+      "id": "SEEN2523:593",
+      "en": "...get out of here...",
+      "pt": "...sai daqui..."
+    },
+    {
+      "i": 2015,
+      "id": "SEEN2523:594",
+      "en": "It's too late. Just run.",
+      "pt": "Já é tarde demais. Corra só."
+    },
+    {
+      "i": 2016,
+      "id": "SEEN2523:595",
+      "en": "I felt like I heard someone say that inside my head.",
+      "pt": "Senti como se ouvisse alguém dizendo isso dentro da minha cabeça."
+    },
+    {
+      "i": 2017,
+      "id": "SEEN2523:596",
+      "en": "`Riki@❝Uh...❞",
+      "pt": "`Riki@❝Hm...❞"
+    },
+    {
+      "i": 2018,
+      "id": "SEEN2523:597",
+      "en": "...I heard someone's voice.",
+      "pt": "...Eu ouvi a voz de alguém."
+    },
+    {
+      "i": 2032,
+      "id": "SEEN2523:598",
+      "en": "Perhaps it was Rin's.",
+      "pt": "Talvez tenha sido o de Rin."
+    },
+    {
+      "i": 2047,
+      "id": "SEEN2523:599",
+      "en": "I couldn't make it.",
+      "pt": "Eu não consegui chegar."
+    },
+    {
+      "i": 2048,
+      "id": "SEEN2523:600",
+      "en": "It was too late.",
+      "pt": "Já era tarde demais."
+    },
+    {
+      "i": 2049,
+      "id": "SEEN2523:601",
+      "en": "Rin, even if it's just you...",
+      "pt": "Rin, mesmo que seja só você..."
+    },
+    {
+      "i": 2050,
+      "id": "SEEN2523:602",
+      "en": "...get out of here...",
+      "pt": "...sai daqui..."
+    },
+    {
+      "i": 2080,
+      "id": "SEEN2523:603",
+      "en": "`Riki@❝Thank you, Kyousuke...❞",
+      "pt": "`Riki@❝Obrigado, Kyousuke...❞"
+    },
+    {
+      "i": 2081,
+      "id": "SEEN2523:604",
+      "en": "`Riki@❝We're all safe...❞",
+      "pt": "`Riki@❝Estamos todos seguros...❞"
+    },
+    {
+      "i": 2082,
+      "id": "SEEN2523:605",
+      "en": "`Riki@❝It's... all thanks to you...❞",
+      "pt": "`Riki@❝É... tudo graças a você...❞"
+    },
+    {
+      "i": 2083,
+      "id": "SEEN2523:606",
+      "en": "I couldn't even breathe normally...",
+      "pt": "Eu nem conseguia respirar normalmente..."
+    },
+    {
+      "i": 2084,
+      "id": "SEEN2523:607",
+      "en": "Did I still have enough energy left within me...?",
+      "pt": "Será que ainda tinha energia suficiente dentro de mim...?"
+    },
+    {
+      "i": 2085,
+      "id": "SEEN2523:608",
+      "en": "I could no longer tell.",
+      "pt": "Eu não conseguia mais distinguir."
+    },
+    {
+      "i": 2086,
+      "id": "SEEN2523:609",
+      "en": "Still...",
+      "pt": "Ainda..."
+    },
+    {
+      "i": 2087,
+      "id": "SEEN2523:610",
+      "en": "`Riki@❝It's finally your turn, Kyousuke...❞",
+      "pt": "`Riki@❝Finalmente é a sua vez, Kyousuke...❞"
+    },
+    {
+      "i": 2088,
+      "id": "SEEN2523:611",
+      "en": "`Riki@❝Let's go.❞",
+      "pt": "`Riki@❝Vamos lá.❞"
+    },
+    {
+      "i": 2100,
+      "id": "SEEN2523:612",
+      "en": "I put my arms around him and lifted him up.",
+      "pt": "Eu abracei-o e o levantei."
+    },
+    {
+      "i": 2113,
+      "id": "SEEN2523:613",
+      "en": "A large amount of oil instantly erupted from the tank his jacket had been covering.",
+      "pt": "Uma grande quantidade de óleo eclodiu instantaneamente do tanque que a jaqueta dele havia coberto."
+    },
+    {
+      "i": 2114,
+      "id": "SEEN2523:614",
+      "en": "...The girl's jacket alone couldn't buy us much time.",
+      "pt": "...Só o casaco da garota não conseguiria nos dar muito tempo."
+    },
+    {
+      "i": 2115,
+      "id": "SEEN2523:615",
+      "en": "`Riki@❝Rin! Give me a hand!❞",
+      "pt": "`Riki@❝Rin! Me dá uma mão!❞"
+    },
+    {
+      "i": 2123,
+      "id": "SEEN2523:616",
+      "en": "`Rin@❝!?❞",
+      "pt": "`Rin@❝!?❞"
+    },
+    {
+      "i": 2130,
+      "id": "SEEN2523:617",
+      "en": "`Riki@❝Quick!❞",
+      "pt": "`Riki@❝Rápido!❞"
+    },
+    {
+      "i": 2131,
+      "id": "SEEN2523:618",
+      "en": "She rushed over to me and took Kyousuke's other shoulder.",
+      "pt": "Ela correu até mim e pegou o outro ombro de Kyousuke."
+    },
+    {
+      "i": 2132,
+      "id": "SEEN2523:619",
+      "en": "`Riki@❝We've got to hurry up and get out of here! It's gonna blow!❞",
+      "pt": "`Riki@❝Temos que nos apressar e sair daqui! Vai explodir!❞"
+    },
+    {
+      "i": 2140,
+      "id": "SEEN2523:620",
+      "en": "`Rin@❝Okay!❞",
+      "pt": "`Rin@❝Tá bom!❞"
+    },
+    {
+      "i": 2147,
+      "id": "SEEN2523:621",
+      "en": "We didn't look back.",
+      "pt": "Não olhamos para trás."
+    },
+    {
+      "i": 2148,
+      "id": "SEEN2523:622",
+      "en": "Straight ahead...",
+      "pt": "Na frente..."
+    },
+    {
+      "i": 2150,
+      "id": "SEEN2523:623",
+      "en": "We ran straight forward with everything we had...",
+      "pt": "Corremos direto para a frente com tudo o que tínhamos..."
+    },
+    {
+      "i": 2164,
+      "id": "SEEN2523:624",
+      "en": "The world became white.",
+      "pt": "O mundo se tornou branco."
+    },
+    {
+      "i": 2165,
+      "id": "SEEN2523:625",
+      "en": "A booming roar and fiery wind attacked us from behind.",
+      "pt": "Um rugido ensurdecedor e um vento feroz nos atacaram por trás."
+    },
+    {
+      "i": 2166,
+      "id": "SEEN2523:626",
+      "en": "Instinctively, I flattened Rin and Kyousuke against the ground under me.",
+      "pt": "Instintivamente, eu apliquei Rin e Kyousuke no chão sob mim."
+    },
+    {
+      "i": 2167,
+      "id": "SEEN2523:627",
+      "en": "The smell of my own hair burning filled my nose, and I could not breathe for a moment.",
+      "pt": "O cheiro do meu próprio cabelo queimando encheu meu nariz, e por um momento não consegui respirar."
+    },
+    {
+      "i": 2168,
+      "id": "SEEN2523:628",
+      "en": "Even though the blast hammered me, I kept holding on tight to the siblings.",
+      "pt": "Mesmo que o estrondo me atingisse com força, continuei segurando firme aos irmãos."
+    },
+    {
+      "i": 2169,
+      "id": "SEEN2523:629",
+      "en": "I won't let you go ever again.",
+      "pt": "Eu não vou deixar você ir nunca mais."
+    },
+    {
+      "i": 2170,
+      "id": "SEEN2523:630",
+      "en": "It's going to be alright now.",
+      "pt": "Agora vai ficar tudo bem."
+    }
+  ]
+}

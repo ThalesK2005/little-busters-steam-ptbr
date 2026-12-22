@@ -1,0 +1,449 @@
+{
+  "script": "SEEN6102",
+  "entries": [
+    {
+      "i": 0,
+      "id": "SEEN6102:1",
+      "en": "Great, he's standing in front of me...",
+      "pt": "Ótimo, ele está parado na minha frente..."
+    },
+    {
+      "i": 1,
+      "id": "SEEN6102:2",
+      "en": "I pass by him pretending that I didn't notice him...",
+      "pt": "Eu passo por ele fingindo que não o notei..."
+    },
+    {
+      "i": 10,
+      "id": "SEEN6102:3",
+      "en": "`Mask the Saito@❝Oh yeah, there's been an awful lot of people with masks like this one lately... I wonder if it's the latest trend.❞",
+      "pt": "`Mask the Saito@❝Ah, sim, ultimamente tem tido muita gente usando máscaras como essa... Queria saber se é a última moda.❞"
+    },
+    {
+      "i": 11,
+      "id": "SEEN6102:4",
+      "en": "`Mask the Saito@❝Like that is even possible!❞",
+      "pt": "`Mask the Saito@❝Como isso é até possível mesmo!❞"
+    },
+    {
+      "i": 12,
+      "id": "SEEN6102:5",
+      "en": "He firmly grabbed my shoulder!",
+      "pt": "Ele segurou meu ombro com firmeza!"
+    },
+    {
+      "i": 13,
+      "id": "SEEN6102:6",
+      "en": "`Mask the Saito@❝This is a symbol of strength. Only the strongest can have it. Well, do you want it? Umauu.❞",
+      "pt": "`Mask the Saito@❝Isso é um símbolo de força. Apenas o mais forte pode ter isso. Bem, você quer isso? Umauu.❞"
+    },
+    {
+      "i": 14,
+      "id": "SEEN6102:7",
+      "en": "`Riki@❝No, not really...❞",
+      "pt": "`Riki@❝Não, não muito...❞"
+    },
+    {
+      "i": 15,
+      "id": "SEEN6102:8",
+      "en": "`Mask the Saito@❝Can you really continue living like that, umau?❞",
+      "pt": "`Mask the Saito@❝Você realmente consegue continuar vivendo assim, Umauu?❞"
+    },
+    {
+      "i": 16,
+      "id": "SEEN6102:9",
+      "en": "`Riki@❝Get that umau off your face, it's difficult to talk to you.❞",
+      "pt": "`Riki@❝Tire essa cara de \"umauu\" da sua cara, é difícil falar com você.❞"
+    },
+    {
+      "i": 17,
+      "id": "SEEN6102:10",
+      "en": "`Mask the Saito@❝You're number one now, the strongest. You have defeated everyone else.❞",
+      "pt": "`Mask the Saito@❝Agora você é o número um, o mais forte. Você derrotou todos os outros.❞"
+    },
+    {
+      "i": 18,
+      "id": "SEEN6102:11",
+      "en": "`Mask the Saito@❝Be proud of it and fight me. Umau.❞",
+      "pt": "`Mask the Saito@❝Tenha orgulho disso e lute contra mim. Umau.❞"
+    },
+    {
+      "i": 19,
+      "id": "SEEN6102:12",
+      "en": "`Riki@❝It's not a big deal...❞",
+      "pt": "`Riki@❝Não é grande coisa...❞"
+    },
+    {
+      "i": 20,
+      "id": "SEEN6102:13",
+      "en": "`Mask the Saito@❝Are you running? Will you keep running away? Are you going to wait for a hero to show up? Are you going to let him fight me in your stead?❞",
+      "pt": "`Mask the Saito@❝Você está correndo? Vai continuar fugindo? Vai esperar que um herói apareça? Vai deixá-lo lutar contra mim no seu lugar?❞"
+    },
+    {
+      "i": 21,
+      "id": "SEEN6102:14",
+      "en": "`Mask the Saito@❝There is no such hero, Riki, I mean umau.❞",
+      "pt": "`Mask the Saito@❝Não existe esse herói, Riki, quero dizer o umau.❞"
+    },
+    {
+      "i": 22,
+      "id": "SEEN6102:15",
+      "en": "Even I had figured out his identity by now.",
+      "pt": "Até eu já tinha descoberto a identidade dele até agora."
+    },
+    {
+      "i": 23,
+      "id": "SEEN6102:16",
+      "en": "I wasn't THAT naive, after all.",
+      "pt": "Eu não era TÃO ingênuo, afinal."
+    },
+    {
+      "i": 24,
+      "id": "SEEN6102:17",
+      "en": "`Mask the Saito@❝Alright, you finally look like a man ready to make a stand.❞",
+      "pt": "`Mask the Saito@❝Tá bom, você finalmente parece um homem pronto para se posicionar.❞"
+    },
+    {
+      "i": 25,
+      "id": "SEEN6102:18",
+      "en": "`Mask the Saito@❝Gather the people.❞",
+      "pt": "`Mask the Saito@❝Reúna as pessoas.❞"
+    },
+    {
+      "i": 26,
+      "id": "SEEN6102:19",
+      "en": "I heard him speak in his cellphone.",
+      "pt": "Ouvi-o falar pelo celular dele."
+    },
+    {
+      "i": 27,
+      "id": "SEEN6102:20",
+      "en": "`Mask the Saito@❝Umau.❞",
+      "pt": "`Mask the Saito@❝Uau.❞"
+    },
+    {
+      "i": 28,
+      "id": "SEEN6102:21",
+      "en": "He mentioned the location (though I was worried whether it was properly conveyed).",
+      "pt": "Ele mencionou o local (embora eu estivesse preocupado se isso foi transmitido corretamente)."
+    },
+    {
+      "i": 29,
+      "id": "SEEN6102:22",
+      "en": "Anyhow, people eventually started flooding in.",
+      "pt": "De qualquer forma, as pessoas começaram a chegar em massa."
+    },
+    {
+      "i": 30,
+      "id": "SEEN6102:23",
+      "en": "`Onlooker@❝The last bastion of the Little Busters - Naoe - will he avenge everyone or will he fall!?❞",
+      "pt": "`Onlooker@❝O último baluarte do Little Busters - Naoe - ele vingará todos ou cairá!?❞"
+    },
+    {
+      "i": 31,
+      "id": "SEEN6102:24",
+      "en": "`Onlooker@❝Mask the Saito is the real thing; even the king of the battle rankings, Riki, won't be enough.❞",
+      "pt": "`Onlooker@❝O Mask the Saito é a verdadeira coisa; até o rei das classificações de batalha, Riki, não será suficiente.❞"
+    },
+    {
+      "i": 32,
+      "id": "SEEN6102:25",
+      "en": "`Onlooker@❝Either way, it's going to be an interesting match... I can't wait to see it.❞",
+      "pt": "`Onlooker@❝De qualquer forma, vai ser um confronto interessante... Mal posso esperar para ver.❞"
+    },
+    {
+      "i": 33,
+      "id": "SEEN6102:26",
+      "en": "`Mask the Saito@❝Alright, Battle Start!❞",
+      "pt": "`Mask the Saito@❝Tudo bem, começa a batalha!❞"
+    },
+    {
+      "i": 34,
+      "id": "SEEN6102:27",
+      "en": "`Onlooker@❝Ya-hooo!❞",
+      "pt": "`Onlooker@❝Ya-hooo!❞"
+    },
+    {
+      "i": 39,
+      "id": "SEEN6102:28",
+      "en": "`Riki@❝Eh...❞",
+      "pt": "`Riki@❝Eh...❞"
+    },
+    {
+      "i": 41,
+      "id": "SEEN6102:29",
+      "en": "`Riki@❝I won...❞",
+      "pt": "`Riki@❝Eu ganhei...❞"
+    },
+    {
+      "i": 42,
+      "id": "SEEN6102:30",
+      "en": "`Riki@❝I'm... the winner...❞",
+      "pt": "`Riki@❝Eu... sou o vencedor...❞"
+    },
+    {
+      "i": 43,
+      "id": "SEEN6102:31",
+      "en": "I couldn't make out my own voice due to the cheering crowd.",
+      "pt": "Não consegui distinguir minha própria voz por causa da multidão aplaudindo."
+    },
+    {
+      "i": 52,
+      "id": "SEEN6102:32",
+      "en": "`Mask the Saito@❝Well done, Riki, no, I mean umau.❞",
+      "pt": "`Mask the Saito@❝Bom trabalho, Riki, não, quero dizer umau.❞"
+    },
+    {
+      "i": 53,
+      "id": "SEEN6102:33",
+      "en": "`Mask the Saito@❝You have surpassed me.❞",
+      "pt": "`Mask the Saito@❝Você me superou.❞"
+    },
+    {
+      "i": 60,
+      "id": "SEEN6102:34",
+      "en": "He put his hand on the mask... And took it off.",
+      "pt": "Ele colocou a mão no máscara... e o tirou."
+    },
+    {
+      "i": 69,
+      "id": "SEEN6102:35",
+      "en": "`Kyousuke@❝Hah...❞",
+      "pt": "`Kyousuke@❝Hah...❞"
+    },
+    {
+      "i": 70,
+      "id": "SEEN6102:36",
+      "en": "`Riki@❝.........❞",
+      "pt": "`Riki@❝.........❞"
+    },
+    {
+      "i": 79,
+      "id": "SEEN6102:37",
+      "en": "`Kyousuke@❝Are you surprised?❞",
+      "pt": "`Kyousuke@❝Você está surpreso?❞"
+    },
+    {
+      "i": 80,
+      "id": "SEEN6102:38",
+      "en": "`Riki@❝Eh? Well, I guess...❞",
+      "pt": "`Riki@❝Hã? Bem, acho que...❞"
+    },
+    {
+      "i": 89,
+      "id": "SEEN6102:39",
+      "en": "`Kyousuke@❝What's up with that boring reaction?❞",
+      "pt": "`Kyousuke@❝Qual é essa reação tão chata?❞"
+    },
+    {
+      "i": 90,
+      "id": "SEEN6102:40",
+      "en": "`Riki@❝N, no... I'm actually super surprised... All I'm thinking in my head right now is ❛Wow, it was Kyousuke all along❜...❞",
+      "pt": "`Riki@❝N, não... Na verdade, estou super surpreso... Tudo o que está passando pela minha cabeça agora é ❛Uau, era Kyousuke o tempo todo❜...❞"
+    },
+    {
+      "i": 99,
+      "id": "SEEN6102:41",
+      "en": "`Kyousuke@❝Alright, that's fine...❞",
+      "pt": "`Kyousuke@❝Tá bom, tudo bem...❞"
+    },
+    {
+      "i": 108,
+      "id": "SEEN6102:42",
+      "en": "`Kyousuke@❝And, you're going to inherit this mask.❞",
+      "pt": "`Kyousuke@❝E, você vai herdar essa máscara.❞"
+    },
+    {
+      "i": 109,
+      "id": "SEEN6102:43",
+      "en": "`Riki@❝Eh...?❞",
+      "pt": "`Riki@❝Hã...?❞"
+    },
+    {
+      "i": 118,
+      "id": "SEEN6102:44",
+      "en": "`Kyousuke@❝From this day, you will be Mask the Saito.❞",
+      "pt": "`Kyousuke@❝A partir deste dia, você será o Mask Saito.❞"
+    },
+    {
+      "i": 119,
+      "id": "SEEN6102:45",
+      "en": "`Riki@❝Whaaaat!?❞",
+      "pt": "`Riki@❝Quê?!❞"
+    },
+    {
+      "i": 128,
+      "id": "SEEN6102:46",
+      "en": "`Kyousuke@❝You seem a lot more shocked by this... Anyway.❞",
+      "pt": "`Kyousuke@❝Você parece muito mais chocado com isso... De qualquer forma.❞"
+    },
+    {
+      "i": 137,
+      "id": "SEEN6102:47",
+      "en": "`Kyousuke@❝It's a tradition passed through generations in our school.❞",
+      "pt": "`Kyousuke@❝É uma tradição transmitida de geração em geração na nossa escola.❞"
+    },
+    {
+      "i": 138,
+      "id": "SEEN6102:48",
+      "en": "`Kyousuke@❝The strongest inherits this mask.❞",
+      "pt": "`Kyousuke@❝O mais forte herda este máscara.❞"
+    },
+    {
+      "i": 147,
+      "id": "SEEN6102:49",
+      "en": "`Kyousuke@❝You are the next one, Riki.❞",
+      "pt": "`Kyousuke@❝Você é o próximo, Riki.❞"
+    },
+    {
+      "i": 148,
+      "id": "SEEN6102:50",
+      "en": "He handed me the mask.",
+      "pt": "Ele me entregou a máscara."
+    },
+    {
+      "i": 149,
+      "id": "SEEN6102:51",
+      "en": "`Riki@❝Eeeh.❞",
+      "pt": "`Riki@❝Eeeh.❞"
+    },
+    {
+      "i": 161,
+      "id": "SEEN6102:52",
+      "en": "`Kyousuke@❝Put it on.❞",
+      "pt": "`Kyousuke@❝Coloque isso.❞"
+    },
+    {
+      "i": 162,
+      "id": "SEEN6102:53",
+      "en": "Everyone was looking at me expectantly...",
+      "pt": "Todos estavam me olhando com expectativa..."
+    },
+    {
+      "i": 171,
+      "id": "SEEN6102:54",
+      "en": "`Kyousuke@❝Come on, put it on.❞",
+      "pt": "`Kyousuke@❝Vamos, coloque a máscara.❞"
+    },
+    {
+      "i": 172,
+      "id": "SEEN6102:55",
+      "en": "`Riki@❝O... okay...❞",
+      "pt": "`Riki@❝O... tá bom...❞"
+    },
+    {
+      "i": 179,
+      "id": "SEEN6102:56",
+      "en": "Left with no other choice, I put on the mask.",
+      "pt": "Sem outra escolha, coloquei o máscara."
+    },
+    {
+      "i": 180,
+      "id": "SEEN6102:57",
+      "en": "`Riki@❝Wait, I can't see anything in front of me!?❞",
+      "pt": "`Riki@❝Espera, eu não consigo ver nada à minha frente?!❞"
+    },
+    {
+      "i": 189,
+      "id": "SEEN6102:58",
+      "en": "`Kyousuke@❝Use your third eye.❞",
+      "pt": "`Kyousuke@❝Use seu terceiro olho.❞"
+    },
+    {
+      "i": 190,
+      "id": "SEEN6102:59",
+      "en": "`Riki@❝That's madness!❞",
+      "pt": "`Riki@❝Isso é loucura!❞"
+    },
+    {
+      "i": 197,
+      "id": "SEEN6102:60",
+      "en": "`Onlooker@❝Saito! Saito!❞",
+      "pt": "`Onlooker@❝Saito! Saito!❞"
+    },
+    {
+      "i": 198,
+      "id": "SEEN6102:61",
+      "en": "The crowd started yelling ❛Saito❜ in unison.",
+      "pt": "A multidão começou a gritar ❛Saito❜ em uníssono."
+    },
+    {
+      "i": 207,
+      "id": "SEEN6102:62",
+      "en": "`Kyousuke@❝Alright guys, it's gonna be an all-night Saito Festival!❞",
+      "pt": "`Kyousuke@❝Tá bom, pessoal, vai ser um Festival Saito de toda a noite!❞"
+    },
+    {
+      "i": 216,
+      "id": "SEEN6102:63",
+      "en": "`Kyousuke@❝For starters, it's a round of the campus tossing the new Saito in the air!❞",
+      "pt": "`Kyousuke@❝Primeiramente, é uma rodada de todo o campus jogando o novo Saito no ar!❞"
+    },
+    {
+      "i": 217,
+      "id": "SEEN6102:64",
+      "en": "`Riki@❝Woaaah, cut it out, woaaah!❞",
+      "pt": "`Riki@❝Uau, para com isso, uau!❞"
+    },
+    {
+      "i": 229,
+      "id": "SEEN6102:65",
+      "en": "THE END",
+      "pt": "O FIM"
+    },
+    {
+      "i": 230,
+      "id": "SEEN6102:66",
+      "en": "Yeah, right.",
+      "pt": "É, claro."
+    },
+    {
+      "i": 242,
+      "id": "SEEN6102:67",
+      "en": "`Mask the Saito@❝Hmph... What a pity, that appears to be your limit...❞",
+      "pt": "`Mask the Saito@❝Hmph... Que pena, parece que esse é o seu limite...❞"
+    },
+    {
+      "i": 243,
+      "id": "SEEN6102:68",
+      "en": "`Mask the Saito@❝I'm the strongest after all... Umau.❞",
+      "pt": "`Mask the Saito@❝Afinal, eu sou o mais forte... Uau.❞"
+    },
+    {
+      "i": 252,
+      "id": "SEEN6102:69",
+      "en": "`Mask the Saito@❝Bye...❞",
+      "pt": "`Mask the Saito@❝Tchau...❞"
+    },
+    {
+      "i": 253,
+      "id": "SEEN6102:70",
+      "en": "He turned his back to me and walked off... His figure from behind was totally that of Kyousuke...",
+      "pt": "Ele virou as costas para mim e foi embora... A figura dele por trás era totalmente a de Kyousuke..."
+    },
+    {
+      "i": 265,
+      "id": "SEEN6102:71",
+      "en": "`Mask the Saito@❝A draw, huh... What a pity, that appears to be your limit...❞",
+      "pt": "`Mask the Saito@❝É empate, né... Que pena, parece que esse é o seu limite...❞"
+    },
+    {
+      "i": 266,
+      "id": "SEEN6102:72",
+      "en": "`Mask the Saito@❝I'm the strongest after all... Umau.❞",
+      "pt": "`Mask the Saito@❝Afinal, eu sou o mais forte... Umau.❞"
+    },
+    {
+      "i": 267,
+      "id": "SEEN6102:73",
+      "en": "`Mask the Saito@❝Bye...❞",
+      "pt": "`Mask the Saito@❝Tchau...❞"
+    },
+    {
+      "i": 276,
+      "id": "SEEN6102:74",
+      "en": "He turned his back to me and walked off... His figure from behind was totally that of Kyousuke...",
+      "pt": "Ele virou as costas para mim e foi embora... A figura dele por trás era completamente a de Kyousuke..."
+    }
+  ]
+}

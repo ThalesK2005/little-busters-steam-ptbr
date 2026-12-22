@@ -1,0 +1,1547 @@
+{
+  "script": "SEEN6101",
+  "entries": [
+    {
+      "i": 0,
+      "id": "SEEN6101:1",
+      "en": "A mysterious man...? Who on earth could that be?",
+      "pt": "Um homem misterioso...? Quem, no mundo, poderia ser isso?"
+    },
+    {
+      "i": 1,
+      "id": "SEEN6101:2",
+      "en": "I should go see for myself.",
+      "pt": "Eu devo ir ver por conta própria."
+    },
+    {
+      "i": 12,
+      "id": "SEEN6101:3",
+      "en": "When I finally arrived at the designated point, the one I found standing there could truly be described as nothing but a ❛Mysterious man.❜",
+      "pt": "Quando finalmente cheguei ao ponto designado, aquele que encontrei ali de pé podia, de fato, ser descrito apenas como um ❛Homem misterioso.❜"
+    },
+    {
+      "i": 13,
+      "id": "SEEN6101:4",
+      "en": "`Riki@❝Eh, we have to fight him?❞",
+      "pt": "`Riki@❝Eh, a gente tem que lutar contra ele?❞"
+    },
+    {
+      "i": 23,
+      "id": "SEEN6101:5",
+      "en": "`Masato@❝Yeah... Take a look at the rankings on the cellphone.❞",
+      "pt": "`Masato@❝É... Olha no ranking no celular.❞"
+    },
+    {
+      "i": 30,
+      "id": "SEEN6101:6",
+      "en": "`Riki@❝Eh, hm...❞",
+      "pt": "`Riki@❝Hm...❞"
+    },
+    {
+      "i": 31,
+      "id": "SEEN6101:7",
+      "en": "I opened my cellphone and looked at the rankings.",
+      "pt": "Abri meu celular e olhei para as classificações."
+    },
+    {
+      "i": 33,
+      "id": "SEEN6101:8",
+      "en": "9th place... Mask the Saito...",
+      "pt": "9º lugar... Mask the Saito..."
+    },
+    {
+      "i": 36,
+      "id": "SEEN6101:9",
+      "en": "10th place... Mask the Saito...",
+      "pt": "10º lugar... Mask the Saito..."
+    },
+    {
+      "i": 39,
+      "id": "SEEN6101:10",
+      "en": "11th place... Mask the Saito...",
+      "pt": "11º lugar... Mask the Saito..."
+    },
+    {
+      "i": 41,
+      "id": "SEEN6101:11",
+      "en": "Some stranger had been added to the battle rankings!",
+      "pt": "Algum estranho havia sido adicionado às classificações de batalha!"
+    },
+    {
+      "i": 50,
+      "id": "SEEN6101:12",
+      "en": "`Masato@❝That means I can't refuse his challenge?❞",
+      "pt": "`Masato@❝Isso significa que eu não posso recusar o desafio dele?❞"
+    },
+    {
+      "i": 51,
+      "id": "SEEN6101:13",
+      "en": "`Riki@❝Ye, yeah...❞",
+      "pt": "`Riki@❝É, sim...❞"
+    },
+    {
+      "i": 60,
+      "id": "SEEN6101:14",
+      "en": "`Masato@❝It's okay, Riki. He's just a pushover. I'm gonna bring him down, and then we can play.❞",
+      "pt": "`Masato@❝Tudo bem, Riki. Ele é só uma marolinha. Eu vou derrubá-lo, e depois podemos jogar.❞"
+    },
+    {
+      "i": 61,
+      "id": "SEEN6101:15",
+      "en": "Despite his large frame he has this rank... I think he's quite a pushover himself...",
+      "pt": "Apesar do seu corpo grande, ele tem esse posto... Acho que ele mesmo é bem mole..."
+    },
+    {
+      "i": 62,
+      "id": "SEEN6101:16",
+      "en": "`Riki@❝I hope it goes well...❞",
+      "pt": "`Riki@❝Espero que tudo corra bem...❞"
+    },
+    {
+      "i": 71,
+      "id": "SEEN6101:17",
+      "en": "`Masato@❝Here I go, oraaaa!❞",
+      "pt": "`Masato@❝Vamos lá, oraaaa!❞"
+    },
+    {
+      "i": 110,
+      "id": "SEEN6101:18",
+      "en": "`Kengo@❝Yeah... Take a look at the rankings on the cellphone.❞",
+      "pt": "`Kengo@❝É... Olha os rankings no celular.❞"
+    },
+    {
+      "i": 117,
+      "id": "SEEN6101:19",
+      "en": "`Riki@❝Eh, oh...❞",
+      "pt": "`Riki@❝Ah, ah...❞"
+    },
+    {
+      "i": 118,
+      "id": "SEEN6101:20",
+      "en": "I opened my cellphone and looked at the rankings.",
+      "pt": "Abri meu celular e olhei para as classificações."
+    },
+    {
+      "i": 120,
+      "id": "SEEN6101:21",
+      "en": "9th place... Mask the Saito...",
+      "pt": "9º lugar... Mask the Saito..."
+    },
+    {
+      "i": 123,
+      "id": "SEEN6101:22",
+      "en": "10th place... Mask the Saito...",
+      "pt": "10º lugar... Mask the Saito..."
+    },
+    {
+      "i": 126,
+      "id": "SEEN6101:23",
+      "en": "11th place... Mask the Saito...",
+      "pt": "11º lugar... Mask the Saito..."
+    },
+    {
+      "i": 128,
+      "id": "SEEN6101:24",
+      "en": "Some stranger had been added to the battle rankings!",
+      "pt": "Algum estranho havia sido adicionado às classificações de batalha!"
+    },
+    {
+      "i": 165,
+      "id": "SEEN6101:25",
+      "en": "`Kengo@❝That means that I can't refuse his challenge; I have to conform to the battle rules.❞",
+      "pt": "`Kengo@❝Isso significa que não posso recusar o desafio dele; preciso seguir as regras da batalha.❞"
+    },
+    {
+      "i": 166,
+      "id": "SEEN6101:26",
+      "en": "`Riki@❝I see...❞",
+      "pt": "`Riki@❝Entendi...❞"
+    },
+    {
+      "i": 203,
+      "id": "SEEN6101:27",
+      "en": "`Kengo@❝It's okay, Riki. I'm not so rusty that I'll lose to someone like him.❞",
+      "pt": "`Kengo@❝Tudo bem, Riki. Não estou tão sem jeito que vou perder para alguém como ele.❞"
+    },
+    {
+      "i": 204,
+      "id": "SEEN6101:28",
+      "en": "Why does he have this rank then... He's totally rusty...",
+      "pt": "Então por que ele tem esse ranking?... Ele está completamente sem experiência..."
+    },
+    {
+      "i": 241,
+      "id": "SEEN6101:29",
+      "en": "`Kengo@❝Come and get meee!❞",
+      "pt": "`Kengo@❝Venha me pegar, hein!❞"
+    },
+    {
+      "i": 252,
+      "id": "SEEN6101:30",
+      "en": "`Rin@❝Yeah... His name is in the cellphone.❞",
+      "pt": "`Rin@❝É... O nome dele está no celular.❞"
+    },
+    {
+      "i": 253,
+      "id": "SEEN6101:31",
+      "en": "`Riki@❝Really, huh?❞",
+      "pt": "`Riki@❝Sério, né?❞"
+    },
+    {
+      "i": 260,
+      "id": "SEEN6101:32",
+      "en": "I opened my cellphone and looked at the rankings.",
+      "pt": "Abri meu celular e olhei para as classificações."
+    },
+    {
+      "i": 262,
+      "id": "SEEN6101:33",
+      "en": "9th place... Mask the Saito...",
+      "pt": "9º lugar... Mask the Saito..."
+    },
+    {
+      "i": 265,
+      "id": "SEEN6101:34",
+      "en": "10th place... Mask the Saito...",
+      "pt": "10º lugar... Mask the Saito..."
+    },
+    {
+      "i": 268,
+      "id": "SEEN6101:35",
+      "en": "11th place... Mask the Saito...",
+      "pt": "11º lugar... Mask the Saito..."
+    },
+    {
+      "i": 270,
+      "id": "SEEN6101:36",
+      "en": "Some stranger had been added to the battle rankings!",
+      "pt": "Algum estranho havia sido adicionado às classificações de batalha!"
+    },
+    {
+      "i": 279,
+      "id": "SEEN6101:37",
+      "en": "`Rin@❝That means I can't refuse, I have no choice but to fight.❞",
+      "pt": "`Rin@❝Isso significa que não posso recusar, não tenho escolha a não ser lutar.❞"
+    },
+    {
+      "i": 280,
+      "id": "SEEN6101:38",
+      "en": "`Riki@❝But I haven't heard of anything like this...❞",
+      "pt": "`Riki@❝Mas eu nunca ouvi falar de algo assim...❞"
+    },
+    {
+      "i": 281,
+      "id": "SEEN6101:39",
+      "en": "`Rin@❝It's okay, Riki. I'm scared but I'll do what I can.❞",
+      "pt": "`Rin@❝Tudo bem, Riki. Estou com medo, mas farei o que puder.❞"
+    },
+    {
+      "i": 290,
+      "id": "SEEN6101:40",
+      "en": "`Rin@❝But his face is really freaky!❞",
+      "pt": "`Rin@❝Mas o rosto dele é realmente esquisito!❞"
+    },
+    {
+      "i": 291,
+      "id": "SEEN6101:41",
+      "en": "Will she really be okay...",
+      "pt": "Ela vai realmente ficar bem..."
+    },
+    {
+      "i": 300,
+      "id": "SEEN6101:42",
+      "en": "`Rin@❝Kuryaaa!❞",
+      "pt": "`Rin@❝Kuryaaa!❞"
+    },
+    {
+      "i": 311,
+      "id": "SEEN6101:43",
+      "en": "`Komari@❝Yeah... He's in the rankings after all...❞",
+      "pt": "`Komari@❝É... Afinal, ele está nas classificações...❞"
+    },
+    {
+      "i": 312,
+      "id": "SEEN6101:44",
+      "en": "`Riki@❝Eh, really?❞",
+      "pt": "`Riki@❝Hã, sério?❞"
+    },
+    {
+      "i": 319,
+      "id": "SEEN6101:45",
+      "en": "I opened my cellphone and looked at the rankings.",
+      "pt": "Abri meu celular e olhei para as classificações."
+    },
+    {
+      "i": 321,
+      "id": "SEEN6101:46",
+      "en": "9th place... Mask the Saito...",
+      "pt": "9º lugar... Mask the Saito..."
+    },
+    {
+      "i": 324,
+      "id": "SEEN6101:47",
+      "en": "10th place... Mask the Saito...",
+      "pt": "10º lugar... Mask the Saito..."
+    },
+    {
+      "i": 327,
+      "id": "SEEN6101:48",
+      "en": "11th place... Mask the Saito...",
+      "pt": "11º lugar... Mask the Saito..."
+    },
+    {
+      "i": 329,
+      "id": "SEEN6101:49",
+      "en": "Some stranger had been added to the battle rankings!",
+      "pt": "Algum estranho havia sido adicionado às classificações de batalha!"
+    },
+    {
+      "i": 338,
+      "id": "SEEN6101:50",
+      "en": "`Komari@❝I'm not sure what's going on, but I can't refuse to fight, I have to do it...❞",
+      "pt": "`Komari@❝Não tenho certeza do que está acontecendo, mas não posso recusar de lutar, preciso fazer isso...❞"
+    },
+    {
+      "i": 339,
+      "id": "SEEN6101:51",
+      "en": "`Riki@❝But I haven't heard of anything like this...❞",
+      "pt": "`Riki@❝Mas eu nunca ouvi falar de algo assim...❞"
+    },
+    {
+      "i": 348,
+      "id": "SEEN6101:52",
+      "en": "`Komari@❝Neither have I...❞",
+      "pt": "`Komari@❝Eu também não...❞"
+    },
+    {
+      "i": 357,
+      "id": "SEEN6101:53",
+      "en": "`Komari@❝A frightening person has appeared...❞",
+      "pt": "`Komari@❝Uma pessoa assustadora apareceu...❞"
+    },
+    {
+      "i": 366,
+      "id": "SEEN6101:54",
+      "en": "`Komari@❝When I said hi to him, he answered with ❛Keeeeh!❜...❞",
+      "pt": "`Komari@❝Quando eu cumprimentei ele, ele respondeu com ❛Keeeeh!❜...❞"
+    },
+    {
+      "i": 375,
+      "id": "SEEN6101:55",
+      "en": "`Komari@❝I don't even know where he's from... What a frightening person!❞",
+      "pt": "`Komari@❝Eu nem sei de onde ele é... Que pessoa assustadora!❞"
+    },
+    {
+      "i": 376,
+      "id": "SEEN6101:56",
+      "en": "Will she really be okay...",
+      "pt": "Ela realmente vai ficar bem..."
+    },
+    {
+      "i": 385,
+      "id": "SEEN6101:57",
+      "en": "`Komari@❝Well, I'm pleased to meet you～.❞",
+      "pt": "`Komari@❝Bem, fico muito feliz em te conhecer~.❞"
+    },
+    {
+      "i": 386,
+      "id": "SEEN6101:58",
+      "en": "She seems carefree to the end.",
+      "pt": "Ela parece despreocupada até o fim."
+    },
+    {
+      "i": 397,
+      "id": "SEEN6101:59",
+      "en": "`Kurugaya@❝Don't you know? He's even registered with the rankings.❞",
+      "pt": "`Kurugaya@❝Você não sabe? Ele até está registrado nas classificações.❞"
+    },
+    {
+      "i": 398,
+      "id": "SEEN6101:60",
+      "en": "`Riki@❝Huh, really?❞",
+      "pt": "`Riki@❝Hã, sério?❞"
+    },
+    {
+      "i": 405,
+      "id": "SEEN6101:61",
+      "en": "I opened my cellphone and looked at the rankings.",
+      "pt": "Abri meu celular e olhei para as classificações."
+    },
+    {
+      "i": 407,
+      "id": "SEEN6101:62",
+      "en": "9th place... Mask the Saito...",
+      "pt": "9º lugar... Mask the Saito..."
+    },
+    {
+      "i": 410,
+      "id": "SEEN6101:63",
+      "en": "10th place... Mask the Saito...",
+      "pt": "10º lugar... Mask the Saito..."
+    },
+    {
+      "i": 413,
+      "id": "SEEN6101:64",
+      "en": "11th place... Mask the Saito...",
+      "pt": "11º lugar... Mask the Saito..."
+    },
+    {
+      "i": 415,
+      "id": "SEEN6101:65",
+      "en": "Some stranger had been added to the battle rankings!",
+      "pt": "Algum estranho havia sido adicionado às classificações de batalha!"
+    },
+    {
+      "i": 424,
+      "id": "SEEN6101:66",
+      "en": "`Kurugaya@❝Fumu, well this is quite entertaining.❞",
+      "pt": "`Kurugaya@❝Fumu, bem, isso é bem divertido.❞"
+    },
+    {
+      "i": 425,
+      "id": "SEEN6101:67",
+      "en": "`Riki@❝But I haven't heard of anything like this...❞",
+      "pt": "`Riki@❝Mas eu nunca ouvi falar de nada parecido com isso...❞"
+    },
+    {
+      "i": 434,
+      "id": "SEEN6101:68",
+      "en": "`Kurugaya@❝It's okay. Onee-san's finally got a bit of her motivation back.❞",
+      "pt": "`Kurugaya@❝Tudo bem. Onee-san finalmente recuperou um pouco da sua motivação.❞"
+    },
+    {
+      "i": 435,
+      "id": "SEEN6101:69",
+      "en": "`Kurugaya@❝...Well, I don't exactly mind giving some cowardly man a little kick in the pants.❞",
+      "pt": "`Kurugaya@❝...Bem, eu não me importo muito de dar um pequeno chute nas pernas a um covarde.❞"
+    },
+    {
+      "i": 442,
+      "id": "SEEN6101:70",
+      "en": "...Well, I don't think there's any other way Kurugaya-san could end up in last place save terrible luck...",
+      "pt": "...Bem, acho que não há outra forma de Kurugaya-san acabar no último lugar, exceto por má sorte..."
+    },
+    {
+      "i": 443,
+      "id": "SEEN6101:71",
+      "en": "If she gets even a little motivated, she'll be fine...",
+      "pt": "Se ela fizer um pouquinho de motivação, vai ficar bem..."
+    },
+    {
+      "i": 452,
+      "id": "SEEN6101:72",
+      "en": "`Kurugaya@❝Act one is about to begin. Let it turn into a great show.❞",
+      "pt": "`Kurugaya@❝Atividade um está prestes a começar. Que se torne uma ótima experiência.❞"
+    },
+    {
+      "i": 463,
+      "id": "SEEN6101:73",
+      "en": "`Kud@❝You don't know about it, Riki? His name is on the rankings...❞",
+      "pt": "`Kud@❝Você não sabe disso, Riki? O nome dele está na lista de classificações...❞"
+    },
+    {
+      "i": 464,
+      "id": "SEEN6101:74",
+      "en": "`Riki@❝Huh, really?❞",
+      "pt": "`Riki@❝Hã, sério?❞"
+    },
+    {
+      "i": 471,
+      "id": "SEEN6101:75",
+      "en": "I opened my cellphone and looked at the rankings.",
+      "pt": "Abri meu celular e olhei para as classificações."
+    },
+    {
+      "i": 473,
+      "id": "SEEN6101:76",
+      "en": "9th place... Mask the Saito...",
+      "pt": "9º lugar... Mask the Saito..."
+    },
+    {
+      "i": 476,
+      "id": "SEEN6101:77",
+      "en": "10th place... Mask the Saito...",
+      "pt": "10º lugar... Mask the Saito..."
+    },
+    {
+      "i": 479,
+      "id": "SEEN6101:78",
+      "en": "11th place... Mask the Saito...",
+      "pt": "11º lugar... Mask the Saito..."
+    },
+    {
+      "i": 481,
+      "id": "SEEN6101:79",
+      "en": "Some stranger had been added to the battle rankings!",
+      "pt": "Algum estranho havia sido adicionado às classificações de batalha!"
+    },
+    {
+      "i": 482,
+      "id": "SEEN6101:80",
+      "en": "`Riki@❝But I haven't heard of that at all...❞",
+      "pt": "`Riki@❝Mas eu nem ouvi falar disso de jeito nenhum...❞"
+    },
+    {
+      "i": 491,
+      "id": "SEEN6101:81",
+      "en": "`Kud@❝Who could it possibly be then?❞",
+      "pt": "`Kud@❝Então, quem poderia ser?❞"
+    },
+    {
+      "i": 500,
+      "id": "SEEN6101:82",
+      "en": "`Kud@❝I told him ❛Name yourself!❜ in a very cool manner, but he only gave me a threatening glare in return...❞",
+      "pt": "`Kud@❝Eu disse a ele ❛Dê o seu nome!❜ de maneira muito descolada, mas ele só me lançou um olhar ameaçador em troca...❞"
+    },
+    {
+      "i": 501,
+      "id": "SEEN6101:83",
+      "en": "Kud's small, scared figure was far from the definition of cool.",
+      "pt": "A figura pequena e assustada de Kud estava longe de ser considerada legal."
+    },
+    {
+      "i": 510,
+      "id": "SEEN6101:84",
+      "en": "`Kud@❝But I have to work hard or I won't go up in the rankings...❞",
+      "pt": "`Kud@❝Mas eu preciso me esforçar muito, senão não vou subir nas classificações...❞"
+    },
+    {
+      "i": 511,
+      "id": "SEEN6101:85",
+      "en": "Will she really be okay...",
+      "pt": "Ela realmente vai ficar bem..."
+    },
+    {
+      "i": 520,
+      "id": "SEEN6101:86",
+      "en": "`Kud@❝It's time to throw down!❞",
+      "pt": "`Kud@❝É hora de dar o troco!❞"
+    },
+    {
+      "i": 531,
+      "id": "SEEN6101:87",
+      "en": "`Haruka@❝Hm... He's registered.❞",
+      "pt": "`Haruka@❝Hm... Ele está cadastrado.❞"
+    },
+    {
+      "i": 532,
+      "id": "SEEN6101:88",
+      "en": "`Riki@❝Huh, really?❞",
+      "pt": "`Riki@❝Hã, sério?❞"
+    },
+    {
+      "i": 539,
+      "id": "SEEN6101:89",
+      "en": "I opened my cellphone and looked at the rankings.",
+      "pt": "Abri meu celular e olhei para as classificações."
+    },
+    {
+      "i": 541,
+      "id": "SEEN6101:90",
+      "en": "9th place... Mask the Saito...",
+      "pt": "9º lugar... Mask the Saito..."
+    },
+    {
+      "i": 544,
+      "id": "SEEN6101:91",
+      "en": "10th place... Mask the Saito...",
+      "pt": "10º lugar... Mask the Saito..."
+    },
+    {
+      "i": 547,
+      "id": "SEEN6101:92",
+      "en": "11th place... Mask the Saito...",
+      "pt": "11º lugar... Mask the Saito..."
+    },
+    {
+      "i": 549,
+      "id": "SEEN6101:93",
+      "en": "Some stranger had been added to the battle rankings!",
+      "pt": "Algum estranho havia sido adicionado às classificações de batalha!"
+    },
+    {
+      "i": 558,
+      "id": "SEEN6101:94",
+      "en": "`Haruka@❝I have no idea who he is, but it sure sounds like fun.❞",
+      "pt": "`Haruka@❝Não faço ideia quem ele é, mas com certeza parece divertido.❞"
+    },
+    {
+      "i": 559,
+      "id": "SEEN6101:95",
+      "en": "`Riki@❝But I haven't heard of anything like this...❞",
+      "pt": "`Riki@❝Mas eu nunca ouvi falar de nada parecido com isso...❞"
+    },
+    {
+      "i": 568,
+      "id": "SEEN6101:96",
+      "en": "`Haruka@❝Mm? He sounds like a funny chap.❞",
+      "pt": "`Haruka@❝Hmm? Ele parece um cara engraçado.❞"
+    },
+    {
+      "i": 569,
+      "id": "SEEN6101:97",
+      "en": "`Haruka@❝Haruchin won't cower in fear of someone with a silly mask like that.❞",
+      "pt": "`Haruka@❝A Haruka não vai se encolher de medo por causa de alguém com uma máscara tão boba assim.❞"
+    },
+    {
+      "i": 570,
+      "id": "SEEN6101:98",
+      "en": "...She sure sounded confident for someone in last place.",
+      "pt": "...Ela certamente parecia confiante para alguém no último lugar."
+    },
+    {
+      "i": 571,
+      "id": "SEEN6101:99",
+      "en": "Will she really be okay...",
+      "pt": "Ela realmente vai ficar bem..."
+    },
+    {
+      "i": 580,
+      "id": "SEEN6101:100",
+      "en": "`Haruka@❝Alright, I'm gonna beat this weirdo and move up in the rankings!❞",
+      "pt": "`Haruka@❝Tá bom, vou derrotar esse lunático e subir na classificação!❞"
+    },
+    {
+      "i": 601,
+      "id": "SEEN6101:101",
+      "en": "`Nishizono@❝I don't know who he may be, but his name seems to be on the rankings.❞",
+      "pt": "`Nishizono@❝Não sei quem ele pode ser, mas o nome dele parece estar nas classificações.❞"
+    },
+    {
+      "i": 602,
+      "id": "SEEN6101:102",
+      "en": "`Riki@❝Huh, really?❞",
+      "pt": "`Riki@❝Hã, sério?❞"
+    },
+    {
+      "i": 609,
+      "id": "SEEN6101:103",
+      "en": "I opened my cellphone and looked at the rankings.",
+      "pt": "Abri meu celular e olhei para as classificações."
+    },
+    {
+      "i": 611,
+      "id": "SEEN6101:104",
+      "en": "9th place... Mask the Saito...",
+      "pt": "9º lugar... Mask the Saito..."
+    },
+    {
+      "i": 614,
+      "id": "SEEN6101:105",
+      "en": "10th place... Mask the Saito...",
+      "pt": "10º lugar... Mask the Saito..."
+    },
+    {
+      "i": 617,
+      "id": "SEEN6101:106",
+      "en": "11th place... Mask the Saito...",
+      "pt": "11º lugar... Mask the Saito..."
+    },
+    {
+      "i": 619,
+      "id": "SEEN6101:107",
+      "en": "Some stranger had been added to the battle rankings!",
+      "pt": "Algum estranho havia sido adicionado às classificações de batalha!"
+    },
+    {
+      "i": 638,
+      "id": "SEEN6101:108",
+      "en": "`Nishizono@❝His appearance could hardly be considered elegant though...❞",
+      "pt": "`Nishizono@❝Apesar de tudo, sua aparência dificilmente poderia ser considerada elegante...❞"
+    },
+    {
+      "i": 639,
+      "id": "SEEN6101:109",
+      "en": "`Riki@❝I haven't heard of this...❞",
+      "pt": "`Riki@❝Eu nunca ouvi falar disso...❞"
+    },
+    {
+      "i": 658,
+      "id": "SEEN6101:110",
+      "en": "`Nishizono@❝But rules are rules...❞",
+      "pt": "`Nishizono@❝Mas as regras são regras...❞"
+    },
+    {
+      "i": 660,
+      "id": "SEEN6101:111",
+      "en": "She may be saying that, but he has a formidable aura.",
+      "pt": "Ela pode estar dizendo isso, mas ele tem uma aura formidável."
+    },
+    {
+      "i": 661,
+      "id": "SEEN6101:112",
+      "en": "Will she really be okay...",
+      "pt": "Ela realmente vai ficar bem..."
+    },
+    {
+      "i": 680,
+      "id": "SEEN6101:113",
+      "en": "`Nishizono@❝Well, here I go.❞",
+      "pt": "`Nishizono@❝Bem, aqui vou eu.❞"
+    },
+    {
+      "i": 683,
+      "id": "SEEN6101:114",
+      "en": "At least as long as she has her cyber weapons, it's going to be an even battle...",
+      "pt": "Pelo menos enquanto ela tiver suas armas cibernéticas, será uma batalha ainda mais acirrada..."
+    },
+    {
+      "i": 684,
+      "id": "SEEN6101:115",
+      "en": "The opponent has a formidable aura.",
+      "pt": "O adversário tem uma aura formidável."
+    },
+    {
+      "i": 703,
+      "id": "SEEN6101:116",
+      "en": "`Nishizono@❝Shall we begin, Science Club Corps?❞",
+      "pt": "`Nishizono@❝Vamos começar, Corpo do Clube Ciência?❞"
+    },
+    {
+      "i": 704,
+      "id": "SEEN6101:117",
+      "en": "`Science Club@❝Yes, ma'am!❞",
+      "pt": "`Science Club@❝Sim, senhora!❞"
+    },
+    {
+      "i": 719,
+      "id": "SEEN6101:118",
+      "en": "`Masato@❝I actually did it!?❞",
+      "pt": "`Masato@❝Eu realmente consegui!?❞"
+    },
+    {
+      "i": 720,
+      "id": "SEEN6101:119",
+      "en": "`Riki@❝Eeh, even though he totally looked like some kinda hidden character!?❞",
+      "pt": "`Riki@❝Eeh, apesar de ele ter parecido completamente um tipo de personagem oculto!?❞"
+    },
+    {
+      "i": 729,
+      "id": "SEEN6101:120",
+      "en": "`Masato@❝There's no doubt I'm the strongest...❞",
+      "pt": "`Masato@❝Não há dúvida de que sou o mais forte...❞"
+    },
+    {
+      "i": 730,
+      "id": "SEEN6101:121",
+      "en": "`Riki@❝Why don't you look at the rankings and say that again...❞",
+      "pt": "`Riki@❝Por que você não olha para as classificações e repete isso...❞"
+    },
+    {
+      "i": 747,
+      "id": "SEEN6101:122",
+      "en": "`Masato@❝Mask the Saito...❞",
+      "pt": "`Masato@❝Mascar o Saito...❞"
+    },
+    {
+      "i": 748,
+      "id": "SEEN6101:123",
+      "en": "`Masato@❝Who on earth are you...❞",
+      "pt": "`Masato@❝Quem diabos você é...❞"
+    },
+    {
+      "i": 757,
+      "id": "SEEN6101:124",
+      "en": "`Mask the Saito@❝Just Saito.❞",
+      "pt": "`Mask the Saito@❝Só o Saito.❞"
+    },
+    {
+      "i": 758,
+      "id": "SEEN6101:125",
+      "en": "`Mask the Saito@❝Hah... I'm gonna rock up the rankings, harya hore umau!❞",
+      "pt": "`Mask the Saito@❝Hah... Eu vou subir na classificação, harya hore umau!❞"
+    },
+    {
+      "i": 765,
+      "id": "SEEN6101:126",
+      "en": "With that, he left.",
+      "pt": "Com isso, ele foi embora."
+    },
+    {
+      "i": 766,
+      "id": "SEEN6101:127",
+      "en": "Dumbfounded, we could do nothing but watch him walk off...",
+      "pt": "Atordoado, não tivemos escolha senão observá-lo se afastar..."
+    },
+    {
+      "i": 777,
+      "id": "SEEN6101:128",
+      "en": "`Masato@❝A draw, huh...❞",
+      "pt": "`Masato@❝Um empate, hein...❞"
+    },
+    {
+      "i": 778,
+      "id": "SEEN6101:129",
+      "en": "`Masato@❝Mask the Saito...❞",
+      "pt": "`Masato@❝Mask the Saito...❞"
+    },
+    {
+      "i": 779,
+      "id": "SEEN6101:130",
+      "en": "`Masato@❝Who on earth are you...❞",
+      "pt": "`Masato@❝Quem diabos você é...❞"
+    },
+    {
+      "i": 788,
+      "id": "SEEN6101:131",
+      "en": "`Mask the Saito@❝Just Saito.❞",
+      "pt": "`Mask the Saito@❝Só o Saito.❞"
+    },
+    {
+      "i": 789,
+      "id": "SEEN6101:132",
+      "en": "`Mask the Saito@❝Hah... I'm gonna rock up the rankings, harya hore umau!❞",
+      "pt": "`Mask the Saito@❝Hah... Eu vou subir nas classificações, harya hore umau!❞"
+    },
+    {
+      "i": 796,
+      "id": "SEEN6101:133",
+      "en": "With that, he left.",
+      "pt": "Com isso, ele foi embora."
+    },
+    {
+      "i": 797,
+      "id": "SEEN6101:134",
+      "en": "Dumbfounded, we could do nothing but watch him walk off...",
+      "pt": "Atordoados, não tínhamos como fazer nada a não ser observá-lo caminhar para longe..."
+    },
+    {
+      "i": 838,
+      "id": "SEEN6101:135",
+      "en": "`Kengo@❝I did it!?❞",
+      "pt": "`Kengo@❝Eu consegui!?❞"
+    },
+    {
+      "i": 839,
+      "id": "SEEN6101:136",
+      "en": "`Riki@❝Eeh, even though he totally looked like some kinda hidden character!?❞",
+      "pt": "`Riki@❝Eeh, apesar de ele parecer mesmo com algum tipo de personagem oculto!?❞"
+    },
+    {
+      "i": 876,
+      "id": "SEEN6101:137",
+      "en": "`Kengo@❝I'm still inexperienced... I must keep putting in effort.❞",
+      "pt": "`Kengo@❝Ainda não tenho experiência... Preciso continuar me esforçando.❞"
+    },
+    {
+      "i": 877,
+      "id": "SEEN6101:138",
+      "en": "`Riki@❝You're right...❞",
+      "pt": "`Riki@❝Você está certo...❞"
+    },
+    {
+      "i": 922,
+      "id": "SEEN6101:139",
+      "en": "`Kengo@❝Mask the Saito...❞",
+      "pt": "`Kengo@❝Mascar o Saito...❞"
+    },
+    {
+      "i": 923,
+      "id": "SEEN6101:140",
+      "en": "`Kengo@❝Who on earth are you...❞",
+      "pt": "`Kengo@❝Quem diabos você é...❞"
+    },
+    {
+      "i": 932,
+      "id": "SEEN6101:141",
+      "en": "`Mask the Saito@❝Just Saito.❞",
+      "pt": "`Mask the Saito@❝Só o Saito.❞"
+    },
+    {
+      "i": 933,
+      "id": "SEEN6101:142",
+      "en": "`Mask the Saito@❝Hah... I'm gonna rock up the rankings, harya hore umau!❞",
+      "pt": "`Mask the Saito@❝Hah... Eu vou subir nas classificações, harya hore umau!❞"
+    },
+    {
+      "i": 940,
+      "id": "SEEN6101:143",
+      "en": "With that, he left.",
+      "pt": "Com isso, ele foi embora."
+    },
+    {
+      "i": 941,
+      "id": "SEEN6101:144",
+      "en": "Dumbfounded, we could do nothing but watch him walk off...",
+      "pt": "Atordoado, não tínhamos como fazer nada a não ser observá-lo sair andando..."
+    },
+    {
+      "i": 980,
+      "id": "SEEN6101:145",
+      "en": "`Kengo@❝I'm impressed...❞",
+      "pt": "`Kengo@❝Fiquei impressionado...❞"
+    },
+    {
+      "i": 981,
+      "id": "SEEN6101:146",
+      "en": "`Kengo@❝Mask the Saito...❞",
+      "pt": "`Kengo@❝Mask the Saito...❞"
+    },
+    {
+      "i": 982,
+      "id": "SEEN6101:147",
+      "en": "`Kengo@❝Who on earth are you...❞",
+      "pt": "`Kengo@❝Quem diabos você é...❞"
+    },
+    {
+      "i": 991,
+      "id": "SEEN6101:148",
+      "en": "`Mask the Saito@❝Just Saito.❞",
+      "pt": "`Mask the Saito@❝Só o Saito.❞"
+    },
+    {
+      "i": 992,
+      "id": "SEEN6101:149",
+      "en": "`Mask the Saito@❝Hah... I'm gonna rock up the rankings, harya hore umau!❞",
+      "pt": "`Mask the Saito@❝Haha... Vou subir nas classificações, harya hore umau!❞"
+    },
+    {
+      "i": 999,
+      "id": "SEEN6101:150",
+      "en": "With that, he left.",
+      "pt": "Com isso, ele foi embora."
+    },
+    {
+      "i": 1000,
+      "id": "SEEN6101:151",
+      "en": "Dumbfounded, we could do nothing but watch him walk off...",
+      "pt": "Atônito, não tínhamos como fazer nada a não ser observá-lo sair caminhando..."
+    },
+    {
+      "i": 1013,
+      "id": "SEEN6101:152",
+      "en": "`Rin@❝Eh? I did it!?❞",
+      "pt": "`Rin@❝Hã? Eu consegui!?❞"
+    },
+    {
+      "i": 1014,
+      "id": "SEEN6101:153",
+      "en": "`Riki@❝Eeh, even though he totally looked like some kinda hidden character!?❞",
+      "pt": "`Riki@❝Eeh, mesmo que ele parecesse totalmente um tipo de personagem oculto!?❞"
+    },
+    {
+      "i": 1022,
+      "id": "SEEN6101:154",
+      "en": "`Rin@❝I'm so strong... Why am I still in last place...❞",
+      "pt": "`Rin@❝Eu sou tão forte... Por que ainda estou no último lugar...❞"
+    },
+    {
+      "i": 1023,
+      "id": "SEEN6101:155",
+      "en": "`Riki@❝That's right... You have to keep working hard from here on too...❞",
+      "pt": "`Riki@❝Isso mesmo... A partir de agora você também precisa continuar se esforçando muito...❞"
+    },
+    {
+      "i": 1040,
+      "id": "SEEN6101:156",
+      "en": "`Rin@❝Mask the Saito...❞",
+      "pt": "`Rin@❝Mascarar o Saito...❞"
+    },
+    {
+      "i": 1041,
+      "id": "SEEN6101:157",
+      "en": "`Rin@❝Who are you...❞",
+      "pt": "`Rin@❝Quem você é...❞"
+    },
+    {
+      "i": 1050,
+      "id": "SEEN6101:158",
+      "en": "`Mask the Saito@❝Just Saito.❞",
+      "pt": "`Mask the Saito@❝Só o Saito.❞"
+    },
+    {
+      "i": 1051,
+      "id": "SEEN6101:159",
+      "en": "`Mask the Saito@❝Hah... I'm gonna rock up the rankings, harya hore umau!❞",
+      "pt": "`Mask the Saito@❝Haha... Vou subir nas classificações, harya hore umau!❞"
+    },
+    {
+      "i": 1058,
+      "id": "SEEN6101:160",
+      "en": "With that, he left.",
+      "pt": "Com isso, ele foi embora."
+    },
+    {
+      "i": 1059,
+      "id": "SEEN6101:161",
+      "en": "Dumbfounded, we could do nothing but watch him walk off...",
+      "pt": "Atordoado, não tínhamos como fazer nada a não ser observá-lo sair andando..."
+    },
+    {
+      "i": 1070,
+      "id": "SEEN6101:162",
+      "en": "`Rin@❝Looks like a draw...❞",
+      "pt": "`Rin@❝Parece empate...❞"
+    },
+    {
+      "i": 1071,
+      "id": "SEEN6101:163",
+      "en": "`Rin@❝Mask the Saito...❞",
+      "pt": "`Rin@❝Mask the Saito...❞"
+    },
+    {
+      "i": 1072,
+      "id": "SEEN6101:164",
+      "en": "`Rin@❝Who are you...❞",
+      "pt": "`Rin@❝Quem é você...❞"
+    },
+    {
+      "i": 1081,
+      "id": "SEEN6101:165",
+      "en": "`Mask the Saito@❝Just Saito.❞",
+      "pt": "`Mask the Saito@❝Só o Saito.❞"
+    },
+    {
+      "i": 1082,
+      "id": "SEEN6101:166",
+      "en": "`Mask the Saito@❝Hah... I'm gonna rock up the rankings, harya hore umau!❞",
+      "pt": "`Mask the Saito@❝Hah... Eu vou subir nas classificações, harya hore umau!❞"
+    },
+    {
+      "i": 1089,
+      "id": "SEEN6101:167",
+      "en": "With that, he left.",
+      "pt": "Com isso, ele foi embora."
+    },
+    {
+      "i": 1090,
+      "id": "SEEN6101:168",
+      "en": "Dumbfounded, we could do nothing but watch him walk off...",
+      "pt": "Atordoado, não tínhamos como fazer nada a não ser observá-lo sair andando..."
+    },
+    {
+      "i": 1103,
+      "id": "SEEN6101:169",
+      "en": "`Komari@❝I did it! I won!❞",
+      "pt": "`Komari@❝Eu consegui! Eu vencei!❞"
+    },
+    {
+      "i": 1104,
+      "id": "SEEN6101:170",
+      "en": "`Riki@❝Eeh, even though he totally looked like some kinda hidden character!?❞",
+      "pt": "`Riki@❝Eeh, mesmo que ele parecesse completamente um tipo de personagem oculto!?❞"
+    },
+    {
+      "i": 1113,
+      "id": "SEEN6101:171",
+      "en": "`Komari@❝I'm actually reaaaally strong.❞",
+      "pt": "`Komari@❝Na verdade, eu sou muito, muito forte.❞"
+    },
+    {
+      "i": 1122,
+      "id": "SEEN6101:172",
+      "en": "`Komari@❝Now, reveal your real ident...! Huh, he's gone.❞",
+      "pt": "`Komari@❝Agora, revele sua verdadeira identidade...! Hã, ele se foi.❞"
+    },
+    {
+      "i": 1123,
+      "id": "SEEN6101:173",
+      "en": "`Riki@❝He probably couldn't show his face out of embarrassment of losing to you...❞",
+      "pt": "`Riki@❝Provavelmente ele não conseguiu mostrar o rosto por vergonha de ter perdido para você...❞"
+    },
+    {
+      "i": 1132,
+      "id": "SEEN6101:174",
+      "en": "`Komari@❝How scary... He never even showed his face...❞",
+      "pt": "`Komari@❝Que assustador... Ele nem sequer mostrou o rosto...❞"
+    },
+    {
+      "i": 1133,
+      "id": "SEEN6101:175",
+      "en": "...But how exactly did it happen?",
+      "pt": "...Mas como exatamente isso aconteceu?"
+    },
+    {
+      "i": 1142,
+      "id": "SEEN6101:176",
+      "en": "As expected, she lost.",
+      "pt": "Como esperado, ela perdeu."
+    },
+    {
+      "i": 1151,
+      "id": "SEEN6101:177",
+      "en": "`Komari@❝Fueeee～.❞",
+      "pt": "`Komari@❝Fuiiii~.❞"
+    },
+    {
+      "i": 1160,
+      "id": "SEEN6101:178",
+      "en": "`Komari@❝Who on earth are you and where did you come from～?❞",
+      "pt": "`Komari@❝Quem diabos você é e de onde veio~?❞"
+    },
+    {
+      "i": 1169,
+      "id": "SEEN6101:179",
+      "en": "`Mask the Saito@❝Just Saito.❞",
+      "pt": "`Mask the Saito@❝Só o Saito.❞"
+    },
+    {
+      "i": 1170,
+      "id": "SEEN6101:180",
+      "en": "`Mask the Saito@❝Hah... I'm gonna rock up the rankings, harya hore umau!❞",
+      "pt": "`Mask the Saito@❝Hah... Vou subir nas classificações, harya hore umau!❞"
+    },
+    {
+      "i": 1177,
+      "id": "SEEN6101:181",
+      "en": "With that, he left.",
+      "pt": "Com isso, ele foi embora."
+    },
+    {
+      "i": 1178,
+      "id": "SEEN6101:182",
+      "en": "Dumbfounded, we could do nothing but watch him walk off...",
+      "pt": "Atordoado, não tínhamos como fazer nada a não ser observá-lo sair caminhando..."
+    },
+    {
+      "i": 1189,
+      "id": "SEEN6101:183",
+      "en": "`Komari@❝Fueeeh, I had enough～.❞",
+      "pt": "`Komari@❝Chegaaa, já tava cansado~.❞"
+    },
+    {
+      "i": 1198,
+      "id": "SEEN6101:184",
+      "en": "`Komari@❝Who on earth are you and where did you come from～?❞",
+      "pt": "`Komari@❝Quem diabos você é e de onde veio~?❞"
+    },
+    {
+      "i": 1207,
+      "id": "SEEN6101:185",
+      "en": "`Mask the Saito@❝Just Saito.❞",
+      "pt": "`Mask the Saito@❝Só o Saito.❞"
+    },
+    {
+      "i": 1208,
+      "id": "SEEN6101:186",
+      "en": "`Mask the Saito@❝Hah... I'm gonna rock up the rankings, harya hore umau!❞",
+      "pt": "`Mask the Saito@❝Haha... Eu vou subir nas classificações, harya hore umau!❞"
+    },
+    {
+      "i": 1215,
+      "id": "SEEN6101:187",
+      "en": "With that, he left.",
+      "pt": "Com isso, ele foi embora."
+    },
+    {
+      "i": 1216,
+      "id": "SEEN6101:188",
+      "en": "Dumbfounded, we could do nothing but watch him walk off...",
+      "pt": "Atordoado, não tínhamos como fazer nada a não ser observá-lo sair caminhando..."
+    },
+    {
+      "i": 1229,
+      "id": "SEEN6101:189",
+      "en": "`Kurugaya@❝Hmph, so that's it already...❞",
+      "pt": "`Kurugaya@❝Hmph, então já está assim...❞"
+    },
+    {
+      "i": 1230,
+      "id": "SEEN6101:190",
+      "en": "`Riki@❝Eeh, even though he totally looked like some kinda hidden character!?❞",
+      "pt": "`Riki@❝Eeh, mesmo que ele parecesse completamente um tipo de personagem oculto!?❞"
+    },
+    {
+      "i": 1239,
+      "id": "SEEN6101:191",
+      "en": "`Kurugaya@❝It was a mistake to have this Onee-san in last place.❞",
+      "pt": "`Kurugaya@❝Ter sido um erro ter essa Onee-san no último lugar.❞"
+    },
+    {
+      "i": 1248,
+      "id": "SEEN6101:192",
+      "en": "`Kurugaya@❝And he didn't even make me get serious. How boring.❞",
+      "pt": "`Kurugaya@❝E ele nem me fez ficar sério. Que chato.❞"
+    },
+    {
+      "i": 1249,
+      "id": "SEEN6101:193",
+      "en": "`Riki@❝Well, I guess I was worrying for nothing...❞",
+      "pt": "`Riki@❝Bem, acho que não estava me preocupando à toa...❞"
+    },
+    {
+      "i": 1266,
+      "id": "SEEN6101:194",
+      "en": "`Kurugaya@❝Impossible... To think that I'd be so overpowered...❞",
+      "pt": "`Kurugaya@❝Impossível... Imaginar que eu seria tão poderoso assim...❞"
+    },
+    {
+      "i": 1275,
+      "id": "SEEN6101:195",
+      "en": "`Kurugaya@❝By the way, I think it's obvious enough just by looking at you, but... Will you not say your name?❞",
+      "pt": "`Kurugaya@❝A propósito, acho que é bem óbvio só de olhar para você, mas... Você não vai dizer seu nome?❞"
+    },
+    {
+      "i": 1284,
+      "id": "SEEN6101:196",
+      "en": "`Mask the Saito@❝Just Saito.❞",
+      "pt": "`Mask the Saito@❝Só Saito.❞"
+    },
+    {
+      "i": 1285,
+      "id": "SEEN6101:197",
+      "en": "`Mask the Saito@❝Hah... I'm gonna rock up the rankings, harya hore umau!❞",
+      "pt": "`Mask the Saito@❝Haha... Vou subir nas classificações, harya hore umau!❞"
+    },
+    {
+      "i": 1292,
+      "id": "SEEN6101:198",
+      "en": "With that, he left.",
+      "pt": "Com isso, ele foi embora."
+    },
+    {
+      "i": 1293,
+      "id": "SEEN6101:199",
+      "en": "Dumbfounded, we could do nothing but watch him walk off...",
+      "pt": "Atordoado, não tínhamos como fazer nada a não ser observá-lo sair caminhando..."
+    },
+    {
+      "i": 1304,
+      "id": "SEEN6101:200",
+      "en": "`Kurugaya@❝Hmm, of course it wouldn't be that easy.❞",
+      "pt": "`Kurugaya@❝Hmm, claro que não seria tão fácil.❞"
+    },
+    {
+      "i": 1313,
+      "id": "SEEN6101:201",
+      "en": "`Kurugaya@❝By the way, I think it's obvious enough just by looking at you, but... Will you not say your name?❞",
+      "pt": "`Kurugaya@❝A propósito, acho que é óbvio o suficiente só olhando para você, mas... Você não vai dizer seu nome?❞"
+    },
+    {
+      "i": 1322,
+      "id": "SEEN6101:202",
+      "en": "`Mask the Saito@❝Just Saito.❞",
+      "pt": "`Mask the Saito@❝Só Saito.❞"
+    },
+    {
+      "i": 1323,
+      "id": "SEEN6101:203",
+      "en": "`Mask the Saito@❝Hah... I'm gonna rock up the rankings, harya hore umau!❞",
+      "pt": "`Mask the Saito@❝Haha... Vou subir nas classificações, harya hore umau!❞"
+    },
+    {
+      "i": 1330,
+      "id": "SEEN6101:204",
+      "en": "With that, he left.",
+      "pt": "Com isso, ele foi embora."
+    },
+    {
+      "i": 1331,
+      "id": "SEEN6101:205",
+      "en": "Dumbfounded, we could do nothing but watch him walk off...",
+      "pt": "Atordoado, não tivemos escolha senão observá-lo se afastar..."
+    },
+    {
+      "i": 1344,
+      "id": "SEEN6101:206",
+      "en": "`Kud@❝The judgement was passed!❞",
+      "pt": "`Kud@❝O julgamento foi proferido!❞"
+    },
+    {
+      "i": 1345,
+      "id": "SEEN6101:207",
+      "en": "`Riki@❝Eeh, even though he totally looked like some kinda hidden character!?❞",
+      "pt": "`Riki@❝Eeh, mesmo que ele parecesse completamente um tipo de personagem oculto!?❞"
+    },
+    {
+      "i": 1354,
+      "id": "SEEN6101:208",
+      "en": "`Kud@❝Seems like he was just a free-spirited person.❞",
+      "pt": "`Kud@❝Parece que ele era apenas uma pessoa de espírito livre.❞"
+    },
+    {
+      "i": 1355,
+      "id": "SEEN6101:209",
+      "en": "`Riki@❝Well, I guess I was worrying for nothing...❞",
+      "pt": "`Riki@❝Bem, acho que não estava preocupando à toa...❞"
+    },
+    {
+      "i": 1372,
+      "id": "SEEN6101:210",
+      "en": "`Kud@❝Wafuu, berry berry strong!❞",
+      "pt": "`Kud@❝Wafu, berry berry forte!❞"
+    },
+    {
+      "i": 1381,
+      "id": "SEEN6101:211",
+      "en": "`Kud@❝Hoo aa yuu!❞",
+      "pt": "`Kud@❝Hoo aa yuu!❞"
+    },
+    {
+      "i": 1390,
+      "id": "SEEN6101:212",
+      "en": "`Mask the Saito@❝Just Saito.❞",
+      "pt": "`Mask the Saito@❝Só o Saito.❞"
+    },
+    {
+      "i": 1391,
+      "id": "SEEN6101:213",
+      "en": "`Mask the Saito@❝Hah... I'm gonna rock up the rankings, harya hore umau!❞",
+      "pt": "`Mask the Saito@❝Hah... Vou subir nas classificações, harya hore umau!❞"
+    },
+    {
+      "i": 1398,
+      "id": "SEEN6101:214",
+      "en": "With that, he left.",
+      "pt": "Com isso, ele foi embora."
+    },
+    {
+      "i": 1399,
+      "id": "SEEN6101:215",
+      "en": "Dumbfounded, we could do nothing but watch him walk off...",
+      "pt": "Atordoados, não tínhamos como fazer nada a não ser observá-lo caminhar embora..."
+    },
+    {
+      "i": 1410,
+      "id": "SEEN6101:216",
+      "en": "`Kud@❝We're equally strong...❞",
+      "pt": "`Kud@❝Nós somos igualmente fortes...❞"
+    },
+    {
+      "i": 1419,
+      "id": "SEEN6101:217",
+      "en": "`Kud@❝Hoo aa yuu!❞",
+      "pt": "`Kud@❝Uau, uau!❞"
+    },
+    {
+      "i": 1428,
+      "id": "SEEN6101:218",
+      "en": "`Mask the Saito@❝Just Saito.❞",
+      "pt": "`Mask the Saito@❝Só o Saito.❞"
+    },
+    {
+      "i": 1429,
+      "id": "SEEN6101:219",
+      "en": "`Mask the Saito@❝Hah... I'm gonna rock up the rankings, harya hore umau!❞",
+      "pt": "`Mask the Saito@❝Haha... Vou subir nas classificações, harya hore umau!❞"
+    },
+    {
+      "i": 1436,
+      "id": "SEEN6101:220",
+      "en": "With that, he left.",
+      "pt": "Com isso, ele foi embora."
+    },
+    {
+      "i": 1437,
+      "id": "SEEN6101:221",
+      "en": "Dumbfounded, we could do nothing but watch him walk off...",
+      "pt": "Atordoado, não tivemos escolha senão observá-lo sair caminhando..."
+    },
+    {
+      "i": 1450,
+      "id": "SEEN6101:222",
+      "en": "`Haruka@❝Fuhahaha! Haruchin is unrivaled!❞",
+      "pt": "`Haruka@❝Fuhahaha! A Haruchin é incomparável!❞"
+    },
+    {
+      "i": 1451,
+      "id": "SEEN6101:223",
+      "en": "`Riki@❝Eeh, even though he totally looked like some kinda hidden character!?❞",
+      "pt": "`Riki@❝Eeh, mesmo que ele parecesse completamente um tipo de personagem oculto!?❞"
+    },
+    {
+      "i": 1460,
+      "id": "SEEN6101:224",
+      "en": "`Haruka@❝Okay, now it's finally time to take that funny mask off.❞",
+      "pt": "`Haruka@❝Ok, agora finalmente chegou a hora de tirar esse máscara engraçada.❞"
+    },
+    {
+      "i": 1469,
+      "id": "SEEN6101:225",
+      "en": "`Haruka@❝He got away!❞",
+      "pt": "`Haruka@❝Ele fugiu!❞"
+    },
+    {
+      "i": 1470,
+      "id": "SEEN6101:226",
+      "en": "What was that all about...",
+      "pt": "O que foi tudo isso..."
+    },
+    {
+      "i": 1487,
+      "id": "SEEN6101:227",
+      "en": "`Haruka@❝Hyaaan! I lost!❞",
+      "pt": "`Haruka@❝Hiaaan! Perdi!❞"
+    },
+    {
+      "i": 1496,
+      "id": "SEEN6101:228",
+      "en": "`Haruka@❝You're horrible, making me let my guard down with your silly mask...❞",
+      "pt": "`Haruka@❝Você é horrível, fazendo com que eu baixe a guarda por causa da sua máscara tola...❞"
+    },
+    {
+      "i": 1505,
+      "id": "SEEN6101:229",
+      "en": "`Haruka@❝So, who are you?❞",
+      "pt": "`Haruka@❝Então, quem você é?❞"
+    },
+    {
+      "i": 1514,
+      "id": "SEEN6101:230",
+      "en": "`Mask the Saito@❝Just Saito.❞",
+      "pt": "`Mask the Saito@❝Só o Saito.❞"
+    },
+    {
+      "i": 1515,
+      "id": "SEEN6101:231",
+      "en": "`Mask the Saito@❝Hah... I'm gonna rock up the rankings, harya hore umau!❞",
+      "pt": "`Mask the Saito@❝Haha... Eu vou subir nas classificações, harya hore umau!❞"
+    },
+    {
+      "i": 1522,
+      "id": "SEEN6101:232",
+      "en": "With that, he left.",
+      "pt": "Com isso, ele foi embora."
+    },
+    {
+      "i": 1523,
+      "id": "SEEN6101:233",
+      "en": "Dumbfounded, we could do nothing but watch him walk off...",
+      "pt": "Atordoado, não tínhamos como fazer nada a não ser observá-lo caminhar embora..."
+    },
+    {
+      "i": 1534,
+      "id": "SEEN6101:234",
+      "en": "`Haruka@❝Tsk, I'll let you off the hook this time...❞",
+      "pt": "`Haruka@❝Tsk, desta vez vou te deixar livre da culpa...❞"
+    },
+    {
+      "i": 1543,
+      "id": "SEEN6101:235",
+      "en": "`Haruka@❝So, who are you?❞",
+      "pt": "`Haruka@❝Então, quem você é?❞"
+    },
+    {
+      "i": 1552,
+      "id": "SEEN6101:236",
+      "en": "`Mask the Saito@❝Just Saito.❞",
+      "pt": "`Mask the Saito@❝Só o Saito.❞"
+    },
+    {
+      "i": 1553,
+      "id": "SEEN6101:237",
+      "en": "`Mask the Saito@❝Hah... I'm gonna rock up the rankings, harya hore umau!❞",
+      "pt": "`Mask the Saito@❝Haha... Vou subir nas classificações, harya hore umau!❞"
+    },
+    {
+      "i": 1560,
+      "id": "SEEN6101:238",
+      "en": "With that, he left.",
+      "pt": "Com isso, ele foi embora."
+    },
+    {
+      "i": 1561,
+      "id": "SEEN6101:239",
+      "en": "Dumbfounded, we could do nothing but watch him walk off...",
+      "pt": "Atordoados, não tínhamos como fazer nada a não ser observá-lo sair caminhando..."
+    },
+    {
+      "i": 1584,
+      "id": "SEEN6101:240",
+      "en": "`Nishizono@❝The outcome was inevitable.❞",
+      "pt": "`Nishizono@❝O resultado era inevitável.❞"
+    },
+    {
+      "i": 1585,
+      "id": "SEEN6101:241",
+      "en": "`Riki@❝Eeh, even though he totally looked like some kinda hidden character!?❞",
+      "pt": "`Riki@❝Eeh, mesmo que ele parecesse totalmente um tipo de personagem oculto!?❞"
+    },
+    {
+      "i": 1604,
+      "id": "SEEN6101:242",
+      "en": "`Nishizono@❝By the way, I wonder whether he wasn't a pretty boy underneath the mask.❞",
+      "pt": "`Nishizono@❝A propósito, eu me pergunto se ele não era um rapaz bonito por baixo da máscara.❞"
+    },
+    {
+      "i": 1605,
+      "id": "SEEN6101:243",
+      "en": "`Nishizono@❝It's a shame I failed to verify this.❞",
+      "pt": "`Nishizono@❝Que pena que eu não consegui verificar isso.❞"
+    },
+    {
+      "i": 1606,
+      "id": "SEEN6101:244",
+      "en": "`Riki@❝Well, I guess I was worrying for nothing...❞",
+      "pt": "`Riki@❝Bem, acho que não estava me preocupando à toa...❞"
+    },
+    {
+      "i": 1633,
+      "id": "SEEN6101:245",
+      "en": "`Nishizono@❝I was done in.❞",
+      "pt": "`Nishizono@❝Eu fui dominado.❞"
+    },
+    {
+      "i": 1634,
+      "id": "SEEN6101:246",
+      "en": "`Nishizono@❝Who in the world are you?❞",
+      "pt": "`Nishizono@❝Quem diabos você é?❞"
+    },
+    {
+      "i": 1643,
+      "id": "SEEN6101:247",
+      "en": "`Mask the Saito@❝Just Saito.❞",
+      "pt": "`Mask the Saito@❝Só o Saito.❞"
+    },
+    {
+      "i": 1644,
+      "id": "SEEN6101:248",
+      "en": "`Mask the Saito@❝Hah... I'm gonna rock up the rankings, harya hore umau!❞",
+      "pt": "`Mask the Saito@❝Haha... Eu vou subir nas classificações, harya hore umau!❞"
+    },
+    {
+      "i": 1651,
+      "id": "SEEN6101:249",
+      "en": "With that, he left.",
+      "pt": "Com isso, ele foi embora."
+    },
+    {
+      "i": 1652,
+      "id": "SEEN6101:250",
+      "en": "Dumbfounded, we could do nothing but watch him walk off...",
+      "pt": "Atordoado, não tínhamos como fazer nada a não ser observá-lo sair andando..."
+    },
+    {
+      "i": 1673,
+      "id": "SEEN6101:251",
+      "en": "`Nishizono@❝A stalemate...❞",
+      "pt": "`Nishizono@❝Um impasse...❞"
+    },
+    {
+      "i": 1674,
+      "id": "SEEN6101:252",
+      "en": "`Nishizono@❝Who in the world are you?❞",
+      "pt": "`Nishizono@❝Quem diabos você é?❞"
+    },
+    {
+      "i": 1683,
+      "id": "SEEN6101:253",
+      "en": "`Mask the Saito@❝Just Saito.❞",
+      "pt": "`Mask the Saito@❝Só o Saito.❞"
+    },
+    {
+      "i": 1684,
+      "id": "SEEN6101:254",
+      "en": "`Mask the Saito@❝Hah... I'm gonna rock up the rankings, harya hore umau!❞",
+      "pt": "`Mask the Saito@❝Haha... Eu vou subir nas classificações, harya hore umau!❞"
+    },
+    {
+      "i": 1691,
+      "id": "SEEN6101:255",
+      "en": "With that, he left.",
+      "pt": "Com isso, ele foi embora."
+    },
+    {
+      "i": 1692,
+      "id": "SEEN6101:256",
+      "en": "Dumbfounded, we could do nothing but watch him walk off...",
+      "pt": "Atordoado, não tínhamos como fazer nada a não ser observá-lo sair andando..."
+    },
+    {
+      "i": 1697,
+      "id": "SEEN6101:257",
+      "en": "A battle with Mask the Saito, huh... I should go see it.",
+      "pt": "Uma batalha com Mask the Saito, heh... Eu devo ir ver isso."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "script": "SEEN8220",
+  "entries": [
+    {
+      "i": 4,
+      "id": "SEEN8220:1",
+      "en": "1st Batter, $(6,1).",
+      "pt": "1º Baterista, $(6,1)."
+    },
+    {
+      "i": 7,
+      "id": "SEEN8220:2",
+      "en": "2nd Batter, $(6,1).",
+      "pt": "2º Baterista, $(6,1)."
+    },
+    {
+      "i": 10,
+      "id": "SEEN8220:3",
+      "en": "3rd Batter, $(6,1).",
+      "pt": "3º Baterista, $(6,1)."
+    },
+    {
+      "i": 13,
+      "id": "SEEN8220:4",
+      "en": "4th Batter, $(6,1).",
+      "pt": "4º Baterista, $(6,1)."
+    },
+    {
+      "i": 16,
+      "id": "SEEN8220:5",
+      "en": "5th Batter, $(6,1).",
+      "pt": "5º Baterista, $(6,1)."
+    },
+    {
+      "i": 19,
+      "id": "SEEN8220:6",
+      "en": "6th Batter, $(6,1).",
+      "pt": "6º Batista, $(6,1)."
+    },
+    {
+      "i": 22,
+      "id": "SEEN8220:7",
+      "en": "7th Batter, $(6,1).",
+      "pt": "7º Baterista, $(6,1)."
+    },
+    {
+      "i": 25,
+      "id": "SEEN8220:8",
+      "en": "8th Batter, $(6,1).",
+      "pt": "8º Baterista, $(6,1)."
+    },
+    {
+      "i": 28,
+      "id": "SEEN8220:9",
+      "en": "9th Batter, $(6,1).",
+      "pt": "9º Baterista, $(6,1)."
+    },
+    {
+      "i": 32,
+      "id": "SEEN8220:10",
+      "en": "Pitcher is $(6,1), pitch no.$v(#6240+1)――",
+      "pt": "Lançador é $(6,1), lançamento não.$v(#6240+1)――"
+    }
+  ]
+}

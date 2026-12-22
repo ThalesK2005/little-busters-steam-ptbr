@@ -1,0 +1,503 @@
+{
+  "script": "SEEN6100",
+  "entries": [
+    {
+      "i": 0,
+      "id": "SEEN6100:1",
+      "en": "That fragile Nishizono-san is having a battle now...",
+      "pt": "Aquela Nishizono-san frágil está enfrentando uma batalha agora..."
+    },
+    {
+      "i": 1,
+      "id": "SEEN6100:2",
+      "en": "`Riki@❝I'm worried.❞",
+      "pt": "`Riki@❝Estou preocupado.❞"
+    },
+    {
+      "i": 2,
+      "id": "SEEN6100:3",
+      "en": "I should go observe.",
+      "pt": "Eu deveria ir observar."
+    },
+    {
+      "i": 5,
+      "id": "SEEN6100:4",
+      "en": "`Voice@❝Not so fast!❞",
+      "pt": "`Voice@❝Não tão rápido!❞"
+    },
+    {
+      "i": 15,
+      "id": "SEEN6100:5",
+      "en": "`Kyousuke@❝What's wrong with you, a battle is about to start...❞",
+      "pt": "`Kyousuke@❝O que há de errado com você? Uma batalha está prestes a começar...❞"
+    },
+    {
+      "i": 24,
+      "id": "SEEN6100:6",
+      "en": "`Kyousuke@❝Mm?❞",
+      "pt": "`Kyousuke@❝Hm?❞"
+    },
+    {
+      "i": 33,
+      "id": "SEEN6100:7",
+      "en": "`Kyousuke@❝Y, you are...!❞",
+      "pt": "`Kyousuke@❝Ei, você é...!❞"
+    },
+    {
+      "i": 34,
+      "id": "SEEN6100:8",
+      "en": "`Riki@❝What? Who's that?❞",
+      "pt": "`Riki@❝O quê? Quem é ele?❞"
+    },
+    {
+      "i": 43,
+      "id": "SEEN6100:9",
+      "en": "`Kyousuke@❝He's known as Mad Suzuki... He's the mad scientist from the science club.❞",
+      "pt": "`Kyousuke@❝Ele é conhecido como Mad Suzuki... Ele é o cientista louco do clube de ciências.❞"
+    },
+    {
+      "i": 44,
+      "id": "SEEN6100:10",
+      "en": "`Riki@❝We sure have all kinds of people in our school...❞",
+      "pt": "`Riki@❝Na nossa escola, temos sim todo tipo de gente...❞"
+    },
+    {
+      "i": 51,
+      "id": "SEEN6100:11",
+      "en": "`Suzuki@❝I finally found you, my lifelong partner... You shall not be hurt!❞",
+      "pt": "`Suzuki@❝Finalmente te encontrei, minha parceira de toda a vida... Você não será machucado!❞"
+    },
+    {
+      "i": 70,
+      "id": "SEEN6100:12",
+      "en": "`Nishizono@❝.........❞",
+      "pt": "`Nishizono@❝.........❞"
+    },
+    {
+      "i": 89,
+      "id": "SEEN6100:13",
+      "en": "`Nishizono@❝Excuse me? Are you talking about me?❞",
+      "pt": "`Nishizono@❝Desculpe? Você está falando de mim?❞"
+    },
+    {
+      "i": 90,
+      "id": "SEEN6100:14",
+      "en": "`Suzuki@❝Yes... You. You are the one I've been searching for all my life...❞",
+      "pt": "`Suzuki@❝Sim... Você. Você é quem eu venho procurando a vida inteira...❞"
+    },
+    {
+      "i": 109,
+      "id": "SEEN6100:15",
+      "en": "`Nishizono@❝I don't know what you're talking about, but my answer is no.❞",
+      "pt": "`Nishizono@❝Não sei do que você está falando, mas minha resposta é não.❞"
+    },
+    {
+      "i": 110,
+      "id": "SEEN6100:16",
+      "en": "`Suzuki@❝I was rejected!?❞",
+      "pt": "`Suzuki@❝Eu fui rejeitado?!❞"
+    },
+    {
+      "i": 119,
+      "id": "SEEN6100:17",
+      "en": "`Kyousuke@❝What did you come here for all of a sudden...❞",
+      "pt": "`Kyousuke@❝Por que você veio aqui de repente...❞"
+    },
+    {
+      "i": 128,
+      "id": "SEEN6100:18",
+      "en": "`Kyousuke@❝You're not cool like you usually are.❞",
+      "pt": "`Kyousuke@❝Você não é tão legal quanto costuma ser.❞"
+    },
+    {
+      "i": 129,
+      "id": "SEEN6100:19",
+      "en": "`Riki@❝Oh, so he's supposed to be a cool character...❞",
+      "pt": "`Riki@❝Ah, então ele deveria ser um personagem legal...❞"
+    },
+    {
+      "i": 136,
+      "id": "SEEN6100:20",
+      "en": "`Suzuki@❝I'm sorry, I seem to have lost my head.❞",
+      "pt": "`Suzuki@❝Desculpe, parece que perdi a cabeça.❞"
+    },
+    {
+      "i": 137,
+      "id": "SEEN6100:21",
+      "en": "`Suzuki@❝I took a severe blow, but that's not a problem.❞",
+      "pt": "`Suzuki@❝Eu recebi um golpe forte, mas isso não é problema.❞"
+    },
+    {
+      "i": 138,
+      "id": "SEEN6100:22",
+      "en": "`Riki@❝Huh? Do you need Nishizono-san for something?❞",
+      "pt": "`Riki@❝Hã? Você precisa do Nishizono-san para alguma coisa?❞"
+    },
+    {
+      "i": 139,
+      "id": "SEEN6100:23",
+      "en": "`Suzuki@❝Yeah, that is so, indeed.❞",
+      "pt": "`Suzuki@❝Sim, isso é mesmo, de fato.❞"
+    },
+    {
+      "i": 158,
+      "id": "SEEN6100:24",
+      "en": "`Nishizono@❝.........❞",
+      "pt": "`Nishizono@❝.........❞"
+    },
+    {
+      "i": 159,
+      "id": "SEEN6100:25",
+      "en": "...She looked like she didn't want to get involved in the least.",
+      "pt": "...Ela parecia não querer se envolver nem um pouco."
+    },
+    {
+      "i": 166,
+      "id": "SEEN6100:26",
+      "en": "`Suzuki@❝I want you to look at this.❞",
+      "pt": "`Suzuki@❝Quero que você olhe para isso.❞"
+    },
+    {
+      "i": 167,
+      "id": "SEEN6100:27",
+      "en": "He produced something resembling a calculator from his bag.",
+      "pt": "Ele tirou algo que parecia um calculador do bolso."
+    },
+    {
+      "i": 168,
+      "id": "SEEN6100:28",
+      "en": "...The display read 0.",
+      "pt": "...A tela mostrava 0."
+    },
+    {
+      "i": 187,
+      "id": "SEEN6100:29",
+      "en": "He pointed it to Nishizono-san...",
+      "pt": "Ele apontou para Nishizono-san..."
+    },
+    {
+      "i": 188,
+      "id": "SEEN6100:30",
+      "en": "Beep!",
+      "pt": "Bipe!"
+    },
+    {
+      "i": 189,
+      "id": "SEEN6100:31",
+      "en": "At an incredible rate the counter rushed up.",
+      "pt": "O contador disparou em uma velocidade incrível."
+    },
+    {
+      "i": 198,
+      "id": "SEEN6100:32",
+      "en": "`Kyousuke@❝This is... a Somewhat Incomprehensible Power - also known as SIP - meter!❞",
+      "pt": "`Kyousuke@❝Isto é... um medidor de Poder Um Pouco Incompreensível — também conhecido como SIP —!❞"
+    },
+    {
+      "i": 199,
+      "id": "SEEN6100:33",
+      "en": "`Suzuki@❝That's right... This reading, I've finally found it.❞",
+      "pt": "`Suzuki@❝Isso mesmo... Essa leitura, finalmente encontrei.❞"
+    },
+    {
+      "i": 200,
+      "id": "SEEN6100:34",
+      "en": "`Riki@❝Huh? What's that?❞",
+      "pt": "`Riki@❝Hã? O que é isso?❞"
+    },
+    {
+      "i": 207,
+      "id": "SEEN6100:35",
+      "en": "`Suzuki@❝Listen... There's still somewhat incomprehensible not-yet-discovered energy within the human body.❞",
+      "pt": "`Suzuki@❝Ouça... Ainda há uma energia um tanto incompreensível, ainda não descoberta, dentro do corpo humano.❞"
+    },
+    {
+      "i": 208,
+      "id": "SEEN6100:36",
+      "en": "`Suzuki@❝And the one who discovered this somewhat incomprehensible thing using a somewhat incomprehensible method is none other than yours truly.❞",
+      "pt": "`Suzuki@❝E o único que descobriu essa coisa um tanto incompreensível usando um método um tanto incompreensível é nada menos do que eu mesmo.❞"
+    },
+    {
+      "i": 209,
+      "id": "SEEN6100:37",
+      "en": "`Suzuki@❝So, about this somewhat incomprehensible energy...❞",
+      "pt": "`Suzuki@❝Então, sobre essa energia um tanto incompreensível...❞"
+    },
+    {
+      "i": 210,
+      "id": "SEEN6100:38",
+      "en": "`Suzuki@❝When it passes through this somewhat incomprehensible substance it causes a somewhat incomprehensible reaction, influencing a somewhat incomprehensible dimension...❞",
+      "pt": "`Suzuki@❝Quando ela atravessa essa substância algo incompreensível, ela provoca uma reação algo incompreensível, influenciando uma dimensão algo incompreensível...❞"
+    },
+    {
+      "i": 211,
+      "id": "SEEN6100:39",
+      "en": "`Suzuki@❝...And it all turns into a somewhat incomprehensible situation.❞",
+      "pt": "`Suzuki@❝...E tudo se transforma em uma situação um tanto incompreensível.❞"
+    },
+    {
+      "i": 212,
+      "id": "SEEN6100:40",
+      "en": "`Riki@❝Is there anything that is comprehensible?❞",
+      "pt": "`Riki@❝Há algo que seja compreensível?❞"
+    },
+    {
+      "i": 213,
+      "id": "SEEN6100:41",
+      "en": "`Suzuki@❝No... There's only one thing that is.❞",
+      "pt": "`Suzuki@❝Não... Só há uma coisa que é.❞"
+    },
+    {
+      "i": 214,
+      "id": "SEEN6100:42",
+      "en": "`Suzuki@❝This very Nishizono-kun has an abnormally high level of affinity for this somewhat incomprehensible substance that can draw out this somewhat incomprehensible...❞",
+      "pt": "`Suzuki@❝Exatamente o Nishizono-kun tem um nível anormalmente alto de afinidade por essa substância algo incompreensível, que consegue extrair esse algo incompreensível...❞"
+    },
+    {
+      "i": 215,
+      "id": "SEEN6100:43",
+      "en": "`Riki@❝This is all becoming too incomprehensible, how about you stop saying ❛somewhat incomprehensible❜ for starters?❞",
+      "pt": "`Riki@❝Está tudo ficando muito incompreensível, que tal parar de falar \"um pouco incompreensível\" para começar?❞"
+    },
+    {
+      "i": 216,
+      "id": "SEEN6100:44",
+      "en": "`Suzuki@❝This very Nishizono-kun has an abnormally high level of affinity for this substance that can draw out the energy.❞",
+      "pt": "`Suzuki@❝Exatamente o Nishizono-kun tem um nível de afinidade anormalmente alto por essa substância que pode extrair a energia.❞"
+    },
+    {
+      "i": 217,
+      "id": "SEEN6100:45",
+      "en": "`Suzuki@❝Yes, I will never forget that day...❞",
+      "pt": "`Suzuki@❝Sim, eu nunca esquecerei aquele dia...❞"
+    },
+    {
+      "i": 218,
+      "id": "SEEN6100:46",
+      "en": "`Suzuki@❝At that time I still wasn't mad, I was simply Suzuki.❞",
+      "pt": "`Suzuki@❝Naquela época, eu ainda não estava furioso; eu era simplesmente Suzuki.❞"
+    },
+    {
+      "i": 219,
+      "id": "SEEN6100:47",
+      "en": "`Suzuki@❝The science club was conducting an experiment with a super small helicopter in the courtyard.❞",
+      "pt": "`Suzuki@❝O clube de ciências estava realizando um experimento com um helicóptero extremamente pequeno no pátio.❞"
+    },
+    {
+      "i": 220,
+      "id": "SEEN6100:48",
+      "en": "`Suzuki@❝It was about this size.❞",
+      "pt": "`Suzuki@❝Era de tamanho mais ou menos assim.❞"
+    },
+    {
+      "i": 221,
+      "id": "SEEN6100:49",
+      "en": "He put his hands close to each other. It was around the size of a tennis ball.",
+      "pt": "Ele colocou as mãos próximas uma da outra. Tinham o tamanho de uma bola de tênis."
+    },
+    {
+      "i": 222,
+      "id": "SEEN6100:50",
+      "en": "`Suzuki@❝The goal was only to make it fly up to the roof and have it land back on the ground.❞",
+      "pt": "`Suzuki@❝O objetivo era apenas fazer o helicóptero voar até o telhado e pousar novamente no chão.❞"
+    },
+    {
+      "i": 223,
+      "id": "SEEN6100:51",
+      "en": "`Suzuki@❝However, I had secretly placed a SIP absorber on it...❞",
+      "pt": "`Suzuki@❝No entanto, eu havia secretamente colocado um absorvedor de SIP nele...❞"
+    },
+    {
+      "i": 224,
+      "id": "SEEN6100:52",
+      "en": "`Suzuki@❝And the courtyard turned into something incredible!❞",
+      "pt": "`Suzuki@❝E o pátio se transformou em algo incrível!❞"
+    },
+    {
+      "i": 225,
+      "id": "SEEN6100:53",
+      "en": "`Suzuki@❝It was as if a hurricane had swept over the place, the helicopter knocked down every tree and we were nailed to the wall!❞",
+      "pt": "`Suzuki@❝Era como se um furacão tivesse varrido o lugar: o helicóptero derrubou todas as árvores e ficamos presos ao muro!❞"
+    },
+    {
+      "i": 226,
+      "id": "SEEN6100:54",
+      "en": "`Suzuki@❝And standing amidst all of this was Nishizono-kun... You were there, smiling.❞",
+      "pt": "`Suzuki@❝E Nishizono-kun estava parado no meio de tudo isso... Você estava lá, sorrindo.❞"
+    },
+    {
+      "i": 245,
+      "id": "SEEN6100:55",
+      "en": "`Nishizono@❝Just so you know, it was a smile of irony.❞",
+      "pt": "`Nishizono@❝Só para você saber, foi um sorriso irônico.❞"
+    },
+    {
+      "i": 246,
+      "id": "SEEN6100:56",
+      "en": "`Suzuki@❝It's only natural. You were a witness to this not-yet-discovered power of mine! Of course you couldn't help but smile!❞",
+      "pt": "`Suzuki@❝É natural. Você foi testemunha desse poder meu ainda não descoberto! Claro que você não pôde deixar de sorrir!❞"
+    },
+    {
+      "i": 265,
+      "id": "SEEN6100:57",
+      "en": "`Nishizono@❝Are you not listening to me...❞",
+      "pt": "`Nishizono@❝Você não está me ouvindo...❞"
+    },
+    {
+      "i": 272,
+      "id": "SEEN6100:58",
+      "en": "`Suzuki@❝As a result I became obsessed with SIP and have been researching it since then.❞",
+      "pt": "`Suzuki@❝Como resultado, tornei-me obcecado por SIP e venho pesquisando sobre isso desde então.❞"
+    },
+    {
+      "i": 273,
+      "id": "SEEN6100:59",
+      "en": "`Suzuki@❝I have developed a number of weapons. Nishizono-kun... You're the only one who can put them to use!❞",
+      "pt": "`Suzuki@❝Eu desenvolvi várias armas. Nishizono-kun... Você é o único que consegue usá-las!❞"
+    },
+    {
+      "i": 274,
+      "id": "SEEN6100:60",
+      "en": "`Suzuki@❝That's because... You can use SIP as a source of energy.❞",
+      "pt": "`Suzuki@❝Isso porque... Você pode usar o SIP como fonte de energia.❞"
+    },
+    {
+      "i": 275,
+      "id": "SEEN6100:61",
+      "en": "`Suzuki@❝And now, the time has come.❞",
+      "pt": "`Suzuki@❝E agora, chegou a hora.❞"
+    },
+    {
+      "i": 276,
+      "id": "SEEN6100:62",
+      "en": "`Suzuki@❝You are to fight Inohara, or perhaps Miyazawa or even Natsume.❞",
+      "pt": "`Suzuki@❝Você deve lutar contra Inohara, ou talvez Miyazawa, ou até mesmo Natsume.❞"
+    },
+    {
+      "i": 277,
+      "id": "SEEN6100:63",
+      "en": "`Suzuki@❝I want you to wear this somewhat incomprehensible booster!!❞",
+      "pt": "`Suzuki@❝Quero que você use esse reforço meio incompreensível!!❞"
+    },
+    {
+      "i": 296,
+      "id": "SEEN6100:64",
+      "en": "`Nishizono@❝No.❞",
+      "pt": "`Nishizono@❝Não.❞"
+    },
+    {
+      "i": 297,
+      "id": "SEEN6100:65",
+      "en": "`Suzuki@❝It's an important experiment... Please...❞",
+      "pt": "`Suzuki@❝É um experimento importante... Por favor...❞"
+    },
+    {
+      "i": 298,
+      "id": "SEEN6100:66",
+      "en": "`Nishizono@❝I am not interested.❞",
+      "pt": "`Nishizono@❝Não estou interessado.❞"
+    },
+    {
+      "i": 299,
+      "id": "SEEN6100:67",
+      "en": "`Suzuki@❝If you use this booster, you'll be able to use cyber weapons that we, the science club, have developed.❞",
+      "pt": "`Suzuki@❝Se você usar esse booster, poderá utilizar armas cibernéticas que nós, o clube de ciências, desenvolvemos.❞"
+    },
+    {
+      "i": 318,
+      "id": "SEEN6100:68",
+      "en": "`Nishizono@❝Okay then.❞",
+      "pt": "`Nishizono@❝Tá bom então.❞"
+    },
+    {
+      "i": 319,
+      "id": "SEEN6100:69",
+      "en": "`Riki@❝That made you agree!?❞",
+      "pt": "`Riki@❝Isso fez você concordar!?❞"
+    },
+    {
+      "i": 328,
+      "id": "SEEN6100:70",
+      "en": "`Kyousuke@❝She's become... quite the dark horse.❞",
+      "pt": "`Kyousuke@❝Ela se tornou... um verdadeiro cavalo negro.❞"
+    },
+    {
+      "i": 337,
+      "id": "SEEN6100:71",
+      "en": "`Kyousuke@❝Hey, guys! I have a feeling that it's going to be a great battle!❞",
+      "pt": "`Kyousuke@❝Ei, pessoal! Tenho a sensação de que vai ser uma grande batalha!❞"
+    },
+    {
+      "i": 338,
+      "id": "SEEN6100:72",
+      "en": "`Onlookers@❝Yahooo!❞",
+      "pt": "`Onlookers@❝Yahooo!❞"
+    },
+    {
+      "i": 339,
+      "id": "SEEN6100:73",
+      "en": "`Riki@❝Um...❞",
+      "pt": "`Riki@❝Um...❞"
+    },
+    {
+      "i": 358,
+      "id": "SEEN6100:74",
+      "en": "`Nishizono@❝Do not worry about me.❞",
+      "pt": "`Nishizono@❝Não se preocupe comigo.❞"
+    },
+    {
+      "i": 377,
+      "id": "SEEN6100:75",
+      "en": "`Nishizono@❝I happen to be quite fond of things like this.❞",
+      "pt": "`Nishizono@❝Por acaso, eu gosto bastante de coisas assim.❞"
+    },
+    {
+      "i": 378,
+      "id": "SEEN6100:76",
+      "en": "`Riki@❝Well, I don't really mind then...❞",
+      "pt": "`Riki@❝Bem, então eu não me importo muito...❞"
+    },
+    {
+      "i": 379,
+      "id": "SEEN6100:77",
+      "en": "Seems like she just acquired some powerful back-up...",
+      "pt": "Parece que ela acabou de adquirir algum apoio poderoso..."
+    },
+    {
+      "i": 386,
+      "id": "SEEN6100:78",
+      "en": "`Suzuki@❝I almost forgot, you have to bear one thing in mind.❞",
+      "pt": "`Suzuki@❝Quase esqueci, você precisa levar uma coisa em consideração.❞"
+    },
+    {
+      "i": 387,
+      "id": "SEEN6100:79",
+      "en": "`Suzuki@❝SIP has biorhythms. The exact period is not yet discovered.❞ ",
+      "pt": "`Suzuki@❝O SIP tem ciclos biológicos. O período exato ainda não foi descoberto.❞ "
+    },
+    {
+      "i": 388,
+      "id": "SEEN6100:80",
+      "en": "`Suzuki@❝You won't be able to use cyber weapons to their full potential when the SIP value is too low.❞",
+      "pt": "`Suzuki@❝Você não poderá usar as armas cibernéticas em todo o seu potencial quando o valor SIP estiver muito baixo.❞"
+    },
+    {
+      "i": 389,
+      "id": "SEEN6100:81",
+      "en": "`Suzuki@❝And also, please call us the Science Club Corps from now on.❞",
+      "pt": "`Suzuki@❝E também, por favor, a partir de agora nos chame de Clube Ciência.❞"
+    },
+    {
+      "i": 390,
+      "id": "SEEN6100:82",
+      "en": "`Suzuki@❝We'll be watching all of your battles.❞",
+      "pt": "`Suzuki@❝Vamos acompanhar todas as suas batalhas.❞"
+    },
+    {
+      "i": 399,
+      "id": "SEEN6100:83",
+      "en": "`Masato@❝What are you, a stalker...?❞",
+      "pt": "`Masato@❝Você é um perseguidor...?❞"
+    }
+  ]
+}

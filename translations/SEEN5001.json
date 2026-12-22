@@ -1,0 +1,3305 @@
+{
+  "script": "SEEN5001",
+  "entries": [
+    {
+      "i": 23,
+      "id": "SEEN5001:1",
+      "en": "Next morning, it was time for practice.",
+      "pt": "Na manhã seguinte, era hora de prática."
+    },
+    {
+      "i": 24,
+      "id": "SEEN5001:2",
+      "en": "We were all gathered in the courtyard.",
+      "pt": "Todos estávamos reunidos no pátio."
+    },
+    {
+      "i": 32,
+      "id": "SEEN5001:3",
+      "en": "`Kyousuke@❝Well, today we commence the operation 'Operation Little Love-Love Hunters.'❞",
+      "pt": "`Kyousuke@❝Bem, hoje começamos a operação \"Operação Caçadores de Amorzinho-Amores\".❞"
+    },
+    {
+      "i": 40,
+      "id": "SEEN5001:4",
+      "en": "`Rin@❝I've never heard anything so lame.❞",
+      "pt": "`Rin@❝Nunca ouvi nada tão chato assim.❞"
+    },
+    {
+      "i": 41,
+      "id": "SEEN5001:5",
+      "en": "`Riki@❝Not like it matters, but isn't it kind of redundant to repeat ❛operation❜ twice?❞",
+      "pt": "`Riki@❝Não que isso importe, mas não é meio redundante repetir ❛operação❜ duas vezes?❞"
+    },
+    {
+      "i": 49,
+      "id": "SEEN5001:6",
+      "en": "`Kyousuke@❝Don't fuss over the small details.❞",
+      "pt": "`Kyousuke@❝Não se preocupe com os pequenos detalhes.❞"
+    },
+    {
+      "i": 57,
+      "id": "SEEN5001:7",
+      "en": "`Kyousuke@❝We're going to try an aggressive approach first.❞",
+      "pt": "`Kyousuke@❝Vamos tentar uma abordagem agressiva primeiro.❞"
+    },
+    {
+      "i": 58,
+      "id": "SEEN5001:8",
+      "en": "`Riki@❝Aggressive...?❞",
+      "pt": "`Riki@❝Agressivo...?❞"
+    },
+    {
+      "i": 66,
+      "id": "SEEN5001:9",
+      "en": "`Kyousuke@❝Well, we're going to make an explosion of emotions inside her.❞",
+      "pt": "`Kyousuke@❝Bem, vamos criar uma explosão de emoções dentro dela.❞"
+    },
+    {
+      "i": 67,
+      "id": "SEEN5001:10",
+      "en": "`Riki@❝I see...❞",
+      "pt": "`Riki@❝Entendi...❞"
+    },
+    {
+      "i": 68,
+      "id": "SEEN5001:11",
+      "en": "`Riki@❝But, how exactly are we going to do that?❞",
+      "pt": "`Riki@❝Mas, como exatamente vamos fazer isso?❞"
+    },
+    {
+      "i": 76,
+      "id": "SEEN5001:12",
+      "en": "`Masato@❝Just show her who's boss and tell her ❛Starting tomorrow you'll be making me a bento every day!❜ or something.❞",
+      "pt": "`Masato@❝Mostra pra ela quem manda e diga: ❛A partir de amanhã você vai fazer um bento para mim todos os dias!❜ ou algo assim.❞"
+    },
+    {
+      "i": 85,
+      "id": "SEEN5001:13",
+      "en": "`Kengo@❝Are you sure... that's the best way?❞",
+      "pt": "`Kengo@❝Tem certeza... que é a melhor forma?❞"
+    },
+    {
+      "i": 93,
+      "id": "SEEN5001:14",
+      "en": "`Masato@❝Get off your high horse, Mr. Love Guru! Why don't you suggest something then!❞",
+      "pt": "`Masato@❝Tire o seu cavalo de prata da posição de superioridade, Sr. Guru do Amor! Então, por que você não sugere alguma coisa?❞"
+    },
+    {
+      "i": 103,
+      "id": "SEEN5001:15",
+      "en": "`Kengo@❝You're stupid... If there really was a girl who'd actually make something for you after that, that would be freaky.❞",
+      "pt": "`Kengo@❝Você é idiota... Se realmente existisse uma garota que, de verdade, fizesse algo para você depois disso, seria meio esquisito.❞"
+    },
+    {
+      "i": 111,
+      "id": "SEEN5001:16",
+      "en": "`Masato@❝The hell? Then you show me how you'd do it!❞",
+      "pt": "`Masato@❝Porra? Então me mostra como você faria isso!❞"
+    },
+    {
+      "i": 120,
+      "id": "SEEN5001:17",
+      "en": "`Kyousuke@❝Okay, I got it...❞",
+      "pt": "`Kyousuke@❝Tá, entendi...❞"
+    },
+    {
+      "i": 128,
+      "id": "SEEN5001:18",
+      "en": "`Rin@❝Then, why don't you two give it a go first?❞",
+      "pt": "`Rin@❝Então, por que vocês dois não tentam primeiro?❞"
+    },
+    {
+      "i": 136,
+      "id": "SEEN5001:19",
+      "en": "`Masato@❝Wha!?❞",
+      "pt": "`Masato@❝O quê!?❞"
+    },
+    {
+      "i": 144,
+      "id": "SEEN5001:20",
+      "en": "`Kyousuke@❝Alright. I'll go too. But, we're going to try it on the other members first.❞",
+      "pt": "`Kyousuke@❝Tá bom. Eu também vou. Mas vamos tentar com os outros membros primeiro.❞"
+    },
+    {
+      "i": 152,
+      "id": "SEEN5001:21",
+      "en": "`Kyousuke@❝If we move around too much we'll rouse suspicion... Then, Riki is going to use the method that proved to be the most effective to ask Kurugaya out.❞",
+      "pt": "`Kyousuke@❝Se nos mexermos demais, despertaremos suspeitas... Então, Riki vai usar o método que se mostrou mais eficaz para convidar Kurugaya para sair.❞"
+    },
+    {
+      "i": 161,
+      "id": "SEEN5001:22",
+      "en": "`Kengo@❝Hmph... This trembling, I feel like a warrior going to battle...❞",
+      "pt": "`Kengo@❝Hmph... Esse tremor... Sinto-me como um guerreiro prestes a enfrentar uma batalha...❞"
+    },
+    {
+      "i": 171,
+      "id": "SEEN5001:23",
+      "en": "`Kengo@❝That's a fearsome challenge...❞",
+      "pt": "`Kengo@❝Isso é um desafio assustador...❞"
+    },
+    {
+      "i": 173,
+      "id": "SEEN5001:24",
+      "en": "`Riki@❝That means you won't get to choose whom you ask out...❞",
+      "pt": "`Riki@❝Isso significa que você não poderá escolher com quem sair...❞"
+    },
+    {
+      "i": 181,
+      "id": "SEEN5001:25",
+      "en": "`Kyousuke@❝Why don't we decide it by drawing lots?❞",
+      "pt": "`Kyousuke@❝Por que não decidimos fazendo sorteio?❞"
+    },
+    {
+      "i": 189,
+      "id": "SEEN5001:26",
+      "en": "`Masato@❝You mean...❞",
+      "pt": "`Masato@❝Quer dizer...❞"
+    },
+    {
+      "i": 197,
+      "id": "SEEN5001:27",
+      "en": "`Kyousuke@❝Komari, Kud, Saigusa, Nishizono, the four of them.❞",
+      "pt": "`Kyousuke@❝Komari, Kud, Saigusa, Nishizono, os quatro deles.❞"
+    },
+    {
+      "i": 205,
+      "id": "SEEN5001:28",
+      "en": "`Kengo@❝What remains is to decide who goes for whom...❞",
+      "pt": "`Kengo@❝O que resta é decidir quem vai para quem...❞"
+    },
+    {
+      "i": 213,
+      "id": "SEEN5001:29",
+      "en": "`Kyousuke@❝I'll prepare tokens with numbers from one to four.❞",
+      "pt": "`Kyousuke@❝Vou preparar tokens com números de um a quatro.❞"
+    },
+    {
+      "i": 214,
+      "id": "SEEN5001:30",
+      "en": "`Kyousuke@❝I'll ask you to assign the numbers, Riki.❞",
+      "pt": "`Kyousuke@❝Vou pedir que você atribua os números, Riki.❞"
+    },
+    {
+      "i": 215,
+      "id": "SEEN5001:31",
+      "en": "`Riki@❝Ah, okay... got it.❞",
+      "pt": "`Riki@❝Ah, ok... entendi.❞"
+    },
+    {
+      "i": 216,
+      "id": "SEEN5001:32",
+      "en": "`Riki@❝I'll help you with making the tokens too.❞",
+      "pt": "`Riki@❝Eu também vou te ajudar a fazer os tokens.❞"
+    },
+    {
+      "i": 224,
+      "id": "SEEN5001:33",
+      "en": "`Kyousuke@❝Okay, thanks.❞",
+      "pt": "`Kyousuke@❝Ok, obrigado.❞"
+    },
+    {
+      "i": 225,
+      "id": "SEEN5001:34",
+      "en": "I received a notebook from Kyousuke together with scissors and a pen.",
+      "pt": "Recebi um caderno de Kyousuke junto com tesouras e uma caneta."
+    },
+    {
+      "i": 248,
+      "id": "SEEN5001:35",
+      "en": "`Riki@❝Hmm, how do I go about assigning the numbers?❞",
+      "pt": "`Riki@❝Hmm, como eu vou atribuir os números?❞"
+    },
+    {
+      "i": 249,
+      "id": "SEEN5001:36",
+      "en": "Number one will be...",
+      "pt": "O número um será..."
+    },
+    {
+      "i": 250,
+      "id": "SEEN5001:37",
+      "en": "Komari$dKud$dHaruka$dMio",
+      "pt": "Komari$dKud$dHaruka$dMio"
+    },
+    {
+      "i": 252,
+      "id": "SEEN5001:38",
+      "en": "Alright, Komari-san will be first.",
+      "pt": "Tá bom, Komari-san será a primeira."
+    },
+    {
+      "i": 257,
+      "id": "SEEN5001:39",
+      "en": "Alright, Kud will be first.",
+      "pt": "Tá bom, Kud será a primeira."
+    },
+    {
+      "i": 262,
+      "id": "SEEN5001:40",
+      "en": "Alright, Haruka-san will be first.",
+      "pt": "Tudo bem, Haruka-san será a primeira."
+    },
+    {
+      "i": 267,
+      "id": "SEEN5001:41",
+      "en": "Alright, Nishizono-san will be first.",
+      "pt": "Tá bom, Nishizono-san será a primeira."
+    },
+    {
+      "i": 271,
+      "id": "SEEN5001:42",
+      "en": "Number two will be...",
+      "pt": "O número dois será..."
+    },
+    {
+      "i": 272,
+      "id": "SEEN5001:43",
+      "en": "[!(#63==1),]Komari$d[!(#64==1),]Kud$d[!(#65==1),]Haruka$d[!(#66==1),]Mio",
+      "pt": "[!(#63==1),]Komari$d[!(#64==1),]Kud$d[!(#65==1),]Haruka$d[!(#66==1),]Mio"
+    },
+    {
+      "i": 274,
+      "id": "SEEN5001:44",
+      "en": "Alright, Komari-san will be second.",
+      "pt": "Tudo bem, Komari-san será a segunda."
+    },
+    {
+      "i": 279,
+      "id": "SEEN5001:45",
+      "en": "Alright, Kud will be second.",
+      "pt": "Tudo bem, Kud será o segundo."
+    },
+    {
+      "i": 284,
+      "id": "SEEN5001:46",
+      "en": "Alright, Haruka-san will be second.",
+      "pt": "Certo, Haruka-san será a segunda."
+    },
+    {
+      "i": 289,
+      "id": "SEEN5001:47",
+      "en": "Alright, Nishizono-san will be second.",
+      "pt": "Certo, Nishizono-san será o segundo."
+    },
+    {
+      "i": 293,
+      "id": "SEEN5001:48",
+      "en": "And, number three will be...",
+      "pt": "E, o número três será..."
+    },
+    {
+      "i": 294,
+      "id": "SEEN5001:49",
+      "en": "[!(#63==1),]Komari$d[!(#64==1),]Kud$d[!(#65==1),]Haruka$d[!(#66==1),]Mio",
+      "pt": "[!(#63==1),]Komari$d[!(#64==1),]Kud$d[!(#65==1),]Haruka$d[!(#66==1),]Mio"
+    },
+    {
+      "i": 296,
+      "id": "SEEN5001:50",
+      "en": "Alright, Komari-san will be third.",
+      "pt": "Tudo bem, Komari-san será a terceira."
+    },
+    {
+      "i": 300,
+      "id": "SEEN5001:51",
+      "en": "Alright, Kud will be the third.",
+      "pt": "Tudo bem, Kud será o terceiro."
+    },
+    {
+      "i": 304,
+      "id": "SEEN5001:52",
+      "en": "Alright, Haruka-san will be third.",
+      "pt": "Certo, Haruka-san será a terceira."
+    },
+    {
+      "i": 308,
+      "id": "SEEN5001:53",
+      "en": "Alright, Nishizono-san will be third.",
+      "pt": "Tá bom, Nishizono-san será a terceira."
+    },
+    {
+      "i": 311,
+      "id": "SEEN5001:54",
+      "en": "That just leaves the fourth person.",
+      "pt": "Isso deixa apenas a quarta pessoa."
+    },
+    {
+      "i": 312,
+      "id": "SEEN5001:55",
+      "en": "`Riki@❝I think I'm done.❞",
+      "pt": "`Riki@❝Acho que já terminei.❞"
+    },
+    {
+      "i": 313,
+      "id": "SEEN5001:56",
+      "en": "I took one more glance.",
+      "pt": "Eu dei mais uma olhada."
+    },
+    {
+      "i": 314,
+      "id": "SEEN5001:57",
+      "en": "I guess that's about it.",
+      "pt": "Acho que é só por aqui."
+    },
+    {
+      "i": 322,
+      "id": "SEEN5001:58",
+      "en": "`Kyousuke@❝Are you done?❞",
+      "pt": "`Kyousuke@❝Você terminou?❞"
+    },
+    {
+      "i": 323,
+      "id": "SEEN5001:59",
+      "en": "`Riki@❝Yep.❞",
+      "pt": "`Riki@❝Sim.❞"
+    },
+    {
+      "i": 331,
+      "id": "SEEN5001:60",
+      "en": "`Masato@❝Okay, here I go...❞",
+      "pt": "`Masato@❝Ok, então vou lá...❞"
+    },
+    {
+      "i": 332,
+      "id": "SEEN5001:61",
+      "en": "The results are... Masato is first, Kengo is second, Kyousuke third.",
+      "pt": "Os resultados são... Masato é o primeiro, Kengo é o segundo, e Kyousuke é o terceiro."
+    },
+    {
+      "i": 339,
+      "id": "SEEN5001:62",
+      "en": "Which means...",
+      "pt": "O que isso significa..."
+    },
+    {
+      "i": 341,
+      "id": "SEEN5001:63",
+      "en": "For Masato it's Komari-san.",
+      "pt": "Para Masato, é Komari-san."
+    },
+    {
+      "i": 344,
+      "id": "SEEN5001:64",
+      "en": "For Masato it's Kud.",
+      "pt": "Para o Masato, é a Kud."
+    },
+    {
+      "i": 347,
+      "id": "SEEN5001:65",
+      "en": "For Masato it's Haruka-san.",
+      "pt": "Para Masato, é Haruka-san."
+    },
+    {
+      "i": 350,
+      "id": "SEEN5001:66",
+      "en": "For Masato it's Nishizono-san.",
+      "pt": "Para Masato, é Nishizono-san."
+    },
+    {
+      "i": 353,
+      "id": "SEEN5001:67",
+      "en": "For Kengo it's Komari-san.",
+      "pt": "Para Kengo, é Komari-san."
+    },
+    {
+      "i": 356,
+      "id": "SEEN5001:68",
+      "en": "For Kengo it's Kud.",
+      "pt": "Para Kengo, é Kud."
+    },
+    {
+      "i": 359,
+      "id": "SEEN5001:69",
+      "en": "For Kengo it's Haruka-san.",
+      "pt": "Para Kengo, é Haruka-san."
+    },
+    {
+      "i": 362,
+      "id": "SEEN5001:70",
+      "en": "For Kengo it's Nishizono-san.",
+      "pt": "Para Kengo, é Nishizono-san."
+    },
+    {
+      "i": 365,
+      "id": "SEEN5001:71",
+      "en": "For Kyousuke it's Komari-san.",
+      "pt": "Para Kyousuke, é Komari-san."
+    },
+    {
+      "i": 368,
+      "id": "SEEN5001:72",
+      "en": "For Kyousuke it's Kud.",
+      "pt": "Para Kyousuke é Kud."
+    },
+    {
+      "i": 371,
+      "id": "SEEN5001:73",
+      "en": "For Kyousuke it's Haruka-san.",
+      "pt": "Para Kyousuke, é Haruka-san."
+    },
+    {
+      "i": 374,
+      "id": "SEEN5001:74",
+      "en": "For Kyousuke it's Nishizono-san.",
+      "pt": "Para Kyousuke, é Nishizono-san."
+    },
+    {
+      "i": 384,
+      "id": "SEEN5001:75",
+      "en": "`Kengo@❝When did I agree to participate in this...❞",
+      "pt": "`Kengo@❝Quando eu concordei em participar deste...❞"
+    },
+    {
+      "i": 392,
+      "id": "SEEN5001:76",
+      "en": "`Kyousuke@❝You took part in drawing lots, no bailing out now.❞",
+      "pt": "`Kyousuke@❝Você participou da sorteio, não pode fugir agora.❞"
+    },
+    {
+      "i": 401,
+      "id": "SEEN5001:77",
+      "en": "`Kyousuke@❝Alright, that tree over there looks like a nice place.❞",
+      "pt": "`Kyousuke@❝Tá bom, aquela árvore ali parece um lugar legal.❞"
+    },
+    {
+      "i": 402,
+      "id": "SEEN5001:78",
+      "en": "`Kyousuke@❝Rin, go fetch the target.❞",
+      "pt": "`Kyousuke@❝Rin, vá buscar o alvo.❞"
+    },
+    {
+      "i": 410,
+      "id": "SEEN5001:79",
+      "en": "`Rin@❝I don't really get it but I've got it.❞",
+      "pt": "`Rin@❝Eu não entendo muito bem, mas já entendi.❞"
+    },
+    {
+      "i": 444,
+      "id": "SEEN5001:80",
+      "en": "`Rin@❝I couldn't find her.❞",
+      "pt": "`Rin@❝Eu não consegui encontrá-la.❞"
+    },
+    {
+      "i": 452,
+      "id": "SEEN5001:81",
+      "en": "`Kyousuke@❝Mm, I see.❞",
+      "pt": "`Kyousuke@❝Hmm, entendi.❞"
+    },
+    {
+      "i": 460,
+      "id": "SEEN5001:82",
+      "en": "`Rin@❝I brought Komari-chan instead.❞",
+      "pt": "`Rin@❝Eu trouxe a Komari-chan no lugar.❞"
+    },
+    {
+      "i": 468,
+      "id": "SEEN5001:83",
+      "en": "`Kyousuke@❝...Okay, let's change the target to Komari.❞",
+      "pt": "`Kyousuke@❝...Ok, vamos trocar o alvo para Komari.❞"
+    },
+    {
+      "i": 472,
+      "id": "SEEN5001:84",
+      "en": "Rin called the ❝target❞ and came back.",
+      "pt": "Rin ligou para o ❝alvo❞ e voltou."
+    },
+    {
+      "i": 480,
+      "id": "SEEN5001:85",
+      "en": "`Rin@❝I called her.❞",
+      "pt": "`Rin@❝Eu liguei para ela.❞"
+    },
+    {
+      "i": 488,
+      "id": "SEEN5001:86",
+      "en": "`Kyousuke@❝Okay, well done, Rin.❞",
+      "pt": "`Kyousuke@❝Certo, ótimo trabalho, Rin.❞"
+    },
+    {
+      "i": 496,
+      "id": "SEEN5001:87",
+      "en": "`Kyousuke@❝Now, let's see what he's gonna do...❞",
+      "pt": "`Kyousuke@❝Agora, vamos ver o que ele vai fazer...❞"
+    },
+    {
+      "i": 504,
+      "id": "SEEN5001:88",
+      "en": "`Masato@❝Okay, here goes...❞",
+      "pt": "`Masato@❝Tá bom, vamos lá...❞"
+    },
+    {
+      "i": 505,
+      "id": "SEEN5001:89",
+      "en": "Masato headed toward the tree.",
+      "pt": "Masato se dirigiu em direção à árvore."
+    },
+    {
+      "i": 535,
+      "id": "SEEN5001:90",
+      "en": "`Masato@❝Nishizono, well, listen to me.❞",
+      "pt": "`Masato@❝Nishizono, bem, ouça-me.❞"
+    },
+    {
+      "i": 543,
+      "id": "SEEN5001:91",
+      "en": "`Nishizono@❝...Yes?❞",
+      "pt": "`Nishizono@❝...Sim?❞"
+    },
+    {
+      "i": 551,
+      "id": "SEEN5001:92",
+      "en": "`Masato@❝Starting tomorrow you'll be making me a bento every day!❞",
+      "pt": "`Masato@❝A partir de amanhã, você vai fazer um bento para mim todos os dias!❞"
+    },
+    {
+      "i": 559,
+      "id": "SEEN5001:93",
+      "en": "`Nishizono@❝I don't want to.❞",
+      "pt": "`Nishizono@❝Eu não quero.❞"
+    },
+    {
+      "i": 567,
+      "id": "SEEN5001:94",
+      "en": "`Masato@❝.........❞",
+      "pt": "`Masato@❝.........❞"
+    },
+    {
+      "i": 575,
+      "id": "SEEN5001:95",
+      "en": "`Masato@❝...It doesn't need to be anything fancy.❞",
+      "pt": "`Masato@❝...Não precisa ser nada chique.❞"
+    },
+    {
+      "i": 576,
+      "id": "SEEN5001:96",
+      "en": "`Nishizono@❝I don't want to.❞",
+      "pt": "`Nishizono@❝Eu não quero.❞"
+    },
+    {
+      "i": 584,
+      "id": "SEEN5001:97",
+      "en": "`Masato@❝.........❞",
+      "pt": "`Masato@❝.........❞"
+    },
+    {
+      "i": 587,
+      "id": "SEEN5001:98",
+      "en": "`Masato@❝What about $K70noriben$K0...❞",
+      "pt": "`Masato@❝E quanto ao $K70noriben$K0...❞"
+    },
+    {
+      "i": 588,
+      "id": "SEEN5001:99",
+      "en": "`Nishizono@❝I don't want to.❞",
+      "pt": "`Nishizono@❝Eu não quero.❞"
+    },
+    {
+      "i": 589,
+      "id": "SEEN5001:100",
+      "en": "`Masato@❝Hinomaru...❞",
+      "pt": "`Masato@❝Hinomaru...❞"
+    },
+    {
+      "i": 590,
+      "id": "SEEN5001:101",
+      "en": "`Nishizono@❝I don't want to.❞",
+      "pt": "`Nishizono@❝Eu não quero.❞"
+    },
+    {
+      "i": 591,
+      "id": "SEEN5001:102",
+      "en": "`Masato@❝Just your feelings... It doesn't need to be anything tangible...❞",
+      "pt": "`Masato@❝São só seus sentimentos... Não precisa ser nada concreto...❞"
+    },
+    {
+      "i": 592,
+      "id": "SEEN5001:103",
+      "en": "`Nishizono@❝I don't want to.❞",
+      "pt": "`Nishizono@❝Eu não quero.❞"
+    },
+    {
+      "i": 593,
+      "id": "SEEN5001:104",
+      "en": "`Masato@❝.........❞",
+      "pt": "`Masato@❝.........❞"
+    },
+    {
+      "i": 601,
+      "id": "SEEN5001:105",
+      "en": "`Nishizono@❝Is that all you wanted to say?❞",
+      "pt": "`Nishizono@❝É só isso que você queria dizer?❞"
+    },
+    {
+      "i": 609,
+      "id": "SEEN5001:106",
+      "en": "`Masato@❝...Yes.❞",
+      "pt": "`Masato@❝...Sim.❞"
+    },
+    {
+      "i": 639,
+      "id": "SEEN5001:107",
+      "en": "`Masato@❝Dammit!❞",
+      "pt": "`Masato@❝Porra!❞"
+    },
+    {
+      "i": 640,
+      "id": "SEEN5001:108",
+      "en": "`Riki@❝It's amazing how you completely swallowed your pride...❞",
+      "pt": "`Riki@❝É incrível como você engoliu completamente o seu orgulho...❞"
+    },
+    {
+      "i": 643,
+      "id": "SEEN5001:109",
+      "en": "Rin called the ❝target❞ and came back.",
+      "pt": "Rin ligou para o ❝alvo❞ e voltou."
+    },
+    {
+      "i": 651,
+      "id": "SEEN5001:110",
+      "en": "`Rin@❝I called her.❞",
+      "pt": "`Rin@❝Eu chamei ela.❞"
+    },
+    {
+      "i": 659,
+      "id": "SEEN5001:111",
+      "en": "`Kyousuke@❝Okay, well done, Rin.❞",
+      "pt": "`Kyousuke@❝Ok, ótimo trabalho, Rin.❞"
+    },
+    {
+      "i": 667,
+      "id": "SEEN5001:112",
+      "en": "`Kyousuke@❝Now, let's see what he's gonna do...❞",
+      "pt": "`Kyousuke@❝Agora, vamos ver o que ele vai fazer...❞"
+    },
+    {
+      "i": 675,
+      "id": "SEEN5001:113",
+      "en": "`Masato@❝Okay, here goes...❞",
+      "pt": "`Masato@❝Tá, vamos lá...❞"
+    },
+    {
+      "i": 676,
+      "id": "SEEN5001:114",
+      "en": "Masato headed toward the tree.",
+      "pt": "Masato se dirigiu em direção à árvore."
+    },
+    {
+      "i": 706,
+      "id": "SEEN5001:115",
+      "en": "`Masato@❝Komari, we need to talk.❞",
+      "pt": "`Masato@❝Komari, precisamos conversar.❞"
+    },
+    {
+      "i": 714,
+      "id": "SEEN5001:116",
+      "en": "`Komari@❝Fue? What is it?❞",
+      "pt": "`Komari@❝Fue? O que é isso?❞"
+    },
+    {
+      "i": 722,
+      "id": "SEEN5001:117",
+      "en": "`Masato@❝Starting tomorrow you'll be making me a bento every day!❞",
+      "pt": "`Masato@❝A partir de amanhã, você vai fazer um bento para mim todos os dias!❞"
+    },
+    {
+      "i": 730,
+      "id": "SEEN5001:118",
+      "en": "`Komari@❝Hmm? A bento?❞",
+      "pt": "`Komari@❝Hmm? Um bento?❞"
+    },
+    {
+      "i": 738,
+      "id": "SEEN5001:119",
+      "en": "`Komari@❝Ah... Did you lose your lunch money?❞",
+      "pt": "`Komari@❝Ah... Você perdeu o dinheiro do lanche?❞"
+    },
+    {
+      "i": 746,
+      "id": "SEEN5001:120",
+      "en": "`Masato@❝No, it's not really...❞",
+      "pt": "`Masato@❝Não, não é bem assim...❞"
+    },
+    {
+      "i": 754,
+      "id": "SEEN5001:121",
+      "en": "`Komari@❝Yep, I know how you feel, it's happened to me before～.❞",
+      "pt": "`Komari@❝É, eu sei como você se sente, já aconteceu comigo antes~.❞"
+    },
+    {
+      "i": 755,
+      "id": "SEEN5001:122",
+      "en": "`Komari@❝I lost my wallet... Even though it turned up soon...❞",
+      "pt": "`Komari@❝Perdi minha carteira... Mesmo que ela tenha aparecido logo depois...❞"
+    },
+    {
+      "i": 763,
+      "id": "SEEN5001:123",
+      "en": "`Komari@❝But I didn't have lunch for three days, it was so tough.❞",
+      "pt": "`Komari@❝Mas eu não comi almoço por três dias, foi muito difícil.❞"
+    },
+    {
+      "i": 771,
+      "id": "SEEN5001:124",
+      "en": "`Masato@❝No, that's not what I'm talking about...❞",
+      "pt": "`Masato@❝Não, não é isso que estou falando...❞"
+    },
+    {
+      "i": 779,
+      "id": "SEEN5001:125",
+      "en": "`Komari@❝Fue? It's not?❞",
+      "pt": "`Komari@❝Foi? Não é?❞"
+    },
+    {
+      "i": 787,
+      "id": "SEEN5001:126",
+      "en": "`Masato@❝It's...❞",
+      "pt": "`Masato@❝É...❞"
+    },
+    {
+      "i": 795,
+      "id": "SEEN5001:127",
+      "en": "`Masato@❝It's not exactly maybe wrong...❞",
+      "pt": "`Masato@❝Não é exatamente que talvez esteja errado...❞"
+    },
+    {
+      "i": 803,
+      "id": "SEEN5001:128",
+      "en": "`Komari@❝Yep, so when in trouble we should help each other out～.❞",
+      "pt": "`Komari@❝É, então quando estamos em apuros, devemos ajudar uns aos outros~.❞"
+    },
+    {
+      "i": 811,
+      "id": "SEEN5001:129",
+      "en": "`Komari@❝Here's a Belgian waffle for you.❞",
+      "pt": "`Komari@❝Aqui está um waffle belga para você.❞"
+    },
+    {
+      "i": 819,
+      "id": "SEEN5001:130",
+      "en": "`Masato@❝Wait, I mean not now, hey?❞",
+      "pt": "`Masato@❝Espera, quero dizer, não agora, hein?❞"
+    },
+    {
+      "i": 827,
+      "id": "SEEN5001:131",
+      "en": "`Komari@❝Well, I'm busy, so I'll see you later.❞",
+      "pt": "`Komari@❝Bem, estou ocupado, então nos vemos mais tarde.❞"
+    },
+    {
+      "i": 828,
+      "id": "SEEN5001:132",
+      "en": "Komari-san handed him a waffle and was already walking out of sight.",
+      "pt": "Komari-san entregou-lhe um waffle e já estava saindo de vista."
+    },
+    {
+      "i": 858,
+      "id": "SEEN5001:133",
+      "en": "`Masato@❝Did you see that? It was a piece of cake.❞",
+      "pt": "`Masato@❝Você viu isso? Foi um bolo fácil.❞"
+    },
+    {
+      "i": 866,
+      "id": "SEEN5001:134",
+      "en": "`Kyousuke@❝I can't believe you can say that with a straight face.❞",
+      "pt": "`Kyousuke@❝Não consigo acreditar que você pode dizer isso com uma cara séria.❞"
+    },
+    {
+      "i": 867,
+      "id": "SEEN5001:135",
+      "en": "`Riki@❝The only emotion he roused in her was unquestionably pity...❞",
+      "pt": "`Riki@❝A única emoção que ele despertou nela foi, sem dúvida, compaixão...❞"
+    },
+    {
+      "i": 878,
+      "id": "SEEN5001:136",
+      "en": "`Rin@❝I couldn't find her.❞",
+      "pt": "`Rin@❝Eu não consegui encontrá-la.❞"
+    },
+    {
+      "i": 886,
+      "id": "SEEN5001:137",
+      "en": "`Kyousuke@❝Mm, I see.❞",
+      "pt": "`Kyousuke@❝Hmm, entendi.❞"
+    },
+    {
+      "i": 894,
+      "id": "SEEN5001:138",
+      "en": "`Rin@❝I brought Komari-chan instead.❞",
+      "pt": "`Rin@❝Eu trouxe a Komari-chan no lugar.❞"
+    },
+    {
+      "i": 902,
+      "id": "SEEN5001:139",
+      "en": "`Kyousuke@❝...Okay, let's change the target to Komari.❞",
+      "pt": "`Kyousuke@❝...Ok, vamos trocar o alvo para Komari.❞"
+    },
+    {
+      "i": 906,
+      "id": "SEEN5001:140",
+      "en": "Rin called the ❝target❞ and came back.",
+      "pt": "Rin ligou para o ❝alvo❞ e voltou."
+    },
+    {
+      "i": 914,
+      "id": "SEEN5001:141",
+      "en": "`Rin@❝I called her.❞",
+      "pt": "`Rin@❝Eu liguei para ela.❞"
+    },
+    {
+      "i": 922,
+      "id": "SEEN5001:142",
+      "en": "`Kyousuke@❝Okay, well done, Rin.❞",
+      "pt": "`Kyousuke@❝Certo, ótimo trabalho, Rin.❞"
+    },
+    {
+      "i": 930,
+      "id": "SEEN5001:143",
+      "en": "`Kyousuke@❝Now, let's see what he's gonna do...❞",
+      "pt": "`Kyousuke@❝Agora, vamos ver o que ele vai fazer...❞"
+    },
+    {
+      "i": 938,
+      "id": "SEEN5001:144",
+      "en": "`Masato@❝Okay, here goes...❞",
+      "pt": "`Masato@❝Tá, vamos lá...❞"
+    },
+    {
+      "i": 939,
+      "id": "SEEN5001:145",
+      "en": "Masato headed toward the tree.",
+      "pt": "Masato se dirigiu em direção à árvore."
+    },
+    {
+      "i": 969,
+      "id": "SEEN5001:146",
+      "en": "`Masato@❝Saigusa, we need to talk.❞",
+      "pt": "`Masato@❝Saigusa, precisamos conversar.❞"
+    },
+    {
+      "i": 977,
+      "id": "SEEN5001:147",
+      "en": "`Haruka@❝Aye, roger.❞",
+      "pt": "`Haruka@❝Sim, entendido.❞"
+    },
+    {
+      "i": 985,
+      "id": "SEEN5001:148",
+      "en": "`Masato@❝Starting tomorrow you'll be making me... ",
+      "pt": "`Masato@❝A partir de amanhã você vai me fazer... "
+    },
+    {
+      "i": 993,
+      "id": "SEEN5001:149",
+      "en": "wait, what!?❞",
+      "pt": "Espera, o quê!?"
+    },
+    {
+      "i": 994,
+      "id": "SEEN5001:150",
+      "en": "He already got an OK from her before he finished speaking!",
+      "pt": "Ele já tinha recebido o OK dela antes de terminar de falar!"
+    },
+    {
+      "i": 1002,
+      "id": "SEEN5001:151",
+      "en": "`Haruka@❝Nice timing, Masato-kun!❞",
+      "pt": "`Haruka@❝Que timing, Masato-kun!❞"
+    },
+    {
+      "i": 1010,
+      "id": "SEEN5001:152",
+      "en": "`Masato@❝Huh...?❞",
+      "pt": "`Masato@❝Hã...?❞"
+    },
+    {
+      "i": 1018,
+      "id": "SEEN5001:153",
+      "en": "`Haruka@❝Here, take these garbage bags. Don't forget to sort the garbage. Oh, and don't leave the lid on. Pull-tabs are used for making a wheelchair.❞",
+      "pt": "`Haruka@❝Aqui, pegue esses sacos de lixo. Não se esqueça de separar o lixo. Ah, e não deixe a tampa aberta. As abas para puxar são usadas para fazer uma cadeira de rodas.❞"
+    },
+    {
+      "i": 1026,
+      "id": "SEEN5001:154",
+      "en": "`Haruka@❝...Aah, those strict disciplinary committee members are breathing down my neck again, it's such a pain.❞",
+      "pt": "`Haruka@❝...Ah, aqueles membros rigorosos do Comitê de Disciplina estão me cobrando de novo, isso dói tanto.❞"
+    },
+    {
+      "i": 1034,
+      "id": "SEEN5001:155",
+      "en": "`Haruka@❝That's three full bags, should be enough! Masato-kun, thanks a bunch.❞",
+      "pt": "`Haruka@❝São três sacos cheios, deve servir! Masato-kun, muito obrigado mesmo.❞"
+    },
+    {
+      "i": 1042,
+      "id": "SEEN5001:156",
+      "en": "`Masato@❝Ah, yeah...❞",
+      "pt": "`Masato@❝Ah, sim...❞"
+    },
+    {
+      "i": 1043,
+      "id": "SEEN5001:157",
+      "en": "He set about the task he was entrusted with.",
+      "pt": "Ele começou a realizar a tarefa que lhe foi confiada."
+    },
+    {
+      "i": 1051,
+      "id": "SEEN5001:158",
+      "en": "`Masato@❝By the way, will you have a home-made bento for me tomorrow?❞",
+      "pt": "`Masato@❝A propósito, você vai fazer um bento caseiro para mim amanhã?❞"
+    },
+    {
+      "i": 1059,
+      "id": "SEEN5001:159",
+      "en": "`Haruka@❝Eh? I won't?❞",
+      "pt": "`Haruka@❝Hã? Eu não vou?❞"
+    },
+    {
+      "i": 1089,
+      "id": "SEEN5001:160",
+      "en": "`Masato@❝...She's all over me.❞",
+      "pt": "`Masato@❝...Ela está por todo o meu corpo.❞"
+    },
+    {
+      "i": 1090,
+      "id": "SEEN5001:161",
+      "en": "`Riki@❝I think not...❞",
+      "pt": "`Riki@❝Acho que não...❞"
+    },
+    {
+      "i": 1098,
+      "id": "SEEN5001:162",
+      "en": "`Masato@❝Dammit, she just took advantage of me!❞",
+      "pt": "`Masato@❝Porra, ela só se aproveitou de mim!❞"
+    },
+    {
+      "i": 1109,
+      "id": "SEEN5001:163",
+      "en": "`Rin@❝I couldn't find her.❞",
+      "pt": "`Rin@❝Eu não consegui encontrá-la.❞"
+    },
+    {
+      "i": 1117,
+      "id": "SEEN5001:164",
+      "en": "`Kyousuke@❝Mm, I see.❞",
+      "pt": "`Kyousuke@❝Hmm, entendi.❞"
+    },
+    {
+      "i": 1125,
+      "id": "SEEN5001:165",
+      "en": "`Rin@❝I brought Komari-chan instead.❞",
+      "pt": "`Rin@❝Eu trouxe a Komari-chan no lugar.❞"
+    },
+    {
+      "i": 1133,
+      "id": "SEEN5001:166",
+      "en": "`Kyousuke@❝...Okay, let's change the target to Komari.❞",
+      "pt": "`Kyousuke@❝...Ok, vamos trocar o alvo para Komari.❞"
+    },
+    {
+      "i": 1137,
+      "id": "SEEN5001:167",
+      "en": "Rin called the ❝target❞ and came back.",
+      "pt": "Rin ligou para a ❝alvo❞ e voltou."
+    },
+    {
+      "i": 1145,
+      "id": "SEEN5001:168",
+      "en": "`Rin@❝I called her.❞",
+      "pt": "`Rin@❝Eu chamei ela.❞"
+    },
+    {
+      "i": 1153,
+      "id": "SEEN5001:169",
+      "en": "`Kyousuke@❝Okay, well done, Rin.❞",
+      "pt": "`Kyousuke@❝Tá bom, ótimo trabalho, Rin.❞"
+    },
+    {
+      "i": 1161,
+      "id": "SEEN5001:170",
+      "en": "`Kyousuke@❝Now, let's see what he's gonna do...❞",
+      "pt": "`Kyousuke@❝Agora, vamos ver o que ele vai fazer...❞"
+    },
+    {
+      "i": 1169,
+      "id": "SEEN5001:171",
+      "en": "`Masato@❝Okay, here goes...❞",
+      "pt": "`Masato@❝Tá bom, vamos lá...❞"
+    },
+    {
+      "i": 1170,
+      "id": "SEEN5001:172",
+      "en": "Masato headed toward the tree.",
+      "pt": "Masato se dirigiu em direção à árvore."
+    },
+    {
+      "i": 1200,
+      "id": "SEEN5001:173",
+      "en": "`Masato@❝Little Kud, well, hear me out.❞",
+      "pt": "`Masato@❝Kudzinho, bem, ouça o que eu tenho a dizer.❞"
+    },
+    {
+      "i": 1208,
+      "id": "SEEN5001:174",
+      "en": "`Kud@❝Yes, what is it?❞",
+      "pt": "`Kud@❝Sim, o que é?❞"
+    },
+    {
+      "i": 1216,
+      "id": "SEEN5001:175",
+      "en": "`Masato@❝Starting tomorrow you'll be making me a bento every day!❞",
+      "pt": "`Masato@❝A partir de amanhã, você vai fazer um bento pra mim todos os dias!❞"
+    },
+    {
+      "i": 1224,
+      "id": "SEEN5001:176",
+      "en": "`Kud@❝A hand-made bento?❞",
+      "pt": "`Kud@❝Um bento feito à mão?❞"
+    },
+    {
+      "i": 1232,
+      "id": "SEEN5001:177",
+      "en": "`Kud@❝Understood. I was just thinking of trying out a new recipe.❞",
+      "pt": "`Kud@❝Entendido. Eu estava só pensando em experimentar uma nova receita.❞"
+    },
+    {
+      "i": 1233,
+      "id": "SEEN5001:178",
+      "en": "Oh, it's heading in a good direction.",
+      "pt": "Ah, está indo em uma boa direção."
+    },
+    {
+      "i": 1241,
+      "id": "SEEN5001:179",
+      "en": "`Masato@❝Alright, I'll be counting on you from tomorrow!❞",
+      "pt": "`Masato@❝Tá bom, a partir de amanhã vou contar com você!❞"
+    },
+    {
+      "i": 1251,
+      "id": "SEEN5001:180",
+      "en": "`Kud@❝Leave it to me. $K74Okinawan cuisine$K0 is delicious.❞",
+      "pt": "`Kud@❝Deixe comigo. $K74A culinária Okinawa$K0 é deliciosa.❞"
+    },
+    {
+      "i": 1259,
+      "id": "SEEN5001:181",
+      "en": "`Masato@❝Okinawan cuisine?❞",
+      "pt": "`Masato@❝Culinária Okinawana?❞"
+    },
+    {
+      "i": 1267,
+      "id": "SEEN5001:182",
+      "en": "`Kud@❝Yes.❞",
+      "pt": "`Kud@❝Sim.❞"
+    },
+    {
+      "i": 1275,
+      "id": "SEEN5001:183",
+      "en": "`Kud@❝Maminacha, Fuchiba Jushi, Napera Suchika, Moui Nbushi...❞",
+      "pt": "`Kud@❝Maminacha, Fuchiba Jushi, Napera Suchika, Moui Nbushi...❞"
+    },
+    {
+      "i": 1276,
+      "id": "SEEN5001:184",
+      "en": "She was rattling off foreign words at him.",
+      "pt": "Ela estava repetindo palavras estrangeiras para ele."
+    },
+    {
+      "i": 1277,
+      "id": "SEEN5001:185",
+      "en": "Well... Okinawa is a part of Japan too, you know.",
+      "pt": "Bem... Okinawa também faz parte do Japão, sabe?"
+    },
+    {
+      "i": 1285,
+      "id": "SEEN5001:186",
+      "en": "`Kud@❝I will also prepare that famous bitter melon chanpuru.❞",
+      "pt": "`Kud@❝Também prepararei aquele famoso chanpuru de melão amargo.❞"
+    },
+    {
+      "i": 1293,
+      "id": "SEEN5001:187",
+      "en": "`Masato@❝Wha... Bitter melon, isn't it seriously bitter?❞",
+      "pt": "`Masato@❝Quê... Melão amargo, ele é mesmo tão amargo de verdade?❞"
+    },
+    {
+      "i": 1301,
+      "id": "SEEN5001:188",
+      "en": "`Kud@❝Yes, it is.❞",
+      "pt": "`Kud@❝Sim, é.❞"
+    },
+    {
+      "i": 1309,
+      "id": "SEEN5001:189",
+      "en": "`Masato@❝I'm not good with bitter things...❞",
+      "pt": "`Masato@❝Eu não gosto de coisas amargas...❞"
+    },
+    {
+      "i": 1317,
+      "id": "SEEN5001:190",
+      "en": "`Masato@❝Make it something else, please. Like a cutlet...❞",
+      "pt": "`Masato@❝Faça algo diferente, por favor. Tipo um filé...❞"
+    },
+    {
+      "i": 1325,
+      "id": "SEEN5001:191",
+      "en": "`Kud@❝...Inohara-san.❞",
+      "pt": "`Kud@❝...Inohara-san.❞"
+    },
+    {
+      "i": 1333,
+      "id": "SEEN5001:192",
+      "en": "`Kud@❝You'll never grow big if you're picky about your food.❞",
+      "pt": "`Kud@❝Você nunca vai crescer muito se for exigente com a comida.❞"
+    },
+    {
+      "i": 1341,
+      "id": "SEEN5001:193",
+      "en": "`Kud@❝Listen well, there are five different kinds of nutrients...❞",
+      "pt": "`Kud@❝Ouve bem, existem cinco tipos diferentes de nutrientes...❞"
+    },
+    {
+      "i": 1348,
+      "id": "SEEN5001:194",
+      "en": "She launched into a lecture.",
+      "pt": "Ela começou a dar uma palestra."
+    },
+    {
+      "i": 1356,
+      "id": "SEEN5001:195",
+      "en": "`Kud@❝And that's why, Inohara-san, you're not eating enough vegetables and so I'm going to make you a bento full of them.❞",
+      "pt": "`Kud@❝E é por isso que, Inohara-san, você não está comendo vegetais o suficiente, então eu vou fazer um bento cheio deles para você.❞"
+    },
+    {
+      "i": 1364,
+      "id": "SEEN5001:196",
+      "en": "`Masato@❝Ho-hold it... It was my mistake, forget what I said...❞",
+      "pt": "`Masato@❝Calma aí... Foi minha culpa, esqueça o que eu disse...❞"
+    },
+    {
+      "i": 1372,
+      "id": "SEEN5001:197",
+      "en": "`Kud@❝Yes? Are you sure?❞",
+      "pt": "`Kud@❝Sim? Você tem certeza?❞"
+    },
+    {
+      "i": 1402,
+      "id": "SEEN5001:198",
+      "en": "`Masato@❝I put the offer on hold until the day I can eat bitter melon...❞",
+      "pt": "`Masato@❝Eu deixo essa oferta de lado até o dia em que conseguir comer melão amargo...❞"
+    },
+    {
+      "i": 1403,
+      "id": "SEEN5001:199",
+      "en": "`Riki@❝We shed some light on your food preferences...❞",
+      "pt": "`Riki@❝Vamos esclarecer um pouco suas preferências alimentares...❞"
+    },
+    {
+      "i": 1411,
+      "id": "SEEN5001:200",
+      "en": "`Kyousuke@❝And that didn't prove to be effective at all.❞",
+      "pt": "`Kyousuke@❝E isso não se mostrou eficaz de jeito nenhum.❞"
+    },
+    {
+      "i": 1442,
+      "id": "SEEN5001:201",
+      "en": "`Kyousuke@❝Anyhow, it's Kengo's turn.❞",
+      "pt": "`Kyousuke@❝De qualquer forma, agora é a vez de Kengo.❞"
+    },
+    {
+      "i": 1451,
+      "id": "SEEN5001:202",
+      "en": "`Kengo@❝Ready when you are.❞",
+      "pt": "`Kengo@❝Pronto quando você estiver.❞"
+    },
+    {
+      "i": 1461,
+      "id": "SEEN5001:203",
+      "en": "`Kengo@❝Kuh...❞",
+      "pt": "`Kengo@❝Kuh...❞"
+    },
+    {
+      "i": 1462,
+      "id": "SEEN5001:204",
+      "en": "`Kengo@❝Since I made the mistake of drawing a lot, I have no other choice...❞",
+      "pt": "`Kengo@❝Como cometi o erro de desenhar bastante, não tenho outra escolha...❞"
+    },
+    {
+      "i": 1471,
+      "id": "SEEN5001:205",
+      "en": "`Kyousuke@❝Okay, Rin, one more time.❞",
+      "pt": "`Kyousuke@❝Tá bom, Rin, mais uma vez.❞"
+    },
+    {
+      "i": 1479,
+      "id": "SEEN5001:206",
+      "en": "`Rin@❝Got it.❞",
+      "pt": "`Rin@❝Entendi.❞"
+    },
+    {
+      "i": 1487,
+      "id": "SEEN5001:207",
+      "en": "`Kyousuke@❝Well... Let's see how far Kengo, known as the Romantic President, will get.❞",
+      "pt": "`Kyousuke@❝Bem... Vamos ver até onde o Kengo, conhecido como o Presidente Romântico, vai chegar.❞"
+    },
+    {
+      "i": 1488,
+      "id": "SEEN5001:208",
+      "en": "`Riki@❝I've never heard anyone call him that.❞",
+      "pt": "`Riki@❝Nunca ouvi ninguém chamá-lo assim.❞"
+    },
+    {
+      "i": 1521,
+      "id": "SEEN5001:209",
+      "en": "`Rin@❝I couldn't find her.❞",
+      "pt": "`Rin@❝Eu não consegui encontrá-la.❞"
+    },
+    {
+      "i": 1529,
+      "id": "SEEN5001:210",
+      "en": "`Kyousuke@❝Mm, I see.❞",
+      "pt": "`Kyousuke@❝Hmm, entendi.❞"
+    },
+    {
+      "i": 1537,
+      "id": "SEEN5001:211",
+      "en": "`Rin@❝I brought Komari-chan instead.❞",
+      "pt": "`Rin@❝Eu trouxe a Komari-chan no lugar.❞"
+    },
+    {
+      "i": 1545,
+      "id": "SEEN5001:212",
+      "en": "`Kyousuke@❝...Okay, let's change the target to Komari.❞",
+      "pt": "`Kyousuke@❝...Ok, vamos mudar o alvo para Komari.❞"
+    },
+    {
+      "i": 1579,
+      "id": "SEEN5001:213",
+      "en": "`Rin@❝I couldn't find anyone but Komari-chan again.❞",
+      "pt": "`Rin@❝Mais uma vez, não consegui encontrar ninguém além de Komari-chan.❞"
+    },
+    {
+      "i": 1587,
+      "id": "SEEN5001:214",
+      "en": "`Kyousuke@❝Okay, we'll have to change the target to Komari.❞",
+      "pt": "`Kyousuke@❝Certo, vamos ter que mudar o alvo para Komari.❞"
+    },
+    {
+      "i": 1621,
+      "id": "SEEN5001:215",
+      "en": "`Kengo@❝Nishizono... Do you have a minute?❞",
+      "pt": "`Kengo@❝Nishizono... Você tem um minuto?❞"
+    },
+    {
+      "i": 1629,
+      "id": "SEEN5001:216",
+      "en": "`Nishizono@❝Yes, what's the matter?❞",
+      "pt": "`Nishizono@❝Sim, qual é o problema?❞"
+    },
+    {
+      "i": 1637,
+      "id": "SEEN5001:217",
+      "en": "`Kengo@❝Won't you... talk about love with me?❞",
+      "pt": "`Kengo@❝Você não vai... falar sobre amor comigo?❞"
+    },
+    {
+      "i": 1645,
+      "id": "SEEN5001:218",
+      "en": "`Nishizono@❝Yes.❞",
+      "pt": "`Nishizono@❝Sim.❞"
+    },
+    {
+      "i": 1653,
+      "id": "SEEN5001:219",
+      "en": "`Kengo@❝Then, can you move a little? I can't sit like this. Or, perhaps, you want to sit as close to me as possible?❞",
+      "pt": "`Kengo@❝Então, você pode se mover um pouco? Não consigo ficar sentado assim. Ou talvez você queira se sentar o mais perto de mim possível?❞"
+    },
+    {
+      "i": 1661,
+      "id": "SEEN5001:220",
+      "en": "`Nishizono@❝No, that's not what I meant with the ❛yes❜ just now. ❛Won't you talk about love with me? Yes, I won't,❜ is what I meant.❞",
+      "pt": "`Nishizono@❝Não, não foi isso que eu quis dizer com o ❛sim❜ agora há pouco. O que eu quis dizer foi: ❛Você não vai falar sobre amor comigo? Sim, não vou,❜.❞"
+    },
+    {
+      "i": 1669,
+      "id": "SEEN5001:221",
+      "en": "`Kengo@❝.........❞",
+      "pt": "`Kengo@❝.........❞"
+    },
+    {
+      "i": 1670,
+      "id": "SEEN5001:222",
+      "en": "He was getting ahead of himself, and her answer came as all the bigger a shock to him...",
+      "pt": "Ele estava se precipitando, e sua resposta foi um choque ainda maior para ele..."
+    },
+    {
+      "i": 1678,
+      "id": "SEEN5001:223",
+      "en": "`Kyousuke@❝Noooo, our Romantic President!❞",
+      "pt": "`Kyousuke@❝Não, nosso Presidente Romântico!❞"
+    },
+    {
+      "i": 1686,
+      "id": "SEEN5001:224",
+      "en": "`Nishizono@❝I don't mind spending time with everyone, but please don't make me a part of your poor jokes.❞",
+      "pt": "`Nishizono@❝Não me importo de passar tempo com todos, mas, por favor, não me torne parte das suas piadas malucas.❞"
+    },
+    {
+      "i": 1687,
+      "id": "SEEN5001:225",
+      "en": "`Nishizono@❝Komari-san and Noumi-san would take your words seriously.❞",
+      "pt": "`Nishizono@❝Komari-san e Noumi-san levariam suas palavras a sério.❞"
+    },
+    {
+      "i": 1695,
+      "id": "SEEN5001:226",
+      "en": "`Kengo@❝Yes... I'm sorry.❞",
+      "pt": "`Kengo@❝Sim... Desculpe.❞"
+    },
+    {
+      "i": 1725,
+      "id": "SEEN5001:227",
+      "en": "`Kengo@❝.........❞",
+      "pt": "`Kengo@❝.........❞"
+    },
+    {
+      "i": 1733,
+      "id": "SEEN5001:228",
+      "en": "`Kyousuke@❝It's okay, say no more. Come and bury your face into this chest of mine.❞",
+      "pt": "`Kyousuke@❝Tudo bem, não precisa dizer mais nada. Venha e enterre seu rosto nesta minha caixa.❞"
+    },
+    {
+      "i": 1740,
+      "id": "SEEN5001:229",
+      "en": "He ignored even Kyousuke and continued mumbling with his head leaning on the wall.",
+      "pt": "Ele ignorou até mesmo Kyousuke e continuou murmurando, encostando a cabeça na parede."
+    },
+    {
+      "i": 1774,
+      "id": "SEEN5001:230",
+      "en": "`Rin@❝I couldn't find her.❞",
+      "pt": "`Rin@❝Eu não consegui encontrá-la.❞"
+    },
+    {
+      "i": 1782,
+      "id": "SEEN5001:231",
+      "en": "`Kyousuke@❝Mm, I see.❞",
+      "pt": "`Kyousuke@❝Hmm, entendi.❞"
+    },
+    {
+      "i": 1790,
+      "id": "SEEN5001:232",
+      "en": "`Rin@❝I brought Komari-chan instead.❞",
+      "pt": "`Rin@❝Eu trouxe a Komari-chan no lugar dela.❞"
+    },
+    {
+      "i": 1798,
+      "id": "SEEN5001:233",
+      "en": "`Kyousuke@❝...Okay, let's change the target to Komari.❞",
+      "pt": "`Kyousuke@❝...Tá bom, vamos trocar o alvo para a Komari.❞"
+    },
+    {
+      "i": 1832,
+      "id": "SEEN5001:234",
+      "en": "`Rin@❝I couldn't find anyone but Komari-chan again.❞",
+      "pt": "`Rin@❝Eu não consegui encontrar ninguém, só mais uma vez Komari-chan.❞"
+    },
+    {
+      "i": 1840,
+      "id": "SEEN5001:235",
+      "en": "`Kyousuke@❝Okay, we'll have to change the target to Komari.❞",
+      "pt": "`Kyousuke@❝Certo, vamos ter que mudar o alvo para Komari.❞"
+    },
+    {
+      "i": 1874,
+      "id": "SEEN5001:236",
+      "en": "`Kengo@❝Noumi... Do you have a moment?❞",
+      "pt": "`Kengo@❝Noumi... Tem um minuto?❞"
+    },
+    {
+      "i": 1882,
+      "id": "SEEN5001:237",
+      "en": "`Kud@❝Yes, what's the matter?❞",
+      "pt": "`Kud@❝Sim, qual é o problema?❞"
+    },
+    {
+      "i": 1890,
+      "id": "SEEN5001:238",
+      "en": "`Kengo@❝Let's talk... About love.❞",
+      "pt": "`Kengo@❝Vamos conversar... Sobre amor.❞"
+    },
+    {
+      "i": 1898,
+      "id": "SEEN5001:239",
+      "en": "`Kud@❝Love... Ai...❞",
+      "pt": "`Kud@❝Amor... Ai...❞"
+    },
+    {
+      "i": 1906,
+      "id": "SEEN5001:240",
+      "en": "`Kud@❝...I!❞",
+      "pt": "`Kud@❝...Eu!❞"
+    },
+    {
+      "i": 1914,
+      "id": "SEEN5001:241",
+      "en": "`Kud@❝You wish to talk about your own existence, that's so very philosophical!❞",
+      "pt": "`Kud@❝Você quer falar sobre a própria existência, isso é muito filosófico!❞"
+    },
+    {
+      "i": 1922,
+      "id": "SEEN5001:242",
+      "en": "`Kengo@❝Ah, no...❞",
+      "pt": "`Kengo@❝Ah, não...❞"
+    },
+    {
+      "i": 1930,
+      "id": "SEEN5001:243",
+      "en": "`Kud@❝Miyazawa-san, where do you come from, and where does your path lead?❞",
+      "pt": "`Kud@❝Miyazawa-san, de onde você vem e para onde seu caminho leva?❞"
+    },
+    {
+      "i": 1938,
+      "id": "SEEN5001:244",
+      "en": "`Kengo@❝Eh?❞",
+      "pt": "`Kengo@❝Hã?❞"
+    },
+    {
+      "i": 1946,
+      "id": "SEEN5001:245",
+      "en": "`Kengo@❝I came from the sea, and am heading to the mountains, I guess...❞",
+      "pt": "`Kengo@❝Eu vim do mar e estou indo para as montanhas, acho...❞"
+    },
+    {
+      "i": 1954,
+      "id": "SEEN5001:246",
+      "en": "`Kud@❝So philosophical!❞",
+      "pt": "`Kud@❝Que filosófico!❞"
+    },
+    {
+      "i": 1962,
+      "id": "SEEN5001:247",
+      "en": "`Kud@❝The sea is the origin of all life...❞",
+      "pt": "`Kud@❝O mar é a origem de toda vida...❞"
+    },
+    {
+      "i": 1963,
+      "id": "SEEN5001:248",
+      "en": "`Kud@❝From thence you came ashore, and with a sword you make your way for the mountains...❞",
+      "pt": "`Kud@❝Daí você chegou à terra firme e, com uma espada, seguiu em direção às montanhas...❞"
+    },
+    {
+      "i": 1971,
+      "id": "SEEN5001:249",
+      "en": "`Kud@❝And then... ❛Hold on, do you think you can just go through❜?❞",
+      "pt": "`Kud@❝E então... ❛Espera aí, você acha que consegue simplesmente passar por isso?❞❞"
+    },
+    {
+      "i": 1979,
+      "id": "SEEN5001:250",
+      "en": "`Kud@❝Ah! Boss... It's that guy with a reward on his head!❞",
+      "pt": "`Kud@❝Ah! Chefe... É aquele cara com uma recompensa na cabeça!❞"
+    },
+    {
+      "i": 1987,
+      "id": "SEEN5001:251",
+      "en": "`Kud@❝What!? Okay, chaaarge!❞",
+      "pt": "`Kud@❝O quê!? Tá bom, cara!❞"
+    },
+    {
+      "i": 1995,
+      "id": "SEEN5001:252",
+      "en": "`Kud@❝Right?❞",
+      "pt": "`Kud@❝É isso, né?❞"
+    },
+    {
+      "i": 2003,
+      "id": "SEEN5001:253",
+      "en": "`Kengo@❝Which of them is me?❞",
+      "pt": "`Kengo@❝Qual deles sou eu?❞"
+    },
+    {
+      "i": 2011,
+      "id": "SEEN5001:254",
+      "en": "`Kud@❝The person who goes ❛It's that guy with a reward on his head!❜❞",
+      "pt": "`Kud@❝A pessoa que diz ❛É aquele cara com uma recompensa na cabeça!❜❞"
+    },
+    {
+      "i": 2041,
+      "id": "SEEN5001:255",
+      "en": "`Kengo@❝I'd rather I had at least been the brigand... No, the boss...❞",
+      "pt": "`Kengo@❝Preferia ter sido pelo menos o bandido... Não, o chefe...❞"
+    },
+    {
+      "i": 2042,
+      "id": "SEEN5001:256",
+      "en": "`Riki@❝So, you were a petty bandit, eh...❞",
+      "pt": "`Riki@❝Então, você era um bandido insignificante, né...❞"
+    },
+    {
+      "i": 2050,
+      "id": "SEEN5001:257",
+      "en": "`Kyousuke@❝A failure.❞",
+      "pt": "`Kyousuke@❝Um fracasso.❞"
+    },
+    {
+      "i": 2082,
+      "id": "SEEN5001:258",
+      "en": "`Kengo@❝Kamikita... Do you have a moment?❞",
+      "pt": "`Kengo@❝Kamikita... Você tem um momento?❞"
+    },
+    {
+      "i": 2090,
+      "id": "SEEN5001:259",
+      "en": "`Komari@❝Yep, I do～.❞",
+      "pt": "`Komari@❝Sim, eu faço~.❞"
+    },
+    {
+      "i": 2091,
+      "id": "SEEN5001:260",
+      "en": "`Komari@❝What do you want?❞",
+      "pt": "`Komari@❝O que você quer?❞"
+    },
+    {
+      "i": 2099,
+      "id": "SEEN5001:261",
+      "en": "`Kengo@❝Let's talk... About love.❞",
+      "pt": "`Kengo@❝Vamos conversar... Sobre amor.❞"
+    },
+    {
+      "i": 2107,
+      "id": "SEEN5001:262",
+      "en": "`Komari@❝Eh...❞",
+      "pt": "`Komari@❝Hã...❞"
+    },
+    {
+      "i": 2108,
+      "id": "SEEN5001:263",
+      "en": "`Komari@❝Could it be that you've fallen under someone's charm...?❞",
+      "pt": "`Komari@❝Será que você já se deixou cativar por alguém...?❞"
+    },
+    {
+      "i": 2116,
+      "id": "SEEN5001:264",
+      "en": "`Kengo@❝Exactly.❞",
+      "pt": "`Kengo@❝Exatamente.❞"
+    },
+    {
+      "i": 2124,
+      "id": "SEEN5001:265",
+      "en": "`Kyousuke@❝Nothing less from the Romantic President...❞",
+      "pt": "`Kyousuke@❝Nada menos do Presidente Romântico...❞"
+    },
+    {
+      "i": 2132,
+      "id": "SEEN5001:266",
+      "en": "`Komari@❝Yep, I get it.❞",
+      "pt": "`Komari@❝É, entendi.❞"
+    },
+    {
+      "i": 2133,
+      "id": "SEEN5001:267",
+      "en": "`Komari@❝Leave it to me! I'll give it my best shot～!❞",
+      "pt": "`Komari@❝Deixe comigo! Vou dar o meu melhor esforço~!❞"
+    },
+    {
+      "i": 2147,
+      "id": "SEEN5001:268",
+      "en": "`Kyousuke@❝Oh? I don't like where this is going...❞",
+      "pt": "`Kyousuke@❝Oh? Não gosto do rumo que isso está tomando...❞"
+    },
+    {
+      "i": 2155,
+      "id": "SEEN5001:269",
+      "en": "`Komari@❝I'll become your cupid of love.❞",
+      "pt": "`Komari@❝Eu serei o seu Cupido do amor.❞"
+    },
+    {
+      "i": 2156,
+      "id": "SEEN5001:270",
+      "en": "`Komari@❝So, who's the lucky girl?❞",
+      "pt": "`Komari@❝Então, quem é a garota sortuda?❞"
+    },
+    {
+      "i": 2164,
+      "id": "SEEN5001:271",
+      "en": "Without saying a word, Kengo simply pointed at her.",
+      "pt": "Sem dizer uma palavra, Kengo simplesmente apontou para ela."
+    },
+    {
+      "i": 2172,
+      "id": "SEEN5001:272",
+      "en": "`Komari@❝Fue? Yep, I'm your cupid.❞",
+      "pt": "`Komari@❝Foi? É, eu sou o seu cupido.❞"
+    },
+    {
+      "i": 2180,
+      "id": "SEEN5001:273",
+      "en": "`Kengo@❝Then shoot your arrow right up into the air. It will find its goal.❞",
+      "pt": "`Kengo@❝Então dispara o teu flecha diretamente para o ar. Ele encontrará seu alvo.❞"
+    },
+    {
+      "i": 2188,
+      "id": "SEEN5001:274",
+      "en": "`Kyousuke@❝Nothing less from the Romantic President!❞",
+      "pt": "`Kyousuke@❝Nada menos do Presidente Romântico!❞"
+    },
+    {
+      "i": 2189,
+      "id": "SEEN5001:275",
+      "en": "`Riki@❝If she shoots an arrow straight up in the air, it'll come right back to her.❞",
+      "pt": "`Riki@❝Se ela disparar uma flecha direto para o alto, ela vai voltar correndo até ela.❞"
+    },
+    {
+      "i": 2197,
+      "id": "SEEN5001:276",
+      "en": "`Komari@❝Got it.❞",
+      "pt": "`Komari@❝Entendi.❞"
+    },
+    {
+      "i": 2198,
+      "id": "SEEN5001:277",
+      "en": "Komari-san faced up to the sky and released an arrow.",
+      "pt": "Komari-san encarou o céu e lançou uma flecha."
+    },
+    {
+      "i": 2206,
+      "id": "SEEN5001:278",
+      "en": "`Haruka@❝Yahaa.❞",
+      "pt": "`Haruka@❝Yahaa.❞"
+    },
+    {
+      "i": 2207,
+      "id": "SEEN5001:279",
+      "en": "In an unbelievable turn of events, right there Haruka-san poked her head out of the window!",
+      "pt": "Numa reviravolta inacreditável, lá naquele momento, Haruka-san apareceu de cabeça pela janela!"
+    },
+    {
+      "i": 2215,
+      "id": "SEEN5001:280",
+      "en": "`Haruka@❝Gyaaah! Something came flying at me!❞",
+      "pt": "`Haruka@❝Gyaaah! Alguma coisa voou em minha direção!❞"
+    },
+    {
+      "i": 2223,
+      "id": "SEEN5001:281",
+      "en": "`Komari@❝Ah, it really found its goal!❞",
+      "pt": "`Komari@❝Ah, ele realmente encontrou o seu alvo!❞"
+    },
+    {
+      "i": 2231,
+      "id": "SEEN5001:282",
+      "en": "`Komari@❝Just wait here a moment, I'll go talk to Haru-chan!❞",
+      "pt": "`Komari@❝Espere aqui um pouco, eu vou falar com Haru-chan!❞"
+    },
+    {
+      "i": 2239,
+      "id": "SEEN5001:283",
+      "en": "`Kengo@❝Woaaah, wait up!❞",
+      "pt": "`Kengo@❝Uau, espere aí!❞"
+    },
+    {
+      "i": 2247,
+      "id": "SEEN5001:284",
+      "en": "`Komari@❝Mm?❞",
+      "pt": "`Komari@❝Hmm?❞"
+    },
+    {
+      "i": 2255,
+      "id": "SEEN5001:285",
+      "en": "`Kengo@❝Pretend that... this never happened...❞",
+      "pt": "`Kengo@❝Fingir que... isso nunca aconteceu...❞"
+    },
+    {
+      "i": 2263,
+      "id": "SEEN5001:286",
+      "en": "`Komari@❝Fue?❞",
+      "pt": "`Komari@❝Foi?❞"
+    },
+    {
+      "i": 2293,
+      "id": "SEEN5001:287",
+      "en": "`Kyousuke@❝What happened, Romantic President!❞",
+      "pt": "`Kyousuke@❝O que aconteceu, Presidente Romântico!❞"
+    },
+    {
+      "i": 2301,
+      "id": "SEEN5001:288",
+      "en": "`Kengo@❝Well... An unexpected accident got in the way...❞",
+      "pt": "`Kengo@❝Bem... Um acidente inesperado atrapalhou tudo...❞"
+    },
+    {
+      "i": 2302,
+      "id": "SEEN5001:289",
+      "en": "`Riki@❝It was a miracle...❞",
+      "pt": "`Riki@❝Foi um milagre...❞"
+    },
+    {
+      "i": 2336,
+      "id": "SEEN5001:290",
+      "en": "`Rin@❝I couldn't find her.❞",
+      "pt": "`Rin@❝Eu não consegui encontrá-la.❞"
+    },
+    {
+      "i": 2344,
+      "id": "SEEN5001:291",
+      "en": "`Kyousuke@❝Mm, I see.❞",
+      "pt": "`Kyousuke@❝Hmm, entendi.❞"
+    },
+    {
+      "i": 2352,
+      "id": "SEEN5001:292",
+      "en": "`Rin@❝I brought Komari-chan instead.❞",
+      "pt": "`Rin@❝Eu trouxe a Komari-chan no lugar.❞"
+    },
+    {
+      "i": 2360,
+      "id": "SEEN5001:293",
+      "en": "`Kyousuke@❝...Okay, let's change the target to Komari.❞",
+      "pt": "`Kyousuke@❝...Ok, vamos trocar o alvo para Komari.❞"
+    },
+    {
+      "i": 2394,
+      "id": "SEEN5001:294",
+      "en": "`Rin@❝I couldn't find anyone but Komari-chan again.❞",
+      "pt": "`Rin@❝Mais uma vez, não consegui encontrar ninguém além de Komari-chan.❞"
+    },
+    {
+      "i": 2402,
+      "id": "SEEN5001:295",
+      "en": "`Kyousuke@❝Okay, we'll have to change the target to Komari.❞",
+      "pt": "`Kyousuke@❝Tá bom, vamos ter que mudar o alvo para Komari.❞"
+    },
+    {
+      "i": 2436,
+      "id": "SEEN5001:296",
+      "en": "`Kengo@❝Saigusa... Do you have a moment?❞",
+      "pt": "`Kengo@❝Saigusa... Você tem um momento?❞"
+    },
+    {
+      "i": 2444,
+      "id": "SEEN5001:297",
+      "en": "`Haruka@❝Yeah? What is it, Kengo-kun?❞",
+      "pt": "`Haruka@❝Hã? O que foi, Kengo-kun?❞"
+    },
+    {
+      "i": 2452,
+      "id": "SEEN5001:298",
+      "en": "`Kengo@❝Let's talk... About love.❞",
+      "pt": "`Kengo@❝Vamos conversar... Sobre amor.❞"
+    },
+    {
+      "i": 2461,
+      "id": "SEEN5001:299",
+      "en": "`Haruka@❝Oh well, still nutty, I see.❞",
+      "pt": "`Haruka@❝Tá bom, ainda meio maluco, viu.❞"
+    },
+    {
+      "i": 2469,
+      "id": "SEEN5001:300",
+      "en": "`Haruka@❝So, who're you talking about?❞",
+      "pt": "`Haruka@❝Então, sobre quem você tá falando?❞"
+    },
+    {
+      "i": 2479,
+      "id": "SEEN5001:301",
+      "en": "`Haruka@❝Eh, who're you talking about?❞",
+      "pt": "`Haruka@❝Eh, você tá falando de quem?❞"
+    },
+    {
+      "i": 2481,
+      "id": "SEEN5001:302",
+      "en": "...The thought that she would, in fact, be his object of affection didn't even seem to cross her mind.",
+      "pt": "...A ideia de que ela, na verdade, seria o objeto do seu afeto nem parecia passar pela cabeça dela."
+    },
+    {
+      "i": 2495,
+      "id": "SEEN5001:303",
+      "en": "`Kyousuke@❝This is where our Romantic President gets to show what he's made of.❞",
+      "pt": "`Kyousuke@❝É aqui que nosso Presidente Romântico pode mostrar do que é capaz.❞"
+    },
+    {
+      "i": 2496,
+      "id": "SEEN5001:304",
+      "en": "`Riki@❝Well...❞",
+      "pt": "`Riki@❝Bem...❞"
+    },
+    {
+      "i": 2503,
+      "id": "SEEN5001:305",
+      "en": "...I really thought it would be best if he backed out right there and then, instead.",
+      "pt": "...Eu realmente achei que seria melhor se ele recuasse logo ali e agora, em vez disso."
+    },
+    {
+      "i": 2511,
+      "id": "SEEN5001:306",
+      "en": "Without speaking, Kengo simply pointed at her.",
+      "pt": "Sem falar, Kengo simplesmente apontou para ela."
+    },
+    {
+      "i": 2519,
+      "id": "SEEN5001:307",
+      "en": "`Haruka@❝What?❞",
+      "pt": "`Haruka@❝O quê?❞"
+    },
+    {
+      "i": 2520,
+      "id": "SEEN5001:308",
+      "en": "She turned around.",
+      "pt": "Ela se virou."
+    },
+    {
+      "i": 2521,
+      "id": "SEEN5001:309",
+      "en": "...It didn't occur to her that he was pointing at her.",
+      "pt": "...Ela não se deu conta de que ele estava apontando para ela."
+    },
+    {
+      "i": 2529,
+      "id": "SEEN5001:310",
+      "en": "`Haruka@❝Um...❞",
+      "pt": "`Haruka@❝Um...❞"
+    },
+    {
+      "i": 2536,
+      "id": "SEEN5001:311",
+      "en": "There, at the end of her sight, was Sasasegawa-san!",
+      "pt": "Ali, no fim do seu campo de visão, estava Sasasegawa-san!"
+    },
+    {
+      "i": 2544,
+      "id": "SEEN5001:312",
+      "en": "`Haruka@❝Eh... Seriously?❞",
+      "pt": "`Haruka@❝Hã... Sério?❞"
+    },
+    {
+      "i": 2552,
+      "id": "SEEN5001:313",
+      "en": "`Kengo@❝Nooo!❞",
+      "pt": "`Kengo@❝Não!❞"
+    },
+    {
+      "i": 2560,
+      "id": "SEEN5001:314",
+      "en": "`Haruka@❝Ahahaha, why not, just go out with her.❞",
+      "pt": "`Haruka@❝Ahaaha, por que não? Só saia com ela.❞"
+    },
+    {
+      "i": 2568,
+      "id": "SEEN5001:315",
+      "en": "`Haruka@❝Haruchin will cheer you on? Well, why waste time, let's just call her...❞",
+      "pt": "`Haruka@❝A Haru-chan vai te dar força? Bem, por que perder tempo, vamos simplesmente chamá-la de...❞"
+    },
+    {
+      "i": 2576,
+      "id": "SEEN5001:316",
+      "en": "`Kengo@❝Wait, on a second thought, that's enough...❞",
+      "pt": "`Kengo@❝Espera, depois de pensar um pouco, já chega disso...❞"
+    },
+    {
+      "i": 2584,
+      "id": "SEEN5001:317",
+      "en": "`Haruka@❝Eh? Are you sure?❞",
+      "pt": "`Haruka@❝Hã? Você tem certeza?❞"
+    },
+    {
+      "i": 2592,
+      "id": "SEEN5001:318",
+      "en": "`Sasami@❝O-oh... Miyazawa-san.❞",
+      "pt": "`Sasami@❝Oh... Miyazawa-san.❞"
+    },
+    {
+      "i": 2593,
+      "id": "SEEN5001:319",
+      "en": "She came to them on her own!",
+      "pt": "Ela veio até eles por conta própria!"
+    },
+    {
+      "i": 2594,
+      "id": "SEEN5001:320",
+      "en": "I had a terrible premonition...!",
+      "pt": "Eu tive uma premonição terrível...!"
+    },
+    {
+      "i": 2602,
+      "id": "SEEN5001:321",
+      "en": "`Sasami@❝How do you fare?❞",
+      "pt": "`Sasami@❝Como você está?❞"
+    },
+    {
+      "i": 2610,
+      "id": "SEEN5001:322",
+      "en": "`Haruka@❝Ah, seems like Kengo-kun has something to tell you.❞",
+      "pt": "`Haruka@❝Ah, parece que Kengo-kun tem algo para te contar.❞"
+    },
+    {
+      "i": 2618,
+      "id": "SEEN5001:323",
+      "en": "`Sasami@❝Te-tell... me!?❞",
+      "pt": "`Sasami@❝Diga... pra mim?!❞"
+    },
+    {
+      "i": 2626,
+      "id": "SEEN5001:324",
+      "en": "`Sasami@❝Of course, I will gladly listen to you.❞",
+      "pt": "`Sasami@❝Claro, eu ouviria você de bom grado.❞"
+    },
+    {
+      "i": 2634,
+      "id": "SEEN5001:325",
+      "en": "`Haruka@❝Ooh, Haruchin set yet another couple on the path to love.❞",
+      "pt": "`Haruka@❝Uau, a Haruchin já colocou mais um casal no caminho do amor.❞"
+    },
+    {
+      "i": 2642,
+      "id": "SEEN5001:326",
+      "en": "`Kengo@❝Ah, no...❞",
+      "pt": "`Kengo@❝Ah, não...❞"
+    },
+    {
+      "i": 2650,
+      "id": "SEEN5001:327",
+      "en": "`Haruka@❝The rest is up to you.❞",
+      "pt": "`Haruka@❝O resto depende de você.❞"
+    },
+    {
+      "i": 2651,
+      "id": "SEEN5001:328",
+      "en": "In a blink of an eye she was gone.",
+      "pt": "Num piscar de olhos, ela se foi."
+    },
+    {
+      "i": 2659,
+      "id": "SEEN5001:329",
+      "en": "`Kengo@❝Uoooh...❞",
+      "pt": "`Kengo@❝Uouh...❞"
+    },
+    {
+      "i": 2682,
+      "id": "SEEN5001:330",
+      "en": "He came back.",
+      "pt": "Ele voltou."
+    },
+    {
+      "i": 2690,
+      "id": "SEEN5001:331",
+      "en": "`Kengo@❝How did it come to this...❞",
+      "pt": "`Kengo@❝Como isso chegou a esse ponto...❞"
+    },
+    {
+      "i": 2698,
+      "id": "SEEN5001:332",
+      "en": "`Rin@❝What did you talk to her about?❞",
+      "pt": "`Rin@❝Você falou com ela sobre o quê?❞"
+    },
+    {
+      "i": 2706,
+      "id": "SEEN5001:333",
+      "en": "`Kengo@❝Just some small talk...❞",
+      "pt": "`Kengo@❝Só um papo bobeira...❞"
+    },
+    {
+      "i": 2714,
+      "id": "SEEN5001:334",
+      "en": "`Rin@❝That must've been...❞",
+      "pt": "`Rin@❝Isso deve ter sido...❞"
+    },
+    {
+      "i": 2722,
+      "id": "SEEN5001:335",
+      "en": "`Rin@❝A real disaster...❞",
+      "pt": "`Rin@❝Um desastre total...❞"
+    },
+    {
+      "i": 2723,
+      "id": "SEEN5001:336",
+      "en": "She put her hand on his shoulder in sympathy.",
+      "pt": "Ela colocou a mão no ombro dele em solidariedade."
+    },
+    {
+      "i": 2730,
+      "id": "SEEN5001:337",
+      "en": "`Riki@❝Sasasegawa-san is nothing but a source of misfortune to you, eh...❞",
+      "pt": "`Riki@❝Sasasegawa-san não passa de uma fonte de infortúnio para você, heh...❞"
+    },
+    {
+      "i": 2763,
+      "id": "SEEN5001:338",
+      "en": "`Kyousuke@❝Well... It's finally my debut.❞",
+      "pt": "`Kyousuke@❝Bem... Finalmente é meu debut.❞"
+    },
+    {
+      "i": 2764,
+      "id": "SEEN5001:339",
+      "en": "Kyousuke stepped forward, radiating an aura of self-confidence.",
+      "pt": "Kyousuke deu um passo à frente, irradiando uma aura de confiança em si mesmo."
+    },
+    {
+      "i": 2772,
+      "id": "SEEN5001:340",
+      "en": "Like before, he asked Rin to summon the target.",
+      "pt": "Como antes, ele pediu à Rin que invocasse o alvo."
+    },
+    {
+      "i": 2779,
+      "id": "SEEN5001:341",
+      "en": "In the meanwhile, he was setting something up in the courtyard.",
+      "pt": "Enquanto isso, ele estava preparando alguma coisa no pátio."
+    },
+    {
+      "i": 2787,
+      "id": "SEEN5001:342",
+      "en": "`Masato@❝Isn't that against the rules?❞",
+      "pt": "`Masato@❝Isso não vai contra as regras?❞"
+    },
+    {
+      "i": 2788,
+      "id": "SEEN5001:343",
+      "en": "`Riki@❝Well, let's see how it goes.❞",
+      "pt": "`Riki@❝Bem, vamos ver como vai dar.❞"
+    },
+    {
+      "i": 2819,
+      "id": "SEEN5001:344",
+      "en": "`Kyousuke@❝Watch ooooout!❞",
+      "pt": "`Kyousuke@❝Olha só!❞"
+    },
+    {
+      "i": 2827,
+      "id": "SEEN5001:345",
+      "en": "`Komari@❝Fue? Howaaaa!❞",
+      "pt": "`Komari@❝Fue? Comoaa!❞"
+    },
+    {
+      "i": 2834,
+      "id": "SEEN5001:346",
+      "en": "He suddenly pounced at her, and the two rolled on the ground.",
+      "pt": "Ele de repente saltou em direção a ela, e os dois rolaram no chão."
+    },
+    {
+      "i": 2842,
+      "id": "SEEN5001:347",
+      "en": "`Kyousuke@❝Listen well. You're being targeted.❞",
+      "pt": "`Kyousuke@❝Ouça bem. Você está sendo alvo de ataque.❞"
+    },
+    {
+      "i": 2843,
+      "id": "SEEN5001:348",
+      "en": "He picked up a pebble.",
+      "pt": "Ele pegou uma pedrinha."
+    },
+    {
+      "i": 2851,
+      "id": "SEEN5001:349",
+      "en": "`Kyousuke@❝Look.❞",
+      "pt": "`Kyousuke@❝Olha.❞"
+    },
+    {
+      "i": 2852,
+      "id": "SEEN5001:350",
+      "en": "He tossed it where Komari-san had been standing before.",
+      "pt": "Ele jogou a pedrinha para o lugar onde Komari-san estava antes."
+    },
+    {
+      "i": 2876,
+      "id": "SEEN5001:351",
+      "en": "Boooom!",
+      "pt": "Bum!"
+    },
+    {
+      "i": 2890,
+      "id": "SEEN5001:352",
+      "en": "The pebble was sent flying into the air together with clods of earth.",
+      "pt": "A pedrinha foi lançada ao ar junto com montes de terra."
+    },
+    {
+      "i": 2898,
+      "id": "SEEN5001:353",
+      "en": "`Komari@❝Eeeeh!❞",
+      "pt": "`Komari@❝Eeeeh!❞"
+    },
+    {
+      "i": 2906,
+      "id": "SEEN5001:354",
+      "en": "`Kyousuke@❝Quiet. Do you want them to find us?❞",
+      "pt": "`Kyousuke@❝Silêncio. Você quer que eles nos encontrem?❞"
+    },
+    {
+      "i": 2914,
+      "id": "SEEN5001:355",
+      "en": "`Komari@❝N-no... But, you saved me, and... I have no idea what's going on...❞",
+      "pt": "`Komari@❝N-nao... Mas você me salvou, e... eu não faço ideia do que está acontecendo...❞"
+    },
+    {
+      "i": 2922,
+      "id": "SEEN5001:356",
+      "en": "`Kyousuke@❝Don't say anything.❞",
+      "pt": "`Kyousuke@❝Não diga nada.❞"
+    },
+    {
+      "i": 2930,
+      "id": "SEEN5001:357",
+      "en": "`Kyousuke@❝But the reason why I could save you now, is because...❞",
+      "pt": "`Kyousuke@❝Mas o motivo pelo qual posso salvá-lo agora é porque...❞"
+    },
+    {
+      "i": 2931,
+      "id": "SEEN5001:358",
+      "en": "`Kyousuke@❝I've always been... looking at you.❞",
+      "pt": "`Kyousuke@❝Eu sempre fui... olhando para você.❞"
+    },
+    {
+      "i": 2945,
+      "id": "SEEN5001:359",
+      "en": "`Masato@❝Nothing less from Kyousuke...❞",
+      "pt": "`Masato@❝Nada menos do que isso de Kyousuke...❞"
+    },
+    {
+      "i": 2946,
+      "id": "SEEN5001:360",
+      "en": "`Riki@❝Yeah... He's great at acting...❞",
+      "pt": "`Riki@❝É... Ele é muito bom em fingir...❞"
+    },
+    {
+      "i": 2954,
+      "id": "SEEN5001:361",
+      "en": "`Komari@❝Hm...?❞",
+      "pt": "`Komari@❝Hm...?❞"
+    },
+    {
+      "i": 2955,
+      "id": "SEEN5001:362",
+      "en": "However, his words didn't seem to be getting across to her.",
+      "pt": "No entanto, as palavras dele não pareciam estar chegando até ela."
+    },
+    {
+      "i": 2963,
+      "id": "SEEN5001:363",
+      "en": "`Kyousuke@❝It's our chance. Follow me!❞",
+      "pt": "`Kyousuke@❝É nossa chance. Venha comigo!❞"
+    },
+    {
+      "i": 2970,
+      "id": "SEEN5001:364",
+      "en": "He took a step forward.",
+      "pt": "Ele deu um passo à frente."
+    },
+    {
+      "i": 2994,
+      "id": "SEEN5001:365",
+      "en": "Boooom!",
+      "pt": "Bum!"
+    },
+    {
+      "i": 3008,
+      "id": "SEEN5001:366",
+      "en": "The ground exploded beneath Kyousuke and sent him diving forward.",
+      "pt": "O chão explodiu sob Kyousuke e o fez mergulhar para a frente."
+    },
+    {
+      "i": 3016,
+      "id": "SEEN5001:367",
+      "en": "`Komari@❝Hyaaah!?❞",
+      "pt": "`Komari@❝Hiaaaa!?❞"
+    },
+    {
+      "i": 3024,
+      "id": "SEEN5001:368",
+      "en": "`Komari@❝Uwaaah, a-are you okay, Kyousuke-san!❞",
+      "pt": "`Komari@❝Uwaaah, você tá bem, Kyousuke-san!❞"
+    },
+    {
+      "i": 3032,
+      "id": "SEEN5001:369",
+      "en": "`Kyousuke@❝The setting was... a failure...❞",
+      "pt": "`Kyousuke@❝O cenário era... um fracasso...❞"
+    },
+    {
+      "i": 3046,
+      "id": "SEEN5001:370",
+      "en": "`Masato@❝He blew it in the truest meaning of the word...❞",
+      "pt": "`Masato@❝Ele explodiu, no verdadeiro sentido da palavra...❞"
+    },
+    {
+      "i": 3047,
+      "id": "SEEN5001:371",
+      "en": "`Riki@❝That he did...❞",
+      "pt": "`Riki@❝Que ele realmente fez...❞"
+    },
+    {
+      "i": 3081,
+      "id": "SEEN5001:372",
+      "en": "`Rin@❝I couldn't find her.❞",
+      "pt": "`Rin@❝Eu não consegui encontrá-la.❞"
+    },
+    {
+      "i": 3089,
+      "id": "SEEN5001:373",
+      "en": "`Kyousuke@❝Mm, I see.❞",
+      "pt": "`Kyousuke@❝Hmm, entendi.❞"
+    },
+    {
+      "i": 3097,
+      "id": "SEEN5001:374",
+      "en": "`Rin@❝I brought Komari-chan instead.❞",
+      "pt": "`Rin@❝Eu trouxe a Komari-chan no lugar dela.❞"
+    },
+    {
+      "i": 3105,
+      "id": "SEEN5001:375",
+      "en": "`Kyousuke@❝...Okay, let's change the target to Komari.❞",
+      "pt": "`Kyousuke@❝...Ok, vamos trocar o alvo para a Komari.❞"
+    },
+    {
+      "i": 3138,
+      "id": "SEEN5001:376",
+      "en": "`Rin@❝I couldn't find anyone but Komari-chan again.❞",
+      "pt": "`Rin@❝Mais uma vez, não consegui encontrar ninguém além de Komari-chan.❞"
+    },
+    {
+      "i": 3146,
+      "id": "SEEN5001:377",
+      "en": "`Kyousuke@❝Okay, we'll have to change the target to Komari.❞",
+      "pt": "`Kyousuke@❝Tá, vamos ter que mudar o alvo para Komari.❞"
+    },
+    {
+      "i": 3179,
+      "id": "SEEN5001:378",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 3180,
+      "id": "SEEN5001:379",
+      "en": "She came back.",
+      "pt": "Ela voltou."
+    },
+    {
+      "i": 3188,
+      "id": "SEEN5001:380",
+      "en": "`Kyousuke@❝What's up?❞",
+      "pt": "`Kyousuke@❝O que tá acontecendo?❞"
+    },
+    {
+      "i": 3196,
+      "id": "SEEN5001:381",
+      "en": "`Rin@❝You know... There wasn't anyone.❞",
+      "pt": "`Rin@❝Sabe... Não havia ninguém.❞"
+    },
+    {
+      "i": 3204,
+      "id": "SEEN5001:382",
+      "en": "`Kyousuke@❝...They're probably at the vending machine or something.❞",
+      "pt": "`Kyousuke@❝...Eles provavelmente estão na máquina de venda automática ou algo assim.❞"
+    },
+    {
+      "i": 3212,
+      "id": "SEEN5001:383",
+      "en": "`Kyousuke@❝Alright, call Komari again.❞",
+      "pt": "`Kyousuke@❝Tá bom, liga de novo pro Komari.❞"
+    },
+    {
+      "i": 3245,
+      "id": "SEEN5001:384",
+      "en": "`Kyousuke@❝Watch ooooout!❞",
+      "pt": "`Kyousuke@❝Olha só!❞"
+    },
+    {
+      "i": 3253,
+      "id": "SEEN5001:385",
+      "en": "`Haruka@❝Yeah? Whoa!❞",
+      "pt": "`Haruka@❝Hã? Uau!❞"
+    },
+    {
+      "i": 3254,
+      "id": "SEEN5001:386",
+      "en": "He suddenly pounced at her, and the two rolled on the ground.",
+      "pt": "Ele de repente saltou em direção a ela, e os dois rolaram no chão."
+    },
+    {
+      "i": 3262,
+      "id": "SEEN5001:387",
+      "en": "`Kyousuke@❝Listen well. You're being targeted.❞",
+      "pt": "`Kyousuke@❝Ouça bem. Você está sendo alvo de ataque.❞"
+    },
+    {
+      "i": 3270,
+      "id": "SEEN5001:388",
+      "en": "`Haruka@❝Whaaat!? I'm being targeted!?❞",
+      "pt": "`Haruka@❝Quê?! Eu tô sendo alvejado?!❞"
+    },
+    {
+      "i": 3278,
+      "id": "SEEN5001:389",
+      "en": "He picked up a pebble.",
+      "pt": "Ele pegou uma pedrinha."
+    },
+    {
+      "i": 3286,
+      "id": "SEEN5001:390",
+      "en": "`Kyousuke@❝Look.❞",
+      "pt": "`Kyousuke@❝Olha.❞"
+    },
+    {
+      "i": 3287,
+      "id": "SEEN5001:391",
+      "en": "He tossed it where Haruka-san had been standing before.",
+      "pt": "Ele jogou-o para onde Haruka-san estava parada antes."
+    },
+    {
+      "i": 3311,
+      "id": "SEEN5001:392",
+      "en": "Boooom!",
+      "pt": "Bum!"
+    },
+    {
+      "i": 3325,
+      "id": "SEEN5001:393",
+      "en": "The pebble was sent flying into the air together with clods of earth.",
+      "pt": "A pedrinha foi lançada ao ar junto com blocos de terra."
+    },
+    {
+      "i": 3333,
+      "id": "SEEN5001:394",
+      "en": "`Haruka@❝Haa...❞",
+      "pt": "`Haruka@❝Haa...❞"
+    },
+    {
+      "i": 3341,
+      "id": "SEEN5001:395",
+      "en": "`Kyousuke@❝Quiet. Do you want them to find us?❞",
+      "pt": "`Kyousuke@❝Silêncio. Você quer que eles nos encontrem?❞"
+    },
+    {
+      "i": 3349,
+      "id": "SEEN5001:396",
+      "en": "`Haruka@❝Well, I just said haa.❞",
+      "pt": "`Haruka@❝Bem, eu acabei de dizer \"haa\".❞"
+    },
+    {
+      "i": 3357,
+      "id": "SEEN5001:397",
+      "en": "`Kyousuke@❝Don't say anything.❞",
+      "pt": "`Kyousuke@❝Não diga nada.❞"
+    },
+    {
+      "i": 3365,
+      "id": "SEEN5001:398",
+      "en": "`Kyousuke@❝But the reason why I could save you now, is because...❞",
+      "pt": "`Kyousuke@❝Mas o motivo pelo qual posso salvá-lo agora é porque...❞"
+    },
+    {
+      "i": 3366,
+      "id": "SEEN5001:399",
+      "en": "`Kyousuke@❝I've always been... looking at you.❞",
+      "pt": "`Kyousuke@❝Eu sempre... estive olhando para você.❞"
+    },
+    {
+      "i": 3380,
+      "id": "SEEN5001:400",
+      "en": "`Masato@❝Nothing less from Kyousuke...❞",
+      "pt": "`Masato@❝Nada menos do que isso de Kyousuke...❞"
+    },
+    {
+      "i": 3381,
+      "id": "SEEN5001:401",
+      "en": "`Riki@❝Yeah... He can handle it all: scenario, directing, acting...❞",
+      "pt": "`Riki@❝É... Ele consegue lidar com tudo: cenário, direção, atuação...❞"
+    },
+    {
+      "i": 3389,
+      "id": "SEEN5001:402",
+      "en": "`Haruka@❝Whaaat!? I'm under 24 hour surveillance!?❞",
+      "pt": "`Haruka@❝Quê?! Eu tô sob vigilância de menos de 24 horas?!❞"
+    },
+    {
+      "i": 3390,
+      "id": "SEEN5001:403",
+      "en": "However, his words didn't reach her.",
+      "pt": "No entanto, suas palavras não chegaram a ela."
+    },
+    {
+      "i": 3398,
+      "id": "SEEN5001:404",
+      "en": "`Haruka@❝W-well, did someone say I'm always only doing bad things? Ahaha...❞",
+      "pt": "`Haruka@❝Bem, alguém disse que eu só faço coisas ruins o tempo todo? Ahaaha...❞"
+    },
+    {
+      "i": 3399,
+      "id": "SEEN5001:405",
+      "en": "She separated herself from Kyousuke's embrace...",
+      "pt": "Ela se separou do abraço de Kyousuke..."
+    },
+    {
+      "i": 3407,
+      "id": "SEEN5001:406",
+      "en": "`Haruka@❝Dash!❞",
+      "pt": "`Haruka@❝Corre!❞"
+    },
+    {
+      "i": 3414,
+      "id": "SEEN5001:407",
+      "en": "She ran away!",
+      "pt": "Ela fugiu!"
+    },
+    {
+      "i": 3422,
+      "id": "SEEN5001:408",
+      "en": "`Kyousuke@❝Wait up, that way is...❞",
+      "pt": "`Kyousuke@❝Espera aí, esse caminho é...❞"
+    },
+    {
+      "i": 3423,
+      "id": "SEEN5001:409",
+      "en": "He chased after her.",
+      "pt": "Ele a perseguiu."
+    },
+    {
+      "i": 3447,
+      "id": "SEEN5001:410",
+      "en": "Boooom!",
+      "pt": "Bum!"
+    },
+    {
+      "i": 3461,
+      "id": "SEEN5001:411",
+      "en": "The ground beneath them exploded and they were both sent flying in opposite directions.",
+      "pt": "O chão sob eles explodiu e ambos foram lançados para longe, em direções opostas."
+    },
+    {
+      "i": 3472,
+      "id": "SEEN5001:412",
+      "en": "`Haruka@❝Hyaaaa! Oh my go――d!❞",
+      "pt": "`Haruka@❝Hyaaaa! Ah, meu Deus!❞"
+    },
+    {
+      "i": 3486,
+      "id": "SEEN5001:413",
+      "en": "`Masato@❝It's not just an explosion of emotions, it's a genuine explosion...❞",
+      "pt": "`Masato@❝Não é apenas uma explosão de emoções, é uma explosão genuína...❞"
+    },
+    {
+      "i": 3494,
+      "id": "SEEN5001:414",
+      "en": "`Kengo@❝He's stupid.❞",
+      "pt": "`Kengo@❝Ele é idiota.❞"
+    },
+    {
+      "i": 3495,
+      "id": "SEEN5001:415",
+      "en": "`Riki@❝He's stupid, sure enough...❞",
+      "pt": "`Riki@❝Ele é realmente idiota, sem dúvida...❞"
+    },
+    {
+      "i": 3529,
+      "id": "SEEN5001:416",
+      "en": "`Rin@❝I couldn't find her.❞",
+      "pt": "`Rin@❝Eu não consegui encontrá-la.❞"
+    },
+    {
+      "i": 3537,
+      "id": "SEEN5001:417",
+      "en": "`Kyousuke@❝Mm, I see.❞",
+      "pt": "`Kyousuke@❝Hmm, entendi.❞"
+    },
+    {
+      "i": 3545,
+      "id": "SEEN5001:418",
+      "en": "`Rin@❝I brought Komari-chan instead.❞",
+      "pt": "`Rin@❝Eu trouxe a Komari-chan no lugar.❞"
+    },
+    {
+      "i": 3553,
+      "id": "SEEN5001:419",
+      "en": "`Kyousuke@❝...Okay, let's change the target to Komari.❞",
+      "pt": "`Kyousuke@❝...Ok, vamos trocar o alvo para Komari.❞"
+    },
+    {
+      "i": 3586,
+      "id": "SEEN5001:420",
+      "en": "`Rin@❝I couldn't find anyone but Komari-chan again.❞",
+      "pt": "`Rin@❝Eu não consegui encontrar ninguém, mas só a Komari-chan de novo.❞"
+    },
+    {
+      "i": 3594,
+      "id": "SEEN5001:421",
+      "en": "`Kyousuke@❝Okay, we'll have to change the target to Komari.❞",
+      "pt": "`Kyousuke@❝Tá bom, vamos ter que mudar o alvo para Komari.❞"
+    },
+    {
+      "i": 3627,
+      "id": "SEEN5001:422",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 3628,
+      "id": "SEEN5001:423",
+      "en": "She came back.",
+      "pt": "Ela voltou."
+    },
+    {
+      "i": 3636,
+      "id": "SEEN5001:424",
+      "en": "`Kyousuke@❝What's up?❞",
+      "pt": "`Kyousuke@❝O que tá acontecendo?❞"
+    },
+    {
+      "i": 3644,
+      "id": "SEEN5001:425",
+      "en": "`Rin@❝You know... There wasn't anyone.❞",
+      "pt": "`Rin@❝Sabe... Não havia ninguém.❞"
+    },
+    {
+      "i": 3652,
+      "id": "SEEN5001:426",
+      "en": "`Kyousuke@❝...They're probably at the vending machine or something.❞",
+      "pt": "`Kyousuke@❝...Eles provavelmente estão na máquina de venda automática ou algo assim.❞"
+    },
+    {
+      "i": 3660,
+      "id": "SEEN5001:427",
+      "en": "`Kyousuke@❝Alright, call Komari again.❞",
+      "pt": "`Kyousuke@❝Tá bom, liga de novo pro Komari.❞"
+    },
+    {
+      "i": 3693,
+      "id": "SEEN5001:428",
+      "en": "`Kyousuke@❝Watch ooooout!❞",
+      "pt": "`Kyousuke@❝Olha só!❞"
+    },
+    {
+      "i": 3694,
+      "id": "SEEN5001:429",
+      "en": "She artfully bent backward and dodged.",
+      "pt": "Ela se curvou habilmente para trás e esquivou-se."
+    },
+    {
+      "i": 3702,
+      "id": "SEEN5001:430",
+      "en": "`Kyousuke@❝Whaat!?❞",
+      "pt": "`Kyousuke@❝Quê!?❞"
+    },
+    {
+      "i": 3709,
+      "id": "SEEN5001:431",
+      "en": "He ended up falling straight on the ground and rolling around...",
+      "pt": "Ele acabou caindo direto no chão e rolando para os lados..."
+    },
+    {
+      "i": 3733,
+      "id": "SEEN5001:432",
+      "en": "Boooom!",
+      "pt": "Bum!"
+    },
+    {
+      "i": 3747,
+      "id": "SEEN5001:433",
+      "en": "He was thrown by the blast.",
+      "pt": "Ele foi jogado pela explosão."
+    },
+    {
+      "i": 3755,
+      "id": "SEEN5001:434",
+      "en": "`Masato@❝He's stupid...❞",
+      "pt": "`Masato@❝Ele é idiota...❞"
+    },
+    {
+      "i": 3756,
+      "id": "SEEN5001:435",
+      "en": "It must've been the trap he laid himself.",
+      "pt": "Deve ter sido a armadilha que ele mesmo armou."
+    },
+    {
+      "i": 3757,
+      "id": "SEEN5001:436",
+      "en": "`Riki@❝He's stupid...❞",
+      "pt": "`Riki@❝Ele é estúpido...❞"
+    },
+    {
+      "i": 3765,
+      "id": "SEEN5001:437",
+      "en": "`Nishizono@❝Kyousuke-san, you look cool as long as you're quiet, please don't be doing these bizarre things.❞",
+      "pt": "`Nishizono@❝Kyousuke-san, você fica bem legal só se ficar calado, por favor, não faça essas coisas estranhas.❞"
+    },
+    {
+      "i": 3766,
+      "id": "SEEN5001:438",
+      "en": "`Nishizono@❝You'll ruin your image.❞",
+      "pt": "`Nishizono@❝Você vai arruinar sua imagem.❞"
+    },
+    {
+      "i": 3767,
+      "id": "SEEN5001:439",
+      "en": "She reprimanded Kyousuke as he stood up with unsteady feet.",
+      "pt": "Ela repreendeu Kyousuke enquanto ele se levantava com passos instáveis."
+    },
+    {
+      "i": 3775,
+      "id": "SEEN5001:440",
+      "en": "`Kyousuke@❝.........❞",
+      "pt": "`Kyousuke@❝.........❞"
+    },
+    {
+      "i": 3783,
+      "id": "SEEN5001:441",
+      "en": "`Kyousuke@❝...Sorry to be a bother.❞",
+      "pt": "`Kyousuke@❝...Desculpe por incomodar.❞"
+    },
+    {
+      "i": 3784,
+      "id": "SEEN5001:442",
+      "en": "He was trying to look cool to the end.",
+      "pt": "Ele estava tentando parecer legal até o fim."
+    },
+    {
+      "i": 3792,
+      "id": "SEEN5001:443",
+      "en": "`Nishizono@❝Yes, you were a bother.❞",
+      "pt": "`Nishizono@❝Sim, você foi um incômodo.❞"
+    },
+    {
+      "i": 3793,
+      "id": "SEEN5001:444",
+      "en": "Nishizono-san left the scene as if nothing had happened...",
+      "pt": "Nishizono-san saiu da cena como se nada tivesse acontecido..."
+    },
+    {
+      "i": 3827,
+      "id": "SEEN5001:445",
+      "en": "`Rin@❝I couldn't find her.❞",
+      "pt": "`Rin@❝Eu não consegui encontrá-la.❞"
+    },
+    {
+      "i": 3835,
+      "id": "SEEN5001:446",
+      "en": "`Kyousuke@❝Mm, I see.❞",
+      "pt": "`Kyousuke@❝Hmm, entendi.❞"
+    },
+    {
+      "i": 3843,
+      "id": "SEEN5001:447",
+      "en": "`Rin@❝I brought Komari-chan instead.❞",
+      "pt": "`Rin@❝Eu trouxe a Komari-chan no lugar dela.❞"
+    },
+    {
+      "i": 3851,
+      "id": "SEEN5001:448",
+      "en": "`Kyousuke@❝...Okay, let's change the target to Komari.❞",
+      "pt": "`Kyousuke@❝...Ok, vamos trocar o alvo para Komari.❞"
+    },
+    {
+      "i": 3884,
+      "id": "SEEN5001:449",
+      "en": "`Rin@❝I couldn't find anyone but Komari-chan again.❞",
+      "pt": "`Rin@❝Mais uma vez, não consegui encontrar ninguém além de Komari-chan.❞"
+    },
+    {
+      "i": 3892,
+      "id": "SEEN5001:450",
+      "en": "`Kyousuke@❝Okay, we'll have to change the target to Komari.❞",
+      "pt": "`Kyousuke@❝Tá bom, vamos ter que mudar o alvo para Komari.❞"
+    },
+    {
+      "i": 3925,
+      "id": "SEEN5001:451",
+      "en": "`Rin@❝.........❞",
+      "pt": "`Rin@❝.........❞"
+    },
+    {
+      "i": 3926,
+      "id": "SEEN5001:452",
+      "en": "She came back.",
+      "pt": "Ela voltou."
+    },
+    {
+      "i": 3934,
+      "id": "SEEN5001:453",
+      "en": "`Kyousuke@❝What's up?❞",
+      "pt": "`Kyousuke@❝O que tá acontecendo?❞"
+    },
+    {
+      "i": 3942,
+      "id": "SEEN5001:454",
+      "en": "`Rin@❝You know... There wasn't anyone.❞",
+      "pt": "`Rin@❝Sabe... Não havia ninguém.❞"
+    },
+    {
+      "i": 3950,
+      "id": "SEEN5001:455",
+      "en": "`Kyousuke@❝...They're probably at the vending machine or something.❞",
+      "pt": "`Kyousuke@❝...Eles provavelmente estão no caixa eletrônico ou algo assim.❞"
+    },
+    {
+      "i": 3958,
+      "id": "SEEN5001:456",
+      "en": "`Kyousuke@❝Alright, call Komari again.❞",
+      "pt": "`Kyousuke@❝Tá bom, liga pro Komari de novo.❞"
+    },
+    {
+      "i": 3991,
+      "id": "SEEN5001:457",
+      "en": "`Kyousuke@❝Watch ooooout!❞",
+      "pt": "`Kyousuke@❝Olha só!❞"
+    },
+    {
+      "i": 3999,
+      "id": "SEEN5001:458",
+      "en": "`Kud@❝Yes?",
+      "pt": "`Kud@❝Sim?❞"
+    },
+    {
+      "i": 4008,
+      "id": "SEEN5001:459",
+      "en": "Wafuuu!❞",
+      "pt": "Wafuuu!❞"
+    },
+    {
+      "i": 4009,
+      "id": "SEEN5001:460",
+      "en": "He suddenly pounced at her, and the two rolled on the ground.",
+      "pt": "Ele de repente se lançou sobre ela, e os dois rolaram no chão."
+    },
+    {
+      "i": 4017,
+      "id": "SEEN5001:461",
+      "en": "`Kyousuke@❝Listen calmly...❞",
+      "pt": "`Kyousuke@❝Ouça com calma...❞"
+    },
+    {
+      "i": 4025,
+      "id": "SEEN5001:462",
+      "en": "`Kud@❝U-um...❞",
+      "pt": "`Kud@❝U-hm...❞"
+    },
+    {
+      "i": 4033,
+      "id": "SEEN5001:463",
+      "en": "`Kyousuke@❝Shh, don't raise your voice.❞",
+      "pt": "`Kyousuke@❝Shh, não levante a voz.❞"
+    },
+    {
+      "i": 4041,
+      "id": "SEEN5001:464",
+      "en": "`Kyousuke@❝Listen well. You're being targeted.❞",
+      "pt": "`Kyousuke@❝Ouça bem. Você está sendo alvo.❞"
+    },
+    {
+      "i": 4049,
+      "id": "SEEN5001:465",
+      "en": "`Kud@❝No, more importantly, if you do that sort of thing...❞",
+      "pt": "`Kud@❝Não, o que é mais importante, se você fizer esse tipo de coisa...❞"
+    },
+    {
+      "i": 4057,
+      "id": "SEEN5001:466",
+      "en": "`Kyousuke@❝Mm.❞",
+      "pt": "`Kyousuke@❝Hmm.❞"
+    },
+    {
+      "i": 4058,
+      "id": "SEEN5001:467",
+      "en": "Chomp.",
+      "pt": "Chomp."
+    },
+    {
+      "i": 4065,
+      "id": "SEEN5001:468",
+      "en": "Strelka bit on Kyousuke's ass.",
+      "pt": "Strelka mordeu o traseiro de Kyousuke."
+    },
+    {
+      "i": 4073,
+      "id": "SEEN5001:469",
+      "en": "`Kyousuke@❝Gyaaaa――――――ah!❞",
+      "pt": "`Kyousuke@❝Gyaaaa――――――ah!❞"
+    },
+    {
+      "i": 4081,
+      "id": "SEEN5001:470",
+      "en": "`Kud@❝Strelka has been trained to be a bodyguard.❞",
+      "pt": "`Kud@❝Strelka foi treinada para ser guarda-costas.❞"
+    },
+    {
+      "i": 4088,
+      "id": "SEEN5001:471",
+      "en": "Kyousuke started running...",
+      "pt": "Kyousuke começou a correr..."
+    },
+    {
+      "i": 4106,
+      "id": "SEEN5001:472",
+      "en": "Boooom!",
+      "pt": "Bum!"
+    },
+    {
+      "i": 4120,
+      "id": "SEEN5001:473",
+      "en": "He was blown away by what must've been the trap he laid earlier.",
+      "pt": "Ele foi arremessado por aquilo que devia ter sido a armadilha que preparou antes."
+    },
+    {
+      "i": 4128,
+      "id": "SEEN5001:474",
+      "en": "`Kyousuke@❝This is what the saying 'A schemer will blow himself up in his own plot' means.❞",
+      "pt": "`Kyousuke@❝É isso que significa o ditado: \"Um trapaceiro vai explodir em seu próprio plano.\"❞"
+    },
+    {
+      "i": 4136,
+      "id": "SEEN5001:475",
+      "en": "`Kud@❝Did you risk your life to teach me that!? And you even got it wrong!❞",
+      "pt": "`Kud@❝Você arriscou sua vida para me ensinar isso?! E você até errou mesmo!❞"
+    },
+    {
+      "i": 4137,
+      "id": "SEEN5001:476",
+      "en": "Kyousuke dropped his head.",
+      "pt": "Kyousuke baixou a cabeça."
+    },
+    {
+      "i": 4170,
+      "id": "SEEN5001:477",
+      "en": "`Kyousuke@❝...Well, that's how it goes.❞",
+      "pt": "`Kyousuke@❝...Bem, é assim que as coisas acontecem.❞"
+    },
+    {
+      "i": 4171,
+      "id": "SEEN5001:478",
+      "en": "He came back with a look of confidence.",
+      "pt": "Ele voltou com um olhar de confiança."
+    },
+    {
+      "i": 4179,
+      "id": "SEEN5001:479",
+      "en": "`Masato@❝Where's that confidence coming from, after you totally screwed up.❞",
+      "pt": "`Masato@❝De onde vem essa confiança depois que você deu total merda?❞"
+    },
+    {
+      "i": 4187,
+      "id": "SEEN5001:480",
+      "en": "`Rin@❝That's because he's stupid.❞",
+      "pt": "`Rin@❝Isso porque ele é estúpido.❞"
+    },
+    {
+      "i": 4195,
+      "id": "SEEN5001:481",
+      "en": "`Kyousuke@❝Who ever said I must always be perfect in everything!❞",
+      "pt": "`Kyousuke@❝Quem disse que eu preciso ser perfeito em tudo sempre?!❞"
+    },
+    {
+      "i": 4203,
+      "id": "SEEN5001:482",
+      "en": "`Masato@❝Uoooh, he sounded like a kid throwing a tantrum, but I still almost wanted to apologize and acknowledge that he's right...❞",
+      "pt": "`Masato@❝Uouh, ele parecia um garoto fazendo birra, mas ainda quase tive vontade de me desculpar e reconhecer que ele tem razão...❞"
+    },
+    {
+      "i": 4211,
+      "id": "SEEN5001:483",
+      "en": "`Kyousuke@❝I'm just ahead of the times...❞",
+      "pt": "`Kyousuke@❝Eu sou apenas à frente do tempo...❞"
+    },
+    {
+      "i": 4212,
+      "id": "SEEN5001:484",
+      "en": "`Riki@❝It actually had a real old-school vibe to it, kinda reminded me of the old action flicks...❞",
+      "pt": "`Riki@❝Na verdade, tinha um clima bem old school, meio que me lembrou dos antigos filmes de ação...❞"
+    },
+    {
+      "i": 4220,
+      "id": "SEEN5001:485",
+      "en": "`Kyousuke@❝So, what do you think? Was that a good reference?❞",
+      "pt": "`Kyousuke@❝Então, o que você acha? Isso foi uma boa referência?❞"
+    },
+    {
+      "i": 4221,
+      "id": "SEEN5001:486",
+      "en": "`Riki@❝It was completely useless as a reference, and now I'm beginning to get worried instead...❞",
+      "pt": "`Riki@❝Isso foi completamente inútil como referência, e agora estou começando a ficar preocupado no lugar...❞"
+    },
+    {
+      "i": 4222,
+      "id": "SEEN5001:487",
+      "en": "It will serve as a warning example of how not to do it, instead...",
+      "pt": "Isso servirá como um exemplo de alerta de como não se deve fazer isso, em vez disso..."
+    },
+    {
+      "i": 4229,
+      "id": "SEEN5001:488",
+      "en": "`Riki@❝Yeah... But thanks for your support anyway.❞",
+      "pt": "`Riki@❝Sim... Mas ainda assim, obrigado pela sua ajuda.❞"
+    },
+    {
+      "i": 4230,
+      "id": "SEEN5001:489",
+      "en": "`Riki@❝...I'll go for it now.❞",
+      "pt": "`Riki@❝...Agora eu vou tentar.❞"
+    },
+    {
+      "i": 4238,
+      "id": "SEEN5001:490",
+      "en": "`Kyousuke@❝Attack chance.❞",
+      "pt": "`Kyousuke@❝Chance de ataque.❞"
+    },
+    {
+      "i": 4239,
+      "id": "SEEN5001:491",
+      "en": "`Riki@❝I don't need a commentator.❞",
+      "pt": "`Riki@❝Eu não preciso de um comentarista.❞"
+    },
+    {
+      "i": 4246,
+      "id": "SEEN5001:492",
+      "en": "All four of them watched me walk off as I headed to where Kurugaya-san was.",
+      "pt": "Os quatro observaram-me sair enquanto eu caminhava em direção ao lugar onde estava Kurugaya-san."
+    },
+    {
+      "i": 4278,
+      "id": "SEEN5001:493",
+      "en": "`Kurugaya@❝...What are you up to? I've been watching you for a while.❞",
+      "pt": "`Kurugaya@❝...O que você tá fazendo? Eu tô te observando há algum tempo.❞"
+    },
+    {
+      "i": 4279,
+      "id": "SEEN5001:494",
+      "en": "That was the first thing she said.",
+      "pt": "Aquela foi a primeira coisa que ela disse."
+    },
+    {
+      "i": 4280,
+      "id": "SEEN5001:495",
+      "en": "`Riki@❝Eh... Did you see that?❞",
+      "pt": "`Riki@❝Hã... Você viu isso?❞"
+    },
+    {
+      "i": 4281,
+      "id": "SEEN5001:496",
+      "en": "I was shocked.",
+      "pt": "Fiquei chocado."
+    },
+    {
+      "i": 4289,
+      "id": "SEEN5001:497",
+      "en": "`Kurugaya@❝Umu, from the part where Mr. Kyousuke blew himself up.❞",
+      "pt": "`Kurugaya@❝Humm, da parte em que o Sr. Kyousuke se explodiu.❞"
+    },
+    {
+      "i": 4290,
+      "id": "SEEN5001:498",
+      "en": "...Looks like she didn't find out our purpose, then.",
+      "pt": "...Parece que ela não descobriu nosso propósito, então."
+    },
+    {
+      "i": 4298,
+      "id": "SEEN5001:499",
+      "en": "`Kurugaya@❝Well, I bet you were up to no good anyway.❞",
+      "pt": "`Kurugaya@❝Bem, aposto que você não estava fazendo nada de bom de qualquer forma.❞"
+    },
+    {
+      "i": 4306,
+      "id": "SEEN5001:500",
+      "en": "`Kurugaya@❝If you were inviting girls, why wasn't I called?❞",
+      "pt": "`Kurugaya@❝Se você estivesse convidando garotas, por que eu não fui chamado?❞"
+    },
+    {
+      "i": 4307,
+      "id": "SEEN5001:501",
+      "en": "`Riki@❝Well, it would've been bad if I did...❞",
+      "pt": "`Riki@❝Bem, teria sido ruim se eu tivesse feito isso...❞"
+    },
+    {
+      "i": 4315,
+      "id": "SEEN5001:502",
+      "en": "`Kurugaya@❝So, you prefer being invited, instead?❞",
+      "pt": "`Kurugaya@❝Então, você prefere ser convidado, em vez disso?❞"
+    },
+    {
+      "i": 4316,
+      "id": "SEEN5001:503",
+      "en": "`Riki@❝Eh, well, yeah.❞",
+      "pt": "`Riki@❝Ah, bem, sim.❞"
+    },
+    {
+      "i": 4317,
+      "id": "SEEN5001:504",
+      "en": "`Riki@❝S-say...❞",
+      "pt": "`Riki@❝S-sim...❞"
+    },
+    {
+      "i": 4318,
+      "id": "SEEN5001:505",
+      "en": "When it came down to it, I had trouble getting the words out of my mouth.",
+      "pt": "No final das contas, eu tinha dificuldade para colocar as palavras para fora."
+    },
+    {
+      "i": 4319,
+      "id": "SEEN5001:506",
+      "en": "I couldn't even look her in the eyes...",
+      "pt": "Eu nem consegui olhar nos olhos dela..."
+    },
+    {
+      "i": 4327,
+      "id": "SEEN5001:507",
+      "en": "`Kurugaya@❝Mm?❞",
+      "pt": "`Kurugaya@❝Hm?❞"
+    },
+    {
+      "i": 4328,
+      "id": "SEEN5001:508",
+      "en": "...She peered into my face.",
+      "pt": "...Ela olhou para o meu rosto."
+    },
+    {
+      "i": 4329,
+      "id": "SEEN5001:509",
+      "en": "`Riki@❝Wh-what I'm saying is, um... you like tea, don't you, Kurugaya-san?❞",
+      "pt": "`Riki@❝O-o que eu tô dizendo é, hm... você gosta de chá, não é, Kurugaya-san?❞"
+    },
+    {
+      "i": 4337,
+      "id": "SEEN5001:510",
+      "en": "`Kurugaya@❝Hmm, are you asking me out for tea?❞",
+      "pt": "`Kurugaya@❝Hmm, você está me convidando para tomar chá?❞"
+    },
+    {
+      "i": 4338,
+      "id": "SEEN5001:511",
+      "en": "`Riki@❝Eh? Ah, yeah.❞",
+      "pt": "`Riki@❝Hã? Ah, sim.❞"
+    },
+    {
+      "i": 4346,
+      "id": "SEEN5001:512",
+      "en": "`Kurugaya@❝Ha ha ha, that's quite considerate of you, Riki-kun.❞",
+      "pt": "`Kurugaya@❝Haha, isso é bem atencioso da sua parte, Riki-kun.❞"
+    },
+    {
+      "i": 4354,
+      "id": "SEEN5001:513",
+      "en": "`Kurugaya@❝If you intend to thank me for always treating you to tea, I'll gladly accept it.❞",
+      "pt": "`Kurugaya@❝Se você pretende me agradecer por sempre te trazer chá, eu aceitarei com prazer.❞"
+    },
+    {
+      "i": 4355,
+      "id": "SEEN5001:514",
+      "en": "`Riki@❝Yeah... Well, let's say that's the plan.❞",
+      "pt": "`Riki@❝É... Bem, digamos que esse é o plano.❞"
+    },
+    {
+      "i": 4363,
+      "id": "SEEN5001:515",
+      "en": "`Kurugaya@❝Umu, those feelings of gratitude toward Onee-san are well appreciated.❞",
+      "pt": "`Kurugaya@❝Humm, esses sentimentos de gratidão em relação à Onee-san são muito bem-vistos.❞"
+    },
+    {
+      "i": 4364,
+      "id": "SEEN5001:516",
+      "en": "`Riki@❝But I don't really have that much money...❞",
+      "pt": "`Riki@❝Mas eu não tenho muito dinheiro mesmo...❞"
+    },
+    {
+      "i": 4372,
+      "id": "SEEN5001:517",
+      "en": "`Kurugaya@❝Worry not. I wasn't going to make you treat me to any expensive tea either.❞",
+      "pt": "`Kurugaya@❝Não se preocupe. Eu nem pretendia fazer você me oferecer nenhum chá caro.❞"
+    },
+    {
+      "i": 4373,
+      "id": "SEEN5001:518",
+      "en": "`Kurugaya@❝Going today... would be too soon, I guess.❞",
+      "pt": "`Kurugaya@❝Hoje ir... seria muito cedo, acho.❞"
+    },
+    {
+      "i": 4374,
+      "id": "SEEN5001:519",
+      "en": "`Riki@❝I don't really mind...❞",
+      "pt": "`Riki@❝Eu não me importo muito...❞"
+    },
+    {
+      "i": 4382,
+      "id": "SEEN5001:520",
+      "en": "`Kurugaya@❝I'm busy on Sunday, so... What should we do?❞",
+      "pt": "`Kurugaya@❝Eu estou ocupado no domingo, então... O que vamos fazer?❞"
+    },
+    {
+      "i": 4390,
+      "id": "SEEN5001:521",
+      "en": "`Kurugaya@❝Hmm, well, how about we go after school on Monday?❞",
+      "pt": "`Kurugaya@❝Hmm, bem, que tal sairmos depois da escola na segunda-feira?❞"
+    },
+    {
+      "i": 4391,
+      "id": "SEEN5001:522",
+      "en": "`Kurugaya@❝After school afternoon tea, so to say.❞",
+      "pt": "`Kurugaya@❝Um chá da tarde após a escola, por assim dizer.❞"
+    },
+    {
+      "i": 4392,
+      "id": "SEEN5001:523",
+      "en": "`Riki@❝Ah, okay, I'm fine with that.❞",
+      "pt": "`Riki@❝Ah, ok, eu concordo com isso.❞"
+    },
+    {
+      "i": 4400,
+      "id": "SEEN5001:524",
+      "en": "`Kurugaya@❝I'm looking forward to it.❞",
+      "pt": "`Kurugaya@❝Estou ansioso para isso.❞"
+    },
+    {
+      "i": 4401,
+      "id": "SEEN5001:525",
+      "en": "...I returned.",
+      "pt": "...Eu voltei."
+    },
+    {
+      "i": 4426,
+      "id": "SEEN5001:526",
+      "en": "`Riki@❝Phew, it was a lot easier than I thought...❞",
+      "pt": "`Riki@❝Ufa, foi muito mais fácil do que eu pensava...❞"
+    },
+    {
+      "i": 4434,
+      "id": "SEEN5001:527",
+      "en": "`Masato@❝.........❞",
+      "pt": "`Masato@❝.........❞"
+    },
+    {
+      "i": 4442,
+      "id": "SEEN5001:528",
+      "en": "`Kengo@❝.........❞",
+      "pt": "`Kengo@❝.........❞"
+    },
+    {
+      "i": 4450,
+      "id": "SEEN5001:529",
+      "en": "`Kyousuke@❝You're not just any ordinary hero, you're a legendary hero...❞",
+      "pt": "`Kyousuke@❝Você não é apenas um herói comum, você é um herói lendário...❞"
+    },
+    {
+      "i": 4451,
+      "id": "SEEN5001:530",
+      "en": "I don't want to be part of such a legend.",
+      "pt": "Eu não quero fazer parte de uma lenda dessas."
+    },
+    {
+      "i": 4458,
+      "id": "SEEN5001:531",
+      "en": "`Riki@❝But it's still embarrassing...❞",
+      "pt": "`Riki@❝Mas ainda é constrangedor...❞"
+    },
+    {
+      "i": 4459,
+      "id": "SEEN5001:532",
+      "en": "We'll be going out alone... That's definitely a date, isn't it.",
+      "pt": "Vamos sair sozinhos... Isso definitivamente é um encontro, não é?"
+    },
+    {
+      "i": 4460,
+      "id": "SEEN5001:533",
+      "en": "`Riki@❝Aah, I'm starting to feel that it's all too sudden.❞",
+      "pt": "`Riki@❝Ah, estou começando a sentir que isso foi tudo muito repentino.❞"
+    },
+    {
+      "i": 4468,
+      "id": "SEEN5001:534",
+      "en": "`Kyousuke@❝That's not true, this is quite normal.❞",
+      "pt": "`Kyousuke@❝Isso não é verdade, isso é bem normal.❞"
+    },
+    {
+      "i": 4469,
+      "id": "SEEN5001:535",
+      "en": "`Riki@❝I-is it really...❞",
+      "pt": "`Riki@❝É mesmo...❞"
+    },
+    {
+      "i": 4477,
+      "id": "SEEN5001:536",
+      "en": "`Kengo@❝Not like I understand this, but why don't you think of it like you're walking in the town with us?❞",
+      "pt": "`Kengo@❝Não que eu entenda isso, mas por que você não pensa nisso como se estivesse caminhando pela cidade com a gente?❞"
+    },
+    {
+      "i": 4478,
+      "id": "SEEN5001:537",
+      "en": "`Riki@❝Mm, yeah, maybe...❞",
+      "pt": "`Riki@❝Hmm, sim, talvez...❞"
+    },
+    {
+      "i": 4486,
+      "id": "SEEN5001:538",
+      "en": "`Masato@❝You sure don't make yourself clear.❞",
+      "pt": "`Masato@❝Você tá bem confuso pra falar.❞"
+    },
+    {
+      "i": 4487,
+      "id": "SEEN5001:539",
+      "en": "`Riki@❝But...❞",
+      "pt": "`Riki@❝Mas...❞"
+    },
+    {
+      "i": 4488,
+      "id": "SEEN5001:540",
+      "en": "`Riki@❝Whoa, it might be impossible for me after all!❞",
+      "pt": "`Riki@❝Uau, no mesmo, talvez seja impossível para mim de qualquer forma!❞"
+    },
+    {
+      "i": 4496,
+      "id": "SEEN5001:541",
+      "en": "`Rin@❝Why are you panicking?❞",
+      "pt": "`Rin@❝Por que você tá se assustando?❞"
+    },
+    {
+      "i": 4497,
+      "id": "SEEN5001:542",
+      "en": "...Rin showed up all of a sudden.",
+      "pt": "...Rin apareceu de repente."
+    },
+    {
+      "i": 4505,
+      "id": "SEEN5001:543",
+      "en": "`Kyousuke@❝That's what it means to be in love.❞",
+      "pt": "`Kyousuke@❝Isso é o que significa estar apaixonado.❞"
+    },
+    {
+      "i": 4513,
+      "id": "SEEN5001:544",
+      "en": "`Rin@❝Love?❞",
+      "pt": "`Rin@❝Amor?❞"
+    },
+    {
+      "i": 4521,
+      "id": "SEEN5001:545",
+      "en": "`Rin@❝Aah, that.❞",
+      "pt": "`Rin@❝Ah, esse.❞"
+    },
+    {
+      "i": 4529,
+      "id": "SEEN5001:546",
+      "en": "`Rin@❝Good luck.❞",
+      "pt": "`Rin@❝Boa sorte.❞"
+    },
+    {
+      "i": 4530,
+      "id": "SEEN5001:547",
+      "en": "You so don't know what you're talking about.",
+      "pt": "Você não faz ideia do que está falando."
+    },
+    {
+      "i": 4538,
+      "id": "SEEN5001:548",
+      "en": "`Kyousuke@❝Well, we're cheering you on.❞",
+      "pt": "`Kyousuke@❝Bem, estamos torcendo por você.❞"
+    },
+    {
+      "i": 4539,
+      "id": "SEEN5001:549",
+      "en": "`Riki@❝Okay...❞",
+      "pt": "`Riki@❝Tá bom...❞"
+    },
+    {
+      "i": 4546,
+      "id": "SEEN5001:550",
+      "en": "...I'll have to give it my all on Monday after school...",
+      "pt": "...Vou ter que dar o meu melhor na segunda-feira depois da escola..."
+    }
+  ]
+}
